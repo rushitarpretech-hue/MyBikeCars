@@ -1,3 +1,4 @@
 *.part
 failures.json
 *.fast
+failures_specs.json

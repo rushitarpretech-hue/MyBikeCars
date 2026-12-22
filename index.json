@@ -1,0 +1,18 @@
+{
+ "version": "2026-12-22",
+ "baseUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/",
+ "cars": {
+  "brands": 39,
+  "models": 435,
+  "variants": 2710,
+  "brandsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands.json",
+  "catalogueUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/catalogue.json"
+ },
+ "bikes": {
+  "brands": 58,
+  "models": 533,
+  "variants": 905,
+  "brandsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands.json",
+  "catalogueUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/catalogue.json"
+ }
+}

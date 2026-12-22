@@ -253,7 +253,7 @@
      "engineDisplacement": "2995 cc",
      "mileage": "",
      "variantPrice": "75.84L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/921.json"
+     "specUrl": null
     },
     {
      "id": 922,
@@ -264,7 +264,7 @@
      "engineDisplacement": "2995 cc",
      "mileage": "",
      "variantPrice": "79.62L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/922.json"
+     "specUrl": null
     },
     {
      "id": 923,
@@ -275,7 +275,7 @@
      "engineDisplacement": "2995 cc",
      "mileage": "",
      "variantPrice": "83.13L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/923.json"
+     "specUrl": null
     },
     {
      "id": 924,
@@ -286,7 +286,7 @@
      "engineDisplacement": "2993 cc",
      "mileage": "",
      "variantPrice": "87.68L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/924.json"
+     "specUrl": null
     },
     {
      "id": 1922,
@@ -297,7 +297,7 @@
      "engineDisplacement": "1997 cc",
      "mileage": "8.9 kmpl",
      "variantPrice": "88.06L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1922.json"
+     "specUrl": null
     },
     {
      "id": 925,
@@ -308,7 +308,7 @@
      "engineDisplacement": "2995 cc",
      "mileage": "",
      "variantPrice": "88.10L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/925.json"
+     "specUrl": null
     },
     {
      "id": 1923,
@@ -319,7 +319,7 @@
      "engineDisplacement": "1997 cc",
      "mileage": "8.9 kmpl",
      "variantPrice": "91.05L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1923.json"
+     "specUrl": null
     },
     {
      "id": 1924,
@@ -330,7 +330,7 @@
      "engineDisplacement": "1997 cc",
      "mileage": "8.9 kmpl",
      "variantPrice": "92.88L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1924.json"
+     "specUrl": null
     },
     {
      "id": 1925,

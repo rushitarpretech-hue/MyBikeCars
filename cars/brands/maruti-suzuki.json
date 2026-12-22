@@ -3453,13 +3453,10 @@
    "modelName": "Wagon R",
    "modelSlug": "wagon-r",
    "exShowroomPrice": "5.54L onwards",
-   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r/01.png",
+   "imageUrl": null,
    "isDiscontinued": false,
    "isBS6Compliant": false,
-   "images": [
-    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r/01.png",
-    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r/02.jpg"
-   ],
+   "images": [],
    "colors": [
     {
      "id": 27,

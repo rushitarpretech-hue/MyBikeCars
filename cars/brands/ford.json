@@ -579,7 +579,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "16.3 kmpl",
      "variantPrice": "8.09L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/614.json"
+     "specUrl": null
     }
    ],
    "variantCount": 6,
@@ -590,13 +590,10 @@
    "modelName": "Freestyle",
    "modelSlug": "freestyle",
    "exShowroomPrice": "5.43L onwards",
-   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/freestyle/01.jpg",
+   "imageUrl": null,
    "isDiscontinued": false,
    "isBS6Compliant": false,
-   "images": [
-    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/freestyle/01.jpg",
-    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/freestyle/02.jpg"
-   ],
+   "images": [],
    "colors": [
     {
      "id": 486,
@@ -644,7 +641,7 @@
      "engineDisplacement": "1194 cc",
      "mileage": "19 kmpl",
      "variantPrice": "5.43L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/615.json"
+     "specUrl": null
     },
     {
      "id": 616,
@@ -655,7 +652,7 @@
      "engineDisplacement": "1498 cc",
      "mileage": "24.4 kmpl",
      "variantPrice": "6.28L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/616.json"
+     "specUrl": null
     },
     {
      "id": 617,
@@ -666,7 +663,7 @@
      "engineDisplacement": "1194 cc",
      "mileage": "19 kmpl",
      "variantPrice": "6.33L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/617.json"
+     "specUrl": null
     },
     {
      "id": 618,
@@ -677,7 +674,7 @@
      "engineDisplacement": "1194 cc",
      "mileage": "19 kmpl",
      "variantPrice": "6.78L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/618.json"
+     "specUrl": null
     },
     {
      "id": 619,
@@ -688,7 +685,7 @@
      "engineDisplacement": "1498 cc",
      "mileage": "24.4 kmpl",
      "variantPrice": "7.13L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/619.json"
+     "specUrl": null
     },
     {
      "id": 620,
@@ -699,7 +696,7 @@
      "engineDisplacement": "1194 cc",
      "mileage": "19 kmpl",
      "variantPrice": "7.23L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/620.json"
+     "specUrl": null
     },
     {
      "id": 621,
@@ -710,7 +707,7 @@
      "engineDisplacement": "1498 cc",
      "mileage": "24.4 kmpl",
      "variantPrice": "7.58L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/621.json"
+     "specUrl": null
     },
     {
      "id": 622,

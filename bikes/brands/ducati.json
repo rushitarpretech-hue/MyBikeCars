@@ -1484,7 +1484,7 @@
      "engineDisplacement": "803 cc",
      "mileage": "",
      "variantPrice": "11.19L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/875.json"
+     "specUrl": null
     }
    ],
    "variantCount": 1,
@@ -1519,7 +1519,7 @@
      "engineDisplacement": "803 cc",
      "mileage": "",
      "variantPrice": "11.49L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/876.json"
+     "specUrl": null
     }
    ],
    "variantCount": 1,
@@ -1554,7 +1554,7 @@
      "engineDisplacement": "955 cc",
      "mileage": "",
      "variantPrice": "17.25L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/877.json"
+     "specUrl": null
     }
    ],
    "variantCount": 1,
@@ -1604,7 +1604,7 @@
      "engineDisplacement": "1,103 cc",
      "mileage": "",
      "variantPrice": "22.15L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/878.json"
+     "specUrl": null
     },
     {
      "id": 879,
@@ -1615,7 +1615,7 @@
      "engineDisplacement": "1,103 cc",
      "mileage": "",
      "variantPrice": "25.49L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/879.json"
+     "specUrl": null
     }
    ],
    "variantCount": 2,
@@ -1655,7 +1655,7 @@
      "engineDisplacement": "937 cc",
      "mileage": "",
      "variantPrice": "12.08L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/519.json"
+     "specUrl": null
     },
     {
      "id": 520,
@@ -1666,7 +1666,7 @@
      "engineDisplacement": "937 cc",
      "mileage": "",
      "variantPrice": "13.39L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/520.json"
+     "specUrl": null
     }
    ],
    "variantCount": 2,
@@ -1706,7 +1706,7 @@
      "engineDisplacement": "1,262 cc",
      "mileage": "",
      "variantPrice": "16.53L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/521.json"
+     "specUrl": null
     },
     {
      "id": 522,
@@ -1717,7 +1717,7 @@
      "engineDisplacement": "1,262 cc",
      "mileage": "",
      "variantPrice": "19.21L onwards",
-     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/522.json"
+     "specUrl": null
     }
    ],
    "variantCount": 2,
