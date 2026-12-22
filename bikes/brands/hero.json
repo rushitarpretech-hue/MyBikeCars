@@ -583,10 +583,13 @@
    "modelName": "Hero HF Deluxe i3s",
    "modelSlug": "hero-hf-deluxe-i3s",
    "exShowroomPrice": "48.90K onwards",
-   "imageUrl": null,
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-i3s/01.jpg",
    "isDiscontinued": false,
    "isBS6Compliant": false,
-   "images": [],
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-i3s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-i3s/02.jpg"
+   ],
    "colors": [
     {
      "id": 209,

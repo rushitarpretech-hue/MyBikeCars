@@ -404,7 +404,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "kmpl",
      "variantPrice": "10.91L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2412.json"
     }
    ],
    "variantCount": 13,
@@ -464,7 +464,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "17.29 kmpl",
      "variantPrice": "9.00L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1526.json"
     },
     {
      "id": 1527,
@@ -475,7 +475,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "17.29 kmpl",
      "variantPrice": "10.00L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1527.json"
     },
     {
      "id": 1528,
@@ -486,7 +486,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "17.29 kmpl",
      "variantPrice": "10.63L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1528.json"
     },
     {
      "id": 1529,
@@ -497,7 +497,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "17.29 kmpl",
      "variantPrice": "11.34L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1529.json"
     }
    ],
    "variantCount": 4,
@@ -542,7 +542,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "11.39L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2053.json"
     },
     {
      "id": 2054,
@@ -553,7 +553,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "12.49L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2054.json"
     }
    ],
    "variantCount": 2,
@@ -603,7 +603,7 @@
      "engineDisplacement": "Electric",
      "mileage": "",
      "variantPrice": "7.51L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/482.json"
     },
     {
      "id": 483,
@@ -614,7 +614,7 @@
      "engineDisplacement": "Electric",
      "mileage": "",
      "variantPrice": "8.26L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/483.json"
     }
    ],
    "variantCount": 2,
@@ -827,7 +827,7 @@
      "engineDisplacement": "1198 cc",
      "mileage": "25.32 kmpl",
      "variantPrice": "7.40L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/497.json"
     },
     {
      "id": 498,
@@ -838,7 +838,7 @@
      "engineDisplacement": "1198 cc",
      "mileage": "25.32 kmpl",
      "variantPrice": "7.46L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/498.json"
     },
     {
      "id": 499,
@@ -849,7 +849,7 @@
      "engineDisplacement": "1198 cc",
      "mileage": "25.32 kmpl",
      "variantPrice": "7.78L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/499.json"
     },
     {
      "id": 500,
@@ -860,7 +860,7 @@
      "engineDisplacement": "1198 cc",
      "mileage": "25.32 kmpl",
      "variantPrice": "7.84L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/500.json"
     },
     {
      "id": 501,
@@ -871,7 +871,7 @@
      "engineDisplacement": "1198 cc",
      "mileage": "25.32 kmpl",
      "variantPrice": "7.92L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/501.json"
     }
    ],
    "variantCount": 18,
@@ -931,7 +931,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "17.3 kmpl",
      "variantPrice": "9.99L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/502.json"
     },
     {
      "id": 503,
@@ -942,7 +942,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "17.3 kmpl",
      "variantPrice": "9.99L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/503.json"
     },
     {
      "id": 504,
@@ -953,7 +953,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "17.3 kmpl",
      "variantPrice": "11.17L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/504.json"
     },
     {
      "id": 505,
@@ -964,7 +964,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "17.3 kmpl",
      "variantPrice": "11.25L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/505.json"
     },
     {
      "id": 506,
@@ -975,7 +975,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "17.3 kmpl",
      "variantPrice": "12.72L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/506.json"
     },
     {
      "id": 507,
@@ -1156,7 +1156,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "17.4 kmpl",
      "variantPrice": "9.82L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/514.json"
     },
     {
      "id": 515,
@@ -1167,7 +1167,7 @@
      "engineDisplacement": "1493 cc",
      "mileage": "17.4 kmpl",
      "variantPrice": "10.44L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/515.json"
     }
    ],
    "variantCount": 6,
@@ -1217,7 +1217,7 @@
      "engineDisplacement": "2523 cc",
      "mileage": "",
      "variantPrice": "10.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/516.json"
     },
     {
      "id": 517,
@@ -1228,7 +1228,7 @@
      "engineDisplacement": "2523 cc",
      "mileage": "",
      "variantPrice": "10.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/517.json"
     },
     {
      "id": 518,
@@ -1239,7 +1239,7 @@
      "engineDisplacement": "2179 cc",
      "mileage": "",
      "variantPrice": "12.03L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/518.json"
     },
     {
      "id": 519,
@@ -1250,7 +1250,7 @@
      "engineDisplacement": "2179 cc",
      "mileage": "",
      "variantPrice": "12.03L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/519.json"
     },
     {
      "id": 520,
@@ -1261,7 +1261,7 @@
      "engineDisplacement": "2179 cc",
      "mileage": "",
      "variantPrice": "13.15L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/520.json"
     },
     {
      "id": 521,
@@ -1272,7 +1272,7 @@
      "engineDisplacement": "2179 cc",
      "mileage": "",
      "variantPrice": "13.15L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/521.json"
     },
     {
      "id": 522,
@@ -1283,7 +1283,7 @@
      "engineDisplacement": "2179 cc",
      "mileage": "",
      "variantPrice": "13.46L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/522.json"
     },
     {
      "id": 523,
@@ -1294,7 +1294,7 @@
      "engineDisplacement": "2179 cc",
      "mileage": "",
      "variantPrice": "13.46L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/523.json"
     },
     {
      "id": 524,
@@ -1547,7 +1547,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "15 kmpl",
      "variantPrice": "15.49L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1726.json"
     }
    ],
    "variantCount": 4,
@@ -2392,7 +2392,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "19.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2378.json"
     },
     {
      "id": 2379,
@@ -2403,7 +2403,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "15.2 kmpl",
      "variantPrice": "19.49L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2379.json"
     },
     {
      "id": 2380,
@@ -2414,7 +2414,7 @@
      "engineDisplacement": "1997 cc",
      "mileage": "12.4 kmpl",
      "variantPrice": "20.49L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2380.json"
     },
     {
      "id": 2381,
@@ -2425,7 +2425,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "15.2 kmpl",
      "variantPrice": "20.99L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2381.json"
     },
     {
      "id": 2382,
@@ -2436,7 +2436,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "21.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2382.json"
     },
     {
      "id": 2383,
@@ -2447,7 +2447,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "21.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2383.json"
     },
     {
      "id": 2384,
@@ -2458,7 +2458,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "21.59L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2384.json"
     },
     {
      "id": 2385,
@@ -2469,7 +2469,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "21.59L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2385.json"
     },
     {
      "id": 2386,
@@ -2480,7 +2480,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "23.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2386.json"
     },
     {
      "id": 2387,
@@ -2491,7 +2491,7 @@
      "engineDisplacement": "2184 cc",
      "mileage": "kmpl",
      "variantPrice": "23.09L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2387.json"
     }
    ],
    "variantCount": 22,
@@ -2801,7 +2801,7 @@
      "engineDisplacement": "1461 cc",
      "mileage": "21 kmpl",
      "variantPrice": "7.46L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/547.json"
     },
     {
      "id": 548,
@@ -2812,7 +2812,7 @@
      "engineDisplacement": "1461 cc",
      "mileage": "21 kmpl",
      "variantPrice": "7.70L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/548.json"
     },
     {
      "id": 549,
@@ -2823,7 +2823,7 @@
      "engineDisplacement": "1461 cc",
      "mileage": "21 kmpl",
      "variantPrice": "8.42L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/549.json"
     },
     {
      "id": 550,
@@ -2834,7 +2834,7 @@
      "engineDisplacement": "Electric",
      "mileage": "",
      "variantPrice": "11.14L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/550.json"
     },
     {
      "id": 551,
@@ -2845,7 +2845,7 @@
      "engineDisplacement": "Electric",
      "mileage": "",
      "variantPrice": "11.40L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/551.json"
     },
     {
      "id": 552,
@@ -2856,7 +2856,7 @@
      "engineDisplacement": "Electric",
      "mileage": "",
      "variantPrice": "11.53L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/552.json"
     }
    ],
    "variantCount": 6,
@@ -3639,7 +3639,7 @@
      "engineDisplacement": "1197 cc",
      "mileage": "18.89 kmpl",
      "variantPrice": "9.74L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2481.json"
     },
     {
      "id": 2482,
@@ -3650,7 +3650,7 @@
      "engineDisplacement": "1497 cc",
      "mileage": "20.6 kmpl",
      "variantPrice": "9.99L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2482.json"
     },
     {
      "id": 2483,
@@ -3661,7 +3661,7 @@
      "engineDisplacement": "1197 cc",
      "mileage": "18.89 kmpl",
      "variantPrice": "9.99L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2483.json"
     },
     {
      "id": 560,
@@ -3672,7 +3672,7 @@
      "engineDisplacement": "1197 cc",
      "mileage": "",
      "variantPrice": "10.25L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/560.json"
     },
     {
      "id": 2484,
@@ -3826,7 +3826,7 @@
      "engineDisplacement": "1197 cc",
      "mileage": "20.1 kmpl",
      "variantPrice": "12.57L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2494.json"
     },
     {
      "id": 2495,
@@ -3837,7 +3837,7 @@
      "engineDisplacement": "1197 cc",
      "mileage": "17.96 kmpl",
      "variantPrice": "12.69L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2495.json"
     },
     {
      "id": 2496,
