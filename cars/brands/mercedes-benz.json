@@ -2447,7 +2447,7 @@
      "engineDisplacement": "1991 cc",
      "mileage": "",
      "variantPrice": "51.25L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/740.json"
     },
     {
      "id": 741,
@@ -2458,7 +2458,7 @@
      "engineDisplacement": "2143 cc",
      "mileage": "",
      "variantPrice": "54.10L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/741.json"
     },
     {
      "id": 742,
@@ -2469,7 +2469,7 @@
      "engineDisplacement": "1991 cc",
      "mileage": "",
      "variantPrice": "54.51L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/742.json"
     }
    ],
    "variantCount": 5,
@@ -2524,7 +2524,7 @@
      "engineDisplacement": "2996 cc",
      "mileage": "",
      "variantPrice": "78.03L onwards",
-     "specUrl": null
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/743.json"
     }
    ],
    "variantCount": 1,
