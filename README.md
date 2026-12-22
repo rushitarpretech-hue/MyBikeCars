@@ -28,3 +28,10 @@ Base URL: `https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main
 3. each variant has `specUrl` → its spec sheet
 
 Prices are ex-showroom as listed at the time of export (see `version` in `index.json`).
+
+## Photo credits
+
+- `images/cars/models/ford/freestyle/01.jpg` — "2018 Ford KA+ Active Front" by Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Ford_KA%2B_Active_Front.jpg (resized)
+- `images/cars/models/ford/freestyle/02.jpg` — "2018 Ford KA+ Active Rear" by Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Ford_KA%2B_Active_Rear.jpg (resized)
+
+The Ford Ka+ Active is the European name of the India-built Ford Freestyle.
