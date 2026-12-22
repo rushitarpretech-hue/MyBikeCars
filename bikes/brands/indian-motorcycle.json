@@ -1,0 +1,619 @@
+{
+ "id": 23,
+ "brandName": "Indian Motorcycle",
+ "brandSlug": "indian-motorcycle",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/indian-motorcycle.jpg",
+ "modelCount": 13,
+ "models": [
+  {
+   "id": 177,
+   "modelName": "Indian Chief Classic",
+   "modelSlug": "indian-chief-classic",
+   "exShowroomPrice": "21.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 763,
+     "colorName": "Pearl White",
+     "hex": "F2F3E3"
+    },
+    {
+     "id": 764,
+     "colorName": "Burgundy Metallic over Thunder Black",
+     "hex": "450616/111111"
+    }
+   ],
+   "variants": [
+    {
+     "id": 387,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "21.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/387.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 174,
+   "modelName": "Indian Chief Dark Horse",
+   "modelSlug": "indian-chief-dark-horse",
+   "exShowroomPrice": "20.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-dark-horse/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-dark-horse/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-dark-horse/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 753,
+     "colorName": "Thunder Black Smoke",
+     "hex": "323230"
+    }
+   ],
+   "variants": [
+    {
+     "id": 388,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "20.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/388.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 176,
+   "modelName": "Indian Chief Vintage",
+   "modelSlug": "indian-chief-vintage",
+   "exShowroomPrice": "25.33L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-vintage/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-vintage/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chief-vintage/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 759,
+     "colorName": "Thunder Black",
+     "hex": "232323"
+    },
+    {
+     "id": 760,
+     "colorName": "Indian Motorcycle Red over Ivory Cream",
+     "hex": "712225/B7B18C"
+    },
+    {
+     "id": 761,
+     "colorName": "Springfield Blue over Ivory Cream",
+     "hex": "2D2950/B7B18C"
+    },
+    {
+     "id": 762,
+     "colorName": "Willow Green over Ivory Cream",
+     "hex": "6B9D6D/B7B18C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 389,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "25.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/389.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 179,
+   "modelName": "Indian Chieftain",
+   "modelSlug": "indian-chieftain",
+   "exShowroomPrice": "34.45L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 766,
+     "colorName": "Silver Smoke",
+     "hex": "B8B9B0"
+    },
+    {
+     "id": 767,
+     "colorName": "Thunder Black Pearl",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 768,
+     "colorName": "Star Silver over Thunder Black",
+     "hex": "ACAEA7/0D0D0D"
+    },
+    {
+     "id": 769,
+     "colorName": "White Smoke",
+     "hex": "DFDFD6"
+    },
+    {
+     "id": 770,
+     "colorName": "Wildfire Red over Thunder Black",
+     "hex": "DE0100/111111"
+    }
+   ],
+   "variants": [
+    {
+     "id": 390,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "34.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/390.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 180,
+   "modelName": "Indian Chieftain Dark Horse",
+   "modelSlug": "indian-chieftain-dark-horse",
+   "exShowroomPrice": "32.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain-dark-horse/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain-dark-horse/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain-dark-horse/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 771,
+     "colorName": "Thunder Black Smoke",
+     "hex": "3D3E3E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 391,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "32.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/391.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 181,
+   "modelName": "Indian Chieftain Elite",
+   "modelSlug": "indian-chieftain-elite",
+   "exShowroomPrice": "39.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain-elite/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-chieftain-elite/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 772,
+     "colorName": "Black Hills Silver / Marble Accents",
+     "hex": "818286"
+    }
+   ],
+   "variants": [
+    {
+     "id": 392,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "39.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/392.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 172,
+   "modelName": "Indian FTR 1200",
+   "modelSlug": "indian-ftr-1200",
+   "exShowroomPrice": "14.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-ftr-1200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-ftr-1200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-ftr-1200/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 743,
+     "colorName": "Thunder Black",
+     "hex": "040404"
+    },
+    {
+     "id": 744,
+     "colorName": "Race Replica",
+     "hex": "000000/8D0000"
+    },
+    {
+     "id": 745,
+     "colorName": "Titanium Metallic over Thunder Black Pearl",
+     "hex": "000000/767D76"
+    },
+    {
+     "id": 746,
+     "colorName": "Indian Motorcycle Red over Steel Gray",
+     "hex": "767D76/8D0000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 393,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,203 cc",
+     "mileage": "",
+     "variantPrice": "14.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/393.json"
+    },
+    {
+     "id": 394,
+     "variantName": "Race Replica",
+     "variantSlug": "race-replica",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,203 cc",
+     "mileage": "",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/394.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 175,
+   "modelName": "Indian Roadmaster",
+   "modelSlug": "indian-roadmaster",
+   "exShowroomPrice": "42.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-roadmaster/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-roadmaster/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-roadmaster/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 754,
+     "colorName": "Thunder Black",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 755,
+     "colorName": "Burgundy Metallic",
+     "hex": "450616"
+    },
+    {
+     "id": 756,
+     "colorName": "Steel Grey over Thunder Black",
+     "hex": "6C6E6C/0D0D0D"
+    },
+    {
+     "id": 757,
+     "colorName": "Thunder Black over Ivory Cream",
+     "hex": "111111/B7B18C"
+    },
+    {
+     "id": 758,
+     "colorName": "Willow Green over Ivory Cream",
+     "hex": "6B9D6D/B7B18C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 395,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "42.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/395.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 178,
+   "modelName": "Indian Roadmaster Classic",
+   "modelSlug": "indian-roadmaster-classic",
+   "exShowroomPrice": "38.76L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-roadmaster-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-roadmaster-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-roadmaster-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 765,
+     "colorName": "Red over Ivory Cream",
+     "hex": "652525/B7B09D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 396,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "38.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/396.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 173,
+   "modelName": "Indian Scout",
+   "modelSlug": "indian-scout",
+   "exShowroomPrice": "13.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 747,
+     "colorName": "Thunder Black",
+     "hex": "27282A"
+    },
+    {
+     "id": 748,
+     "colorName": "Silver Smoke",
+     "hex": "C1C7C7"
+    },
+    {
+     "id": 749,
+     "colorName": "Thunder Black Smoke",
+     "hex": "3D3E3E"
+    },
+    {
+     "id": 750,
+     "colorName": "Ivory Cream",
+     "hex": "B7B18C"
+    },
+    {
+     "id": 751,
+     "colorName": "Brilliant Blue over White and Red",
+     "hex": "1A1D6C/D6D7C9"
+    },
+    {
+     "id": 752,
+     "colorName": "Indian Motorcycle Red over Thunder Black",
+     "hex": "712225/111111"
+    }
+   ],
+   "variants": [
+    {
+     "id": 397,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,130.7 cc",
+     "mileage": "",
+     "variantPrice": "13.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/397.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 170,
+   "modelName": "Indian Scout Bobber",
+   "modelSlug": "indian-scout-bobber",
+   "exShowroomPrice": "13.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout-bobber/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout-bobber/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout-bobber/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 735,
+     "colorName": "Thunder Black",
+     "hex": "1D1D1D"
+    },
+    {
+     "id": 736,
+     "colorName": "Bronze Smoke",
+     "hex": "5C5950"
+    },
+    {
+     "id": 737,
+     "colorName": "Star Silver Smoke",
+     "hex": "B9BDBC"
+    },
+    {
+     "id": 738,
+     "colorName": "Indian Motorcycle Red",
+     "hex": "62171D"
+    },
+    {
+     "id": 739,
+     "colorName": "Thunder Black Smoke",
+     "hex": "252525"
+    }
+   ],
+   "variants": [
+    {
+     "id": 398,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,133 cc",
+     "mileage": "",
+     "variantPrice": "13.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/398.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 171,
+   "modelName": "Indian Scout Sixty",
+   "modelSlug": "indian-scout-sixty",
+   "exShowroomPrice": "12.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout-sixty/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout-sixty/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-scout-sixty/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 740,
+     "colorName": "Indian Motorcycle Red",
+     "hex": "7D1C1D"
+    },
+    {
+     "id": 741,
+     "colorName": "Pearl White",
+     "hex": "F3F4E5"
+    },
+    {
+     "id": 742,
+     "colorName": "Thunder Black",
+     "hex": "0D0D0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 399,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "12.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/399.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 182,
+   "modelName": "Indian Springfield",
+   "modelSlug": "indian-springfield",
+   "exShowroomPrice": "33.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-springfield/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-springfield/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/indian-motorcycle/indian-springfield/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 773,
+     "colorName": "Thunder Black",
+     "hex": "141414"
+    },
+    {
+     "id": 774,
+     "colorName": "Indian Motorcycle Red",
+     "hex": "651B1A"
+    },
+    {
+     "id": 775,
+     "colorName": "Blue Sapphire over Star Silver",
+     "hex": "0B0E5D/BDBFBF"
+    },
+    {
+     "id": 776,
+     "colorName": "Steel Grey over Burgundy Metallic",
+     "hex": "6C6E6C/450616"
+    }
+   ],
+   "variants": [
+    {
+     "id": 400,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,811 cc",
+     "mileage": "",
+     "variantPrice": "33.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/400.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

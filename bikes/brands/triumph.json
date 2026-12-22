@@ -1,0 +1,945 @@
+{
+ "id": 34,
+ "brandName": "Triumph",
+ "brandSlug": "triumph",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/triumph.jpg",
+ "modelCount": 20,
+ "models": [
+  {
+   "id": 299,
+   "modelName": "Triumph Bonneville Bobber",
+   "modelSlug": "triumph-bonneville-bobber",
+   "exShowroomPrice": "10.28L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-bobber/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-bobber/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-bobber/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1055,
+     "colorName": "Black",
+     "hex": "181818"
+    },
+    {
+     "id": 1056,
+     "colorName": "Red",
+     "hex": "3F2122"
+    },
+    {
+     "id": 1057,
+     "colorName": "Silver",
+     "hex": "A8A8A6"
+    },
+    {
+     "id": 1058,
+     "colorName": "Green/Silver",
+     "hex": "2F6454/AAAAA8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 373,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "29 kmpl",
+     "variantPrice": "10.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/373.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 305,
+   "modelName": "Triumph Bonneville Speedmaster",
+   "modelSlug": "triumph-bonneville-speedmaster",
+   "exShowroomPrice": "11.34L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-speedmaster/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-speedmaster/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-speedmaster/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1074,
+     "colorName": "Black",
+     "hex": "090909"
+    },
+    {
+     "id": 1075,
+     "colorName": "Red",
+     "hex": "6E0D18"
+    },
+    {
+     "id": 1076,
+     "colorName": "White and Black",
+     "hex": "EFEFEF/101010"
+    }
+   ],
+   "variants": [
+    {
+     "id": 374,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "",
+     "variantPrice": "11.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/374.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 302,
+   "modelName": "Triumph Bonneville T100",
+   "modelSlug": "triumph-bonneville-t100",
+   "exShowroomPrice": "8.87L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-t100/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-t100/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-t100/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1064,
+     "colorName": "Fusion White / Aegean Blue",
+     "hex": "E4E4E4/48739C"
+    },
+    {
+     "id": 1065,
+     "colorName": "Jet Black",
+     "hex": "121212"
+    },
+    {
+     "id": 1066,
+     "colorName": "New England White / Intense Orange",
+     "hex": "E2E2E2/CB3E1A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 375,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "900 cc",
+     "mileage": "",
+     "variantPrice": "8.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/375.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 304,
+   "modelName": "Triumph Bonneville T120",
+   "modelSlug": "triumph-bonneville-t120",
+   "exShowroomPrice": "9.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-t120/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-t120/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-bonneville-t120/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1070,
+     "colorName": "Jet Black",
+     "hex": "282828"
+    },
+    {
+     "id": 1071,
+     "colorName": "Cinder Red",
+     "hex": "76292F"
+    },
+    {
+     "id": 1072,
+     "colorName": "Cranberry Red and Aluminium Silver",
+     "hex": "9A9A98/9A5762"
+    },
+    {
+     "id": 1073,
+     "colorName": "Jet Black and Pure White",
+     "hex": "F7FBF8/121212"
+    }
+   ],
+   "variants": [
+    {
+     "id": 376,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "",
+     "variantPrice": "9.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/376.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 407,
+   "modelName": "Triumph Rocket 3 [2020]",
+   "modelSlug": "triumph-rocket-3-2020",
+   "exShowroomPrice": "18.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-rocket-3-2020/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-rocket-3-2020/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-rocket-3-2020/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1315,
+     "colorName": "Korosi Red",
+     "hex": "7A0E0F"
+    },
+    {
+     "id": 1316,
+     "colorName": "Phantom Black",
+     "hex": "171717"
+    }
+   ],
+   "variants": [
+    {
+     "id": 703,
+     "variantName": "R",
+     "variantSlug": "r",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "2,458 cc",
+     "mileage": "",
+     "variantPrice": "18.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/703.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 343,
+   "modelName": "Triumph Scrambler 1200",
+   "modelSlug": "triumph-scrambler-1200",
+   "exShowroomPrice": "10.73L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-scrambler-1200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-scrambler-1200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-scrambler-1200/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1137,
+     "colorName": "Black",
+     "hex": "141414"
+    },
+    {
+     "id": 1138,
+     "colorName": "Green",
+     "hex": "4C553B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 599,
+     "variantName": "XC",
+     "variantSlug": "xc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "",
+     "variantPrice": "10.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/599.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 408,
+   "modelName": "Triumph Speed Twin",
+   "modelSlug": "triumph-speed-twin",
+   "exShowroomPrice": "9.46L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-speed-twin/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-speed-twin/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-speed-twin/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1317,
+     "colorName": "Jet Black",
+     "hex": "171717"
+    },
+    {
+     "id": 1318,
+     "colorName": "Korosi Red",
+     "hex": "E01928"
+    },
+    {
+     "id": 1319,
+     "colorName": "Silver Ice",
+     "hex": "B3B3B3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 704,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "",
+     "variantPrice": "9.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/704.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 300,
+   "modelName": "Triumph Street Scrambler [2019]",
+   "modelSlug": "triumph-street-scrambler-2019",
+   "exShowroomPrice": "8.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-scrambler-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-scrambler-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-scrambler-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1059,
+     "colorName": "Fusion White",
+     "hex": "B2A79E"
+    },
+    {
+     "id": 1060,
+     "colorName": "Cranberry Red",
+     "hex": "AF0E18"
+    },
+    {
+     "id": 1061,
+     "colorName": "Khaki Green and Matt Aluminium",
+     "hex": "3F4233/FAF5EC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 377,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "900 cc",
+     "mileage": "",
+     "variantPrice": "8.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/377.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 301,
+   "modelName": "Triumph Street Triple 765",
+   "modelSlug": "triumph-street-triple-765",
+   "exShowroomPrice": "9.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-765/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-765/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-765/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1062,
+     "colorName": "Phantom Black",
+     "hex": "181919"
+    },
+    {
+     "id": 1063,
+     "colorName": "Diablo Red",
+     "hex": "9F0E1E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 378,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "765 cc",
+     "mileage": "",
+     "variantPrice": "9.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/378.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 432,
+   "modelName": "Triumph Street Triple R",
+   "modelSlug": "triumph-street-triple-r",
+   "exShowroomPrice": "8.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-r/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1381,
+     "colorName": "Sapphire Black",
+     "hex": "1E1E1E"
+    },
+    {
+     "id": 1382,
+     "colorName": "Matt Silver Ice",
+     "hex": "898888"
+    }
+   ],
+   "variants": [
+    {
+     "id": 740,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "765 cc",
+     "mileage": "",
+     "variantPrice": "8.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/740.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 298,
+   "modelName": "Triumph Street Triple RS",
+   "modelSlug": "triumph-street-triple-rs",
+   "exShowroomPrice": "11.13L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-rs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-rs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-triple-rs/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1052,
+     "colorName": "Matt Silver Ice",
+     "hex": "EAEAEA"
+    },
+    {
+     "id": 1053,
+     "colorName": "Matt Jet Black",
+     "hex": "272727"
+    },
+    {
+     "id": 1054,
+     "colorName": "Crystal White",
+     "hex": "E9E9E9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 379,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "765 cc",
+     "mileage": "",
+     "variantPrice": "11.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/379.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 442,
+   "modelName": "Triumph Street Twin",
+   "modelSlug": "triumph-street-twin",
+   "exShowroomPrice": "7.45L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-twin/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-twin/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-twin/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1438,
+     "colorName": "Korosi Red",
+     "hex": "95212E"
+    },
+    {
+     "id": 1439,
+     "colorName": "Matt Ironstone",
+     "hex": "A69C95"
+    },
+    {
+     "id": 1440,
+     "colorName": "Jet Black",
+     "hex": "121212"
+    }
+   ],
+   "variants": [
+    {
+     "id": 759,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "900 cc",
+     "mileage": "",
+     "variantPrice": "7.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/759.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 296,
+   "modelName": "Triumph Street Twin [2019]",
+   "modelSlug": "triumph-street-twin-2019",
+   "exShowroomPrice": "7.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-twin-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-twin-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-street-twin-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1046,
+     "colorName": "Matt Ironstone",
+     "hex": "36312D"
+    },
+    {
+     "id": 1047,
+     "colorName": "Korosi Red",
+     "hex": "A41F21"
+    },
+    {
+     "id": 1048,
+     "colorName": "Jet Black",
+     "hex": "141414"
+    }
+   ],
+   "variants": [
+    {
+     "id": 380,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "900 cc",
+     "mileage": "",
+     "variantPrice": "7.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/380.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 307,
+   "modelName": "Triumph Thruxton R",
+   "modelSlug": "triumph-thruxton-r",
+   "exShowroomPrice": "12.16L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-thruxton-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-thruxton-r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-thruxton-r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1081,
+     "colorName": "Diablo Red",
+     "hex": "A52325"
+    },
+    {
+     "id": 1082,
+     "colorName": "Silver Ice",
+     "hex": "C5C5C5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 381,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "",
+     "variantPrice": "12.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/381.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 303,
+   "modelName": "Triumph Tiger 1200",
+   "modelSlug": "triumph-tiger-1200",
+   "exShowroomPrice": "17.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-1200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-1200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-1200/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1067,
+     "colorName": "Black",
+     "hex": "292929"
+    },
+    {
+     "id": 1068,
+     "colorName": "White",
+     "hex": "F3F3F3"
+    },
+    {
+     "id": 1069,
+     "colorName": "Military Green",
+     "hex": "565E46"
+    }
+   ],
+   "variants": [
+    {
+     "id": 382,
+     "variantName": "XCx",
+     "variantSlug": "xcx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,200 cc",
+     "mileage": "",
+     "variantPrice": "17.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/382.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 297,
+   "modelName": "Triumph Tiger 800 XCA [2019]",
+   "modelSlug": "triumph-tiger-800-xca-2019",
+   "exShowroomPrice": "15.16L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xca-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xca-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xca-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1049,
+     "colorName": "Crystal White",
+     "hex": "E3E2E2"
+    },
+    {
+     "id": 1050,
+     "colorName": "Korosi Red",
+     "hex": "EF2E33"
+    },
+    {
+     "id": 1051,
+     "colorName": "Marine",
+     "hex": "4F6167"
+    }
+   ],
+   "variants": [
+    {
+     "id": 383,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "800 cc",
+     "mileage": "",
+     "variantPrice": "15.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/383.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 306,
+   "modelName": "Triumph Tiger 800 XCx 2018",
+   "modelSlug": "triumph-tiger-800-xcx-2018",
+   "exShowroomPrice": "14.04L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xcx-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xcx-2018/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xcx-2018/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1077,
+     "colorName": "Crystal White",
+     "hex": "E1E1E0"
+    },
+    {
+     "id": 1078,
+     "colorName": "Jet Black",
+     "hex": "202020"
+    },
+    {
+     "id": 1079,
+     "colorName": "Lucerne Blue",
+     "hex": "1693EE"
+    },
+    {
+     "id": 1080,
+     "colorName": "Matte Khaki Green",
+     "hex": "5A6249"
+    }
+   ],
+   "variants": [
+    {
+     "id": 384,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "800 cc",
+     "mileage": "",
+     "variantPrice": "14.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/384.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 309,
+   "modelName": "Triumph Tiger 800 XR 2018",
+   "modelSlug": "triumph-tiger-800-xr-2018",
+   "exShowroomPrice": "12.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xr-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xr-2018/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xr-2018/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1086,
+     "colorName": "Crystal White",
+     "hex": "E1E1E0"
+    },
+    {
+     "id": 1087,
+     "colorName": "Jet Black",
+     "hex": "222222"
+    }
+   ],
+   "variants": [
+    {
+     "id": 385,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "800 cc",
+     "mileage": "",
+     "variantPrice": "12.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/385.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 308,
+   "modelName": "Triumph Tiger 800 XRx 2018",
+   "modelSlug": "triumph-tiger-800-xrx-2018",
+   "exShowroomPrice": "13.39L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xrx-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xrx-2018/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-800-xrx-2018/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1083,
+     "colorName": "Crystal White",
+     "hex": "E4E3E3"
+    },
+    {
+     "id": 1084,
+     "colorName": "Jet Black",
+     "hex": "20201F"
+    },
+    {
+     "id": 1085,
+     "colorName": "Lucerne Blue",
+     "hex": "3070D0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 386,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "800 cc",
+     "mileage": "",
+     "variantPrice": "13.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/386.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 431,
+   "modelName": "Triumph Tiger 900",
+   "modelSlug": "triumph-tiger-900",
+   "exShowroomPrice": "13.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-900/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-900/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/triumph/triumph-tiger-900/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1372,
+     "colorName": "Pure White (GT)",
+     "hex": "ECECEC"
+    },
+    {
+     "id": 1373,
+     "colorName": "Sapphire Black (GT)",
+     "hex": "111111"
+    },
+    {
+     "id": 1374,
+     "colorName": "Korosi Red (GT)",
+     "hex": "911D2B"
+    },
+    {
+     "id": 1375,
+     "colorName": "Pure White (Rally)",
+     "hex": "ECECEC"
+    },
+    {
+     "id": 1376,
+     "colorName": "Sapphire Black (Rally)",
+     "hex": "111111"
+    },
+    {
+     "id": 1377,
+     "colorName": "Matt Khaki Green (Rally)",
+     "hex": "4D4F41"
+    },
+    {
+     "id": 1378,
+     "colorName": "Pure White (Rally Pro)",
+     "hex": "ECECEC"
+    },
+    {
+     "id": 1379,
+     "colorName": "Sapphire Black (Rally Pro)",
+     "hex": "111111"
+    },
+    {
+     "id": 1380,
+     "colorName": "Matt Khaki Green (Rally Pro)",
+     "hex": "4D4F41"
+    }
+   ],
+   "variants": [
+    {
+     "id": 741,
+     "variantName": "GT",
+     "variantSlug": "gt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "888 cc",
+     "mileage": "",
+     "variantPrice": "13.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/741.json"
+    },
+    {
+     "id": 742,
+     "variantName": "Rally",
+     "variantSlug": "rally",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "888 cc",
+     "mileage": "",
+     "variantPrice": "14.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/742.json"
+    },
+    {
+     "id": 743,
+     "variantName": "Rally Pro",
+     "variantSlug": "rally-pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "888 cc",
+     "mileage": "",
+     "variantPrice": "15.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/743.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

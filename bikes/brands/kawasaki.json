@@ -1,0 +1,1211 @@
+{
+ "id": 9,
+ "brandName": "Kawasaki",
+ "brandSlug": "kawasaki",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/kawasaki.jpg",
+ "modelCount": 32,
+ "models": [
+  {
+   "id": 336,
+   "modelName": "Kawasaki KLX 110",
+   "modelSlug": "kawasaki-klx-110",
+   "exShowroomPrice": "3.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-110/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-110/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1130,
+     "colorName": "Green",
+     "hex": "26A935"
+    }
+   ],
+   "variants": [
+    {
+     "id": 569,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "112 cc",
+     "mileage": "",
+     "variantPrice": "3.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/569.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 340,
+   "modelName": "Kawasaki KLX 140G [2019]",
+   "modelSlug": "kawasaki-klx-140g-2019",
+   "exShowroomPrice": "4.07L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-140g-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-140g-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-140g-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1134,
+     "colorName": "Lime Green",
+     "hex": "000000/3AB54B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 570,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "144 cc",
+     "mileage": "",
+     "variantPrice": "4.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/570.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 339,
+   "modelName": "Kawasaki KLX 450R [2019]",
+   "modelSlug": "kawasaki-klx-450r-2019",
+   "exShowroomPrice": "7.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-450r-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-klx-450r-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1133,
+     "colorName": "Lime Green",
+     "hex": "000000/3AB54B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 571,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "449 cc",
+     "mileage": "",
+     "variantPrice": "7.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/571.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 341,
+   "modelName": "Kawasaki KX100F",
+   "modelSlug": "kawasaki-kx100f",
+   "exShowroomPrice": "4.88L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx100f/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx100f/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx100f/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1135,
+     "colorName": "Lime Green",
+     "hex": "4AC23D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 572,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99 cc",
+     "mileage": "",
+     "variantPrice": "4.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/572.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 342,
+   "modelName": "Kawasaki KX250F [2019]",
+   "modelSlug": "kawasaki-kx250f-2019",
+   "exShowroomPrice": "7.43L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx250f-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx250f-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1136,
+     "colorName": "Lime Green",
+     "hex": "000000/3AB54B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 573,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "7.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/573.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 338,
+   "modelName": "Kawasaki KX450F [2019]",
+   "modelSlug": "kawasaki-kx450f-2019",
+   "exShowroomPrice": "8.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx450f-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-kx450f-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1132,
+     "colorName": "Lime Green",
+     "hex": "000000/3AB54B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 574,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "449 cc",
+     "mileage": "",
+     "variantPrice": "8.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/574.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 426,
+   "modelName": "Kawasaki Ninja 1000",
+   "modelSlug": "kawasaki-ninja-1000",
+   "exShowroomPrice": "10.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-1000/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-1000/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-1000/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1361,
+     "colorName": "Metallic Graphite Gray",
+     "hex": "060409"
+    },
+    {
+     "id": 1362,
+     "colorName": "Emerald Blazed Green",
+     "hex": "009E3C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 734,
+     "variantName": "SX",
+     "variantSlug": "sx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,043 cc",
+     "mileage": "",
+     "variantPrice": "10.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/734.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 328,
+   "modelName": "Kawasaki Ninja 1000 [2019]",
+   "modelSlug": "kawasaki-ninja-1000-2019",
+   "exShowroomPrice": "10.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-1000-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-1000-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1120,
+     "colorName": "Green",
+     "hex": "006A19"
+    },
+    {
+     "id": 1121,
+     "colorName": "Black",
+     "hex": "020003"
+    }
+   ],
+   "variants": [
+    {
+     "id": 575,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,043 cc",
+     "mileage": "",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/575.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 316,
+   "modelName": "Kawasaki Ninja 300",
+   "modelSlug": "kawasaki-ninja-300",
+   "exShowroomPrice": "2.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-300/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1101,
+     "colorName": "Lime Green",
+     "hex": "5BB74C"
+    },
+    {
+     "id": 1102,
+     "colorName": "Candy Plasma Blue",
+     "hex": "034189/000000"
+    },
+    {
+     "id": 1103,
+     "colorName": "Lime Green / Ebony",
+     "hex": "3AB54B/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 576,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "296 cc",
+     "mileage": "25 kmpl",
+     "variantPrice": "2.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/576.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 324,
+   "modelName": "Kawasaki Ninja 400",
+   "modelSlug": "kawasaki-ninja-400",
+   "exShowroomPrice": "4.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-400/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-400/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-400/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1116,
+     "colorName": "Lime Green",
+     "hex": "00A64B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 577,
+     "variantName": "KRT Edition",
+     "variantSlug": "krt-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "399 cc",
+     "mileage": "",
+     "variantPrice": "4.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/577.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 319,
+   "modelName": "Kawasaki Ninja 650",
+   "modelSlug": "kawasaki-ninja-650",
+   "exShowroomPrice": "5.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-650/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-650/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-650/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1108,
+     "colorName": "Lime Green",
+     "hex": "3AAF42"
+    },
+    {
+     "id": 1109,
+     "colorName": "Plasma Blue",
+     "hex": "003872"
+    },
+    {
+     "id": 1110,
+     "colorName": "Black",
+     "hex": "050606"
+    }
+   ],
+   "variants": [
+    {
+     "id": 578,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "5.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/578.json"
+    },
+    {
+     "id": 579,
+     "variantName": "KRT Edition",
+     "variantSlug": "krt-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "5.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/579.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 327,
+   "modelName": "Kawasaki Ninja H2",
+   "modelSlug": "kawasaki-ninja-h2",
+   "exShowroomPrice": "34.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1119,
+     "colorName": "Silver Mirror",
+     "hex": "E5E5E5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 580,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "34.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/580.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 333,
+   "modelName": "Kawasaki Ninja H2 SX",
+   "modelSlug": "kawasaki-ninja-h2-sx",
+   "exShowroomPrice": "21.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2-sx/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2-sx/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2-sx/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1127,
+     "colorName": "Black",
+     "hex": "091214"
+    }
+   ],
+   "variants": [
+    {
+     "id": 581,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "21.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/581.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 337,
+   "modelName": "Kawasaki Ninja H2 SX SE",
+   "modelSlug": "kawasaki-ninja-h2-sx-se",
+   "exShowroomPrice": "26.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2-sx-se/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2-sx-se/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1131,
+     "colorName": "Lime Green",
+     "hex": "00A147"
+    }
+   ],
+   "variants": [
+    {
+     "id": 582,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "26.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/582.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 317,
+   "modelName": "Kawasaki Ninja H2R",
+   "modelSlug": "kawasaki-ninja-h2r",
+   "exShowroomPrice": "72.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-h2r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1104,
+     "colorName": "Mirror Coated Matte Spark Black",
+     "hex": "9EA8AC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 583,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "72.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/583.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 321,
+   "modelName": "Kawasaki Ninja ZX-10R",
+   "modelSlug": "kawasaki-ninja-zx-10r",
+   "exShowroomPrice": "14.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1112,
+     "colorName": "Lime Green/Ebony",
+     "hex": "63B761/060201"
+    }
+   ],
+   "variants": [
+    {
+     "id": 584,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "14.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/584.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 346,
+   "modelName": "Kawasaki Ninja ZX-10R [2020]",
+   "modelSlug": "kawasaki-ninja-zx-10r-2020",
+   "exShowroomPrice": "13.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10r-2020/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10r-2020/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10r-2020/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1143,
+     "colorName": "Lime Green / Ebony / Metallic Graphite Gray",
+     "hex": "000302/3AB54B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 602,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/602.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 329,
+   "modelName": "Kawasaki Ninja ZX-10RR",
+   "modelSlug": "kawasaki-ninja-zx-10rr",
+   "exShowroomPrice": "16.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10rr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-10rr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1122,
+     "colorName": "Black",
+     "hex": "040404"
+    }
+   ],
+   "variants": [
+    {
+     "id": 585,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "16.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/585.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 332,
+   "modelName": "Kawasaki Ninja ZX-14R",
+   "modelSlug": "kawasaki-ninja-zx-14r",
+   "exShowroomPrice": "19.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-14r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-14r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-14r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1126,
+     "colorName": "Golden Blazed Green/Metallic Spark Black",
+     "hex": "018237/040505"
+    }
+   ],
+   "variants": [
+    {
+     "id": 586,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,441 cc",
+     "mileage": "",
+     "variantPrice": "19.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/586.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 326,
+   "modelName": "Kawasaki Ninja ZX-6R [2019]",
+   "modelSlug": "kawasaki-ninja-zx-6r-2019",
+   "exShowroomPrice": "10.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-6r-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-6r-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-ninja-zx-6r-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1118,
+     "colorName": "Lime Green / Ebony",
+     "hex": "50B12E/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 587,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "636 cc",
+     "mileage": "",
+     "variantPrice": "10.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/587.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 323,
+   "modelName": "Kawasaki Versys 1000 [2019]",
+   "modelSlug": "kawasaki-versys-1000-2019",
+   "exShowroomPrice": "10.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-1000-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-1000-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-1000-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1115,
+     "colorName": "Pearl Flat Stardust White / Metallic Flat Spark Bl",
+     "hex": "F9F9F9/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 588,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,043 cc",
+     "mileage": "",
+     "variantPrice": "10.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/588.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 427,
+   "modelName": "Kawasaki Versys 1000 [2020]",
+   "modelSlug": "kawasaki-versys-1000-2020",
+   "exShowroomPrice": "10.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-1000-2020/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-1000-2020/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-1000-2020/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1363,
+     "colorName": "Candy Lime Green/Metallic Spark Black",
+     "hex": "000000/00943D"
+    },
+    {
+     "id": 1364,
+     "colorName": "Pearl Stardust White/Metallic Spark Black",
+     "hex": "F9F9F9/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 735,
+     "variantName": "BS VI",
+     "variantSlug": "bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,043 cc",
+     "mileage": "",
+     "variantPrice": "10.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/735.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 428,
+   "modelName": "Kawasaki Versys 650",
+   "modelSlug": "kawasaki-versys-650",
+   "exShowroomPrice": "6.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-650/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-650/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-650/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1365,
+     "colorName": "Candy Lime Green",
+     "hex": "50B02E/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 736,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "6.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/736.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 331,
+   "modelName": "Kawasaki Versys 650 [2019]",
+   "modelSlug": "kawasaki-versys-650-2019",
+   "exShowroomPrice": "6.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-650-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-650-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1125,
+     "colorName": "Metallic Moondust Grey / Metallic Flat Spark Black",
+     "hex": "F1F1F1/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 589,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "6.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/589.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 334,
+   "modelName": "Kawasaki Versys X-300",
+   "modelSlug": "kawasaki-versys-x-300",
+   "exShowroomPrice": "4.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-x-300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-x-300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-versys-x-300/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1128,
+     "colorName": "Lime Green",
+     "hex": "00AD4C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 590,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "296 cc",
+     "mileage": "",
+     "variantPrice": "4.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/590.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 322,
+   "modelName": "Kawasaki Vulcan S",
+   "modelSlug": "kawasaki-vulcan-s",
+   "exShowroomPrice": "5.48L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-vulcan-s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-vulcan-s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-vulcan-s/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1113,
+     "colorName": "Black",
+     "hex": "0E100F"
+    },
+    {
+     "id": 1114,
+     "colorName": "Orange",
+     "hex": "A64531"
+    }
+   ],
+   "variants": [
+    {
+     "id": 591,
+     "variantName": "Black",
+     "variantSlug": "black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "5.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/591.json"
+    },
+    {
+     "id": 592,
+     "variantName": "Orange",
+     "variantSlug": "orange",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "5.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/592.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 359,
+   "modelName": "Kawasaki W800",
+   "modelSlug": "kawasaki-w800",
+   "exShowroomPrice": "7.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-w800/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-w800/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-w800/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1181,
+     "colorName": "Metallic Spark Black/Metallic Matte Graphite Grey",
+     "hex": "010101"
+    }
+   ],
+   "variants": [
+    {
+     "id": 622,
+     "variantName": "Street",
+     "variantSlug": "street",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "773 cc",
+     "mileage": "",
+     "variantPrice": "7.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/622.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 330,
+   "modelName": "Kawasaki Z1000",
+   "modelSlug": "kawasaki-z1000",
+   "exShowroomPrice": "15.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z1000/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z1000/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z1000/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1123,
+     "colorName": "Metallic Matte Graphite Grey / Golden Blazed Green",
+     "hex": "6F6F6F/75C247"
+    },
+    {
+     "id": 1124,
+     "colorName": "Black",
+     "hex": "040603"
+    }
+   ],
+   "variants": [
+    {
+     "id": 593,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,043 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "15.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/593.json"
+    },
+    {
+     "id": 594,
+     "variantName": "R",
+     "variantSlug": "r",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,043 cc",
+     "mileage": "",
+     "variantPrice": "16.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/594.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 320,
+   "modelName": "Kawasaki Z250",
+   "modelSlug": "kawasaki-z250",
+   "exShowroomPrice": "3.08L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z250/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1111,
+     "colorName": "Green",
+     "hex": "00A044"
+    }
+   ],
+   "variants": [
+    {
+     "id": 595,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "28 kmpl",
+     "variantPrice": "3.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/595.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 325,
+   "modelName": "Kawasaki Z650",
+   "modelSlug": "kawasaki-z650",
+   "exShowroomPrice": "4.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z650/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z650/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z650/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1117,
+     "colorName": "Black",
+     "hex": "0D0E0F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 596,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/596.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 318,
+   "modelName": "Kawasaki Z900 [2019]",
+   "modelSlug": "kawasaki-z900-2019",
+   "exShowroomPrice": "7.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z900-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z900-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z900-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1105,
+     "colorName": "Metallic Moondust Grey / Ebony",
+     "hex": "727677/C7140F"
+    },
+    {
+     "id": 1106,
+     "colorName": "Pearl Flat Stardust White / Metallic Spark Black",
+     "hex": "DFE5F3/000000"
+    },
+    {
+     "id": 1107,
+     "colorName": "Metallic Flat Spark Black / Metallic Spark Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 597,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "948 cc",
+     "mileage": "",
+     "variantPrice": "7.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/597.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 335,
+   "modelName": "Kawasaki Z900 RS",
+   "modelSlug": "kawasaki-z900-rs",
+   "exShowroomPrice": "15.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z900-rs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z900-rs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/kawasaki/kawasaki-z900-rs/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1129,
+     "colorName": "Candytone Brown / Candytone Orange",
+     "hex": "391A15/BE2025"
+    }
+   ],
+   "variants": [
+    {
+     "id": 598,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "948 cc",
+     "mileage": "",
+     "variantPrice": "15.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/598.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

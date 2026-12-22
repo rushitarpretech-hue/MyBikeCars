@@ -1,0 +1,102 @@
+{
+ "id": 27,
+ "brandName": "Norton",
+ "brandSlug": "norton",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/norton.jpg",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 205,
+   "modelName": "Norton Commando 961",
+   "modelSlug": "norton-commando-961",
+   "exShowroomPrice": "20.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/norton/norton-commando-961/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/norton/norton-commando-961/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 841,
+     "colorName": "Galactic Black with Gold Pinstripe",
+     "hex": "040402"
+    },
+    {
+     "id": 842,
+     "colorName": "Titanium Grey with Black Pinstripe",
+     "hex": "ADB3BB"
+    },
+    {
+     "id": 843,
+     "colorName": "Royal Red with Gold Pinstripe",
+     "hex": "690000"
+    },
+    {
+     "id": 844,
+     "colorName": "Manx Silver with Red/Black Pinstripe",
+     "hex": "DDEBF6"
+    },
+    {
+     "id": 845,
+     "colorName": "Steel Green with Black Pinstripe",
+     "hex": "5B7256"
+    },
+    {
+     "id": 846,
+     "colorName": "English White with Black Pinstripe",
+     "hex": "E3E5D7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 268,
+     "variantName": "Sport MK II",
+     "variantSlug": "sport-mk-ii",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "961 cc",
+     "mileage": "",
+     "variantPrice": "20.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/268.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 204,
+   "modelName": "Norton Dominator",
+   "modelSlug": "norton-dominator",
+   "exShowroomPrice": "23.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/norton/norton-dominator/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/norton/norton-dominator/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 840,
+     "colorName": "Titanium Grey with Black Pinstripe",
+     "hex": "B6BFC6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 269,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "961 cc",
+     "mileage": "",
+     "variantPrice": "23.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/269.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

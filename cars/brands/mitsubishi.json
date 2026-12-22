@@ -1,0 +1,258 @@
+{
+ "id": 16,
+ "brandName": "Mitsubishi",
+ "brandSlug": "mitsubishi",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mitsubishi.png",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 151,
+   "modelName": "Montero",
+   "modelSlug": "montero",
+   "exShowroomPrice": "68.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/montero/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/montero/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/montero/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 975,
+     "colorName": "Warm White Mica",
+     "hex": "FBF9F8"
+    },
+    {
+     "id": 976,
+     "colorName": "White Solid",
+     "hex": "FAF8FC"
+    },
+    {
+     "id": 977,
+     "colorName": "Black Mica",
+     "hex": "0D0F0F"
+    },
+    {
+     "id": 978,
+     "colorName": "Eiger Gray Metallic",
+     "hex": "212A30"
+    },
+    {
+     "id": 979,
+     "colorName": "Cool Silver Metallic",
+     "hex": "E0E7EB"
+    },
+    {
+     "id": 980,
+     "colorName": "Platinum Beige Metallic",
+     "hex": "B8BCA4"
+    },
+    {
+     "id": 981,
+     "colorName": "Deep Bronze Metallic",
+     "hex": "291D1C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 856,
+     "variantName": "3.2 Di-D AT",
+     "variantSlug": "32-di-d-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "3200 cc",
+     "mileage": "11.5 kmpl",
+     "variantPrice": "68.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/856.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 150,
+   "modelName": "Outlander",
+   "modelSlug": "outlander",
+   "exShowroomPrice": "31.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/outlander/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/outlander/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/outlander/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 968,
+     "colorName": "Black Pearl",
+     "hex": "040A02"
+    },
+    {
+     "id": 969,
+     "colorName": "Cosmic Blue",
+     "hex": "00265F"
+    },
+    {
+     "id": 970,
+     "colorName": "Orient Red",
+     "hex": "9E0202"
+    },
+    {
+     "id": 971,
+     "colorName": "Cool Silver",
+     "hex": "D2DBE2"
+    },
+    {
+     "id": 972,
+     "colorName": "White Solid",
+     "hex": "DDE1E8"
+    },
+    {
+     "id": 973,
+     "colorName": "White Pearl",
+     "hex": "FBFBFB"
+    },
+    {
+     "id": 974,
+     "colorName": "Titanium Gray",
+     "hex": "4A5355"
+    }
+   ],
+   "variants": [
+    {
+     "id": 857,
+     "variantName": "4X4",
+     "variantSlug": "4x4",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2360 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "31.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/857.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 149,
+   "modelName": "Pajero Sport",
+   "modelSlug": "pajero-sport",
+   "exShowroomPrice": "27.65L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/pajero-sport/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/pajero-sport/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mitsubishi/pajero-sport/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 959,
+     "colorName": "Storm Grey",
+     "hex": "878F96"
+    },
+    {
+     "id": 960,
+     "colorName": "Himalayan White",
+     "hex": "DEDDE2"
+    },
+    {
+     "id": 961,
+     "colorName": "Iceberg Silver",
+     "hex": "D6D8DC"
+    },
+    {
+     "id": 962,
+     "colorName": "Pure Black",
+     "hex": "0F0F14"
+    },
+    {
+     "id": 963,
+     "colorName": "Deep Blue Mica",
+     "hex": "5068a5"
+    },
+    {
+     "id": 964,
+     "colorName": "Black / White",
+     "hex": "070707/E0E2E3"
+    },
+    {
+     "id": 965,
+     "colorName": "Black / Red",
+     "hex": "070707/830509"
+    },
+    {
+     "id": 966,
+     "colorName": "Black / Silver",
+     "hex": "070707/9399A5"
+    },
+    {
+     "id": 967,
+     "colorName": "Black / Yellow",
+     "hex": "070707/FEC110"
+    }
+   ],
+   "variants": [
+    {
+     "id": 858,
+     "variantName": "2.5 AT",
+     "variantSlug": "25-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2477 cc",
+     "mileage": "",
+     "variantPrice": "27.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/858.json"
+    },
+    {
+     "id": 859,
+     "variantName": "2.5 MT",
+     "variantSlug": "25-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2477 cc",
+     "mileage": "",
+     "variantPrice": "28.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/859.json"
+    },
+    {
+     "id": 860,
+     "variantName": "Limited Edition",
+     "variantSlug": "limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2477 cc",
+     "mileage": "",
+     "variantPrice": "28.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/860.json"
+    },
+    {
+     "id": 861,
+     "variantName": "Select Plus AT",
+     "variantSlug": "select-plus-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2477 cc",
+     "mileage": "",
+     "variantPrice": "29.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/861.json"
+    },
+    {
+     "id": 862,
+     "variantName": "Select Plus MT",
+     "variantSlug": "select-plus-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2477 cc",
+     "mileage": "",
+     "variantPrice": "29.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/862.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

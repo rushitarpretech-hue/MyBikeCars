@@ -1,0 +1,189 @@
+{
+ "id": 44,
+ "brandName": "EeVe",
+ "brandSlug": "eeve",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/eeve.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 460,
+   "modelName": "EeVe 4U",
+   "modelSlug": "eeve-4u",
+   "exShowroomPrice": "70.51K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-4u/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-4u/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-4u/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1490,
+     "colorName": "White and Pink",
+     "hex": "E66A90/FDFDFB"
+    },
+    {
+     "id": 1491,
+     "colorName": "Purple",
+     "hex": "8354A1"
+    },
+    {
+     "id": 1492,
+     "colorName": "Golden",
+     "hex": "CF9F52"
+    }
+   ],
+   "variants": [
+    {
+     "id": 778,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "70.51K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/778.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 459,
+   "modelName": "EeVe Wind",
+   "modelSlug": "eeve-wind",
+   "exShowroomPrice": "54.91K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-wind/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-wind/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-wind/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1487,
+     "colorName": "White",
+     "hex": "FAFCFC"
+    },
+    {
+     "id": 1488,
+     "colorName": "Red",
+     "hex": "CD1E25"
+    },
+    {
+     "id": 1489,
+     "colorName": "Grey",
+     "hex": "3F3F3F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 779,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "54.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/779.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 461,
+   "modelName": "EeVe Xeniaa",
+   "modelSlug": "eeve-xeniaa",
+   "exShowroomPrice": "73.91K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-xeniaa/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-xeniaa/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-xeniaa/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1493,
+     "colorName": "White",
+     "hex": "FAFCFC"
+    },
+    {
+     "id": 1494,
+     "colorName": "Red",
+     "hex": "CD1E25"
+    },
+    {
+     "id": 1495,
+     "colorName": "Silver",
+     "hex": "FCFCFC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 780,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "73.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/780.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 458,
+   "modelName": "EeVe Your",
+   "modelSlug": "eeve-your",
+   "exShowroomPrice": "51.91K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-your/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-your/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/eeve/eeve-your/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1484,
+     "colorName": "White",
+     "hex": "FAFCFC"
+    },
+    {
+     "id": 1485,
+     "colorName": "Red",
+     "hex": "CD1E25"
+    },
+    {
+     "id": 1486,
+     "colorName": "Yellow",
+     "hex": "FBBE0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 781,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "51.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/781.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

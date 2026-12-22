@@ -1,0 +1,2068 @@
+{
+ "id": 2,
+ "brandName": "Honda",
+ "brandSlug": "honda",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/honda.jpg",
+ "modelCount": 31,
+ "models": [
+  {
+   "id": 25,
+   "modelName": "Honda Activa 125",
+   "modelSlug": "honda-activa-125",
+   "exShowroomPrice": "61.89K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 95,
+     "colorName": "Rebel Red Metallic",
+     "hex": "7F232C"
+    },
+    {
+     "id": 96,
+     "colorName": "Midnight Blue Metallic",
+     "hex": "425A6E"
+    },
+    {
+     "id": 97,
+     "colorName": "Pearl Amazing White",
+     "hex": "EEEDED"
+    },
+    {
+     "id": 98,
+     "colorName": "Black",
+     "hex": "161516"
+    },
+    {
+     "id": 99,
+     "colorName": "Matte Crust Metallic",
+     "hex": "6B6160"
+    },
+    {
+     "id": 100,
+     "colorName": "Matte Selene Silver Metallic",
+     "hex": "CAC1B8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 41,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "61.89K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/41.json"
+    },
+    {
+     "id": 42,
+     "variantName": "Drum Alloy",
+     "variantSlug": "drum-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "63.82K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/42.json"
+    },
+    {
+     "id": 43,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "66.27K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/43.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 19,
+   "modelName": "Honda Activa 5G",
+   "modelSlug": "honda-activa-5g",
+   "exShowroomPrice": "55.83K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-5g/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-5g/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-5g/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 59,
+     "colorName": "Dazzle Yellow Metallic",
+     "hex": "DCB051"
+    },
+    {
+     "id": 60,
+     "colorName": "Majestic Brown Metallic",
+     "hex": "482E28"
+    },
+    {
+     "id": 61,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "5A5959"
+    },
+    {
+     "id": 62,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 63,
+     "colorName": "Matte Selene Silver Metallic",
+     "hex": "B2A59C"
+    },
+    {
+     "id": 64,
+     "colorName": "Pearl Amazing White",
+     "hex": "F4F3F0"
+    },
+    {
+     "id": 65,
+     "colorName": "Pearl Spartan Red",
+     "hex": "8D1613"
+    },
+    {
+     "id": 66,
+     "colorName": "Trance Blue Metallic",
+     "hex": "003A50"
+    },
+    {
+     "id": 1250,
+     "colorName": "Pearl Precious White / Matte Selen Silver",
+     "hex": "C5C3BE/E2E2E4"
+    },
+    {
+     "id": 1251,
+     "colorName": "Strontium Silver Metalic / Pearl Igneous Black",
+     "hex": "282828/BDC1CA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 44,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "55.83K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/44.json"
+    },
+    {
+     "id": 658,
+     "variantName": "Standard - Limited Edition",
+     "variantSlug": "standard-limited-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "57.49K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/658.json"
+    },
+    {
+     "id": 45,
+     "variantName": "Deluxe",
+     "variantSlug": "deluxe",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "57.69K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/45.json"
+    },
+    {
+     "id": 659,
+     "variantName": "Deluxe - Limited Edition",
+     "variantSlug": "deluxe-limited-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "59.36K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/659.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 400,
+   "modelName": "Honda Activa 6G",
+   "modelSlug": "honda-activa-6g",
+   "exShowroomPrice": "66.59K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-6g/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-6g/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-6g/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1406,
+     "colorName": "Glitter Blue Metallic",
+     "hex": "033062"
+    },
+    {
+     "id": 1407,
+     "colorName": "Pearl Spartan Red",
+     "hex": "AD1325"
+    },
+    {
+     "id": 1408,
+     "colorName": "Dazzle Yellow Metallic",
+     "hex": "AC751D"
+    },
+    {
+     "id": 1409,
+     "colorName": "Black",
+     "hex": "090B0C"
+    },
+    {
+     "id": 1410,
+     "colorName": "Pearl Precious White",
+     "hex": "DADADA"
+    },
+    {
+     "id": 1411,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "53545A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 690,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.51 cc",
+     "mileage": "",
+     "variantPrice": "65.54K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/690.json"
+    },
+    {
+     "id": 691,
+     "variantName": "Deluxe",
+     "variantSlug": "deluxe",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.51 cc",
+     "mileage": "",
+     "variantPrice": "67.04K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/691.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 34,
+   "modelName": "Honda Activa i",
+   "modelSlug": "honda-activa-i",
+   "exShowroomPrice": "52.17K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-i/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-i/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-activa-i/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 147,
+     "colorName": "Imperial Red Metallic",
+     "hex": "A01217"
+    },
+    {
+     "id": 148,
+     "colorName": "Lush Magenta Metallic",
+     "hex": "B21E57"
+    },
+    {
+     "id": 149,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "4C4C4E"
+    },
+    {
+     "id": 150,
+     "colorName": "Orchid Purple Metallic",
+     "hex": "3B2055"
+    },
+    {
+     "id": 151,
+     "colorName": "Candy Jazzy Blue",
+     "hex": "0779BF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 46,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "52.17K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/46.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 399,
+   "modelName": "Honda Africa Twin",
+   "modelSlug": "honda-africa-twin",
+   "exShowroomPrice": "13.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-africa-twin/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-africa-twin/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-africa-twin/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1289,
+     "colorName": "Blue",
+     "hex": "0080BB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 725,
+     "variantName": "Adventure Sports - Manual",
+     "variantSlug": "adventure-sports-manual",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,084 cc",
+     "mileage": "",
+     "variantPrice": "15.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/725.json"
+    },
+    {
+     "id": 726,
+     "variantName": "Adventure Sports - DCT",
+     "variantSlug": "adventure-sports-dct",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,084 cc",
+     "mileage": "",
+     "variantPrice": "16.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/726.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 40,
+   "modelName": "Honda Africa Twin [2019]",
+   "modelSlug": "honda-africa-twin-2019",
+   "exShowroomPrice": "13.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-africa-twin-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-africa-twin-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-africa-twin-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 173,
+     "colorName": "Blue",
+     "hex": "0080BB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 47,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999.11 cc",
+     "mileage": "",
+     "variantPrice": "13.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/47.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 36,
+   "modelName": "Honda Aviator",
+   "modelSlug": "honda-aviator",
+   "exShowroomPrice": "57.46K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-aviator/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-aviator/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-aviator/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 156,
+     "colorName": "Pearl Igneous Black",
+     "hex": "151515"
+    },
+    {
+     "id": 157,
+     "colorName": "Matte Selene Silver Metallic",
+     "hex": "ABAAA3"
+    },
+    {
+     "id": 158,
+     "colorName": "Pearl Spartan Red",
+     "hex": "43090A"
+    },
+    {
+     "id": 159,
+     "colorName": "Pearl Amazing White",
+     "hex": "F0EFEF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 48,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "57.46K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/48.json"
+    },
+    {
+     "id": 49,
+     "variantName": "Drum Alloy",
+     "variantSlug": "drum-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "59.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/49.json"
+    },
+    {
+     "id": 50,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "61.81K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/50.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 23,
+   "modelName": "Honda CB Hornet 160R",
+   "modelSlug": "honda-cb-hornet-160r",
+   "exShowroomPrice": "87.84K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-hornet-160r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-hornet-160r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-hornet-160r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 81,
+     "colorName": "Striking Green",
+     "hex": "1A1A1A/B2C40E"
+    },
+    {
+     "id": 82,
+     "colorName": "Mars Orange",
+     "hex": "181818/E86F0D"
+    },
+    {
+     "id": 83,
+     "colorName": "Athletic Blue Metallic",
+     "hex": "007DBE/F9F9FA"
+    },
+    {
+     "id": 84,
+     "colorName": "Sports Red",
+     "hex": "E14D43/DEDDDC"
+    },
+    {
+     "id": 85,
+     "colorName": "Dazzle Yellow Metallic",
+     "hex": "D4AC38"
+    }
+   ],
+   "variants": [
+    {
+     "id": 51,
+     "variantName": "STD",
+     "variantSlug": "std",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "",
+     "variantPrice": "87.84K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/51.json"
+    },
+    {
+     "id": 52,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "",
+     "variantPrice": "92.34K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/52.json"
+    },
+    {
+     "id": 53,
+     "variantName": "ABS - Std",
+     "variantSlug": "abs-std",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "",
+     "variantPrice": "93.34K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/53.json"
+    },
+    {
+     "id": 54,
+     "variantName": "ABS - Dlx",
+     "variantSlug": "abs-dlx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "",
+     "variantPrice": "95.84K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/54.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 20,
+   "modelName": "Honda CB Shine",
+   "modelSlug": "honda-cb-shine",
+   "exShowroomPrice": "59.45K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-shine/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-shine/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-shine/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 67,
+     "colorName": "Black",
+     "hex": "161616"
+    },
+    {
+     "id": 68,
+     "colorName": "Geny Grey Metallic",
+     "hex": "747375"
+    },
+    {
+     "id": 69,
+     "colorName": "Rebel Red Metallic",
+     "hex": "AE2731"
+    },
+    {
+     "id": 70,
+     "colorName": "Sunset Brown Metallic",
+     "hex": "643F1C"
+    },
+    {
+     "id": 71,
+     "colorName": "Imperial Red Metallic",
+     "hex": "A2151E"
+    },
+    {
+     "id": 72,
+     "colorName": "Athletic Blue Metallic",
+     "hex": "004893"
+    }
+   ],
+   "variants": [
+    {
+     "id": 55,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "59.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/55.json"
+    },
+    {
+     "id": 56,
+     "variantName": "Drum - CBS",
+     "variantSlug": "drum-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "60.01K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/56.json"
+    },
+    {
+     "id": 57,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "61.77K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/57.json"
+    },
+    {
+     "id": 58,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "64.67K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/58.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 22,
+   "modelName": "Honda CB Shine SP",
+   "modelSlug": "honda-cb-shine-sp",
+   "exShowroomPrice": "64.71K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-shine-sp/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-shine-sp/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-shine-sp/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 76,
+     "colorName": "Athletic Blue Metallic",
+     "hex": "073D7C"
+    },
+    {
+     "id": 77,
+     "colorName": "Geny Grey Metallic",
+     "hex": "6F7786"
+    },
+    {
+     "id": 78,
+     "colorName": "Black (BS IV)",
+     "hex": "111214/E00330"
+    },
+    {
+     "id": 79,
+     "colorName": "Imperial Red Metallic",
+     "hex": "C93A48/DCE1E6"
+    },
+    {
+     "id": 80,
+     "colorName": "Pearl Siren Blue",
+     "hex": "1F1F21/EBBD00"
+    }
+   ],
+   "variants": [
+    {
+     "id": 59,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.73 cc",
+     "mileage": "",
+     "variantPrice": "64.71K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/59.json"
+    },
+    {
+     "id": 60,
+     "variantName": "Drum - CBS",
+     "variantSlug": "drum-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.73 cc",
+     "mileage": "",
+     "variantPrice": "65.27K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/60.json"
+    },
+    {
+     "id": 61,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.73 cc",
+     "mileage": "",
+     "variantPrice": "67.15K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/61.json"
+    },
+    {
+     "id": 62,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.73 cc",
+     "mileage": "",
+     "variantPrice": "69.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/62.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 21,
+   "modelName": "Honda CB Unicorn 150",
+   "modelSlug": "honda-cb-unicorn-150",
+   "exShowroomPrice": "73.98K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-unicorn-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-unicorn-150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-unicorn-150/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 73,
+     "colorName": "Pearl Igneous Black",
+     "hex": "121212"
+    },
+    {
+     "id": 74,
+     "colorName": "Red",
+     "hex": "CF001B"
+    },
+    {
+     "id": 75,
+     "colorName": "Geny Gray Metallic",
+     "hex": "94929B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 63,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.1 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "73.98K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/63.json"
+    },
+    {
+     "id": 64,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.1 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "80.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/64.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 30,
+   "modelName": "Honda CB Unicorn 160",
+   "modelSlug": "honda-cb-unicorn-160",
+   "exShowroomPrice": "77.23K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-unicorn-160/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-unicorn-160/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb-unicorn-160/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 126,
+     "colorName": "Pearl Igneous Black",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 127,
+     "colorName": "Imperial Red Metallic",
+     "hex": "8C1D21"
+    },
+    {
+     "id": 128,
+     "colorName": "Pearl Amazing White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 129,
+     "colorName": "Matte Axis Grey",
+     "hex": "8D8D8D"
+    },
+    {
+     "id": 130,
+     "colorName": "Matte Marvel Blue Metallic",
+     "hex": "135E9F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 65,
+     "variantName": "Disc (BS IV)",
+     "variantSlug": "disc-bs-iv",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "77.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/65.json"
+    },
+    {
+     "id": 66,
+     "variantName": "CBS (BS IV)",
+     "variantSlug": "cbs-bs-iv",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "79.68K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/66.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 41,
+   "modelName": "Honda CB1000R+ [2019]",
+   "modelSlug": "honda-cb1000r-2019",
+   "exShowroomPrice": "14.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb1000r-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb1000r-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 174,
+     "colorName": "Graphite Black",
+     "hex": "0C090C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 67,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "16 kmpl",
+     "variantPrice": "14.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/67.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 32,
+   "modelName": "Honda CB300R",
+   "modelSlug": "honda-cb300r",
+   "exShowroomPrice": "2.41L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb300r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb300r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cb300r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 137,
+     "colorName": "Candy Chromosphere Red",
+     "hex": "5D0000"
+    },
+    {
+     "id": 138,
+     "colorName": "Matte Axis Gray Metallic",
+     "hex": "2B2B2B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 68,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "286.01 cc",
+     "mileage": "",
+     "variantPrice": "2.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/68.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 27,
+   "modelName": "Honda CBR 250R",
+   "modelSlug": "honda-cbr-250r",
+   "exShowroomPrice": "1.67L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr-250r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr-250r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr-250r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 106,
+     "colorName": "Matte Axis  Gray Metallic with Mars Orange",
+     "hex": "262828/EE7333"
+    },
+    {
+     "id": 107,
+     "colorName": "Matte Axis  Gray Metallic with Striking Green",
+     "hex": "1E2224/E4DB5D"
+    },
+    {
+     "id": 108,
+     "colorName": "Pearl Sports Yellow",
+     "hex": "F3CD4C"
+    },
+    {
+     "id": 109,
+     "colorName": "Sports Red",
+     "hex": "ED1F28"
+    }
+   ],
+   "variants": [
+    {
+     "id": 69,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249.6 cc",
+     "mileage": "",
+     "variantPrice": "1.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/69.json"
+    },
+    {
+     "id": 70,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249.6 cc",
+     "mileage": "",
+     "variantPrice": "1.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/70.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 39,
+   "modelName": "Honda CBR1000RR Fireblade [2019]",
+   "modelSlug": "honda-cbr1000rr-fireblade-2019",
+   "exShowroomPrice": "15.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr1000rr-fireblade-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr1000rr-fireblade-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 170,
+     "colorName": "Grand Prix Red",
+     "hex": "C51F46"
+    },
+    {
+     "id": 171,
+     "colorName": "Matte Ballistic Black",
+     "hex": "424242"
+    },
+    {
+     "id": 172,
+     "colorName": "SP",
+     "hex": "C1002A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 71,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "15.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/71.json"
+    },
+    {
+     "id": 72,
+     "variantName": "SP",
+     "variantSlug": "sp",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "18.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/72.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 385,
+   "modelName": "Honda CBR650R",
+   "modelSlug": "honda-cbr650r",
+   "exShowroomPrice": "7.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr650r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr650r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cbr650r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1248,
+     "colorName": "Grand Prix Red",
+     "hex": "AB0011"
+    },
+    {
+     "id": 1249,
+     "colorName": "Matte Gunpowder Black Metallic",
+     "hex": "1A1A1A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 660,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648.72 cc",
+     "mileage": "",
+     "variantPrice": "7.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/660.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 33,
+   "modelName": "Honda CD 110 Dream",
+   "modelSlug": "honda-cd-110-dream",
+   "exShowroomPrice": "50.88K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cd-110-dream/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cd-110-dream/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cd-110-dream/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 139,
+     "colorName": "Black with Cabin Gold",
+     "hex": "141414/D8B65F"
+    },
+    {
+     "id": 140,
+     "colorName": "Black with Green Metallic",
+     "hex": "141414/B8CD3C"
+    },
+    {
+     "id": 141,
+     "colorName": "Black with Red",
+     "hex": "232221/C90E20"
+    },
+    {
+     "id": 142,
+     "colorName": "Black with Blue Metallic",
+     "hex": "212120/004491"
+    },
+    {
+     "id": 143,
+     "colorName": "Black with Grey Silver Metallic",
+     "hex": "242423/414349"
+    },
+    {
+     "id": 144,
+     "colorName": "Geny Grey Metallic",
+     "hex": "686B72/C6343D"
+    },
+    {
+     "id": 145,
+     "colorName": "Athletic Blue Metallic",
+     "hex": "007DBE"
+    },
+    {
+     "id": 146,
+     "colorName": "Imperial Red Metallic",
+     "hex": "BB2529"
+    }
+   ],
+   "variants": [
+    {
+     "id": 73,
+     "variantName": "Self",
+     "variantSlug": "self",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "50.88K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/73.json"
+    },
+    {
+     "id": 74,
+     "variantName": "Self (Carrier)",
+     "variantSlug": "self-carrier",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "51.17K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/74.json"
+    },
+    {
+     "id": 75,
+     "variantName": "Standard Carrier (CBS)",
+     "variantSlug": "standard-carrier-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "51.73K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/75.json"
+    },
+    {
+     "id": 76,
+     "variantName": "Deluxe Carrier (CBS)",
+     "variantSlug": "deluxe-carrier-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "53.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/76.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 35,
+   "modelName": "Honda Cliq",
+   "modelSlug": "honda-cliq",
+   "exShowroomPrice": "46.53K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cliq/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cliq/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-cliq/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 152,
+     "colorName": "Patriot Red",
+     "hex": "DF131C"
+    },
+    {
+     "id": 153,
+     "colorName": "Morrocan Blue",
+     "hex": "005FA8"
+    },
+    {
+     "id": 154,
+     "colorName": "Orcus Grey",
+     "hex": "676366"
+    },
+    {
+     "id": 155,
+     "colorName": "Black",
+     "hex": "232423"
+    }
+   ],
+   "variants": [
+    {
+     "id": 77,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "46.53K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/77.json"
+    },
+    {
+     "id": 78,
+     "variantName": "Deluxe",
+     "variantSlug": "deluxe",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "47.03K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/78.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 24,
+   "modelName": "Honda Dio",
+   "modelSlug": "honda-dio",
+   "exShowroomPrice": "54.14K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dio/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dio/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dio/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 86,
+     "colorName": "Sports Red",
+     "hex": "E24445"
+    },
+    {
+     "id": 87,
+     "colorName": "Sports Yellow",
+     "hex": "FFD63D"
+    },
+    {
+     "id": 88,
+     "colorName": "Candy Jazzy Blue",
+     "hex": "0081BD"
+    },
+    {
+     "id": 89,
+     "colorName": "Vibrant Orange",
+     "hex": "FBA55A"
+    },
+    {
+     "id": 90,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "5E5E5E"
+    },
+    {
+     "id": 91,
+     "colorName": "Dazzle Yellow Metallic",
+     "hex": "E8BF4C/121212"
+    },
+    {
+     "id": 92,
+     "colorName": "Matte Marshal Green Metallic",
+     "hex": "495D4E"
+    },
+    {
+     "id": 93,
+     "colorName": "Pearl Igneous Black",
+     "hex": "10100F"
+    },
+    {
+     "id": 94,
+     "colorName": "Matte Axis Grey Metallic - Dlx",
+     "hex": "919191"
+    }
+   ],
+   "variants": [
+    {
+     "id": 79,
+     "variantName": "STD",
+     "variantSlug": "std",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "54.14K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/79.json"
+    },
+    {
+     "id": 80,
+     "variantName": "DLX",
+     "variantSlug": "dlx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "56.14K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/80.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 37,
+   "modelName": "Honda Dream Neo",
+   "modelSlug": "honda-dream-neo",
+   "exShowroomPrice": "53.10K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dream-neo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dream-neo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dream-neo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 160,
+     "colorName": "Black with Blue Stripes",
+     "hex": "212324/0060A8"
+    },
+    {
+     "id": 161,
+     "colorName": "Black with Red Stripes",
+     "hex": "161919/D8001A"
+    },
+    {
+     "id": 162,
+     "colorName": "Geny Grey Metallic",
+     "hex": "AAAAAC/6D3774"
+    },
+    {
+     "id": 163,
+     "colorName": "Imperial Red Metallic",
+     "hex": "C32735"
+    }
+   ],
+   "variants": [
+    {
+     "id": 81,
+     "variantName": "Self",
+     "variantSlug": "self",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "53.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/81.json"
+    },
+    {
+     "id": 82,
+     "variantName": "Self Carrier",
+     "variantSlug": "self-carrier",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "",
+     "variantPrice": "53.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/82.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 31,
+   "modelName": "Honda Dream Yuga",
+   "modelSlug": "honda-dream-yuga",
+   "exShowroomPrice": "55.83K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dream-yuga/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dream-yuga/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-dream-yuga/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 131,
+     "colorName": "Black with Heavy Grey Metallic",
+     "hex": "212121/434241"
+    },
+    {
+     "id": 132,
+     "colorName": "Black with Radiant Red Metallic",
+     "hex": "252626/C10B28"
+    },
+    {
+     "id": 133,
+     "colorName": "Black with Lemon Ice Yellow Graphics",
+     "hex": "131615/A8AB43"
+    },
+    {
+     "id": 134,
+     "colorName": "Sports Red with Black",
+     "hex": "D7272E/20201F"
+    },
+    {
+     "id": 135,
+     "colorName": "Black with Sunset Brown Metallic",
+     "hex": "111011/523326"
+    },
+    {
+     "id": 136,
+     "colorName": "Black with Red Graphics",
+     "hex": "100F0F/C90A26"
+    }
+   ],
+   "variants": [
+    {
+     "id": 83,
+     "variantName": "Electric Start/Alloy",
+     "variantSlug": "electric-startalloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "55.83K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/83.json"
+    },
+    {
+     "id": 84,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "56.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/84.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 42,
+   "modelName": "Honda Gold Wing [2019]",
+   "modelSlug": "honda-gold-wing-2019",
+   "exShowroomPrice": "28.29L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-gold-wing-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-gold-wing-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 175,
+     "colorName": "Candy Ardent Red",
+     "hex": "C00031"
+    }
+   ],
+   "variants": [
+    {
+     "id": 85,
+     "variantName": "DCT",
+     "variantSlug": "dct",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,833 cc",
+     "mileage": "",
+     "variantPrice": "28.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/85.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 28,
+   "modelName": "Honda Grazia",
+   "modelSlug": "honda-grazia",
+   "exShowroomPrice": "61.54K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-grazia/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-grazia/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-grazia/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 110,
+     "colorName": "Neo Orange Metallic",
+     "hex": "BA201F"
+    },
+    {
+     "id": 111,
+     "colorName": "Pearl Nightstar Black",
+     "hex": "09080B"
+    },
+    {
+     "id": 112,
+     "colorName": "Pearl Spartan Red",
+     "hex": "B11023"
+    },
+    {
+     "id": 113,
+     "colorName": "Pearl Amazing White",
+     "hex": "BFBCBB"
+    },
+    {
+     "id": 114,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "5D6163"
+    },
+    {
+     "id": 115,
+     "colorName": "Matte Marvel BlueMetallic",
+     "hex": "0F518D"
+    },
+    {
+     "id": 116,
+     "colorName": "Neo Orange Metallic - Dx",
+     "hex": "AD2D1F"
+    },
+    {
+     "id": 117,
+     "colorName": "Pearl Siren Blue - Dx",
+     "hex": "171920"
+    },
+    {
+     "id": 118,
+     "colorName": "Pearl Spartan Red - Dx",
+     "hex": "9B1227"
+    },
+    {
+     "id": 119,
+     "colorName": "Matte Axis Grey Metallic - Dx",
+     "hex": "6B6C6D"
+    },
+    {
+     "id": 120,
+     "colorName": "Pearl Amazing White - Dx",
+     "hex": "EBEAEA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 86,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.9 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "61.54K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/86.json"
+    },
+    {
+     "id": 87,
+     "variantName": "Std Alloy",
+     "variantSlug": "std-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.9 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "63.47K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/87.json"
+    },
+    {
+     "id": 88,
+     "variantName": "Dlx",
+     "variantSlug": "dlx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.9 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "65.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/88.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 445,
+   "modelName": "Honda Hornet 2.0",
+   "modelSlug": "honda-hornet-20",
+   "exShowroomPrice": "1.28L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-hornet-20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-hornet-20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-hornet-20/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1448,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "808080"
+    },
+    {
+     "id": 1449,
+     "colorName": "Matte Marvel Blue Metallic",
+     "hex": "0078BF"
+    },
+    {
+     "id": 1450,
+     "colorName": "Matte Sangria Red Metallic",
+     "hex": "CA3042"
+    },
+    {
+     "id": 1451,
+     "colorName": "Pearl Igneous Black",
+     "hex": "181919"
+    }
+   ],
+   "variants": [
+    {
+     "id": 762,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "184.4 cc",
+     "mileage": "",
+     "variantPrice": "1.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/762.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 29,
+   "modelName": "Honda Livo",
+   "modelSlug": "honda-livo",
+   "exShowroomPrice": "58.47K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-livo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-livo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-livo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 121,
+     "colorName": "Athletic Blue Metallic",
+     "hex": "005698"
+    },
+    {
+     "id": 122,
+     "colorName": "Black",
+     "hex": "1A1C1C"
+    },
+    {
+     "id": 123,
+     "colorName": "Sunset Brown Metallic",
+     "hex": "A27563"
+    },
+    {
+     "id": 124,
+     "colorName": "Imperial Red Metallic",
+     "hex": "B60D25"
+    },
+    {
+     "id": 125,
+     "colorName": "Matt Axis Grey Metallic",
+     "hex": "2E2423"
+    }
+   ],
+   "variants": [
+    {
+     "id": 89,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "58.47K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/89.json"
+    },
+    {
+     "id": 90,
+     "variantName": "Drum - CBS",
+     "variantSlug": "drum-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "59.03K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/90.json"
+    },
+    {
+     "id": 91,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "60.85K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/91.json"
+    },
+    {
+     "id": 92,
+     "variantName": "Disc - CBS",
+     "variantSlug": "disc-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "61.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/92.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 38,
+   "modelName": "Honda Navi",
+   "modelSlug": "honda-navi",
+   "exShowroomPrice": "46.94K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-navi/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-navi/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-navi/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 164,
+     "colorName": "Patriot Red",
+     "hex": "DA1423"
+    },
+    {
+     "id": 165,
+     "colorName": "Shasta White",
+     "hex": "C7C7C4"
+    },
+    {
+     "id": 166,
+     "colorName": "Black",
+     "hex": "181717"
+    },
+    {
+     "id": 167,
+     "colorName": "Ladakh Brown",
+     "hex": "886D53"
+    },
+    {
+     "id": 168,
+     "colorName": "Ranger Green",
+     "hex": "304A38"
+    },
+    {
+     "id": 169,
+     "colorName": "Sparky Orange",
+     "hex": "E36732"
+    }
+   ],
+   "variants": [
+    {
+     "id": 93,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "46.94K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/93.json"
+    },
+    {
+     "id": 94,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.19 cc",
+     "mileage": "",
+     "variantPrice": "48.73K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/94.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 438,
+   "modelName": "Honda Shine",
+   "modelSlug": "honda-shine",
+   "exShowroomPrice": "69.79K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-shine/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-shine/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-shine/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1412,
+     "colorName": "Black",
+     "hex": "161616"
+    },
+    {
+     "id": 1413,
+     "colorName": "Geny Grey Metallic",
+     "hex": "747375"
+    },
+    {
+     "id": 1414,
+     "colorName": "Rebel Red Metallic",
+     "hex": "AE2731"
+    },
+    {
+     "id": 1415,
+     "colorName": "Athletic Blue Metallic",
+     "hex": "004893"
+    }
+   ],
+   "variants": [
+    {
+     "id": 755,
+     "variantName": "Drum - BS VI",
+     "variantSlug": "drum-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "69.79K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/755.json"
+    },
+    {
+     "id": 756,
+     "variantName": "Disc - BS VI",
+     "variantSlug": "disc-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "74.49K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/756.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 394,
+   "modelName": "Honda SP 125",
+   "modelSlug": "honda-sp-125",
+   "exShowroomPrice": "74.07K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-sp-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-sp-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-sp-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1276,
+     "colorName": "Striking Green",
+     "hex": "000000/D5D813"
+    },
+    {
+     "id": 1277,
+     "colorName": "Imperial Red Metallic",
+     "hex": "B21E25"
+    },
+    {
+     "id": 1278,
+     "colorName": "Pearl Siren Blue",
+     "hex": "36506E/EC352E"
+    },
+    {
+     "id": 1279,
+     "colorName": "Matte Axis Grey Metallic",
+     "hex": "414141"
+    }
+   ],
+   "variants": [
+    {
+     "id": 692,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "74.07K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/692.json"
+    },
+    {
+     "id": 693,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "78.27K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/693.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 420,
+   "modelName": "Honda Unicorn",
+   "modelSlug": "honda-unicorn",
+   "exShowroomPrice": "93.59K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-unicorn/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-unicorn/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1345,
+     "colorName": "Pearl Igneous Black",
+     "hex": "090909"
+    },
+    {
+     "id": 1346,
+     "colorName": "Imperial Red Metallic",
+     "hex": "C2071C"
+    },
+    {
+     "id": 1347,
+     "colorName": "Mat Axis Gray Metallic",
+     "hex": "52535B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 721,
+     "variantName": "Standard - BS VI",
+     "variantSlug": "standard-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "93.59K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/721.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 26,
+   "modelName": "Honda X-Blade",
+   "modelSlug": "honda-x-blade",
+   "exShowroomPrice": "81.67K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-x-blade/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-x-blade/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/honda/honda-x-blade/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 101,
+     "colorName": "Pearl Spartan Red",
+     "hex": "B41A21"
+    },
+    {
+     "id": 102,
+     "colorName": "Matte Frozen Silver",
+     "hex": "C0BFB0"
+    },
+    {
+     "id": 103,
+     "colorName": "Matte Marshal Green Metallic",
+     "hex": "6E764A"
+    },
+    {
+     "id": 104,
+     "colorName": "Matte Marvel Blue Metallic",
+     "hex": "005EA5"
+    },
+    {
+     "id": 105,
+     "colorName": "Pearl Igneous Black",
+     "hex": "262626"
+    }
+   ],
+   "variants": [
+    {
+     "id": 95,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "",
+     "variantPrice": "81.67K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/95.json"
+    },
+    {
+     "id": 96,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "162.71 cc",
+     "mileage": "",
+     "variantPrice": "89.44K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/96.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

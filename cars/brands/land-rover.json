@@ -1,0 +1,1852 @@
+{
+ "id": 19,
+ "brandName": "Land Rover",
+ "brandSlug": "land-rover",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/land-rover.png",
+ "modelCount": 7,
+ "models": [
+  {
+   "id": 260,
+   "modelName": "Defender",
+   "modelSlug": "defender",
+   "exShowroomPrice": "69.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/defender/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/defender/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/defender/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2067,
+     "colorName": "Pangea Green",
+     "hex": "4F5241"
+    },
+    {
+     "id": 2068,
+     "colorName": "Gondwana Stone",
+     "hex": "766857"
+    },
+    {
+     "id": 2069,
+     "colorName": "Indus Silver",
+     "hex": "989C9F"
+    },
+    {
+     "id": 2070,
+     "colorName": "Tasman Blue",
+     "hex": "748690"
+    },
+    {
+     "id": 2071,
+     "colorName": "Eiger Grey",
+     "hex": "7A8087"
+    },
+    {
+     "id": 2072,
+     "colorName": "Santorini Black",
+     "hex": "545857"
+    },
+    {
+     "id": 2073,
+     "colorName": "Fuji White",
+     "hex": "CECECE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1324,
+     "variantName": "90",
+     "variantSlug": "90",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "69.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1324.json"
+    },
+    {
+     "id": 1325,
+     "variantName": "90 S",
+     "variantSlug": "90-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "73.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1325.json"
+    },
+    {
+     "id": 1326,
+     "variantName": "110",
+     "variantSlug": "110",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "76.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1326.json"
+    },
+    {
+     "id": 1327,
+     "variantName": "90 SE",
+     "variantSlug": "90-se",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "76.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1327.json"
+    },
+    {
+     "id": 1328,
+     "variantName": "110 S",
+     "variantSlug": "110-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "79.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1328.json"
+    },
+    {
+     "id": 1329,
+     "variantName": "90 HSE",
+     "variantSlug": "90-hse",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "80.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1329.json"
+    },
+    {
+     "id": 1330,
+     "variantName": "90 First Editio...",
+     "variantSlug": "90-first-editio",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "81.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1330.json"
+    },
+    {
+     "id": 1331,
+     "variantName": "110 SE",
+     "variantSlug": "110-se",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "83.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1331.json"
+    },
+    {
+     "id": 1332,
+     "variantName": "110 First Editi...",
+     "variantSlug": "110-first-editi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "86.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1332.json"
+    },
+    {
+     "id": 1333,
+     "variantName": "110 HSE",
+     "variantSlug": "110-hse",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "87.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1333.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 167,
+   "modelName": "Discovery",
+   "modelSlug": "discovery",
+   "exShowroomPrice": "75.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/discovery/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/discovery/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/discovery/02.webp"
+   ],
+   "colors": [
+    {
+     "id": 1156,
+     "colorName": "Fuji White",
+     "hex": "fcf4f1"
+    },
+    {
+     "id": 1157,
+     "colorName": "Yulong White",
+     "hex": "C7CACF"
+    },
+    {
+     "id": 1158,
+     "colorName": "Indus Silver",
+     "hex": "B2B2B2"
+    },
+    {
+     "id": 1159,
+     "colorName": "Corris Grey",
+     "hex": "5B5A60"
+    },
+    {
+     "id": 1160,
+     "colorName": "Loire Blue",
+     "hex": "212737"
+    },
+    {
+     "id": 1161,
+     "colorName": "Santorini Black",
+     "hex": "444645"
+    },
+    {
+     "id": 1162,
+     "colorName": "Namib Orange",
+     "hex": "772B15"
+    },
+    {
+     "id": 1163,
+     "colorName": "Silicon Silver",
+     "hex": "3A3835"
+    },
+    {
+     "id": 1164,
+     "colorName": "Carpathian Grey",
+     "hex": "4F4E54"
+    },
+    {
+     "id": 1165,
+     "colorName": "Farallon Black",
+     "hex": "071016"
+    },
+    {
+     "id": 1166,
+     "colorName": "Narvik Black",
+     "hex": "0C0C0E"
+    },
+    {
+     "id": 1167,
+     "colorName": "Byron Blue Metallic",
+     "hex": "263944"
+    }
+   ],
+   "variants": [
+    {
+     "id": 921,
+     "variantName": "3.0 S Petrol",
+     "variantSlug": "30-s-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "75.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/921.json"
+    },
+    {
+     "id": 922,
+     "variantName": "3.0 SE Petrol",
+     "variantSlug": "30-se-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "79.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/922.json"
+    },
+    {
+     "id": 923,
+     "variantName": "3.0 HSE Petrol",
+     "variantSlug": "30-hse-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "83.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/923.json"
+    },
+    {
+     "id": 924,
+     "variantName": "3.0 S Diesel",
+     "variantSlug": "30-s-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "87.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/924.json"
+    },
+    {
+     "id": 1922,
+     "variantName": "2.0 Petrol",
+     "variantSlug": "20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "88.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1922.json"
+    },
+    {
+     "id": 925,
+     "variantName": "3.0 HSE Luxury Petrol",
+     "variantSlug": "30-hse-luxury-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "88.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/925.json"
+    },
+    {
+     "id": 1923,
+     "variantName": "S 2.0 Petrol",
+     "variantSlug": "s-20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "91.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1923.json"
+    },
+    {
+     "id": 1924,
+     "variantName": "SE 2.0 Petrol",
+     "variantSlug": "se-20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "92.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1924.json"
+    },
+    {
+     "id": 1925,
+     "variantName": "S R-Dynamic 2.0 Petrol",
+     "variantSlug": "s-r-dynamic-20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "93.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1925.json"
+    },
+    {
+     "id": 1926,
+     "variantName": "S 3.0 Petrol",
+     "variantSlug": "s-30-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "93.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1926.json"
+    },
+    {
+     "id": 1927,
+     "variantName": "SE R-Dynamic 2.0 Petrol",
+     "variantSlug": "se-r-dynamic-20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "95.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1927.json"
+    },
+    {
+     "id": 1928,
+     "variantName": "SE 3.0 Petrol",
+     "variantSlug": "se-30-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "95.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1928.json"
+    },
+    {
+     "id": 926,
+     "variantName": "3.0 SE Diesel",
+     "variantSlug": "30-se-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "95.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/926.json"
+    },
+    {
+     "id": 1929,
+     "variantName": "HSE 2.0 Petrol",
+     "variantSlug": "hse-20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "96.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1929.json"
+    },
+    {
+     "id": 1930,
+     "variantName": "S R-Dynamic 3.0 Petrol",
+     "variantSlug": "s-r-dynamic-30-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "96.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1930.json"
+    },
+    {
+     "id": 1931,
+     "variantName": "HSE R-Dynamic 2.0 Petrol",
+     "variantSlug": "hse-r-dynamic-20-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "97.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1931.json"
+    },
+    {
+     "id": 1932,
+     "variantName": "SE R-Dynamic 3.0 Petrol",
+     "variantSlug": "se-r-dynamic-30-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "98.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1932.json"
+    },
+    {
+     "id": 1933,
+     "variantName": "HSE 3.0 Petrol",
+     "variantSlug": "hse-30-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "8.9 kmpl",
+     "variantPrice": "99.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1933.json"
+    },
+    {
+     "id": 927,
+     "variantName": "3.0 HSE Diesel",
+     "variantSlug": "30-hse-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.01Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/927.json"
+    },
+    {
+     "id": 928,
+     "variantName": "3.0 HSE Luxury Diesel",
+     "variantSlug": "30-hse-luxury-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.07Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/928.json"
+    },
+    {
+     "id": 1934,
+     "variantName": "S 3.0 Diesel",
+     "variantSlug": "s-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.11Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1934.json"
+    },
+    {
+     "id": 1935,
+     "variantName": "SE 3.0 Diesel",
+     "variantSlug": "se-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.13Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1935.json"
+    },
+    {
+     "id": 1936,
+     "variantName": "S R-Dynamic 3.0 Diesel",
+     "variantSlug": "s-r-dynamic-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.14Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1936.json"
+    },
+    {
+     "id": 1937,
+     "variantName": "HSE 3.0 Diesel",
+     "variantSlug": "hse-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.16Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1937.json"
+    },
+    {
+     "id": 1938,
+     "variantName": "SE R-Dynamic 3.0 Diesel",
+     "variantSlug": "se-r-dynamic-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.17Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1938.json"
+    },
+    {
+     "id": 1939,
+     "variantName": "HSE R-Dynamic 3.0 Diesel",
+     "variantSlug": "hse-r-dynamic-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1939.json"
+    },
+    {
+     "id": 1940,
+     "variantName": "Metropolitan Edition",
+     "variantSlug": "metropolitan-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "1.27Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1940.json"
+    }
+   ],
+   "variantCount": 27,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 163,
+   "modelName": "Discovery Sport",
+   "modelSlug": "discovery-sport",
+   "exShowroomPrice": "44.67L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/discovery-sport/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/discovery-sport/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/discovery-sport/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1068,
+     "colorName": "Fuji White",
+     "hex": "EBEFEE"
+    },
+    {
+     "id": 1069,
+     "colorName": "Indus Silver Metallic",
+     "hex": "747780"
+    },
+    {
+     "id": 1070,
+     "colorName": "Scotia Grey Metallic",
+     "hex": "5F6362"
+    },
+    {
+     "id": 1071,
+     "colorName": "Santorini Black Metallic",
+     "hex": "06050B"
+    },
+    {
+     "id": 1072,
+     "colorName": "Yulong White Metallic",
+     "hex": "EBF0F3"
+    },
+    {
+     "id": 1073,
+     "colorName": "Corris Grey Metallic",
+     "hex": "6B6F72"
+    },
+    {
+     "id": 1074,
+     "colorName": "Narvik Black",
+     "hex": "040308"
+    },
+    {
+     "id": 1075,
+     "colorName": "Byron Blue Metallic",
+     "hex": "637281"
+    },
+    {
+     "id": 1076,
+     "colorName": "Firenze Red Metallic",
+     "hex": "8D1225"
+    },
+    {
+     "id": 1077,
+     "colorName": "Carpathian Grey",
+     "hex": "4F4E54"
+    }
+   ],
+   "variants": [
+    {
+     "id": 929,
+     "variantName": "Pure",
+     "variantSlug": "pure",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "44.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/929.json"
+    },
+    {
+     "id": 930,
+     "variantName": "SE Petrol",
+     "variantSlug": "se-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "50.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/930.json"
+    },
+    {
+     "id": 931,
+     "variantName": "SE",
+     "variantSlug": "se",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "52.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/931.json"
+    },
+    {
+     "id": 932,
+     "variantName": "HSE Petrol",
+     "variantSlug": "hse-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "53.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/932.json"
+    },
+    {
+     "id": 933,
+     "variantName": "Landmark Edition",
+     "variantSlug": "landmark-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "53.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/933.json"
+    },
+    {
+     "id": 934,
+     "variantName": "HSE",
+     "variantSlug": "hse",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "55.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/934.json"
+    },
+    {
+     "id": 935,
+     "variantName": "HSE Luxury",
+     "variantSlug": "hse-luxury",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "61.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/935.json"
+    },
+    {
+     "id": 1941,
+     "variantName": "SE R-Dynamic",
+     "variantSlug": "se-r-dynamic",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid (Electric + Diesel)",
+     "engineDisplacement": "1997 cc",
+     "mileage": "13.1 kmpl",
+     "variantPrice": "71.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1941.json"
+    },
+    {
+     "id": 1942,
+     "variantName": "SE R-Dynamic Petrol",
+     "variantSlug": "se-r-dynamic-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1997 cc",
+     "mileage": "10.5 kmpl",
+     "variantPrice": "71.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1942.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 164,
+   "modelName": "Range Rover",
+   "modelSlug": "range-rover",
+   "exShowroomPrice": "1.80Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1078,
+     "colorName": "Narvik Black",
+     "hex": "050707"
+    },
+    {
+     "id": 1079,
+     "colorName": "Fuji White",
+     "hex": "E3E5E5"
+    },
+    {
+     "id": 1080,
+     "colorName": "Santorini Black Metallic",
+     "hex": "0E0A0C"
+    },
+    {
+     "id": 1081,
+     "colorName": "Byron Blue Metallic",
+     "hex": "74818D"
+    },
+    {
+     "id": 1082,
+     "colorName": "Yulong White Metallic",
+     "hex": "D2D4D7"
+    },
+    {
+     "id": 1083,
+     "colorName": "Loire Blue Metallic",
+     "hex": "132948"
+    },
+    {
+     "id": 1084,
+     "colorName": "Corris Grey Metallic",
+     "hex": "505155"
+    },
+    {
+     "id": 1085,
+     "colorName": "Rosello Red Metallic",
+     "hex": "230709"
+    },
+    {
+     "id": 1086,
+     "colorName": "Indus Silver Metallic",
+     "hex": "B6B8B9"
+    },
+    {
+     "id": 1087,
+     "colorName": "Firenze Red Metallic",
+     "hex": "BB0C24"
+    },
+    {
+     "id": 1088,
+     "colorName": "Carpathian Grey Metallic",
+     "hex": "343639"
+    },
+    {
+     "id": 1089,
+     "colorName": "Silicon Silver Metallic",
+     "hex": "625D57"
+    },
+    {
+     "id": 1090,
+     "colorName": "Aruba Metallic",
+     "hex": "B1ADA7"
+    },
+    {
+     "id": 1091,
+     "colorName": "Ligurian Black Metallic",
+     "hex": "080C10"
+    },
+    {
+     "id": 1092,
+     "colorName": "Bosphorus Grey Metallic",
+     "hex": "181E24"
+    },
+    {
+     "id": 1093,
+     "colorName": "British Racing Green Metallic",
+     "hex": "022915"
+    },
+    {
+     "id": 1094,
+     "colorName": "Madagascar Orange Metallic",
+     "hex": "C5550A"
+    },
+    {
+     "id": 1095,
+     "colorName": "Rio Gold Metallic",
+     "hex": "908E7F"
+    },
+    {
+     "id": 1096,
+     "colorName": "Mescalito Black Metallic",
+     "hex": "0A070A"
+    },
+    {
+     "id": 1097,
+     "colorName": "Scafell Grey Metallic",
+     "hex": "4A4849"
+    },
+    {
+     "id": 1098,
+     "colorName": "Balmoral Blue Metallic",
+     "hex": "1C283E"
+    },
+    {
+     "id": 1099,
+     "colorName": "Velocity Metallic",
+     "hex": "004078"
+    },
+    {
+     "id": 1100,
+     "colorName": "Verbier Silver Metallic",
+     "hex": "ACAEB1"
+    },
+    {
+     "id": 1101,
+     "colorName": "Borealis Black Metallic",
+     "hex": "161D1F"
+    },
+    {
+     "id": 1102,
+     "colorName": "Windward Grey Metallic",
+     "hex": "323B3F"
+    },
+    {
+     "id": 1103,
+     "colorName": "Desire Metallic",
+     "hex": "1F0F11"
+    },
+    {
+     "id": 1104,
+     "colorName": "Flux Metallic",
+     "hex": "666565"
+    },
+    {
+     "id": 1105,
+     "colorName": "Ethereal Metallic",
+     "hex": "B0B4B3"
+    },
+    {
+     "id": 1106,
+     "colorName": "Spectral British Racing Green",
+     "hex": "063424"
+    },
+    {
+     "id": 1107,
+     "colorName": "Spectral Racing Red",
+     "hex": "610710"
+    },
+    {
+     "id": 1108,
+     "colorName": "Spectral Blue",
+     "hex": "0F5182"
+    },
+    {
+     "id": 1109,
+     "colorName": "Meribel White Pearl",
+     "hex": "E3E8EA"
+    },
+    {
+     "id": 1110,
+     "colorName": "Valloire White Pearl",
+     "hex": "E7E6D3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 936,
+     "variantName": "3.0 Vogue Diesel",
+     "variantSlug": "30-vogue-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.80Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/936.json"
+    },
+    {
+     "id": 937,
+     "variantName": "3.0 Vogue Petrol LWB",
+     "variantSlug": "30-vogue-petrol-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.93Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/937.json"
+    },
+    {
+     "id": 938,
+     "variantName": "3.0 Vogue Diesel LWB",
+     "variantSlug": "30-vogue-diesel-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.93Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/938.json"
+    },
+    {
+     "id": 939,
+     "variantName": "3.0 Vogue SE Petrol LWB",
+     "variantSlug": "30-vogue-se-petrol-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "2.11Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/939.json"
+    },
+    {
+     "id": 940,
+     "variantName": "4.4 Vogue SE Diesel LWB",
+     "variantSlug": "44-vogue-se-diesel-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "4367 cc",
+     "mileage": "",
+     "variantPrice": "2.34Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/940.json"
+    },
+    {
+     "id": 941,
+     "variantName": "4.4 Autobiography Diesel LWB",
+     "variantSlug": "44-autobiography-diesel-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "4367 cc",
+     "mileage": "",
+     "variantPrice": "2.49Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/941.json"
+    },
+    {
+     "id": 942,
+     "variantName": "5.0 Autobiography Petrol",
+     "variantSlug": "50-autobiography-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4999 cc",
+     "mileage": "",
+     "variantPrice": "2.57Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/942.json"
+    },
+    {
+     "id": 943,
+     "variantName": "5.0 SV Autobiography Dynamic Petrol",
+     "variantSlug": "50-sv-autobiography-dynamic-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4999 cc",
+     "mileage": "",
+     "variantPrice": "3.21Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/943.json"
+    },
+    {
+     "id": 944,
+     "variantName": "4.4 SV Autobiography Diesel LWB",
+     "variantSlug": "44-sv-autobiography-diesel-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "4367 cc",
+     "mileage": "",
+     "variantPrice": "3.88Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/944.json"
+    },
+    {
+     "id": 945,
+     "variantName": "5.0 SV Autobiography Petrol LWB",
+     "variantSlug": "50-sv-autobiography-petrol-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4999 cc",
+     "mileage": "",
+     "variantPrice": "4.00Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/945.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 162,
+   "modelName": "Range Rover Evoque",
+   "modelSlug": "range-rover-evoque",
+   "exShowroomPrice": "52.06L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-evoque/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-evoque/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-evoque/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1055,
+     "colorName": "Fuji White",
+     "hex": "E3E5E4"
+    },
+    {
+     "id": 1056,
+     "colorName": "Yulong White",
+     "hex": "C7CACF"
+    },
+    {
+     "id": 1057,
+     "colorName": "Indus Silver",
+     "hex": "B2B2B2"
+    },
+    {
+     "id": 1058,
+     "colorName": "Corris Grey",
+     "hex": "5B5A60"
+    },
+    {
+     "id": 1059,
+     "colorName": "Kaikoura Stone",
+     "hex": "61524B"
+    },
+    {
+     "id": 1060,
+     "colorName": "Scotia Grey",
+     "hex": "535E5A"
+    },
+    {
+     "id": 1061,
+     "colorName": "Santorini Black",
+     "hex": "0E090A"
+    },
+    {
+     "id": 1062,
+     "colorName": "Firenze Red",
+     "hex": "AE0C21"
+    },
+    {
+     "id": 1063,
+     "colorName": "Phoenix Orange",
+     "hex": "D44E0C"
+    },
+    {
+     "id": 1064,
+     "colorName": "Silicon Silver",
+     "hex": "5C5754"
+    },
+    {
+     "id": 1065,
+     "colorName": "Carpathian Grey",
+     "hex": "4F4E54"
+    },
+    {
+     "id": 1066,
+     "colorName": "Moraine Blue",
+     "hex": "0078A4"
+    },
+    {
+     "id": 1067,
+     "colorName": "Narvik Black",
+     "hex": "000108"
+    }
+   ],
+   "variants": [
+    {
+     "id": 946,
+     "variantName": "SE",
+     "variantSlug": "se",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "15.6 kmpl",
+     "variantPrice": "52.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/946.json"
+    },
+    {
+     "id": 947,
+     "variantName": "SE Trim",
+     "variantSlug": "se-trim",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "52.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/947.json"
+    },
+    {
+     "id": 948,
+     "variantName": "Landmark Edition",
+     "variantSlug": "landmark-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "15.6 kmpl",
+     "variantPrice": "53.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/948.json"
+    },
+    {
+     "id": 949,
+     "variantName": "HSE",
+     "variantSlug": "hse",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "15.6 kmpl",
+     "variantPrice": "57.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/949.json"
+    },
+    {
+     "id": 950,
+     "variantName": "HSE Dynamic Petrol",
+     "variantSlug": "hse-dynamic-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "61.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/950.json"
+    },
+    {
+     "id": 951,
+     "variantName": "HSE Dynamic",
+     "variantSlug": "hse-dynamic",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "15.6 kmpl",
+     "variantPrice": "62.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/951.json"
+    },
+    {
+     "id": 952,
+     "variantName": "HSE Dynamic Convertible",
+     "variantSlug": "hse-dynamic-convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "69.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/952.json"
+    },
+    {
+     "id": 1943,
+     "variantName": "SE R-Dynamic Petrol",
+     "variantSlug": "se-r-dynamic-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "10.9 kmpl",
+     "variantPrice": "72.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1943.json"
+    },
+    {
+     "id": 1944,
+     "variantName": "SE R-Dynamic Diesel",
+     "variantSlug": "se-r-dynamic-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "72.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1944.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 165,
+   "modelName": "Range Rover Sport",
+   "modelSlug": "range-rover-sport",
+   "exShowroomPrice": "1.02Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-sport/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-sport/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-sport/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1111,
+     "colorName": "Narvik Black",
+     "hex": "040607"
+    },
+    {
+     "id": 1112,
+     "colorName": "Fuji White",
+     "hex": "E0E2E1"
+    },
+    {
+     "id": 1113,
+     "colorName": "Santorini Black Metallic",
+     "hex": "0F0A0B"
+    },
+    {
+     "id": 1114,
+     "colorName": "Firenze Red Metallic",
+     "hex": "BB0C24"
+    },
+    {
+     "id": 1115,
+     "colorName": "Corris Grey Metallic",
+     "hex": "4E4F53"
+    },
+    {
+     "id": 1116,
+     "colorName": "Yulong White Metallic",
+     "hex": "CDCFD5"
+    },
+    {
+     "id": 1117,
+     "colorName": "Byron Blue Metallic",
+     "hex": "717E8B"
+    },
+    {
+     "id": 1118,
+     "colorName": "Estoril Blue Metallic",
+     "hex": "013269"
+    },
+    {
+     "id": 1119,
+     "colorName": "Kaikoura Stone Metallic",
+     "hex": "685B52"
+    },
+    {
+     "id": 1120,
+     "colorName": "Indus Silver Metallic",
+     "hex": "B6B6B7"
+    },
+    {
+     "id": 1121,
+     "colorName": "Carpathian Grey Metallic",
+     "hex": "3B3B3F"
+    },
+    {
+     "id": 1122,
+     "colorName": "Silicon Silver Metallic",
+     "hex": "605A54"
+    },
+    {
+     "id": 1123,
+     "colorName": "Ligurian Black Metallic",
+     "hex": "070A0E"
+    },
+    {
+     "id": 1124,
+     "colorName": "Bosphorus Grey Metallic",
+     "hex": "161D20"
+    },
+    {
+     "id": 1125,
+     "colorName": "British Racing Green Metallic",
+     "hex": "022915"
+    },
+    {
+     "id": 1126,
+     "colorName": "Madagascar Orange Metallic",
+     "hex": "C5550A"
+    },
+    {
+     "id": 1127,
+     "colorName": "Rio Gold Metallic",
+     "hex": "8A8779"
+    },
+    {
+     "id": 1128,
+     "colorName": "Mescalito Black Metallic",
+     "hex": "08070A"
+    },
+    {
+     "id": 1129,
+     "colorName": "Scafell Grey Metallic",
+     "hex": "4C494B"
+    },
+    {
+     "id": 1130,
+     "colorName": "Balmoral Blue Metallic",
+     "hex": "1C2B41"
+    },
+    {
+     "id": 1131,
+     "colorName": "Velocity Metallic",
+     "hex": "02457F"
+    },
+    {
+     "id": 1132,
+     "colorName": "Verbier Silver Metallic",
+     "hex": "ABACB0"
+    },
+    {
+     "id": 1133,
+     "colorName": "Borealis Black Metallic",
+     "hex": "172022"
+    },
+    {
+     "id": 1134,
+     "colorName": "Windward Grey Metallic",
+     "hex": "2F373C"
+    },
+    {
+     "id": 1135,
+     "colorName": "Desire Metallic",
+     "hex": "200F11"
+    },
+    {
+     "id": 1136,
+     "colorName": "Flux Metallic",
+     "hex": "696968"
+    },
+    {
+     "id": 1137,
+     "colorName": "Ethereal Metallic",
+     "hex": "AEB1B1"
+    },
+    {
+     "id": 1138,
+     "colorName": "Spectral British Racing Green",
+     "hex": "024229"
+    },
+    {
+     "id": 1139,
+     "colorName": "Spectral Racing Red",
+     "hex": "6B0916"
+    },
+    {
+     "id": 1140,
+     "colorName": "Spectral Blue",
+     "hex": "0F5081"
+    },
+    {
+     "id": 1141,
+     "colorName": "Meribel White Pearl",
+     "hex": "C3C7CA"
+    },
+    {
+     "id": 1142,
+     "colorName": "Valloire White Pearl",
+     "hex": "E7E4D2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 953,
+     "variantName": "S 3.0 Diesel",
+     "variantSlug": "s-30-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.02Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/953.json"
+    },
+    {
+     "id": 954,
+     "variantName": "SE 3.0 Petrol",
+     "variantSlug": "se-30-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.13Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/954.json"
+    },
+    {
+     "id": 955,
+     "variantName": "SE 3.0 Diesel",
+     "variantSlug": "se-30-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.18Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/955.json"
+    },
+    {
+     "id": 956,
+     "variantName": "HSE 3.0 Petrol",
+     "variantSlug": "hse-30-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/956.json"
+    },
+    {
+     "id": 957,
+     "variantName": "HSE 3.0 Diesel",
+     "variantSlug": "hse-30-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.35Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/957.json"
+    },
+    {
+     "id": 958,
+     "variantName": "HSE 4.4 Diesel",
+     "variantSlug": "hse-44-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "4367 cc",
+     "mileage": "",
+     "variantPrice": "1.47Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/958.json"
+    },
+    {
+     "id": 1945,
+     "variantName": "SE Dynamic 3.0 Diesel",
+     "variantSlug": "se-dynamic-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "11.3 kmpl",
+     "variantPrice": "1.64Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1945.json"
+    },
+    {
+     "id": 1946,
+     "variantName": "HSE Dynamic 3.0 Diesel",
+     "variantSlug": "hse-dynamic-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "11.3 kmpl",
+     "variantPrice": "1.71Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1946.json"
+    },
+    {
+     "id": 959,
+     "variantName": "V8 SC Autobiography Dynamic 5.0 Petrol",
+     "variantSlug": "v8-sc-autobiography-dynamic-50-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4999 cc",
+     "mileage": "",
+     "variantPrice": "1.77Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/959.json"
+    },
+    {
+     "id": 1947,
+     "variantName": "Autobiography 3.0 Diesel",
+     "variantSlug": "autobiography-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "11.3 kmpl",
+     "variantPrice": "1.81Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1947.json"
+    },
+    {
+     "id": 1948,
+     "variantName": "First Edition 3.0 Diesel",
+     "variantSlug": "first-edition-30-diesel",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2997 cc",
+     "mileage": "11.3 kmpl",
+     "variantPrice": "1.84Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1948.json"
+    },
+    {
+     "id": 960,
+     "variantName": "V8 SC SVR 5.0 Petrol",
+     "variantSlug": "v8-sc-svr-50-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4999 cc",
+     "mileage": "",
+     "variantPrice": "2.03Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/960.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 166,
+   "modelName": "Range Rover Velar",
+   "modelSlug": "range-rover-velar",
+   "exShowroomPrice": "82.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-velar/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-velar/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/land-rover/range-rover-velar/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1143,
+     "colorName": "Fuji White",
+     "hex": "fcf4f1"
+    },
+    {
+     "id": 1144,
+     "colorName": "Narvik Black",
+     "hex": "000004"
+    },
+    {
+     "id": 1145,
+     "colorName": "Indus Silver",
+     "hex": "B2B2B2"
+    },
+    {
+     "id": 1146,
+     "colorName": "Corris Grey Metallic",
+     "hex": "5B5A60"
+    },
+    {
+     "id": 1147,
+     "colorName": "Indus Silver Metallic",
+     "hex": "B2B2B2"
+    },
+    {
+     "id": 1148,
+     "colorName": "Firenze Red Metallic",
+     "hex": "8f0d12"
+    },
+    {
+     "id": 1149,
+     "colorName": "Byron Blue Metallic",
+     "hex": "162935"
+    },
+    {
+     "id": 1150,
+     "colorName": "Aruba",
+     "hex": "9F9A97"
+    },
+    {
+     "id": 1151,
+     "colorName": "Yulong White Metallic",
+     "hex": "C7CACF"
+    },
+    {
+     "id": 1152,
+     "colorName": "Kaikoura Stone Metallic",
+     "hex": "61524B"
+    },
+    {
+     "id": 1153,
+     "colorName": "Carpathian Grey",
+     "hex": "4F4E54"
+    },
+    {
+     "id": 1154,
+     "colorName": "Santorini Black Metallic",
+     "hex": "444645"
+    },
+    {
+     "id": 1155,
+     "colorName": "Silicon Silver",
+     "hex": "3A3835"
+    }
+   ],
+   "variants": [
+    {
+     "id": 961,
+     "variantName": "2.0 Diesel 180",
+     "variantSlug": "20-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "82.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/961.json"
+    },
+    {
+     "id": 962,
+     "variantName": "2.0 Petrol 250",
+     "variantSlug": "20-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "82.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/962.json"
+    },
+    {
+     "id": 963,
+     "variantName": "2.0 R-Dynamic Diesel 180",
+     "variantSlug": "20-r-dynamic-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "84.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/963.json"
+    },
+    {
+     "id": 964,
+     "variantName": "2.0 R-Dynamic Petrol 250",
+     "variantSlug": "20-r-dynamic-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "84.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/964.json"
+    },
+    {
+     "id": 965,
+     "variantName": "2.0 S Petrol 250",
+     "variantSlug": "20-s-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "86.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/965.json"
+    },
+    {
+     "id": 966,
+     "variantName": "2.0 S Diesel 180",
+     "variantSlug": "20-s-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "86.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/966.json"
+    },
+    {
+     "id": 967,
+     "variantName": "2.0 R-Dynamic S Petrol 250",
+     "variantSlug": "20-r-dynamic-s-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "88.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/967.json"
+    },
+    {
+     "id": 968,
+     "variantName": "2.0 R-Dynamic S Diesel 180",
+     "variantSlug": "20-r-dynamic-s-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "88.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/968.json"
+    },
+    {
+     "id": 969,
+     "variantName": "2.0 SE Diesel 180",
+     "variantSlug": "20-se-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "89.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/969.json"
+    },
+    {
+     "id": 970,
+     "variantName": "2.0 SE Petrol 250",
+     "variantSlug": "20-se-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "89.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/970.json"
+    },
+    {
+     "id": 971,
+     "variantName": "2.0 R-Dynamic SE Petrol 250",
+     "variantSlug": "20-r-dynamic-se-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "91.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/971.json"
+    },
+    {
+     "id": 972,
+     "variantName": "2.0 R-Dynamic SE Diesel 180",
+     "variantSlug": "20-r-dynamic-se-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "91.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/972.json"
+    },
+    {
+     "id": 973,
+     "variantName": "2.0 HSE Diesel 180",
+     "variantSlug": "20-hse-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "93.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/973.json"
+    },
+    {
+     "id": 974,
+     "variantName": "2.0 HSE Petrol 250",
+     "variantSlug": "20-hse-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "93.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/974.json"
+    },
+    {
+     "id": 975,
+     "variantName": "2.0 R-Dynamic HSE Petrol 250",
+     "variantSlug": "20-r-dynamic-hse-petrol-250",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "95.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/975.json"
+    },
+    {
+     "id": 976,
+     "variantName": "2.0 R-Dynamic HSE Diesel 180",
+     "variantSlug": "20-r-dynamic-hse-diesel-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "95.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/976.json"
+    },
+    {
+     "id": 977,
+     "variantName": "3.0 Diesel 300",
+     "variantSlug": "30-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.16Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/977.json"
+    },
+    {
+     "id": 978,
+     "variantName": "3.0 R-Dynamic Diesel 300",
+     "variantSlug": "30-r-dynamic-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.18Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/978.json"
+    },
+    {
+     "id": 979,
+     "variantName": "3.0 S Diesel 300",
+     "variantSlug": "30-s-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.21Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/979.json"
+    },
+    {
+     "id": 980,
+     "variantName": "3.0 R-Dynamic S Diesel 300",
+     "variantSlug": "30-r-dynamic-s-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.23Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/980.json"
+    },
+    {
+     "id": 981,
+     "variantName": "3.0 SE Diesel 300",
+     "variantSlug": "30-se-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.23Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/981.json"
+    },
+    {
+     "id": 982,
+     "variantName": "3.0 R-Dynamic SE Diesel 300",
+     "variantSlug": "30-r-dynamic-se-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.26Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/982.json"
+    },
+    {
+     "id": 983,
+     "variantName": "3.0 HSE Diesel 300",
+     "variantSlug": "30-hse-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.29Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/983.json"
+    },
+    {
+     "id": 984,
+     "variantName": "3.0 R-Dynamic HSE Diesel 300",
+     "variantSlug": "30-r-dynamic-hse-diesel-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/984.json"
+    }
+   ],
+   "variantCount": 24,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

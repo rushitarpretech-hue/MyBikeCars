@@ -1,0 +1,105 @@
+{
+ "id": 30,
+ "brandName": "Tork",
+ "brandSlug": "tork",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/tork.png",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 480,
+   "modelName": "Tork Kratos",
+   "modelSlug": "tork-kratos",
+   "exShowroomPrice": "1.23L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tork/tork-kratos/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tork/tork-kratos/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tork/tork-kratos/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1580,
+     "colorName": "White",
+     "hex": "F1F1F1"
+    },
+    {
+     "id": 1581,
+     "colorName": "Blue",
+     "hex": "002B5A"
+    },
+    {
+     "id": 1582,
+     "colorName": "Red",
+     "hex": "E41922"
+    },
+    {
+     "id": 1583,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 816,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/816.json"
+    },
+    {
+     "id": 817,
+     "variantName": "R",
+     "variantSlug": "r",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/817.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 198,
+   "modelName": "Tork T6X",
+   "modelSlug": "tork-t6x",
+   "exShowroomPrice": "1.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tork/tork-t6x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tork/tork-t6x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tork/tork-t6x/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 826,
+     "colorName": "White",
+     "hex": "F1F1F1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 267,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/267.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

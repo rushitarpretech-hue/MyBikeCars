@@ -1,0 +1,1244 @@
+{
+ "id": 17,
+ "brandName": "Renault",
+ "brandSlug": "renault",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/renault.png",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 154,
+   "modelName": "Captur",
+   "modelSlug": "captur",
+   "exShowroomPrice": "10.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/captur/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/captur/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/captur/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 995,
+     "colorName": "Moonlight Silver",
+     "hex": "6b6d6b"
+    },
+    {
+     "id": 996,
+     "colorName": "Planet Grey",
+     "hex": "54514f"
+    },
+    {
+     "id": 997,
+     "colorName": "Cayenne Orange",
+     "hex": "da482c"
+    },
+    {
+     "id": 998,
+     "colorName": "Mahogany Brown",
+     "hex": "43272D"
+    },
+    {
+     "id": 999,
+     "colorName": "Pearl White",
+     "hex": "ccccca"
+    },
+    {
+     "id": 1000,
+     "colorName": "Cayenne Orange/Mystery Black",
+     "hex": "da482c/252525"
+    },
+    {
+     "id": 1001,
+     "colorName": "Pearl White/Planet Grey",
+     "hex": "ccccca/54514f"
+    },
+    {
+     "id": 1002,
+     "colorName": "Mahogany Brown/Planet Grey",
+     "hex": "43272D/54514f"
+    },
+    {
+     "id": 1003,
+     "colorName": "Mahogany Brown/Mystery Black",
+     "hex": "43272D/252525"
+    },
+    {
+     "id": 1004,
+     "colorName": "Pearl White/Mystery Black",
+     "hex": "ccccca/252525"
+    },
+    {
+     "id": 1005,
+     "colorName": "Cayenne Orange/Marble Ivory",
+     "hex": "da482c/E9DBD4"
+    },
+    {
+     "id": 1006,
+     "colorName": "Mahogany Brown/Marble Ivory",
+     "hex": "43272D/E9DBD4"
+    },
+    {
+     "id": 1007,
+     "colorName": "Radiant Red/Mystery Black",
+     "hex": "ED2124/252525"
+    },
+    {
+     "id": 1008,
+     "colorName": "Radiant Red/Marble Ivory",
+     "hex": "ED2124/EEE5DE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 863,
+     "variantName": "RXE Petrol",
+     "variantSlug": "rxe-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.87 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/863.json"
+    },
+    {
+     "id": 864,
+     "variantName": "RXE Diesel",
+     "variantSlug": "rxe-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.37 kmpl",
+     "variantPrice": "11.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/864.json"
+    },
+    {
+     "id": 865,
+     "variantName": "RXL Petrol",
+     "variantSlug": "rxl-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.87 kmpl",
+     "variantPrice": "11.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/865.json"
+    },
+    {
+     "id": 866,
+     "variantName": "RXT Petrol Dual Tone",
+     "variantSlug": "rxt-petrol-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.87 kmpl",
+     "variantPrice": "11.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/866.json"
+    },
+    {
+     "id": 2342,
+     "variantName": "Platine Petrol Dual Tone",
+     "variantSlug": "platine-petrol-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.87 kmpl",
+     "variantPrice": "12.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2342.json"
+    },
+    {
+     "id": 867,
+     "variantName": "RXL Diesel",
+     "variantSlug": "rxl-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.37 kmpl",
+     "variantPrice": "12.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/867.json"
+    },
+    {
+     "id": 868,
+     "variantName": "RXT Diesel Dual Tone",
+     "variantSlug": "rxt-diesel-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.37 kmpl",
+     "variantPrice": "12.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/868.json"
+    },
+    {
+     "id": 869,
+     "variantName": "Platine Diesel Dual Tone",
+     "variantSlug": "platine-diesel-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.37 kmpl",
+     "variantPrice": "13.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/869.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 153,
+   "modelName": "Duster",
+   "modelSlug": "duster",
+   "exShowroomPrice": "8.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/duster/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/duster/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/duster/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 988,
+     "colorName": "Woodland Brown",
+     "hex": "634131"
+    },
+    {
+     "id": 989,
+     "colorName": "Pearl White",
+     "hex": "bdb6b5"
+    },
+    {
+     "id": 990,
+     "colorName": "Moonlight Silver",
+     "hex": "6b6d6b"
+    },
+    {
+     "id": 991,
+     "colorName": "Cayenne Orange",
+     "hex": "da482c"
+    },
+    {
+     "id": 992,
+     "colorName": "Outback Bronze",
+     "hex": "4a4a30"
+    },
+    {
+     "id": 993,
+     "colorName": "Slate Grey",
+     "hex": "474842"
+    },
+    {
+     "id": 994,
+     "colorName": "Fiery Red",
+     "hex": "8c1520"
+    }
+   ],
+   "variants": [
+    {
+     "id": 870,
+     "variantName": "RxE Petrol",
+     "variantSlug": "rxe-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.6 kmpl",
+     "variantPrice": "8.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/870.json"
+    },
+    {
+     "id": 871,
+     "variantName": "85 PS RxE 4X2 MT Diesel",
+     "variantSlug": "85-ps-rxe-4x2-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.87 kmpl",
+     "variantPrice": "9.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/871.json"
+    },
+    {
+     "id": 872,
+     "variantName": "RXS Petrol",
+     "variantSlug": "rxs-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.6 kmpl",
+     "variantPrice": "9.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/872.json"
+    },
+    {
+     "id": 873,
+     "variantName": "85 PS RXS 4X2 MT Diesel",
+     "variantSlug": "85-ps-rxs-4x2-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.87 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/873.json"
+    },
+    {
+     "id": 874,
+     "variantName": "RXS CVT",
+     "variantSlug": "rxs-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.6 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/874.json"
+    },
+    {
+     "id": 875,
+     "variantName": "85 PS RXZ 4X2 MT Diesel",
+     "variantSlug": "85-ps-rxz-4x2-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.87 kmpl",
+     "variantPrice": "11.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/875.json"
+    },
+    {
+     "id": 876,
+     "variantName": "110 PS RXZ 4X2 MT Diesel",
+     "variantSlug": "110-ps-rxz-4x2-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.6 kmpl",
+     "variantPrice": "12.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/876.json"
+    },
+    {
+     "id": 877,
+     "variantName": "110 PS RXS 4X2 AMT Diesel",
+     "variantSlug": "110-ps-rxs-4x2-amt-diesel",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.6 kmpl",
+     "variantPrice": "12.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/877.json"
+    },
+    {
+     "id": 878,
+     "variantName": "110 PS RXZ 4X4 MT Diesel",
+     "variantSlug": "110-ps-rxz-4x4-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.72 kmpl",
+     "variantPrice": "13.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/878.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 435,
+   "modelName": "Kiger",
+   "modelSlug": "kiger",
+   "exShowroomPrice": "6.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/kiger/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/kiger/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/kiger/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3340,
+     "colorName": "Caspian Blue",
+     "hex": "0E5B93"
+    },
+    {
+     "id": 3341,
+     "colorName": "Ice Cool White",
+     "hex": "BBBFCB"
+    },
+    {
+     "id": 3342,
+     "colorName": "Moonlight Silver",
+     "hex": "6F7C99"
+    },
+    {
+     "id": 3343,
+     "colorName": "Caspian Blue with Black Roof",
+     "hex": "0E5B93/151718"
+    },
+    {
+     "id": 3344,
+     "colorName": "Radiant Red with Black Roof",
+     "hex": "6A0E2B/151718"
+    },
+    {
+     "id": 3345,
+     "colorName": "Moonlight Silver with Black Roof",
+     "hex": "6F7C99/151718"
+    },
+    {
+     "id": 3346,
+     "colorName": "Stealth Black",
+     "hex": "151718"
+    },
+    {
+     "id": 3347,
+     "colorName": "Ice cool white with Black Roof",
+     "hex": "BBBFCB/151718"
+    },
+    {
+     "id": 3348,
+     "colorName": "Pearl White with Mystery Black",
+     "hex": "F3F6F8/101215"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2316,
+     "variantName": "RXE",
+     "variantSlug": "rxe",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "20.18 kmpl",
+     "variantPrice": "6.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2316.json"
+    },
+    {
+     "id": 2317,
+     "variantName": "RXE CNG",
+     "variantSlug": "rxe-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "6.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2317.json"
+    },
+    {
+     "id": 2318,
+     "variantName": "RXL",
+     "variantSlug": "rxl",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "20.18 kmpl",
+     "variantPrice": "6.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2318.json"
+    },
+    {
+     "id": 2319,
+     "variantName": "RXL CNG",
+     "variantSlug": "rxl-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "6.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2319.json"
+    },
+    {
+     "id": 2320,
+     "variantName": "RXL AMT",
+     "variantSlug": "rxl-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "7.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2320.json"
+    },
+    {
+     "id": 2321,
+     "variantName": "RXT (O) MT",
+     "variantSlug": "rxt-o-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "20.18 kmpl",
+     "variantPrice": "8.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2321.json"
+    },
+    {
+     "id": 2322,
+     "variantName": "RXT (O) MT CNG",
+     "variantSlug": "rxt-o-mt-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "8.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2322.json"
+    },
+    {
+     "id": 2323,
+     "variantName": "RXT (O) MT Dual Tone",
+     "variantSlug": "rxt-o-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "20.18 kmpl",
+     "variantPrice": "8.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2323.json"
+    },
+    {
+     "id": 2324,
+     "variantName": "RXT (O) AMT",
+     "variantSlug": "rxt-o-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "8.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2324.json"
+    },
+    {
+     "id": 2325,
+     "variantName": "RXT (O) AMT Dual Tone",
+     "variantSlug": "rxt-o-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "8.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2325.json"
+    },
+    {
+     "id": 2326,
+     "variantName": "RXZ",
+     "variantSlug": "rxz",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "20.18 kmpl",
+     "variantPrice": "8.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2326.json"
+    },
+    {
+     "id": 2327,
+     "variantName": "RXZ CNG",
+     "variantSlug": "rxz-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "8.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2327.json"
+    },
+    {
+     "id": 2328,
+     "variantName": "RXZ MT Dual Tone",
+     "variantSlug": "rxz-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "20.18 kmpl",
+     "variantPrice": "9.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2328.json"
+    },
+    {
+     "id": 2329,
+     "variantName": "RXT (O) Turbo CVT",
+     "variantSlug": "rxt-o-turbo-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.63 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2329.json"
+    },
+    {
+     "id": 2330,
+     "variantName": "RXZ Turbo MT",
+     "variantSlug": "rxz-turbo-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "21.08 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2330.json"
+    },
+    {
+     "id": 2331,
+     "variantName": "RXT (O) Turbo CVT Dual Tone",
+     "variantSlug": "rxt-o-turbo-cvt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.63 kmpl",
+     "variantPrice": "10.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2331.json"
+    },
+    {
+     "id": 2332,
+     "variantName": "RXZ Turbo MT Dual Tone",
+     "variantSlug": "rxz-turbo-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "21.08 kmpl",
+     "variantPrice": "10.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2332.json"
+    },
+    {
+     "id": 2333,
+     "variantName": "RXZ Turbo CVT",
+     "variantSlug": "rxz-turbo-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.63 kmpl",
+     "variantPrice": "11.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2333.json"
+    },
+    {
+     "id": 2334,
+     "variantName": "RXZ Turbo CVT Dual Tone",
+     "variantSlug": "rxz-turbo-cvt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.63 kmpl",
+     "variantPrice": "11.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2334.json"
+    }
+   ],
+   "variantCount": 19,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 152,
+   "modelName": "Kwid",
+   "modelSlug": "kwid",
+   "exShowroomPrice": "2.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/kwid/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/kwid/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/kwid/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 982,
+     "colorName": "Fiery Red",
+     "hex": "8c1520"
+    },
+    {
+     "id": 983,
+     "colorName": "Ice Cool White",
+     "hex": "b1b4ba"
+    },
+    {
+     "id": 984,
+     "colorName": "Moonlight Silver",
+     "hex": "818084"
+    },
+    {
+     "id": 985,
+     "colorName": "Outback Bronze",
+     "hex": "3e3a2e"
+    },
+    {
+     "id": 986,
+     "colorName": "Planet Grey",
+     "hex": "54514f"
+    },
+    {
+     "id": 987,
+     "colorName": "Electric Blue",
+     "hex": "104B8D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 879,
+     "variantName": "STD",
+     "variantSlug": "std",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "25.17 kmpl",
+     "variantPrice": "2.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/879.json"
+    },
+    {
+     "id": 880,
+     "variantName": "RXE",
+     "variantSlug": "rxe",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "25.17 kmpl",
+     "variantPrice": "3.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/880.json"
+    },
+    {
+     "id": 881,
+     "variantName": "RXL",
+     "variantSlug": "rxl",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "25.17 kmpl",
+     "variantPrice": "3.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/881.json"
+    },
+    {
+     "id": 882,
+     "variantName": "RXT Opt",
+     "variantSlug": "rxt-opt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "25.17 kmpl",
+     "variantPrice": "3.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/882.json"
+    },
+    {
+     "id": 883,
+     "variantName": "1.0 RXT Opt",
+     "variantSlug": "10-rxt-opt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "23.01 kmpl",
+     "variantPrice": "4.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/883.json"
+    },
+    {
+     "id": 1248,
+     "variantName": "RXT",
+     "variantSlug": "rxt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "25 kmpl",
+     "variantPrice": "4.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1248.json"
+    },
+    {
+     "id": 884,
+     "variantName": "CLIMBER 1.0",
+     "variantSlug": "climber-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "23.01 kmpl",
+     "variantPrice": "4.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/884.json"
+    },
+    {
+     "id": 1249,
+     "variantName": "1.0 RXT",
+     "variantSlug": "10-rxt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "4.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1249.json"
+    },
+    {
+     "id": 885,
+     "variantName": "1.0 RXT AMT Opt",
+     "variantSlug": "10-rxt-amt-opt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "24.04 kmpl",
+     "variantPrice": "4.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/885.json"
+    },
+    {
+     "id": 2343,
+     "variantName": "RXE 1.0L",
+     "variantSlug": "rxe-10l",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "kmpl",
+     "variantPrice": "4.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2343.json"
+    },
+    {
+     "id": 2344,
+     "variantName": "RXE 1.0L CNG",
+     "variantSlug": "rxe-10l-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "4.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2344.json"
+    },
+    {
+     "id": 886,
+     "variantName": "CLIMBER 1.0 AMT",
+     "variantSlug": "climber-10-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "24.04 kmpl",
+     "variantPrice": "4.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/886.json"
+    },
+    {
+     "id": 1250,
+     "variantName": "CLIMBER 1.0 Opt",
+     "variantSlug": "climber-10-opt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "4.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1250.json"
+    },
+    {
+     "id": 1251,
+     "variantName": "1.0 RXT AMT",
+     "variantSlug": "10-rxt-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "4.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1251.json"
+    },
+    {
+     "id": 1252,
+     "variantName": "CLIMBER 1.0 AMT Opt",
+     "variantSlug": "climber-10-amt-opt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "5.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1252.json"
+    },
+    {
+     "id": 2345,
+     "variantName": "RXL(O) 1.0L",
+     "variantSlug": "rxlo-10l",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "kmpl",
+     "variantPrice": "5.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2345.json"
+    },
+    {
+     "id": 2346,
+     "variantName": "RXL(O) 1.0L CNG",
+     "variantSlug": "rxlo-10l-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "5.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2346.json"
+    },
+    {
+     "id": 2347,
+     "variantName": "RXL(O) 1.0L AMT",
+     "variantSlug": "rxlo-10l-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "5.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2347.json"
+    },
+    {
+     "id": 2348,
+     "variantName": "RXT 1.0L",
+     "variantSlug": "rxt-10l",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "21.7 kmpl",
+     "variantPrice": "5.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2348.json"
+    },
+    {
+     "id": 2349,
+     "variantName": "RXT 1.0L CNG",
+     "variantSlug": "rxt-10l-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "kmpl",
+     "variantPrice": "5.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2349.json"
+    },
+    {
+     "id": 2350,
+     "variantName": "CLIMBER 1.0 MT",
+     "variantSlug": "climber-10-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "21.7 kmpl",
+     "variantPrice": "5.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2350.json"
+    },
+    {
+     "id": 2351,
+     "variantName": "CLIMBER 1.0 MT CNG",
+     "variantSlug": "climber-10-mt-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "5.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2351.json"
+    },
+    {
+     "id": 2352,
+     "variantName": "CLIMBER 1.0 MT Dual Tone",
+     "variantSlug": "climber-10-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "21.7 kmpl",
+     "variantPrice": "6.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2352.json"
+    },
+    {
+     "id": 2353,
+     "variantName": "RXT 1.0L AMT",
+     "variantSlug": "rxt-10l-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "6.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2353.json"
+    },
+    {
+     "id": 2354,
+     "variantName": "CLIMBER 1.0 AMT Dual Tone",
+     "variantSlug": "climber-10-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "6.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2354.json"
+    }
+   ],
+   "variantCount": 25,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 155,
+   "modelName": "Lodgy",
+   "modelSlug": "lodgy",
+   "exShowroomPrice": "8.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/lodgy/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/lodgy/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/lodgy/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1009,
+     "colorName": "Royal Orchid",
+     "hex": "241e2a"
+    },
+    {
+     "id": 1010,
+     "colorName": "Pearl White",
+     "hex": "dadde2"
+    },
+    {
+     "id": 1011,
+     "colorName": "Moonlight Silver",
+     "hex": "cacdd2"
+    },
+    {
+     "id": 1012,
+     "colorName": "Slate Grey",
+     "hex": "908E99"
+    },
+    {
+     "id": 1013,
+     "colorName": "Fiery Red",
+     "hex": "BD2426"
+    }
+   ],
+   "variants": [
+    {
+     "id": 887,
+     "variantName": "85 PS STD 8 STR",
+     "variantSlug": "85-ps-std-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "8.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/887.json"
+    },
+    {
+     "id": 2355,
+     "variantName": "85 PS RXL [2015-2016]",
+     "variantSlug": "85-ps-rxl-2015-2016",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "9.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2355.json"
+    },
+    {
+     "id": 888,
+     "variantName": "85 PS RxE 7 STR",
+     "variantSlug": "85-ps-rxe-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "9.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/888.json"
+    },
+    {
+     "id": 889,
+     "variantName": "85 PS RxE 8 STR",
+     "variantSlug": "85-ps-rxe-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "9.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/889.json"
+    },
+    {
+     "id": 2356,
+     "variantName": "85 PS World Edition 8 STR",
+     "variantSlug": "85-ps-world-edition-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "10.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2356.json"
+    },
+    {
+     "id": 890,
+     "variantName": "85 PS RXL Stepway 8 STR",
+     "variantSlug": "85-ps-rxl-stepway-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "10.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/890.json"
+    },
+    {
+     "id": 891,
+     "variantName": "85 PS RXZ Stepway 8 STR",
+     "variantSlug": "85-ps-rxz-stepway-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21.04 kmpl",
+     "variantPrice": "11.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/891.json"
+    },
+    {
+     "id": 892,
+     "variantName": "110 PS RXZ Stepway 7 STR",
+     "variantSlug": "110-ps-rxz-stepway-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.98 kmpl",
+     "variantPrice": "12.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/892.json"
+    },
+    {
+     "id": 893,
+     "variantName": "110 PS RXZ Stepway 8 STR",
+     "variantSlug": "110-ps-rxz-stepway-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.98 kmpl",
+     "variantPrice": "12.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/893.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 243,
+   "modelName": "Triber",
+   "modelSlug": "triber",
+   "exShowroomPrice": "4.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/triber/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/triber/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/renault/triber/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1916,
+     "colorName": "Ice Cool White",
+     "hex": "b1b4ba"
+    },
+    {
+     "id": 1917,
+     "colorName": "Moonlight Silver",
+     "hex": "6b6d6b"
+    },
+    {
+     "id": 1918,
+     "colorName": "Electric Blue",
+     "hex": "104B8D"
+    },
+    {
+     "id": 1919,
+     "colorName": "Fiery Red",
+     "hex": "8c1520"
+    },
+    {
+     "id": 1920,
+     "colorName": "Metal Mustard",
+     "hex": "C38021"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1231,
+     "variantName": "RXE",
+     "variantSlug": "rxe",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "4.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1231.json"
+    },
+    {
+     "id": 1232,
+     "variantName": "RXL",
+     "variantSlug": "rxl",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "5.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1232.json"
+    },
+    {
+     "id": 1233,
+     "variantName": "RXT",
+     "variantSlug": "rxt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "5.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1233.json"
+    },
+    {
+     "id": 2335,
+     "variantName": "RXE CNG",
+     "variantSlug": "rxe-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "6.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2335.json"
+    },
+    {
+     "id": 1234,
+     "variantName": "RXZ",
+     "variantSlug": "rxz",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "6.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1234.json"
+    },
+    {
+     "id": 2336,
+     "variantName": "RXL CNG",
+     "variantSlug": "rxl-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "7.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2336.json"
+    },
+    {
+     "id": 2337,
+     "variantName": "RXT CNG",
+     "variantSlug": "rxt-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "7.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2337.json"
+    },
+    {
+     "id": 2338,
+     "variantName": "RXZ CNG",
+     "variantSlug": "rxz-cng",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "km/kg",
+     "variantPrice": "8.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2338.json"
+    },
+    {
+     "id": 2339,
+     "variantName": "RXZ Dual Tone",
+     "variantSlug": "rxz-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "8.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2339.json"
+    },
+    {
+     "id": 2340,
+     "variantName": "RXZ AMT",
+     "variantSlug": "rxz-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "8.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2340.json"
+    },
+    {
+     "id": 2341,
+     "variantName": "RXZ AMT Dual Tone",
+     "variantSlug": "rxz-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "8.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2341.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

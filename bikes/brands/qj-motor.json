@@ -1,0 +1,238 @@
+{
+ "id": 58,
+ "brandName": "QJ Motor",
+ "brandSlug": "qj-motor",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/qj-motor.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 507,
+   "modelName": "QJ Motor SRC 250",
+   "modelSlug": "qj-motor-src-250",
+   "exShowroomPrice": "1.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-src-250/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-src-250/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-src-250/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1694,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1695,
+     "colorName": "Red",
+     "hex": "FF040F"
+    },
+    {
+     "id": 1696,
+     "colorName": "Silver",
+     "hex": "C0C0C0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 855,
+     "variantName": "Silver",
+     "variantSlug": "silver",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/855.json"
+    },
+    {
+     "id": 856,
+     "variantName": "Red and Black",
+     "variantSlug": "red-and-black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "2.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/856.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 508,
+   "modelName": "QJ Motor SRC 500",
+   "modelSlug": "qj-motor-src-500",
+   "exShowroomPrice": "2.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-src-500/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-src-500/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-src-500/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1697,
+     "colorName": "Golden Black",
+     "hex": "DFC77B"
+    },
+    {
+     "id": 1698,
+     "colorName": "Red & White",
+     "hex": "FF1A12"
+    },
+    {
+     "id": 1699,
+     "colorName": "Silver Black",
+     "hex": "171717"
+    }
+   ],
+   "variants": [
+    {
+     "id": 857,
+     "variantName": "Silver Black",
+     "variantSlug": "silver-black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "480 cc",
+     "mileage": "",
+     "variantPrice": "2.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/857.json"
+    },
+    {
+     "id": 858,
+     "variantName": "Gold Black and Red White",
+     "variantSlug": "gold-black-and-red-white",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "480 cc",
+     "mileage": "",
+     "variantPrice": "2.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/858.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 509,
+   "modelName": "QJ Motor SRK 400",
+   "modelSlug": "qj-motor-srk-400",
+   "exShowroomPrice": "3.59L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-srk-400/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-srk-400/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-srk-400/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1700,
+     "colorName": "Red",
+     "hex": "FF0000"
+    },
+    {
+     "id": 1701,
+     "colorName": "Red and Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1702,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 859,
+     "variantName": "White",
+     "variantSlug": "white",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "400 cc",
+     "mileage": "",
+     "variantPrice": "3.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/859.json"
+    },
+    {
+     "id": 860,
+     "variantName": "Red - Red and Black",
+     "variantSlug": "red-red-and-black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "400 cc",
+     "mileage": "",
+     "variantPrice": "3.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/860.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 510,
+   "modelName": "QJ Motor SRV 300",
+   "modelSlug": "qj-motor-srv-300",
+   "exShowroomPrice": "3.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-srv-300/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-srv-300/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/qj-motor/qj-motor-srv-300/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1703,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1704,
+     "colorName": "Green",
+     "hex": "008000"
+    },
+    {
+     "id": 1705,
+     "colorName": "Orange",
+     "hex": "FF8251"
+    },
+    {
+     "id": 1706,
+     "colorName": "Red",
+     "hex": "FF0000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 861,
+     "variantName": "Green",
+     "variantSlug": "green",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "296 cc",
+     "mileage": "",
+     "variantPrice": "3.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/861.json"
+    },
+    {
+     "id": 862,
+     "variantName": "Black - Orange - Red",
+     "variantSlug": "black-orange-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "296 cc",
+     "mileage": "",
+     "variantPrice": "3.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/862.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

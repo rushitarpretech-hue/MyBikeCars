@@ -1,0 +1,1014 @@
+{
+ "id": 21,
+ "brandName": "Porsche",
+ "brandSlug": "porsche",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/porsche.png",
+ "modelCount": 9,
+ "models": [
+  {
+   "id": 173,
+   "modelName": "718",
+   "modelSlug": "718",
+   "exShowroomPrice": "1.48Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/718/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/718/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/718/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1940,
+     "colorName": "White",
+     "hex": "E7E6EB"
+    },
+    {
+     "id": 1941,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1942,
+     "colorName": "Guards Red",
+     "hex": "D0001A"
+    },
+    {
+     "id": 1943,
+     "colorName": "Racing Yellow",
+     "hex": "FFCC00"
+    },
+    {
+     "id": 1944,
+     "colorName": "Carrara White Metallic",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 1945,
+     "colorName": "Jet Black Metallic",
+     "hex": "242C2D"
+    },
+    {
+     "id": 1946,
+     "colorName": "Night Blue Metallic",
+     "hex": "304358"
+    },
+    {
+     "id": 1947,
+     "colorName": "Agate Grey Metallic",
+     "hex": "4A4A48"
+    },
+    {
+     "id": 1948,
+     "colorName": "GT Silver Metallic",
+     "hex": "BDBDBD"
+    },
+    {
+     "id": 1949,
+     "colorName": "Carmine Red",
+     "hex": "9E0E21"
+    },
+    {
+     "id": 1950,
+     "colorName": "Crayon",
+     "hex": "85847F"
+    },
+    {
+     "id": 1951,
+     "colorName": "Lava Orange",
+     "hex": "B94B38"
+    },
+    {
+     "id": 1952,
+     "colorName": "Miami Blue",
+     "hex": "00788A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1011,
+     "variantName": "Cayman",
+     "variantSlug": "cayman",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1988 cc",
+     "mileage": "",
+     "variantPrice": "85.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1011.json"
+    },
+    {
+     "id": 1012,
+     "variantName": "Boxster",
+     "variantSlug": "boxster",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1988 cc",
+     "mileage": "",
+     "variantPrice": "89.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1012.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 240,
+   "modelName": "911",
+   "modelSlug": "911",
+   "exShowroomPrice": "1.86Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/911/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/911/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/911/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1882,
+     "colorName": "Carrara White",
+     "hex": "FFF7F8"
+    },
+    {
+     "id": 1883,
+     "colorName": "Guards Red",
+     "hex": "CE1010"
+    },
+    {
+     "id": 1884,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1885,
+     "colorName": "Speed Yellow",
+     "hex": "FFB60F"
+    },
+    {
+     "id": 1886,
+     "colorName": "Arctic Silver",
+     "hex": "D8DDE3"
+    },
+    {
+     "id": 1887,
+     "colorName": "Cobalt Blue",
+     "hex": "145492"
+    },
+    {
+     "id": 1888,
+     "colorName": "Midnight Blue",
+     "hex": "032241"
+    },
+    {
+     "id": 1889,
+     "colorName": "Macadamia",
+     "hex": "403227"
+    },
+    {
+     "id": 1890,
+     "colorName": "Meteor Grey",
+     "hex": "747378"
+    },
+    {
+     "id": 1891,
+     "colorName": "Forest Green",
+     "hex": "013C06"
+    },
+    {
+     "id": 1892,
+     "colorName": "Ruby Red",
+     "hex": "A10012"
+    },
+    {
+     "id": 1893,
+     "colorName": "SlateGray",
+     "hex": "383C3D"
+    },
+    {
+     "id": 1894,
+     "colorName": "Atlas Grey",
+     "hex": "192A34"
+    },
+    {
+     "id": 1895,
+     "colorName": "Dark Olive",
+     "hex": "061005"
+    },
+    {
+     "id": 1896,
+     "colorName": "Malachite Green",
+     "hex": "4A8B6D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1201,
+     "variantName": "Carrera S",
+     "variantSlug": "carrera-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2981 cc",
+     "mileage": "11 kmpl",
+     "variantPrice": "1.82Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1201.json"
+    },
+    {
+     "id": 1202,
+     "variantName": "Carrera S Cabriolet",
+     "variantSlug": "carrera-s-cabriolet",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2981 cc",
+     "mileage": "11 kmpl",
+     "variantPrice": "1.99Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1202.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 176,
+   "modelName": "Cayenne",
+   "modelSlug": "cayenne",
+   "exShowroomPrice": "1.36Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/cayenne/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/cayenne/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/cayenne/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1235,
+     "colorName": "Carrara White Metallic",
+     "hex": "F5F6F7"
+    },
+    {
+     "id": 1236,
+     "colorName": "Jet Black Metallic",
+     "hex": "030607"
+    },
+    {
+     "id": 1237,
+     "colorName": "Quartzite Grey Metallic",
+     "hex": "686766"
+    },
+    {
+     "id": 1238,
+     "colorName": "Moonlight Blue Metallic",
+     "hex": "000C1C"
+    },
+    {
+     "id": 1239,
+     "colorName": "Purpurite Metallic",
+     "hex": "000F32"
+    },
+    {
+     "id": 1240,
+     "colorName": "Mahogany Metallic",
+     "hex": "3E2827"
+    },
+    {
+     "id": 1241,
+     "colorName": "Rhodium Silver Metallic",
+     "hex": "9CA4A7"
+    },
+    {
+     "id": 1242,
+     "colorName": "Biscay Blue Metallic",
+     "hex": "34454A"
+    },
+    {
+     "id": 1243,
+     "colorName": "White",
+     "hex": "E5E5E5"
+    },
+    {
+     "id": 1244,
+     "colorName": "Black",
+     "hex": "010303"
+    },
+    {
+     "id": 1245,
+     "colorName": "Palladium Metallic",
+     "hex": "836A46"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1013,
+     "variantName": "Diesel",
+     "variantSlug": "diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.19Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1013.json"
+    },
+    {
+     "id": 1014,
+     "variantName": "E-Hybrid",
+     "variantSlug": "e-hybrid",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.58Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1014.json"
+    },
+    {
+     "id": 1015,
+     "variantName": "Turbo",
+     "variantSlug": "turbo",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "",
+     "variantPrice": "1.92Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1015.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 246,
+   "modelName": "Cayenne Coupe",
+   "modelSlug": "cayenne-coupe",
+   "exShowroomPrice": "1.42Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/cayenne-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/cayenne-coupe/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/cayenne-coupe/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1929,
+     "colorName": "White",
+     "hex": "EFEFEF"
+    },
+    {
+     "id": 1930,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1931,
+     "colorName": "Carrara White Metallic",
+     "hex": "EFF5F9"
+    },
+    {
+     "id": 1932,
+     "colorName": "Jet Black Metallic",
+     "hex": "0E0D0B"
+    },
+    {
+     "id": 1933,
+     "colorName": "Dolomite Silver Metallic",
+     "hex": "C3CDD3"
+    },
+    {
+     "id": 1934,
+     "colorName": "Biskay Blue Metallic",
+     "hex": "4F758B"
+    },
+    {
+     "id": 1935,
+     "colorName": "Moonlight Blue Metallic",
+     "hex": "000033"
+    },
+    {
+     "id": 1936,
+     "colorName": "Mahogany Metallic",
+     "hex": "330000"
+    },
+    {
+     "id": 1937,
+     "colorName": "Quarzite Grey Metallic",
+     "hex": "4D4D4B"
+    },
+    {
+     "id": 1938,
+     "colorName": "Crayon",
+     "hex": "C7C7BF"
+    },
+    {
+     "id": 1939,
+     "colorName": "Lava Orange",
+     "hex": "D7361C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1253,
+     "variantName": "Base",
+     "variantSlug": "base",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "1.32Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1253.json"
+    },
+    {
+     "id": 1254,
+     "variantName": "Turbo",
+     "variantSlug": "turbo",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "1.98Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1254.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 174,
+   "modelName": "Macan",
+   "modelSlug": "macan",
+   "exShowroomPrice": "88.06L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/macan/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/macan/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/macan/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1210,
+     "colorName": "Agate Grey",
+     "hex": "4A4B4D"
+    },
+    {
+     "id": 1211,
+     "colorName": "Sapphire Blue",
+     "hex": "00248F"
+    },
+    {
+     "id": 1212,
+     "colorName": "Rhodium Silver",
+     "hex": "C4CDD7"
+    },
+    {
+     "id": 1213,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1214,
+     "colorName": "Mahogany",
+     "hex": "5D2B32"
+    },
+    {
+     "id": 1215,
+     "colorName": "Jet Black",
+     "hex": "00050B"
+    },
+    {
+     "id": 1216,
+     "colorName": "Dark Blue",
+     "hex": "0000CF"
+    },
+    {
+     "id": 1217,
+     "colorName": "Palladium",
+     "hex": "9A9185"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1016,
+     "variantName": "R4",
+     "variantSlug": "r4",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "71.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1016.json"
+    },
+    {
+     "id": 1660,
+     "variantName": "Base",
+     "variantSlug": "base",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "12.35 kmpl",
+     "variantPrice": "83.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1660.json"
+    },
+    {
+     "id": 1017,
+     "variantName": "S Diesel",
+     "variantSlug": "s-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2967 cc",
+     "mileage": "",
+     "variantPrice": "1.11Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1017.json"
+    },
+    {
+     "id": 1018,
+     "variantName": "Turbo",
+     "variantSlug": "turbo",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3604 cc",
+     "mileage": "",
+     "variantPrice": "1.40Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1018.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 386,
+   "modelName": "Macan Turbo EV",
+   "modelSlug": "macan-turbo-ev",
+   "exShowroomPrice": "1.65Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/macan-turbo-ev/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/macan-turbo-ev/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/macan-turbo-ev/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2923,
+     "colorName": "White",
+     "hex": "EFEFEF"
+    },
+    {
+     "id": 2924,
+     "colorName": "Black",
+     "hex": "1d1d1d"
+    },
+    {
+     "id": 2925,
+     "colorName": "Jet Black Metallic",
+     "hex": "17191b"
+    },
+    {
+     "id": 2926,
+     "colorName": "Dolomite Silver Metallic",
+     "hex": "bac1c7"
+    },
+    {
+     "id": 2927,
+     "colorName": "Ice Grey Metallic",
+     "hex": "a4aeb2"
+    },
+    {
+     "id": 2928,
+     "colorName": "Provence",
+     "hex": "8f819a"
+    },
+    {
+     "id": 2929,
+     "colorName": "Gentian Blue Metallic",
+     "hex": "273464"
+    },
+    {
+     "id": 2930,
+     "colorName": "Frozenblue Metallic",
+     "hex": "badee5"
+    },
+    {
+     "id": 2931,
+     "colorName": "Papaya Metallic",
+     "hex": "d16547"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2040,
+     "variantName": "Electric SUV",
+     "variantSlug": "electric-suv",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.65Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2040.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 175,
+   "modelName": "Panamera",
+   "modelSlug": "panamera",
+   "exShowroomPrice": "1.68Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/panamera/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/panamera/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/panamera/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1218,
+     "colorName": "White",
+     "hex": "FCFCFC"
+    },
+    {
+     "id": 1219,
+     "colorName": "Black",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 1220,
+     "colorName": "Carrara White Metallic",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 1221,
+     "colorName": "Rhodium Silver Metallic",
+     "hex": "84898C"
+    },
+    {
+     "id": 1222,
+     "colorName": "Sapphire Blue Metallic",
+     "hex": "002E47"
+    },
+    {
+     "id": 1223,
+     "colorName": "Burgundy Red Metallic",
+     "hex": "5E1D24"
+    },
+    {
+     "id": 1224,
+     "colorName": "Ristretto Brown Metallic",
+     "hex": "4F453E"
+    },
+    {
+     "id": 1225,
+     "colorName": "Mahogany Metallic",
+     "hex": "584544"
+    },
+    {
+     "id": 1226,
+     "colorName": "Night Blue Metallic",
+     "hex": "304358"
+    },
+    {
+     "id": 1227,
+     "colorName": "Agate Grey Metallic",
+     "hex": "4A4A48"
+    },
+    {
+     "id": 1228,
+     "colorName": "Volcano Grey Metallic",
+     "hex": "495054"
+    },
+    {
+     "id": 1229,
+     "colorName": "Jet Black Metallic",
+     "hex": "242C2D"
+    },
+    {
+     "id": 1230,
+     "colorName": "GT Silver Metallic",
+     "hex": "A7AAAC"
+    },
+    {
+     "id": 1231,
+     "colorName": "Crayon",
+     "hex": "85847F"
+    },
+    {
+     "id": 1232,
+     "colorName": "Palladium Metallic",
+     "hex": "AD936F"
+    },
+    {
+     "id": 1233,
+     "colorName": "Carmine Red",
+     "hex": "9E0E21"
+    },
+    {
+     "id": 1234,
+     "colorName": "Amethyst Metallic",
+     "hex": "55414A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1019,
+     "variantName": "Turbo",
+     "variantSlug": "turbo",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "2.09Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1019.json"
+    },
+    {
+     "id": 1020,
+     "variantName": "Turbo Sport Turismo",
+     "variantSlug": "turbo-sport-turismo",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "2.14Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1020.json"
+    },
+    {
+     "id": 1021,
+     "variantName": "Turbo Executive",
+     "variantSlug": "turbo-executive",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "2.23Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1021.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 326,
+   "modelName": "Taycan",
+   "modelSlug": "taycan",
+   "exShowroomPrice": "1.61Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/taycan/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/taycan/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/taycan/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2517,
+     "colorName": "Carrara White Metallic",
+     "hex": "EFF5F9"
+    },
+    {
+     "id": 2518,
+     "colorName": "Jet Black Metallic",
+     "hex": "000000"
+    },
+    {
+     "id": 2519,
+     "colorName": "Volcano Grey Metallic",
+     "hex": "252625"
+    },
+    {
+     "id": 2520,
+     "colorName": "Cherry Metallic",
+     "hex": "62131d"
+    },
+    {
+     "id": 2521,
+     "colorName": "Dolomite Silver",
+     "hex": "c2cdd3"
+    },
+    {
+     "id": 2522,
+     "colorName": "Frozenberry Metallic",
+     "hex": "8c7a82"
+    },
+    {
+     "id": 2523,
+     "colorName": "Coffee Beige Metallic",
+     "hex": "d2c8c0"
+    },
+    {
+     "id": 2524,
+     "colorName": "Gentian Blue Metallic",
+     "hex": "001849"
+    },
+    {
+     "id": 2525,
+     "colorName": "Frozenblue Metallic",
+     "hex": "97def5"
+    },
+    {
+     "id": 2526,
+     "colorName": "Mamba Green Metallic",
+     "hex": "34894e"
+    },
+    {
+     "id": 2527,
+     "colorName": "Mahogany Metallic",
+     "hex": "350000"
+    },
+    {
+     "id": 2528,
+     "colorName": "White",
+     "hex": "EFEFEF"
+    },
+    {
+     "id": 2529,
+     "colorName": "Black",
+     "hex": "34404b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1653,
+     "variantName": "RWD",
+     "variantSlug": "rwd",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1653.json"
+    },
+    {
+     "id": 1654,
+     "variantName": "4S",
+     "variantSlug": "4s",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.63Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1654.json"
+    },
+    {
+     "id": 1655,
+     "variantName": "Turbo",
+     "variantSlug": "turbo",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.08Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1655.json"
+    },
+    {
+     "id": 1656,
+     "variantName": "Turbo S",
+     "variantSlug": "turbo-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.29Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1656.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 327,
+   "modelName": "Taycan Cross Turismo",
+   "modelSlug": "taycan-cross-turismo",
+   "exShowroomPrice": "1.82Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/taycan-cross-turismo/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/taycan-cross-turismo/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/porsche/taycan-cross-turismo/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2530,
+     "colorName": "Carrara White Metallic",
+     "hex": "EFF5F9"
+    },
+    {
+     "id": 2531,
+     "colorName": "Jet Black Metallic",
+     "hex": "000000"
+    },
+    {
+     "id": 2532,
+     "colorName": "Volcano Grey Metallic",
+     "hex": "252625"
+    },
+    {
+     "id": 2533,
+     "colorName": "Cherry Metallic",
+     "hex": "62131d"
+    },
+    {
+     "id": 2534,
+     "colorName": "Dolomite Silver",
+     "hex": "c2cdd3"
+    },
+    {
+     "id": 2535,
+     "colorName": "Frozenberry Metallic",
+     "hex": "8c7a82"
+    },
+    {
+     "id": 2536,
+     "colorName": "Coffee Beige Metallic",
+     "hex": "d2c8c0"
+    },
+    {
+     "id": 2537,
+     "colorName": "Gentian Blue Metallic",
+     "hex": "001849"
+    },
+    {
+     "id": 2538,
+     "colorName": "Frozenblue Metallic",
+     "hex": "97def5"
+    },
+    {
+     "id": 2539,
+     "colorName": "Mamba Green Metallic",
+     "hex": "34894e"
+    },
+    {
+     "id": 2540,
+     "colorName": "Mahogany Metallic",
+     "hex": "350000"
+    },
+    {
+     "id": 2541,
+     "colorName": "White",
+     "hex": "EFEFEF"
+    },
+    {
+     "id": 2542,
+     "colorName": "Black",
+     "hex": "34404b"
+    },
+    {
+     "id": 2543,
+     "colorName": "Neptune Blue",
+     "hex": "24486c"
+    },
+    {
+     "id": 2544,
+     "colorName": "Carmine Red",
+     "hex": "a54d5c"
+    },
+    {
+     "id": 2545,
+     "colorName": "Crayon",
+     "hex": "C7C7BF"
+    },
+    {
+     "id": 2546,
+     "colorName": "Ice Grey Metallic",
+     "hex": "b7bdc5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1657,
+     "variantName": "4S",
+     "variantSlug": "4s",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.70Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1657.json"
+    },
+    {
+     "id": 1658,
+     "variantName": "Turbo",
+     "variantSlug": "turbo",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.10Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1658.json"
+    },
+    {
+     "id": 1659,
+     "variantName": "Turbo S",
+     "variantSlug": "turbo-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1659.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

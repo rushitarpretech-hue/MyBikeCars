@@ -1,0 +1,147 @@
+{
+ "id": 39,
+ "brandName": "Evolet",
+ "brandSlug": "evolet",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/evolet.png",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 376,
+   "modelName": "Evolet Derby",
+   "modelSlug": "evolet-derby",
+   "exShowroomPrice": "46.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-derby/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-derby/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-derby/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1219,
+     "colorName": "White",
+     "hex": "E8E6DA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 638,
+     "variantName": "EZ",
+     "variantSlug": "ez",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "46.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/638.json"
+    },
+    {
+     "id": 639,
+     "variantName": "Classic",
+     "variantSlug": "classic",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "60.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/639.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 374,
+   "modelName": "Evolet Polo",
+   "modelSlug": "evolet-polo",
+   "exShowroomPrice": "44.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-polo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-polo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-polo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1217,
+     "colorName": "White",
+     "hex": "E8E6DA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 640,
+     "variantName": "EZ",
+     "variantSlug": "ez",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "44.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/640.json"
+    },
+    {
+     "id": 641,
+     "variantName": "Classic",
+     "variantSlug": "classic",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "54.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/641.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 375,
+   "modelName": "Evolet Pony",
+   "modelSlug": "evolet-pony",
+   "exShowroomPrice": "39.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-pony/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-pony/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/evolet/evolet-pony/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1218,
+     "colorName": "Red",
+     "hex": "9A0116"
+    }
+   ],
+   "variants": [
+    {
+     "id": 642,
+     "variantName": "EZ",
+     "variantSlug": "ez",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "39.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/642.json"
+    },
+    {
+     "id": 643,
+     "variantName": "Classic",
+     "variantSlug": "classic",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "49.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/643.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

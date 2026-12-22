@@ -1,0 +1,519 @@
+{
+ "id": 15,
+ "brandName": "Fiat",
+ "brandSlug": "fiat",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/fiat.png",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 144,
+   "modelName": "Abarth Punto",
+   "modelSlug": "abarth-punto",
+   "exShowroomPrice": "9.74L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/abarth-punto/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/abarth-punto/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/abarth-punto/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 934,
+     "colorName": "Hip Hop Black",
+     "hex": "0B100F"
+    },
+    {
+     "id": 935,
+     "colorName": "Pearl White",
+     "hex": "ececec"
+    }
+   ],
+   "variants": [
+    {
+     "id": 835,
+     "variantName": "T-Jet 1.4 Abarth",
+     "variantSlug": "t-jet-14-abarth",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "16.3 kmpl",
+     "variantPrice": "9.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/835.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 146,
+   "modelName": "Avventura",
+   "modelSlug": "avventura",
+   "exShowroomPrice": "7.18L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/avventura/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/avventura/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/avventura/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 941,
+     "colorName": "Bronzo Tan",
+     "hex": "4f372e"
+    },
+    {
+     "id": 942,
+     "colorName": "Exotica Red",
+     "hex": "e34244"
+    },
+    {
+     "id": 943,
+     "colorName": "Minimal Grey",
+     "hex": "aba6a6"
+    },
+    {
+     "id": 944,
+     "colorName": "Hip Hop Black",
+     "hex": "313030"
+    },
+    {
+     "id": 945,
+     "colorName": "Vocal White",
+     "hex": "f9f7f5"
+    },
+    {
+     "id": 946,
+     "colorName": "Bossanova White",
+     "hex": "f9f7f5"
+    },
+    {
+     "id": 947,
+     "colorName": "Pearl White",
+     "hex": "FFFDE3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 836,
+     "variantName": "Active Multijet 1.3",
+     "variantSlug": "active-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20.5 kmpl",
+     "variantPrice": "7.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/836.json"
+    },
+    {
+     "id": 837,
+     "variantName": "Dynamic Multijet 1.3",
+     "variantSlug": "dynamic-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20.5 kmpl",
+     "variantPrice": "8.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/837.json"
+    },
+    {
+     "id": 838,
+     "variantName": "Emotion Multijet 1.3",
+     "variantSlug": "emotion-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20.5 kmpl",
+     "variantPrice": "8.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/838.json"
+    },
+    {
+     "id": 839,
+     "variantName": "T-Jet 1.4",
+     "variantSlug": "t-jet-14",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "9.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/839.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 145,
+   "modelName": "Linea",
+   "modelSlug": "linea",
+   "exShowroomPrice": "7.19L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/linea/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/linea/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/linea/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 936,
+     "colorName": "Minimal Grey",
+     "hex": "868e90"
+    },
+    {
+     "id": 937,
+     "colorName": "Hip Hop Black",
+     "hex": "131716"
+    },
+    {
+     "id": 938,
+     "colorName": "Pearl White",
+     "hex": "bab8ac"
+    },
+    {
+     "id": 939,
+     "colorName": "Magnesio Grey",
+     "hex": "636363"
+    },
+    {
+     "id": 940,
+     "colorName": "Bronzo Tan",
+     "hex": "482B23"
+    }
+   ],
+   "variants": [
+    {
+     "id": 840,
+     "variantName": "Active 1.4",
+     "variantSlug": "active-14",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.9 kmpl",
+     "variantPrice": "7.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/840.json"
+    },
+    {
+     "id": 841,
+     "variantName": "Active Multijet 1.3",
+     "variantSlug": "active-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "8.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/841.json"
+    },
+    {
+     "id": 842,
+     "variantName": "Dynamic Multijet 1.3",
+     "variantSlug": "dynamic-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "9.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/842.json"
+    },
+    {
+     "id": 843,
+     "variantName": "Emotion Multijet 1.3",
+     "variantSlug": "emotion-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "9.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/843.json"
+    },
+    {
+     "id": 844,
+     "variantName": "Emotion T-Jet 1.4",
+     "variantSlug": "emotion-t-jet-14",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/844.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 148,
+   "modelName": "Linea Classic",
+   "modelSlug": "linea-classic",
+   "exShowroomPrice": "6.58L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/linea-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/linea-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/linea-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 954,
+     "colorName": "Oceanic Blue",
+     "hex": "15316e"
+    },
+    {
+     "id": 955,
+     "colorName": "Tuscan Wine",
+     "hex": "3E151D"
+    },
+    {
+     "id": 956,
+     "colorName": "Minimal Grey",
+     "hex": "9EA09B"
+    },
+    {
+     "id": 957,
+     "colorName": "Hip Hop Black",
+     "hex": "0B100F"
+    },
+    {
+     "id": 958,
+     "colorName": "New Pearl White",
+     "hex": "FBFCF8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 845,
+     "variantName": "1.4 L P Classic",
+     "variantSlug": "14-l-p-classic",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.9 kmpl",
+     "variantPrice": "6.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/845.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 143,
+   "modelName": "Punto Evo",
+   "modelSlug": "punto-evo",
+   "exShowroomPrice": "4.88L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/punto-evo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/punto-evo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/punto-evo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 926,
+     "colorName": "Glitterati Gold",
+     "hex": "cc972d"
+    },
+    {
+     "id": 927,
+     "colorName": "Magnesio Grey",
+     "hex": "615e71"
+    },
+    {
+     "id": 928,
+     "colorName": "Exotica Red",
+     "hex": "821918"
+    },
+    {
+     "id": 929,
+     "colorName": "Minimal Grey",
+     "hex": "9EA09B"
+    },
+    {
+     "id": 930,
+     "colorName": "Hip Hop Black",
+     "hex": "0B100F"
+    },
+    {
+     "id": 931,
+     "colorName": "Bronzo Tan",
+     "hex": "371E0B"
+    },
+    {
+     "id": 932,
+     "colorName": "Bossanova White",
+     "hex": "ececec"
+    },
+    {
+     "id": 933,
+     "colorName": "Tuscan Wine",
+     "hex": "3E151D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 846,
+     "variantName": "Pure 1.2",
+     "variantSlug": "pure-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1172 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "4.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/846.json"
+    },
+    {
+     "id": 847,
+     "variantName": "Dynamic 1.2",
+     "variantSlug": "dynamic-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1172 cc",
+     "mileage": "15.8 kmpl",
+     "variantPrice": "5.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/847.json"
+    },
+    {
+     "id": 848,
+     "variantName": "Pure 1.3",
+     "variantSlug": "pure-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "5.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/848.json"
+    },
+    {
+     "id": 849,
+     "variantName": "Active Multijet 1.3 90 hp",
+     "variantSlug": "active-multijet-13-90-hp",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "6.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/849.json"
+    },
+    {
+     "id": 850,
+     "variantName": "Dynamic Multijet 1.3 90 hp",
+     "variantSlug": "dynamic-multijet-13-90-hp",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "6.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/850.json"
+    },
+    {
+     "id": 851,
+     "variantName": "Emotion Multijet 1.3 90 hp",
+     "variantSlug": "emotion-multijet-13-90-hp",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "7.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/851.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 147,
+   "modelName": "Urban Cross",
+   "modelSlug": "urban-cross",
+   "exShowroomPrice": "6.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/urban-cross/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/urban-cross/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/fiat/urban-cross/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 948,
+     "colorName": "Bronzo Tan",
+     "hex": "4f372e"
+    },
+    {
+     "id": 949,
+     "colorName": "Exotica Red",
+     "hex": "e34244"
+    },
+    {
+     "id": 950,
+     "colorName": "Minimal Grey",
+     "hex": "aba6a6"
+    },
+    {
+     "id": 951,
+     "colorName": "Hip Hop Black",
+     "hex": "313030"
+    },
+    {
+     "id": 952,
+     "colorName": "Bossanova White",
+     "hex": "f9f7f5"
+    },
+    {
+     "id": 953,
+     "colorName": "Magnesio Grey",
+     "hex": "aba6a6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 852,
+     "variantName": "Active Multijet 1.3",
+     "variantSlug": "active-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "6.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/852.json"
+    },
+    {
+     "id": 853,
+     "variantName": "Dynamic Multijet 1.3",
+     "variantSlug": "dynamic-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "7.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/853.json"
+    },
+    {
+     "id": 854,
+     "variantName": "Emotion Multijet 1.3",
+     "variantSlug": "emotion-multijet-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "8.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/854.json"
+    },
+    {
+     "id": 855,
+     "variantName": "Emotion T-Jet 1.4",
+     "variantSlug": "emotion-t-jet-14",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "9.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/855.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

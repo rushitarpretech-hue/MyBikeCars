@@ -1,0 +1,1992 @@
+{
+ "id": 4,
+ "brandName": "Hero",
+ "brandSlug": "hero",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hero.jpg",
+ "modelCount": 28,
+ "models": [
+  {
+   "id": 63,
+   "modelName": "Hero Achiever 150",
+   "modelSlug": "hero-achiever-150",
+   "exShowroomPrice": "68.55K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-achiever-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-achiever-150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-achiever-150/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 282,
+     "colorName": "Panther Black Metallic",
+     "hex": "161824"
+    },
+    {
+     "id": 283,
+     "colorName": "Candy Blazing Red",
+     "hex": "FF2B42"
+    },
+    {
+     "id": 284,
+     "colorName": "Ebony Grey Metallic",
+     "hex": "505B64"
+    }
+   ],
+   "variants": [
+    {
+     "id": 165,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "",
+     "variantPrice": "68.55K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/165.json"
+    },
+    {
+     "id": 166,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "",
+     "variantPrice": "70.55K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/166.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 60,
+   "modelName": "Hero Destini 125",
+   "modelSlug": "hero-destini-125",
+   "exShowroomPrice": "58.18K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-destini-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-destini-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-destini-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 272,
+     "colorName": "Chestnut Bronze",
+     "hex": "987160"
+    },
+    {
+     "id": 273,
+     "colorName": "Nobel Red",
+     "hex": "8B293B"
+    },
+    {
+     "id": 274,
+     "colorName": "Pearl Silver White",
+     "hex": "EBE9E9"
+    },
+    {
+     "id": 275,
+     "colorName": "Panther Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 167,
+     "variantName": "LX",
+     "variantSlug": "lx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "",
+     "variantPrice": "58.18K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/167.json"
+    },
+    {
+     "id": 168,
+     "variantName": "VX",
+     "variantSlug": "vx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "",
+     "variantPrice": "61.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/168.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 55,
+   "modelName": "Hero Duet",
+   "modelSlug": "hero-duet",
+   "exShowroomPrice": "47.75K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-duet/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-duet/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-duet/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 247,
+     "colorName": "Grace Grey",
+     "hex": "74707F"
+    },
+    {
+     "id": 248,
+     "colorName": "Candy Blazing Red",
+     "hex": "95171E"
+    },
+    {
+     "id": 249,
+     "colorName": "Pearl Silver White",
+     "hex": "E5E5E5"
+    },
+    {
+     "id": 250,
+     "colorName": "Matte Vernier Grey",
+     "hex": "C5C3C2"
+    },
+    {
+     "id": 251,
+     "colorName": "Panther Black",
+     "hex": "434241"
+    }
+   ],
+   "variants": [
+    {
+     "id": 169,
+     "variantName": "LX",
+     "variantSlug": "lx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110.9 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "47.75K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/169.json"
+    },
+    {
+     "id": 170,
+     "variantName": "VX",
+     "variantSlug": "vx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110.9 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "52.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/170.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 44,
+   "modelName": "Hero Glamour",
+   "modelSlug": "hero-glamour",
+   "exShowroomPrice": "59.10K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 181,
+     "colorName": "Candy Blazing Red",
+     "hex": "A60002/000000"
+    },
+    {
+     "id": 182,
+     "colorName": "Black with Tornado Grey Metallic",
+     "hex": "000000/AFB2B4"
+    },
+    {
+     "id": 183,
+     "colorName": "Black with Sports Red",
+     "hex": "000000/A60002"
+    },
+    {
+     "id": 184,
+     "colorName": "Black with Techno Blue",
+     "hex": "000000/00A1D8"
+    },
+    {
+     "id": 185,
+     "colorName": "Digital Silver",
+     "hex": "AFB2B4/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 171,
+     "variantName": "Drum Brake",
+     "variantSlug": "drum-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "55 kmpl",
+     "variantPrice": "59.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/171.json"
+    },
+    {
+     "id": 172,
+     "variantName": "Disc Brake",
+     "variantSlug": "disc-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "55 kmpl",
+     "variantPrice": "61.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/172.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 52,
+   "modelName": "Hero Glamour FI",
+   "modelSlug": "hero-glamour-fi",
+   "exShowroomPrice": "68.35K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour-fi/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour-fi/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour-fi/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 232,
+     "colorName": "Candy Blazing Red",
+     "hex": "A60002/000000"
+    },
+    {
+     "id": 233,
+     "colorName": "Techno Blue",
+     "hex": "000000/00A1D8"
+    },
+    {
+     "id": 234,
+     "colorName": "Black with Sports Red",
+     "hex": "000000/A60002"
+    }
+   ],
+   "variants": [
+    {
+     "id": 173,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "68.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/173.json"
+    },
+    {
+     "id": 174,
+     "variantName": "IBS",
+     "variantSlug": "ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "68.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/174.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 49,
+   "modelName": "Hero Glamour i3s",
+   "modelSlug": "hero-glamour-i3s",
+   "exShowroomPrice": "63.05K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour-i3s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour-i3s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-glamour-i3s/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 212,
+     "colorName": "Black with Techno Blue",
+     "hex": "000000/00A1D8"
+    },
+    {
+     "id": 213,
+     "colorName": "Black with Sports Red",
+     "hex": "000000/BF0D23"
+    },
+    {
+     "id": 214,
+     "colorName": "Candy Blazing Red",
+     "hex": "BF0D23/000000"
+    },
+    {
+     "id": 215,
+     "colorName": "Black with Tornado Grey Metallic",
+     "hex": "000000/AFB2B4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 175,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "",
+     "variantPrice": "63.05K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/175.json"
+    },
+    {
+     "id": 176,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "",
+     "variantPrice": "65.05K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/176.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 62,
+   "modelName": "Hero HF Dawn",
+   "modelSlug": "hero-hf-dawn",
+   "exShowroomPrice": "37.40K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-dawn/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-dawn/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-dawn/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 280,
+     "colorName": "Red",
+     "hex": "DD021E"
+    },
+    {
+     "id": 281,
+     "colorName": "Black",
+     "hex": "0B0B0B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 177,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "",
+     "variantPrice": "37.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/177.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 43,
+   "modelName": "Hero HF Deluxe",
+   "modelSlug": "hero-hf-deluxe",
+   "exShowroomPrice": "38.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 176,
+     "colorName": "Candy Blazing Red",
+     "hex": "D90D26"
+    },
+    {
+     "id": 177,
+     "colorName": "Black with Purple",
+     "hex": "000000/ADABCD"
+    },
+    {
+     "id": 178,
+     "colorName": "Boon Silver Metallic",
+     "hex": "C6C4C3"
+    },
+    {
+     "id": 179,
+     "colorName": "Classy Maroon Metallic",
+     "hex": "69151C"
+    },
+    {
+     "id": 180,
+     "colorName": "Black with Red",
+     "hex": "0C0C0C/C8151D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 178,
+     "variantName": "Kick Spoke",
+     "variantSlug": "kick-spoke",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "38.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/178.json"
+    },
+    {
+     "id": 179,
+     "variantName": "Kick Spoke - IBS",
+     "variantSlug": "kick-spoke-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "39.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/179.json"
+    },
+    {
+     "id": 180,
+     "variantName": "Kick Alloy",
+     "variantSlug": "kick-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "39.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/180.json"
+    },
+    {
+     "id": 181,
+     "variantName": "Kick Alloy - IBS",
+     "variantSlug": "kick-alloy-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "40.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/181.json"
+    },
+    {
+     "id": 182,
+     "variantName": "Self Spoke",
+     "variantSlug": "self-spoke",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "46.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/182.json"
+    },
+    {
+     "id": 183,
+     "variantName": "Self Alloy",
+     "variantSlug": "self-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "47.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/183.json"
+    },
+    {
+     "id": 184,
+     "variantName": "Self Alloy - IBS",
+     "variantSlug": "self-alloy-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "83 kmpl",
+     "variantPrice": "48.28K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/184.json"
+    },
+    {
+     "id": 661,
+     "variantName": "Self Alloy BS-VI",
+     "variantSlug": "self-alloy-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "",
+     "variantPrice": "55.93K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/661.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 65,
+   "modelName": "Hero HF Deluxe Eco",
+   "modelSlug": "hero-hf-deluxe-eco",
+   "exShowroomPrice": "48.86K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-eco/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-eco/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-eco/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 289,
+     "colorName": "Leaf Green",
+     "hex": "72A524"
+    }
+   ],
+   "variants": [
+    {
+     "id": 185,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "48.86K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/185.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 48,
+   "modelName": "Hero HF Deluxe i3s",
+   "modelSlug": "hero-hf-deluxe-i3s",
+   "exShowroomPrice": "48.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-i3s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-hf-deluxe-i3s/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 209,
+     "colorName": "Black and Red",
+     "hex": "000000/C6091C"
+    },
+    {
+     "id": 210,
+     "colorName": "Black and Blue",
+     "hex": "000000/1D89C7"
+    },
+    {
+     "id": 211,
+     "colorName": "Black and Purple",
+     "hex": "000000/C3C2DE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 186,
+     "variantName": "Self Start",
+     "variantSlug": "self-start",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "",
+     "variantPrice": "48.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/186.json"
+    },
+    {
+     "id": 187,
+     "variantName": "IBS",
+     "variantSlug": "ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "",
+     "variantPrice": "51.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/187.json"
+    },
+    {
+     "id": 662,
+     "variantName": "Self Start BS-VI",
+     "variantSlug": "self-start-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "57.25K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/662.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 64,
+   "modelName": "Hero Karizma ZMR",
+   "modelSlug": "hero-karizma-zmr",
+   "exShowroomPrice": "1.08L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-karizma-zmr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-karizma-zmr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-karizma-zmr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 285,
+     "colorName": "Blazing Red",
+     "hex": "AA1F23"
+    },
+    {
+     "id": 286,
+     "colorName": "Panther Black",
+     "hex": "000000"
+    },
+    {
+     "id": 287,
+     "colorName": "Spotlight White",
+     "hex": "EBEAEA"
+    },
+    {
+     "id": 288,
+     "colorName": "Vibrant Orange",
+     "hex": "E26725"
+    }
+   ],
+   "variants": [
+    {
+     "id": 188,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "223 cc",
+     "mileage": "",
+     "variantPrice": "1.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/188.json"
+    },
+    {
+     "id": 663,
+     "variantName": "Dual Tone",
+     "variantSlug": "dual-tone",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "223 cc",
+     "mileage": "",
+     "variantPrice": "1.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/663.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 51,
+   "modelName": "Hero Maestro Edge",
+   "modelSlug": "hero-maestro-edge",
+   "exShowroomPrice": "52.98K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-maestro-edge/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-maestro-edge/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-maestro-edge/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 223,
+     "colorName": "Panther Black",
+     "hex": "212120"
+    },
+    {
+     "id": 224,
+     "colorName": "Candy Blazing Red",
+     "hex": "E31A29"
+    },
+    {
+     "id": 225,
+     "colorName": "Pearl Silver White",
+     "hex": "DADADB"
+    },
+    {
+     "id": 226,
+     "colorName": "Shooting Night Star",
+     "hex": "4A5B6A"
+    },
+    {
+     "id": 227,
+     "colorName": "Techno Blue",
+     "hex": "009CD6"
+    },
+    {
+     "id": 228,
+     "colorName": "Matte Blue",
+     "hex": "3E55B5"
+    },
+    {
+     "id": 229,
+     "colorName": "Matte Vernier Grey",
+     "hex": "C0C0BD"
+    },
+    {
+     "id": 230,
+     "colorName": "Sporty Matte Grey & Red",
+     "hex": "E3E3E3/E11F27"
+    },
+    {
+     "id": 231,
+     "colorName": "Active Matte Grey & Blue",
+     "hex": "E3E3E3/0590CF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 189,
+     "variantName": "VX",
+     "variantSlug": "vx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "51 kmpl",
+     "variantPrice": "52.98K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/189.json"
+    },
+    {
+     "id": 190,
+     "variantName": "ZX",
+     "variantSlug": "zx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "51 kmpl",
+     "variantPrice": "54.38K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/190.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 349,
+   "modelName": "Hero Maestro Edge 125",
+   "modelSlug": "hero-maestro-edge-125",
+   "exShowroomPrice": "58.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-maestro-edge-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-maestro-edge-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-maestro-edge-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1151,
+     "colorName": "Pearl Fadeless White",
+     "hex": "E6E4E0"
+    },
+    {
+     "id": 1152,
+     "colorName": "Panther Black",
+     "hex": "141210"
+    },
+    {
+     "id": 1153,
+     "colorName": "Matte Blue",
+     "hex": "00B0D1"
+    },
+    {
+     "id": 1154,
+     "colorName": "Matte Brown",
+     "hex": "351D0E"
+    },
+    {
+     "id": 1155,
+     "colorName": "Matte Vernier Grey",
+     "hex": "C9CAC5"
+    },
+    {
+     "id": 1156,
+     "colorName": "Matte Red",
+     "hex": "7A0208"
+    }
+   ],
+   "variants": [
+    {
+     "id": 605,
+     "variantName": "Drum i3S- Carburetor",
+     "variantSlug": "drum-i3s-carburetor",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "",
+     "variantPrice": "58.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/605.json"
+    },
+    {
+     "id": 606,
+     "variantName": "Disc i3S- Carburetor",
+     "variantSlug": "disc-i3s-carburetor",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "",
+     "variantPrice": "60.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/606.json"
+    },
+    {
+     "id": 607,
+     "variantName": "Fi",
+     "variantSlug": "fi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "",
+     "variantPrice": "62.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/607.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 434,
+   "modelName": "Hero Passion Pro",
+   "modelSlug": "hero-passion-pro",
+   "exShowroomPrice": "66.05K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-pro/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-pro/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-pro/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1387,
+     "colorName": "Sports Red",
+     "hex": "F4152D"
+    },
+    {
+     "id": 1388,
+     "colorName": "Glaze Black",
+     "hex": "302F2E"
+    },
+    {
+     "id": 1389,
+     "colorName": "Moon Yellow",
+     "hex": "F7D03C"
+    },
+    {
+     "id": 1390,
+     "colorName": "Heavy Grey Metallic",
+     "hex": "59595B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 748,
+     "variantName": "Drum - BS VI",
+     "variantSlug": "drum-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "",
+     "variantPrice": "66.05K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/748.json"
+    },
+    {
+     "id": 749,
+     "variantName": "Disc - BS VI",
+     "variantSlug": "disc-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "",
+     "variantPrice": "68.29K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/749.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 46,
+   "modelName": "Hero Passion PRO i3s",
+   "modelSlug": "hero-passion-pro-i3s",
+   "exShowroomPrice": "53.48K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-pro-i3s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-pro-i3s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-pro-i3s/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 195,
+     "colorName": "Sports Red",
+     "hex": "CF4140/000000"
+    },
+    {
+     "id": 196,
+     "colorName": "Black with Frost Blue",
+     "hex": "000000/5692C3"
+    },
+    {
+     "id": 197,
+     "colorName": "Black with Sports Red",
+     "hex": "000000/CF1823"
+    },
+    {
+     "id": 198,
+     "colorName": "Matte Brown",
+     "hex": "5E3C31"
+    },
+    {
+     "id": 199,
+     "colorName": "Mystic White",
+     "hex": "F3F3F3"
+    },
+    {
+     "id": 200,
+     "colorName": "Bronze Yellow",
+     "hex": "ECC32A"
+    },
+    {
+     "id": 201,
+     "colorName": "Force Silver",
+     "hex": "EAEAEA"
+    },
+    {
+     "id": 202,
+     "colorName": "Black with Heavy Grey",
+     "hex": "000000/DEDEDE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 194,
+     "variantName": "Self Drum Spoke",
+     "variantSlug": "self-drum-spoke",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "53.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/194.json"
+    },
+    {
+     "id": 195,
+     "variantName": "Self Drum Alloy",
+     "variantSlug": "self-drum-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "54.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/195.json"
+    },
+    {
+     "id": 196,
+     "variantName": "Self Drum Alloy - IBS",
+     "variantSlug": "self-drum-alloy-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "56.32K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/196.json"
+    },
+    {
+     "id": 197,
+     "variantName": "Self Disc Alloy",
+     "variantSlug": "self-disc-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "84 kmpl",
+     "variantPrice": "57.83K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/197.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 54,
+   "modelName": "Hero Passion XPro 2018",
+   "modelSlug": "hero-passion-xpro-2018",
+   "exShowroomPrice": "56.30K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-xpro-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-xpro-2018/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-passion-xpro-2018/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 242,
+     "colorName": "Black with Sports Red",
+     "hex": "000000/D71926"
+    },
+    {
+     "id": 243,
+     "colorName": "Black with Frost Blue",
+     "hex": "0F0F0F/428BC2"
+    },
+    {
+     "id": 244,
+     "colorName": "Black with Heavy Grey",
+     "hex": "302F2E"
+    },
+    {
+     "id": 245,
+     "colorName": "Sports Red",
+     "hex": "EB132B"
+    },
+    {
+     "id": 246,
+     "colorName": "Force Silver Metallic",
+     "hex": "D5D5D4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 198,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.15 cc",
+     "mileage": "",
+     "variantPrice": "56.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/198.json"
+    },
+    {
+     "id": 199,
+     "variantName": "Drum - IBS",
+     "variantSlug": "drum-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.15 cc",
+     "mileage": "",
+     "variantPrice": "58.15K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/199.json"
+    },
+    {
+     "id": 200,
+     "variantName": "Disc - IBS",
+     "variantSlug": "disc-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.15 cc",
+     "mileage": "",
+     "variantPrice": "59.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/200.json"
+    },
+    {
+     "id": 201,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.15 cc",
+     "mileage": "",
+     "variantPrice": "59.64K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/201.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 50,
+   "modelName": "Hero Pleasure",
+   "modelSlug": "hero-pleasure",
+   "exShowroomPrice": "50.60K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 216,
+     "colorName": "Matte Grey & Red",
+     "hex": "BF112A/3B393A"
+    },
+    {
+     "id": 217,
+     "colorName": "Matte Grey & Yellow",
+     "hex": "FABF00"
+    },
+    {
+     "id": 218,
+     "colorName": "Matte Grey & White",
+     "hex": "FFFFFF/3B393A"
+    },
+    {
+     "id": 219,
+     "colorName": "Pearl White",
+     "hex": "EBEAEA"
+    },
+    {
+     "id": 220,
+     "colorName": "Fiery Red",
+     "hex": "A6121C"
+    },
+    {
+     "id": 221,
+     "colorName": "Bold Black",
+     "hex": "000000"
+    },
+    {
+     "id": 222,
+     "colorName": "Matte Grey",
+     "hex": "4E4E4E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 202,
+     "variantName": "Drum Brake Alloy Wheel",
+     "variantSlug": "drum-brake-alloy-wheel",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "102 cc",
+     "mileage": "63 kmpl",
+     "variantPrice": "50.60K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/202.json"
+    },
+    {
+     "id": 203,
+     "variantName": "Drum Brake",
+     "variantSlug": "drum-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "102 cc",
+     "mileage": "63 kmpl",
+     "variantPrice": "51.28K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/203.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 436,
+   "modelName": "Hero Pleasure+",
+   "modelSlug": "hero-pleasure-plus",
+   "exShowroomPrice": "59.43K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure-plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1394,
+     "colorName": "Polestar Blue",
+     "hex": "17A2F5"
+    },
+    {
+     "id": 1395,
+     "colorName": "Matte Vernier Grey",
+     "hex": "7A7A7A"
+    },
+    {
+     "id": 1396,
+     "colorName": "Pearl Silver White",
+     "hex": "E0DDD6"
+    },
+    {
+     "id": 1397,
+     "colorName": "Sporty Red",
+     "hex": "FA1D21"
+    },
+    {
+     "id": 1398,
+     "colorName": "Matte Metallic Red",
+     "hex": "E3363D"
+    },
+    {
+     "id": 1399,
+     "colorName": "Matte Green",
+     "hex": "27664C"
+    },
+    {
+     "id": 1400,
+     "colorName": "Midnight Black",
+     "hex": "191818"
+    }
+   ],
+   "variants": [
+    {
+     "id": 750,
+     "variantName": "Sheet Metal Wheel - BS VI",
+     "variantSlug": "sheet-metal-wheel-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110.9 cc",
+     "mileage": "",
+     "variantPrice": "59.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/750.json"
+    },
+    {
+     "id": 751,
+     "variantName": "Cast Wheel - BS VI",
+     "variantSlug": "cast-wheel-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110.9 cc",
+     "mileage": "",
+     "variantPrice": "61.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/751.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 350,
+   "modelName": "Hero Pleasure+ 110",
+   "modelSlug": "hero-pleasure-110",
+   "exShowroomPrice": "47.30K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure-110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure-110/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-pleasure-110/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1157,
+     "colorName": "Matte Bottle Green",
+     "hex": "273F2D"
+    },
+    {
+     "id": 1158,
+     "colorName": "Matte Velvet Red",
+     "hex": "DE070F"
+    },
+    {
+     "id": 1159,
+     "colorName": "Solid Red",
+     "hex": "E0060F"
+    },
+    {
+     "id": 1160,
+     "colorName": "Polestar Blue",
+     "hex": "17A2F5"
+    },
+    {
+     "id": 1161,
+     "colorName": "Matte Vernier Grey",
+     "hex": "7A7A7A"
+    },
+    {
+     "id": 1162,
+     "colorName": "Glazed Black",
+     "hex": "1F1F1D"
+    },
+    {
+     "id": 1163,
+     "colorName": "Pearl Silver White",
+     "hex": "E0DDD6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 608,
+     "variantName": "Sheet Metal Wheel",
+     "variantSlug": "sheet-metal-wheel",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110.9 cc",
+     "mileage": "",
+     "variantPrice": "47.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/608.json"
+    },
+    {
+     "id": 609,
+     "variantName": "Cast Wheel",
+     "variantSlug": "cast-wheel",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110.9 cc",
+     "mileage": "",
+     "variantPrice": "49.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/609.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 61,
+   "modelName": "Hero Splendor iSmart 110",
+   "modelSlug": "hero-splendor-ismart-110",
+   "exShowroomPrice": "57.40K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-ismart-110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-ismart-110/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-ismart-110/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 276,
+     "colorName": "Blue and Black",
+     "hex": "043673/242424"
+    },
+    {
+     "id": 277,
+     "colorName": "Red and Black",
+     "hex": "A00004/242424"
+    },
+    {
+     "id": 278,
+     "colorName": "Silver and Black",
+     "hex": "EFEFEF/242424"
+    },
+    {
+     "id": 279,
+     "colorName": "Sports Red",
+     "hex": "D5D6D6/DD6762"
+    }
+   ],
+   "variants": [
+    {
+     "id": 204,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.15 cc",
+     "mileage": "75 kmpl",
+     "variantPrice": "57.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/204.json"
+    },
+    {
+     "id": 664,
+     "variantName": "Drum - BS-VI",
+     "variantSlug": "drum-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "65.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/664.json"
+    },
+    {
+     "id": 665,
+     "variantName": "Disc - BS-VI",
+     "variantSlug": "disc-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "67.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/665.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 45,
+   "modelName": "Hero Splendor Plus",
+   "modelSlug": "hero-splendor-plus",
+   "exShowroomPrice": "49.06K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 186,
+     "colorName": "Candy Red",
+     "hex": "D32537"
+    },
+    {
+     "id": 187,
+     "colorName": "Cloud Silver",
+     "hex": "D3D2D1"
+    },
+    {
+     "id": 188,
+     "colorName": "Palace Maroon",
+     "hex": "681416"
+    },
+    {
+     "id": 189,
+     "colorName": "Black with Silver",
+     "hex": "000000/D3D2D1"
+    },
+    {
+     "id": 190,
+     "colorName": "Black with Purple Silver",
+     "hex": "000000/C3C2DE"
+    },
+    {
+     "id": 191,
+     "colorName": "Black with Purple",
+     "hex": "000000/474C97"
+    },
+    {
+     "id": 192,
+     "colorName": "Black with Purple Red",
+     "hex": "000000/474C97/EA5866"
+    },
+    {
+     "id": 193,
+     "colorName": "Excellent Blue",
+     "hex": "2C3987"
+    },
+    {
+     "id": 194,
+     "colorName": "High Granite Blue",
+     "hex": "000000/474C97"
+    }
+   ],
+   "variants": [
+    {
+     "id": 205,
+     "variantName": "Kick Drum Spoke",
+     "variantSlug": "kick-drum-spoke",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "81 kmpl",
+     "variantPrice": "49.06K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/205.json"
+    },
+    {
+     "id": 206,
+     "variantName": "Kick Drum Spoke - IBS",
+     "variantSlug": "kick-drum-spoke-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "81 kmpl",
+     "variantPrice": "49.21K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/206.json"
+    },
+    {
+     "id": 207,
+     "variantName": "Kick Drum Alloy",
+     "variantSlug": "kick-drum-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "81 kmpl",
+     "variantPrice": "50.06K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/207.json"
+    },
+    {
+     "id": 208,
+     "variantName": "Kick Drum Alloy - IBS",
+     "variantSlug": "kick-drum-alloy-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "81 kmpl",
+     "variantPrice": "50.86K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/208.json"
+    },
+    {
+     "id": 209,
+     "variantName": "Self Drum Alloy",
+     "variantSlug": "self-drum-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "81 kmpl",
+     "variantPrice": "52.06K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/209.json"
+    },
+    {
+     "id": 210,
+     "variantName": "Self Drum Alloy - IBS",
+     "variantSlug": "self-drum-alloy-ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "81 kmpl",
+     "variantPrice": "52.86K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/210.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 53,
+   "modelName": "Hero Splendor Plus i3s",
+   "modelSlug": "hero-splendor-plus-i3s",
+   "exShowroomPrice": "53.40K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-plus-i3s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-splendor-plus-i3s/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 235,
+     "colorName": "Granite Blue",
+     "hex": "2C3987"
+    },
+    {
+     "id": 236,
+     "colorName": "Silver",
+     "hex": "D3D2D1"
+    },
+    {
+     "id": 237,
+     "colorName": "Black with Silver and Purple",
+     "hex": "000000/D3D2D1/474C97"
+    },
+    {
+     "id": 238,
+     "colorName": "Black with Purple and Red",
+     "hex": "000000/474C97/EA5866"
+    },
+    {
+     "id": 239,
+     "colorName": "Black with Purple",
+     "hex": "000000/474C97"
+    },
+    {
+     "id": 240,
+     "colorName": "Candy Red",
+     "hex": "D32537"
+    },
+    {
+     "id": 241,
+     "colorName": "Black with Silver",
+     "hex": "000000/D3D2D1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 211,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "",
+     "variantPrice": "53.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/211.json"
+    },
+    {
+     "id": 212,
+     "variantName": "IBS",
+     "variantSlug": "ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "97.2 cc",
+     "mileage": "",
+     "variantPrice": "55.80K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/212.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 47,
+   "modelName": "Hero Super Splendor",
+   "modelSlug": "hero-super-splendor",
+   "exShowroomPrice": "59.20K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-super-splendor/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-super-splendor/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-super-splendor/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 203,
+     "colorName": "Black with Electrical Purple",
+     "hex": "000000/6C56A4"
+    },
+    {
+     "id": 204,
+     "colorName": "Candy Blazing Red",
+     "hex": "E32024"
+    },
+    {
+     "id": 205,
+     "colorName": "Graphite Black",
+     "hex": "000000/DFDFE2"
+    },
+    {
+     "id": 206,
+     "colorName": "Heavy Grey",
+     "hex": "8794A3"
+    },
+    {
+     "id": 207,
+     "colorName": "Vibrant Blue",
+     "hex": "004998"
+    },
+    {
+     "id": 208,
+     "colorName": "Black with Fiery Red",
+     "hex": "000000/BF1B1F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 213,
+     "variantName": "Electric Start",
+     "variantSlug": "electric-start",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "75 kmpl",
+     "variantPrice": "59.20K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/213.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 58,
+   "modelName": "Hero Super Splendor 2018",
+   "modelSlug": "hero-super-splendor-2018",
+   "exShowroomPrice": "58.80K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-super-splendor-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-super-splendor-2018/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-super-splendor-2018/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 262,
+     "colorName": "CB Red",
+     "hex": "EA2029"
+    },
+    {
+     "id": 263,
+     "colorName": "Heavy Grey",
+     "hex": "8694A2"
+    },
+    {
+     "id": 264,
+     "colorName": "Black with Fiery Red",
+     "hex": "211F20/CA292E"
+    },
+    {
+     "id": 265,
+     "colorName": "Black with Electric Purple",
+     "hex": "000000/6D54A0"
+    },
+    {
+     "id": 266,
+     "colorName": "Graphite Black",
+     "hex": "302F2E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 214,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "",
+     "variantPrice": "58.80K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/214.json"
+    },
+    {
+     "id": 215,
+     "variantName": "IBS",
+     "variantSlug": "ibs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "",
+     "variantPrice": "60.65K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/215.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 437,
+   "modelName": "Hero Xpulse 200",
+   "modelSlug": "hero-xpulse-200",
+   "exShowroomPrice": "1.12L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xpulse-200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xpulse-200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xpulse-200/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1401,
+     "colorName": "Sports Red",
+     "hex": "E50813"
+    },
+    {
+     "id": 1402,
+     "colorName": "Black",
+     "hex": "1A1613"
+    },
+    {
+     "id": 1403,
+     "colorName": "Matte Green",
+     "hex": "293F28"
+    },
+    {
+     "id": 1404,
+     "colorName": "Pearl Fadeless White",
+     "hex": "C3C6C3"
+    },
+    {
+     "id": 1405,
+     "colorName": "Matte Axis Grey",
+     "hex": "433D32"
+    }
+   ],
+   "variants": [
+    {
+     "id": 752,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.6 cc",
+     "mileage": "",
+     "variantPrice": "1.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/752.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 435,
+   "modelName": "Hero Xtreme 160R",
+   "modelSlug": "hero-xtreme-160r",
+   "exShowroomPrice": "1.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-160r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-160r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-160r/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1391,
+     "colorName": "Pearl Silver White",
+     "hex": "DAD9DA"
+    },
+    {
+     "id": 1392,
+     "colorName": "Sports Red",
+     "hex": "B33130"
+    },
+    {
+     "id": 1393,
+     "colorName": "Vibrant Blue",
+     "hex": "0339F8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 753,
+     "variantName": "Front Disc",
+     "variantSlug": "front-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "163 cc",
+     "mileage": "",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/753.json"
+    },
+    {
+     "id": 754,
+     "variantName": "Dual Disc",
+     "variantSlug": "dual-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "163 cc",
+     "mileage": "",
+     "variantPrice": "1.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/754.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 59,
+   "modelName": "Hero Xtreme 200R",
+   "modelSlug": "hero-xtreme-200r",
+   "exShowroomPrice": "92.10K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-200r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-200r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-200r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 267,
+     "colorName": "Heavy Grey with Orange",
+     "hex": "637283"
+    },
+    {
+     "id": 268,
+     "colorName": "Black with Sports Red",
+     "hex": "000000"
+    },
+    {
+     "id": 269,
+     "colorName": "Sports Red",
+     "hex": "FF4D4F"
+    },
+    {
+     "id": 270,
+     "colorName": "Panther Black with Force Silver",
+     "hex": "13171B"
+    },
+    {
+     "id": 271,
+     "colorName": "Techno Blue",
+     "hex": "0073C0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 216,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.6 cc",
+     "mileage": "",
+     "variantPrice": "92.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/216.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 57,
+   "modelName": "Hero Xtreme Sports",
+   "modelSlug": "hero-xtreme-sports",
+   "exShowroomPrice": "77.85K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-sports/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-sports/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero/hero-xtreme-sports/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 257,
+     "colorName": "Pyro Orange",
+     "hex": "E63E17"
+    },
+    {
+     "id": 258,
+     "colorName": "Mercuric Silver",
+     "hex": "D2D2D2"
+    },
+    {
+     "id": 259,
+     "colorName": "Panther Black",
+     "hex": "050505"
+    },
+    {
+     "id": 260,
+     "colorName": "Fiery Red",
+     "hex": "E32726"
+    },
+    {
+     "id": 261,
+     "colorName": "Black & Red",
+     "hex": "000000/BF1B1F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 217,
+     "variantName": "Front Disc Self",
+     "variantSlug": "front-disc-self",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "77.85K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/217.json"
+    },
+    {
+     "id": 218,
+     "variantName": "Rear Disc Self",
+     "variantSlug": "rear-disc-self",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "79.85K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/218.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

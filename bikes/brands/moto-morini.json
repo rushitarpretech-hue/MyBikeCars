@@ -1,0 +1,151 @@
+{
+ "id": 57,
+ "brandName": "Moto Morini",
+ "brandSlug": "moto-morini",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/moto-morini.jpg",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 496,
+   "modelName": "Moto Morini Seiemmezzo",
+   "modelSlug": "moto-morini-seiemmezzo",
+   "exShowroomPrice": "6.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-morini/moto-morini-seiemmezzo/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-morini/moto-morini-seiemmezzo/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-morini/moto-morini-seiemmezzo/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1631,
+     "colorName": "Matt Grey",
+     "hex": "9C9C9C"
+    },
+    {
+     "id": 1632,
+     "colorName": "Metalized White",
+     "hex": "E2E2E2"
+    },
+    {
+     "id": 1633,
+     "colorName": "Milano Red",
+     "hex": "9E2133"
+    },
+    {
+     "id": 1634,
+     "colorName": "Indigo Blue",
+     "hex": "6C8EAA"
+    },
+    {
+     "id": 1635,
+     "colorName": "Matte Green",
+     "hex": "8B8B80"
+    },
+    {
+     "id": 1636,
+     "colorName": "Graphite Black",
+     "hex": "212121"
+    }
+   ],
+   "variants": [
+    {
+     "id": 840,
+     "variantName": "Retro Street",
+     "variantSlug": "retro-street",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "6.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/840.json"
+    },
+    {
+     "id": 841,
+     "variantName": "Scrambler",
+     "variantSlug": "scrambler",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "7.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/841.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 497,
+   "modelName": "Moto Morini X-Cape",
+   "modelSlug": "moto-morini-x-cape",
+   "exShowroomPrice": "7.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-morini/moto-morini-x-cape/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-morini/moto-morini-x-cape/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-morini/moto-morini-x-cape/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1637,
+     "colorName": "Smoky Anthracite",
+     "hex": "838383"
+    },
+    {
+     "id": 1638,
+     "colorName": "Carrara White",
+     "hex": "F1F1F1"
+    },
+    {
+     "id": 1639,
+     "colorName": "Red Passion",
+     "hex": "D00319"
+    },
+    {
+     "id": 1640,
+     "colorName": "Smoky Anthracite (X)",
+     "hex": "848484"
+    },
+    {
+     "id": 1641,
+     "colorName": "Carrara White (X)",
+     "hex": "F1F1F1"
+    },
+    {
+     "id": 1642,
+     "colorName": "Red Passion (X)",
+     "hex": "D00319"
+    }
+   ],
+   "variants": [
+    {
+     "id": 842,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "7.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/842.json"
+    },
+    {
+     "id": 843,
+     "variantName": "X",
+     "variantSlug": "x",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "7.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/843.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": 35,
+ "brandName": "CFMoto",
+ "brandSlug": "cfmoto",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/cfmoto.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 360,
+   "modelName": "CFMoto 300NK",
+   "modelSlug": "cfmoto-300nk",
+   "exShowroomPrice": "2.29L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-300nk/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-300nk/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-300nk/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1182,
+     "colorName": "Nebula Black",
+     "hex": "282828"
+    },
+    {
+     "id": 1183,
+     "colorName": "Concept Blue",
+     "hex": "878787"
+    }
+   ],
+   "variants": [
+    {
+     "id": 623,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "292.4 cc",
+     "mileage": "",
+     "variantPrice": "2.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/623.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 362,
+   "modelName": "CFMoto 650GT",
+   "modelSlug": "cfmoto-650gt",
+   "exShowroomPrice": "5.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650gt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650gt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650gt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1186,
+     "colorName": "Nebula Black",
+     "hex": "040203"
+    },
+    {
+     "id": 1187,
+     "colorName": "Concept Blue",
+     "hex": "C3C1C2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 624,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649.3 cc",
+     "mileage": "",
+     "variantPrice": "5.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/624.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 363,
+   "modelName": "CFMoto 650MT",
+   "modelSlug": "cfmoto-650mt",
+   "exShowroomPrice": "4.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650mt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650mt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650mt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1188,
+     "colorName": "Athens Blue / Nebula black",
+     "hex": "0193D7/1D1D1D"
+    },
+    {
+     "id": 1189,
+     "colorName": "Matte Titanium Gray / Nebula Black",
+     "hex": "6F6F6F/1D1D1D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 625,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/625.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 361,
+   "modelName": "CFMoto 650NK",
+   "modelSlug": "cfmoto-650nk",
+   "exShowroomPrice": "3.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650nk/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650nk/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cfmoto/cfmoto-650nk/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1184,
+     "colorName": "Athens blue / Pearl black",
+     "hex": "018BD7/272727"
+    },
+    {
+     "id": 1185,
+     "colorName": "New Pearl white / Pearl black",
+     "hex": "E6E6E6/151515"
+    }
+   ],
+   "variants": [
+    {
+     "id": 626,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "649 cc",
+     "mileage": "",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/626.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

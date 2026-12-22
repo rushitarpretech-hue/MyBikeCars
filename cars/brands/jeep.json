@@ -1,0 +1,485 @@
+{
+ "id": 28,
+ "brandName": "Jeep",
+ "brandSlug": "jeep",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/jeep.png",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 205,
+   "modelName": "Compass",
+   "modelSlug": "compass",
+   "exShowroomPrice": "18.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/compass/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/compass/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/compass/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1530,
+     "colorName": "Hydro Blue",
+     "hex": "2E4690"
+    },
+    {
+     "id": 1531,
+     "colorName": "Minimal Grey",
+     "hex": "696A6C"
+    },
+    {
+     "id": 1532,
+     "colorName": "Exotica Red",
+     "hex": "861A1A"
+    },
+    {
+     "id": 1533,
+     "colorName": "Vocal White",
+     "hex": "D7D7D7"
+    },
+    {
+     "id": 1534,
+     "colorName": "Brilliant Black",
+     "hex": "1C1C1C"
+    },
+    {
+     "id": 1535,
+     "colorName": "Magnesio Grey ",
+     "hex": "484340"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1081,
+     "variantName": "Sport 1.4 Petrol",
+     "variantSlug": "sport-14-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.3 kmpl",
+     "variantPrice": "15.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1081.json"
+    },
+    {
+     "id": 1082,
+     "variantName": "Sport 2.0 Diesel",
+     "variantSlug": "sport-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "16.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1082.json"
+    },
+    {
+     "id": 1083,
+     "variantName": "Longitude 2.0 Diesel",
+     "variantSlug": "longitude-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "17.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1083.json"
+    },
+    {
+     "id": 1084,
+     "variantName": "Longitude (O) 2.0 Diesel",
+     "variantSlug": "longitude-o-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "18.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1084.json"
+    },
+    {
+     "id": 1085,
+     "variantName": "Longitude (O) 1.4 Petrol AT",
+     "variantSlug": "longitude-o-14-petrol-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.1 kmpl",
+     "variantPrice": "18.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1085.json"
+    },
+    {
+     "id": 1086,
+     "variantName": "Limited 2.0 Diesel",
+     "variantSlug": "limited-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "19.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1086.json"
+    },
+    {
+     "id": 1087,
+     "variantName": "Limited 1.4 Petrol AT",
+     "variantSlug": "limited-14-petrol-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.1 kmpl",
+     "variantPrice": "20.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1087.json"
+    },
+    {
+     "id": 1088,
+     "variantName": "Limited (O) 2.0 Diesel",
+     "variantSlug": "limited-o-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "20.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1088.json"
+    },
+    {
+     "id": 1089,
+     "variantName": "Limited (O) 1.4 Petrol AT",
+     "variantSlug": "limited-o-14-petrol-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.1 kmpl",
+     "variantPrice": "20.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1089.json"
+    },
+    {
+     "id": 1090,
+     "variantName": "Limited Plus Diesel",
+     "variantSlug": "limited-plus-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "21.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1090.json"
+    },
+    {
+     "id": 1091,
+     "variantName": "Limited 2.0 Diesel 4x4",
+     "variantSlug": "limited-20-diesel-4x4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "21.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1091.json"
+    },
+    {
+     "id": 1092,
+     "variantName": "Limited Plus Petrol AT",
+     "variantSlug": "limited-plus-petrol-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "14.1 kmpl",
+     "variantPrice": "21.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1092.json"
+    },
+    {
+     "id": 1093,
+     "variantName": "Limited (O) 2.0 Diesel 4x4",
+     "variantSlug": "limited-o-20-diesel-4x4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "22.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1093.json"
+    },
+    {
+     "id": 1094,
+     "variantName": "Limited Plus Diesel 4x4",
+     "variantSlug": "limited-plus-diesel-4x4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.1 kmpl",
+     "variantPrice": "22.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1094.json"
+    }
+   ],
+   "variantCount": 14,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 207,
+   "modelName": "Grand Cherokee",
+   "modelSlug": "grand-cherokee",
+   "exShowroomPrice": "80.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/grand-cherokee/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/grand-cherokee/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/grand-cherokee/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1544,
+     "colorName": "Deep Cherry Red Crystal Pearl",
+     "hex": "79151e"
+    },
+    {
+     "id": 1545,
+     "colorName": "Brilliant Black Crystal Pearl",
+     "hex": "1e1d1a"
+    },
+    {
+     "id": 1546,
+     "colorName": "Bright White",
+     "hex": "f5f4ef"
+    },
+    {
+     "id": 1547,
+     "colorName": "True Blue Pearl",
+     "hex": "14183c"
+    },
+    {
+     "id": 1548,
+     "colorName": "Granite Crystal",
+     "hex": "464649"
+    },
+    {
+     "id": 1549,
+     "colorName": "Billet Silver",
+     "hex": "9f9e99"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1095,
+     "variantName": "Limited Petrol",
+     "variantSlug": "limited-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3604 cc",
+     "mileage": "",
+     "variantPrice": "75.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1095.json"
+    },
+    {
+     "id": 1096,
+     "variantName": "Limited",
+     "variantSlug": "limited",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "12.8 kmpl",
+     "variantPrice": "78.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1096.json"
+    },
+    {
+     "id": 1097,
+     "variantName": "Summit",
+     "variantSlug": "summit",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "12.8 kmpl",
+     "variantPrice": "88.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1097.json"
+    },
+    {
+     "id": 1098,
+     "variantName": "SRT",
+     "variantSlug": "srt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6417 cc",
+     "mileage": "",
+     "variantPrice": "1.12Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1098.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 337,
+   "modelName": "Meridian",
+   "modelSlug": "meridian",
+   "exShowroomPrice": "31.23L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/meridian/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/meridian/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/meridian/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2592,
+     "colorName": "Techno Metallic Green",
+     "hex": "2A3E3B"
+    },
+    {
+     "id": 2593,
+     "colorName": "Brilliant Black",
+     "hex": "020202"
+    },
+    {
+     "id": 2594,
+     "colorName": "Pearl White",
+     "hex": "E5E5E5"
+    },
+    {
+     "id": 2595,
+     "colorName": "Velvet Red",
+     "hex": "752834"
+    },
+    {
+     "id": 2596,
+     "colorName": "Magnesio Grey",
+     "hex": "514f50"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1697,
+     "variantName": "Limited 4X2 MT",
+     "variantSlug": "limited-4x2-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "29.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1697.json"
+    },
+    {
+     "id": 1698,
+     "variantName": "Limited 4X2 AT",
+     "variantSlug": "limited-4x2-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "15.7 kmpl",
+     "variantPrice": "31.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1698.json"
+    },
+    {
+     "id": 1699,
+     "variantName": "Limited (O) 4X2 MT",
+     "variantSlug": "limited-o-4x2-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "32.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1699.json"
+    },
+    {
+     "id": 1700,
+     "variantName": "Limited (O) 4X2 AT",
+     "variantSlug": "limited-o-4x2-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "15.7 kmpl",
+     "variantPrice": "34.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1700.json"
+    },
+    {
+     "id": 1701,
+     "variantName": "Limited (O) 4X4 AT",
+     "variantSlug": "limited-o-4x4-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "14.9 kmpl",
+     "variantPrice": "36.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1701.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 206,
+   "modelName": "Wrangler",
+   "modelSlug": "wrangler",
+   "exShowroomPrice": "67.65L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/wrangler/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/wrangler/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jeep/wrangler/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1536,
+     "colorName": "Black",
+     "hex": "0d0b05"
+    },
+    {
+     "id": 1537,
+     "colorName": "Bright White",
+     "hex": "f5f4ef"
+    },
+    {
+     "id": 1538,
+     "colorName": "Billet Silver Metallic",
+     "hex": "9f9e99"
+    },
+    {
+     "id": 1539,
+     "colorName": "Granite Crystal",
+     "hex": "464649"
+    },
+    {
+     "id": 1540,
+     "colorName": "Firecracker Red",
+     "hex": "c41b1d"
+    },
+    {
+     "id": 1541,
+     "colorName": "Rhino",
+     "hex": "838a8f"
+    },
+    {
+     "id": 1542,
+     "colorName": "Gobi Clear Coat",
+     "hex": "b3ab94"
+    },
+    {
+     "id": 1543,
+     "colorName": "Chief Clear Coat",
+     "hex": "558aaa"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1099,
+     "variantName": "Unlimited 4x4 Petrol",
+     "variantSlug": "unlimited-4x4-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3604 cc",
+     "mileage": "",
+     "variantPrice": "58.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1099.json"
+    },
+    {
+     "id": 1100,
+     "variantName": "Unlimited 4x4 Diesel",
+     "variantSlug": "unlimited-4x4-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2799 cc",
+     "mileage": "12.1 kmpl",
+     "variantPrice": "65.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1100.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

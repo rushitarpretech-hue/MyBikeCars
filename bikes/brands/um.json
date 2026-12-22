@@ -1,0 +1,174 @@
+{
+ "id": 31,
+ "brandName": "UM",
+ "brandSlug": "um",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/um.png",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 186,
+   "modelName": "UM Renegade Classic",
+   "modelSlug": "um-renegade-classic",
+   "exShowroomPrice": "2.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 784,
+     "colorName": "Candy Metallic Glossy Black",
+     "hex": "0C0B10"
+    },
+    {
+     "id": 785,
+     "colorName": "Copper Cream",
+     "hex": "724E4F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 284,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "279.5 cc",
+     "mileage": "",
+     "variantPrice": "2.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/284.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 183,
+   "modelName": "UM Renegade Commando",
+   "modelSlug": "um-renegade-commando",
+   "exShowroomPrice": "1.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-commando/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-commando/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-commando/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 777,
+     "colorName": "Matte Moss Green",
+     "hex": "4A4122"
+    },
+    {
+     "id": 778,
+     "colorName": "Burgundy Shine",
+     "hex": "55070B"
+    },
+    {
+     "id": 779,
+     "colorName": "Black Shine",
+     "hex": "1B1B1B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 285,
+     "variantName": "Fi",
+     "variantSlug": "fi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "279.5 cc",
+     "mileage": "",
+     "variantPrice": "1.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/285.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 185,
+   "modelName": "UM Renegade Mojave",
+   "modelSlug": "um-renegade-mojave",
+   "exShowroomPrice": "1.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-mojave/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-mojave/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-mojave/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 783,
+     "colorName": "Mojave",
+     "hex": "A27E64"
+    }
+   ],
+   "variants": [
+    {
+     "id": 286,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "279.5 cc",
+     "mileage": "",
+     "variantPrice": "1.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/286.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 184,
+   "modelName": "UM Renegade Sports S",
+   "modelSlug": "um-renegade-sports-s",
+   "exShowroomPrice": "1.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-sports-s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-sports-s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/um/um-renegade-sports-s/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 780,
+     "colorName": "Young Red",
+     "hex": "E70B13/171717"
+    },
+    {
+     "id": 781,
+     "colorName": "Young Orange",
+     "hex": "E67238/181818"
+    },
+    {
+     "id": 782,
+     "colorName": "Black Silver",
+     "hex": "D9DCE1/151515"
+    }
+   ],
+   "variants": [
+    {
+     "id": 287,
+     "variantName": "Fi",
+     "variantSlug": "fi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "279.5 cc",
+     "mileage": "",
+     "variantPrice": "1.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/287.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

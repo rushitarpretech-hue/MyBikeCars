@@ -1,0 +1,420 @@
+{
+ "id": 24,
+ "brandName": "Mahindra",
+ "brandSlug": "mahindra",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/mahindra.jpg",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 167,
+   "modelName": "Mahindra Centuro",
+   "modelSlug": "mahindra-centuro",
+   "exShowroomPrice": "50.29K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-centuro/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-centuro/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-centuro/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 716,
+     "colorName": "Black",
+     "hex": "080707"
+    },
+    {
+     "id": 717,
+     "colorName": "Silver",
+     "hex": "F8F4FC"
+    },
+    {
+     "id": 718,
+     "colorName": "Red",
+     "hex": "C22037"
+    }
+   ],
+   "variants": [
+    {
+     "id": 305,
+     "variantName": "Rockstar",
+     "variantSlug": "rockstar",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "106.7 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "50.29K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/305.json"
+    },
+    {
+     "id": 306,
+     "variantName": "NXT",
+     "variantSlug": "nxt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "107 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "55.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/306.json"
+    },
+    {
+     "id": 307,
+     "variantName": "Disc Brake",
+     "variantSlug": "disc-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "107 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "56.29K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/307.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 168,
+   "modelName": "Mahindra Gusto",
+   "modelSlug": "mahindra-gusto",
+   "exShowroomPrice": "51.19K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-gusto/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-gusto/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-gusto/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 719,
+     "colorName": "Volcanic Red",
+     "hex": "92041B"
+    },
+    {
+     "id": 720,
+     "colorName": "Iceberg White",
+     "hex": "F7F5F4"
+    },
+    {
+     "id": 721,
+     "colorName": "Galactic Black",
+     "hex": "151515"
+    },
+    {
+     "id": 722,
+     "colorName": "Magnetic Magenta",
+     "hex": "52263D"
+    },
+    {
+     "id": 723,
+     "colorName": "Organza Silver",
+     "hex": "C4CACE"
+    },
+    {
+     "id": 724,
+     "colorName": "Artic White",
+     "hex": "F3F1F1"
+    },
+    {
+     "id": 725,
+     "colorName": "Raven Black",
+     "hex": "1A1A1A"
+    },
+    {
+     "id": 726,
+     "colorName": "Asphalt Black",
+     "hex": "2B2E2D"
+    },
+    {
+     "id": 727,
+     "colorName": "Crimson Matte Red",
+     "hex": "A22D39"
+    },
+    {
+     "id": 728,
+     "colorName": "Pacific Matte Blue",
+     "hex": "2C5195"
+    },
+    {
+     "id": 729,
+     "colorName": "Red",
+     "hex": "CE2B2A"
+    },
+    {
+     "id": 730,
+     "colorName": "Blue",
+     "hex": "002695"
+    }
+   ],
+   "variants": [
+    {
+     "id": 308,
+     "variantName": "Dx",
+     "variantSlug": "dx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "61 kmpl",
+     "variantPrice": "51.19K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/308.json"
+    },
+    {
+     "id": 309,
+     "variantName": "RS",
+     "variantSlug": "rs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "61 kmpl",
+     "variantPrice": "52.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/309.json"
+    },
+    {
+     "id": 310,
+     "variantName": "Vx",
+     "variantSlug": "vx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "61 kmpl",
+     "variantPrice": "55.60K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/310.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 169,
+   "modelName": "Mahindra Gusto 125",
+   "modelSlug": "mahindra-gusto-125",
+   "exShowroomPrice": "53.70K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-gusto-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-gusto-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-gusto-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 731,
+     "colorName": "Orange Rush",
+     "hex": "B66333/ECEEF3"
+    },
+    {
+     "id": 732,
+     "colorName": "Bolt White",
+     "hex": "F2F1F2/0F4B95"
+    },
+    {
+     "id": 733,
+     "colorName": "Monarch Black",
+     "hex": "0F1111"
+    },
+    {
+     "id": 734,
+     "colorName": "Regal red",
+     "hex": "58040C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 311,
+     "variantName": "DX",
+     "variantSlug": "dx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "53.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/311.json"
+    },
+    {
+     "id": 312,
+     "variantName": "VX",
+     "variantSlug": "vx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.6 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "58.34K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/312.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 433,
+   "modelName": "Mahindra Mojo",
+   "modelSlug": "mahindra-mojo",
+   "exShowroomPrice": "2.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1383,
+     "colorName": "Red Agate",
+     "hex": "D60000"
+    },
+    {
+     "id": 1384,
+     "colorName": "Ruby Red",
+     "hex": "CA0D09"
+    },
+    {
+     "id": 1385,
+     "colorName": "Garnet Black",
+     "hex": "010101"
+    },
+    {
+     "id": 1386,
+     "colorName": "Black Pearl",
+     "hex": "040404"
+    }
+   ],
+   "variants": [
+    {
+     "id": 744,
+     "variantName": "Black Pearl",
+     "variantSlug": "black-pearl",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "294.72 cc",
+     "mileage": "",
+     "variantPrice": "2.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/744.json"
+    },
+    {
+     "id": 745,
+     "variantName": "Garnet Black",
+     "variantSlug": "garnet-black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "294.72 cc",
+     "mileage": "",
+     "variantPrice": "2.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/745.json"
+    },
+    {
+     "id": 746,
+     "variantName": "Red Agate",
+     "variantSlug": "red-agate",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "294.72 cc",
+     "mileage": "",
+     "variantPrice": "2.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/746.json"
+    },
+    {
+     "id": 747,
+     "variantName": "Ruby Red",
+     "variantSlug": "ruby-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "294.72 cc",
+     "mileage": "",
+     "variantPrice": "2.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/747.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 166,
+   "modelName": "Mahindra Mojo UT300",
+   "modelSlug": "mahindra-mojo-ut300",
+   "exShowroomPrice": "1.53L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo-ut300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo-ut300/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 714,
+     "colorName": "Volcano Red",
+     "hex": "CB040A"
+    },
+    {
+     "id": 715,
+     "colorName": "Ocean Blue",
+     "hex": "0062A5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 313,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "294.72 cc",
+     "mileage": "",
+     "variantPrice": "1.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/313.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 165,
+   "modelName": "Mahindra Mojo XT300",
+   "modelSlug": "mahindra-mojo-xt300",
+   "exShowroomPrice": "1.83L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo-xt300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo-xt300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mahindra/mahindra-mojo-xt300/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 710,
+     "colorName": "Volcano Red",
+     "hex": "AF141B"
+    },
+    {
+     "id": 711,
+     "colorName": "Charcoal Black",
+     "hex": "070707"
+    },
+    {
+     "id": 712,
+     "colorName": "Glacier White",
+     "hex": "C6C9CE"
+    },
+    {
+     "id": 713,
+     "colorName": "Sunburst Yellow",
+     "hex": "E67624"
+    }
+   ],
+   "variants": [
+    {
+     "id": 314,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "295 cc",
+     "mileage": "25 kmpl",
+     "variantPrice": "1.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/314.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

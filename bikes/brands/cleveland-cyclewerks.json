@@ -1,0 +1,88 @@
+{
+ "id": 20,
+ "brandName": "Cleveland CycleWerks",
+ "brandSlug": "cleveland-cyclewerks",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/cleveland-cyclewerks.png",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 246,
+   "modelName": "Cleveland CycleWerks Ace",
+   "modelSlug": "cleveland-cyclewerks-ace",
+   "exShowroomPrice": "2.23L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cleveland-cyclewerks/cleveland-cyclewerks-ace/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cleveland-cyclewerks/cleveland-cyclewerks-ace/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cleveland-cyclewerks/cleveland-cyclewerks-ace/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 931,
+     "colorName": "Orange",
+     "hex": "FF6501"
+    },
+    {
+     "id": 932,
+     "colorName": "Green",
+     "hex": "8DC63F"
+    },
+    {
+     "id": 933,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 275,
+     "variantName": "Deluxe",
+     "variantSlug": "deluxe",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "229 cc",
+     "mileage": "",
+     "variantPrice": "2.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/275.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 245,
+   "modelName": "Cleveland CycleWerks Misfit",
+   "modelSlug": "cleveland-cyclewerks-misfit",
+   "exShowroomPrice": "2.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cleveland-cyclewerks/cleveland-cyclewerks-misfit/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/cleveland-cyclewerks/cleveland-cyclewerks-misfit/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 930,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 276,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "229 cc",
+     "mileage": "",
+     "variantPrice": "2.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/276.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

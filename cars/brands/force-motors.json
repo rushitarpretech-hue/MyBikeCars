@@ -1,0 +1,114 @@
+{
+ "id": 26,
+ "brandName": "Force Motors",
+ "brandSlug": "force-motors",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/force-motors.png",
+ "modelCount": 1,
+ "models": [
+  {
+   "id": 199,
+   "modelName": "Gurkha",
+   "modelSlug": "gurkha",
+   "exShowroomPrice": "9.75L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/force-motors/gurkha/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/force-motors/gurkha/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/force-motors/gurkha/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1422,
+     "colorName": "Matt Black",
+     "hex": "25282D"
+    },
+    {
+     "id": 1423,
+     "colorName": "Copper Red",
+     "hex": "821218"
+    },
+    {
+     "id": 1424,
+     "colorName": "Superior White",
+     "hex": "F1EEF0"
+    },
+    {
+     "id": 1425,
+     "colorName": "Moondust Silver",
+     "hex": "938F8E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1069,
+     "variantName": "Xpedition 3 Door",
+     "variantSlug": "xpedition-3-door",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2596 cc",
+     "mileage": "",
+     "variantPrice": "9.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1069.json"
+    },
+    {
+     "id": 1070,
+     "variantName": "Xpedition 5 Door",
+     "variantSlug": "xpedition-5-door",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2596 cc",
+     "mileage": "",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1070.json"
+    },
+    {
+     "id": 1071,
+     "variantName": "Xplorer 3 Door",
+     "variantSlug": "xplorer-3-door",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2596 cc",
+     "mileage": "",
+     "variantPrice": "10.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1071.json"
+    },
+    {
+     "id": 1072,
+     "variantName": "Xplorer 5 Door",
+     "variantSlug": "xplorer-5-door",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2596 cc",
+     "mileage": "",
+     "variantPrice": "12.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1072.json"
+    },
+    {
+     "id": 1073,
+     "variantName": "Xtreme",
+     "variantSlug": "xtreme",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2149 cc",
+     "mileage": "",
+     "variantPrice": "12.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1073.json"
+    },
+    {
+     "id": 1629,
+     "variantName": "4X4",
+     "variantSlug": "4x4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2596 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1629.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

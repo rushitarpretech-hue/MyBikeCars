@@ -1,0 +1,1727 @@
+{
+ "id": 12,
+ "brandName": "Ducati",
+ "brandSlug": "ducati",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ducati.jpg",
+ "modelCount": 37,
+ "models": [
+  {
+   "id": 279,
+   "modelName": "Ducati 1299 Panigale R Final Edition",
+   "modelSlug": "ducati-1299-panigale-r-final-edition",
+   "exShowroomPrice": "51.87L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-1299-panigale-r-final-edition/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-1299-panigale-r-final-edition/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-1299-panigale-r-final-edition/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1017,
+     "colorName": "Tricolor",
+     "hex": "A50207/D9D8D4/004224"
+    }
+   ],
+   "variants": [
+    {
+     "id": 484,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,285 cc",
+     "mileage": "",
+     "variantPrice": "51.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/484.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 271,
+   "modelName": "Ducati 959 Panigale",
+   "modelSlug": "ducati-959-panigale",
+   "exShowroomPrice": "14.57L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-959-panigale/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-959-panigale/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-959-panigale/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1001,
+     "colorName": "Red",
+     "hex": "BA0100"
+    },
+    {
+     "id": 1002,
+     "colorName": "Ducati Corse Livery",
+     "hex": "181818/C1C1C1/91010B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 485,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "955 cc",
+     "mileage": "",
+     "variantPrice": "14.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/485.json"
+    },
+    {
+     "id": 486,
+     "variantName": "Corse",
+     "variantSlug": "corse",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "955 cc",
+     "mileage": "",
+     "variantPrice": "14.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/486.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 514,
+   "modelName": "Ducati DesertX",
+   "modelSlug": "ducati-desertx",
+   "exShowroomPrice": "17.91L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-desertx/02.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-desertx/02.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-desertx/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1716,
+     "colorName": "Star White Silk",
+     "hex": "E4E4E4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 866,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "17.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/866.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 280,
+   "modelName": "Ducati Diavel",
+   "modelSlug": "ducati-diavel",
+   "exShowroomPrice": "16.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1018,
+     "colorName": "Dark Stealth",
+     "hex": "1A1A1A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 487,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198.4 cc",
+     "mileage": "",
+     "variantPrice": "16.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/487.json"
+    },
+    {
+     "id": 488,
+     "variantName": "Diesel",
+     "variantSlug": "diesel",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198.4 cc",
+     "mileage": "",
+     "variantPrice": "21.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/488.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 415,
+   "modelName": "Ducati Diavel 1260",
+   "modelSlug": "ducati-diavel-1260",
+   "exShowroomPrice": "17.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel-1260/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel-1260/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel-1260/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1337,
+     "colorName": "Sandstone Grey",
+     "hex": "9C9CA0"
+    },
+    {
+     "id": 1338,
+     "colorName": "Total Black",
+     "hex": "191918"
+    },
+    {
+     "id": 1339,
+     "colorName": "Titanium Sandstone Grey",
+     "hex": "221F20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 715,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "17.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/715.json"
+    },
+    {
+     "id": 716,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "19.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/716.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 290,
+   "modelName": "Ducati Diavel Carbon",
+   "modelSlug": "ducati-diavel-carbon",
+   "exShowroomPrice": "19.77L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel-carbon/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel-carbon/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-diavel-carbon/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1038,
+     "colorName": "Asphalt Grey and Matt Carbon",
+     "hex": "2C2D32/878579"
+    }
+   ],
+   "variants": [
+    {
+     "id": 489,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198.4 cc",
+     "mileage": "",
+     "variantPrice": "19.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/489.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 289,
+   "modelName": "Ducati Hypermotard 939",
+   "modelSlug": "ducati-hypermotard-939",
+   "exShowroomPrice": "11.17L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hypermotard-939/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hypermotard-939/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1036,
+     "colorName": "Red",
+     "hex": "B50615"
+    },
+    {
+     "id": 1037,
+     "colorName": "Red Corse Stripe",
+     "hex": "A2001B/D4D4D4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 490,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "11.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/490.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 353,
+   "modelName": "Ducati Hypermotard 950",
+   "modelSlug": "ducati-hypermotard-950",
+   "exShowroomPrice": "11.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hypermotard-950/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hypermotard-950/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hypermotard-950/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1169,
+     "colorName": "Ducati Red",
+     "hex": "821618"
+    }
+   ],
+   "variants": [
+    {
+     "id": 613,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "11.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/613.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 295,
+   "modelName": "Ducati Hyperstrada 939",
+   "modelSlug": "ducati-hyperstrada-939",
+   "exShowroomPrice": "12.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hyperstrada-939/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-hyperstrada-939/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1045,
+     "colorName": "Red",
+     "hex": "87000F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 491,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "12.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/491.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 292,
+   "modelName": "Ducati Monster 1200",
+   "modelSlug": "ducati-monster-1200",
+   "exShowroomPrice": "20.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-1200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-1200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-1200/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1040,
+     "colorName": "Red",
+     "hex": "BD0F10"
+    }
+   ],
+   "variants": [
+    {
+     "id": 492,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198.4 cc",
+     "mileage": "",
+     "variantPrice": "20.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/492.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 288,
+   "modelName": "Ducati Monster 1200 S 2018",
+   "modelSlug": "ducati-monster-1200-s-2018",
+   "exShowroomPrice": "24.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-1200-s-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-1200-s-2018/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-1200-s-2018/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1034,
+     "colorName": "Ducati Red",
+     "hex": "AD0B14"
+    },
+    {
+     "id": 1035,
+     "colorName": "Liquid Concrete Grey",
+     "hex": "6B6D6C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 493,
+     "variantName": "Red",
+     "variantSlug": "red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198 cc",
+     "mileage": "",
+     "variantPrice": "24.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/493.json"
+    },
+    {
+     "id": 494,
+     "variantName": "Grey",
+     "variantSlug": "grey",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198 cc",
+     "mileage": "",
+     "variantPrice": "24.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/494.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 273,
+   "modelName": "Ducati Monster 797",
+   "modelSlug": "ducati-monster-797",
+   "exShowroomPrice": "8.08L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-797/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-797/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-797/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1006,
+     "colorName": "White",
+     "hex": "F8F8F8"
+    },
+    {
+     "id": 1007,
+     "colorName": "Black",
+     "hex": "1A1A1A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 495,
+     "variantName": "Plus",
+     "variantSlug": "plus",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "8.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/495.json"
+    },
+    {
+     "id": 496,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "8.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/496.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 272,
+   "modelName": "Ducati Monster 821",
+   "modelSlug": "ducati-monster-821",
+   "exShowroomPrice": "9.56L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-821/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-821/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-821/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1003,
+     "colorName": "Black",
+     "hex": "1A1A1A"
+    },
+    {
+     "id": 1004,
+     "colorName": "Red",
+     "hex": "AE0807"
+    },
+    {
+     "id": 1005,
+     "colorName": "Yellow",
+     "hex": "D68524"
+    }
+   ],
+   "variants": [
+    {
+     "id": 497,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "821 cc",
+     "mileage": "",
+     "variantPrice": "9.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/497.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 515,
+   "modelName": "Ducati Monster BS6",
+   "modelSlug": "ducati-monster-bs6",
+   "exShowroomPrice": "12.06L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-bs6/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-bs6/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-monster-bs6/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1717,
+     "colorName": "Ducati Red",
+     "hex": "C70105"
+    },
+    {
+     "id": 1718,
+     "colorName": "Aviator Grey",
+     "hex": "5C5E5C"
+    },
+    {
+     "id": 1719,
+     "colorName": "Dark Stealth",
+     "hex": "282828"
+    },
+    {
+     "id": 1720,
+     "colorName": "Plus - Ducati Red",
+     "hex": "C70105"
+    },
+    {
+     "id": 1721,
+     "colorName": "Plus - Aviator Grey",
+     "hex": "5C5E5C"
+    },
+    {
+     "id": 1722,
+     "colorName": "Plus - Dark Stealth",
+     "hex": "282828"
+    }
+   ],
+   "variants": [
+    {
+     "id": 867,
+     "variantName": "Plus",
+     "variantSlug": "plus",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "12.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/867.json"
+    },
+    {
+     "id": 868,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "12.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/868.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 294,
+   "modelName": "Ducati Multistrada 1200 Enduro",
+   "modelSlug": "ducati-multistrada-1200-enduro",
+   "exShowroomPrice": "18.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1200-enduro/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1200-enduro/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1200-enduro/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1043,
+     "colorName": "Red",
+     "hex": "810017"
+    },
+    {
+     "id": 1044,
+     "colorName": "Phantom Grey",
+     "hex": "5C5952"
+    }
+   ],
+   "variants": [
+    {
+     "id": 498,
+     "variantName": "Red",
+     "variantSlug": "red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198.4 cc",
+     "mileage": "",
+     "variantPrice": "18.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/498.json"
+    },
+    {
+     "id": 499,
+     "variantName": "Grey",
+     "variantSlug": "grey",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,198.4 cc",
+     "mileage": "",
+     "variantPrice": "18.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/499.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 284,
+   "modelName": "Ducati Multistrada 1260",
+   "modelSlug": "ducati-multistrada-1260",
+   "exShowroomPrice": "15.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1260/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1260/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1260/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1023,
+     "colorName": "Ducati Red",
+     "hex": "A00119"
+    },
+    {
+     "id": 1024,
+     "colorName": "Ducati Red-S",
+     "hex": "9A0111"
+    },
+    {
+     "id": 1025,
+     "colorName": "Volcano Grey",
+     "hex": "545454"
+    },
+    {
+     "id": 1026,
+     "colorName": "Iceberg White",
+     "hex": "C0BFBF"
+    },
+    {
+     "id": 1027,
+     "colorName": "Red, Black & White",
+     "hex": "BA0B25/212121/E2E2E2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 500,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "15.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/500.json"
+    },
+    {
+     "id": 501,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "18.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/501.json"
+    },
+    {
+     "id": 502,
+     "variantName": "Pikes Peak",
+     "variantSlug": "pikes-peak",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "21.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/502.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 356,
+   "modelName": "Ducati Multistrada 1260 Enduro",
+   "modelSlug": "ducati-multistrada-1260-enduro",
+   "exShowroomPrice": "19.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1260-enduro/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1260-enduro/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-1260-enduro/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1173,
+     "colorName": "Sand",
+     "hex": "A48D6B"
+    },
+    {
+     "id": 1174,
+     "colorName": "Ducati Red",
+     "hex": "820007"
+    }
+   ],
+   "variants": [
+    {
+     "id": 618,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "19.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/618.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 283,
+   "modelName": "Ducati Multistrada 950",
+   "modelSlug": "ducati-multistrada-950",
+   "exShowroomPrice": "12.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-950/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-950/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-950/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1021,
+     "colorName": "Star White Silk",
+     "hex": "DDDDDD"
+    },
+    {
+     "id": 1022,
+     "colorName": "Ducati Red",
+     "hex": "D00017"
+    }
+   ],
+   "variants": [
+    {
+     "id": 503,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "12.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/503.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 520,
+   "modelName": "Ducati Multistrada V2",
+   "modelSlug": "ducati-multistrada-v2",
+   "exShowroomPrice": "15.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-v2/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-v2/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-v2/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1735,
+     "colorName": "Ducati Red (Std)",
+     "hex": "AC0003"
+    },
+    {
+     "id": 1736,
+     "colorName": "Ducati Red (S)",
+     "hex": "AF0000"
+    },
+    {
+     "id": 1737,
+     "colorName": "Street Grey (S)",
+     "hex": "2F3233"
+    }
+   ],
+   "variants": [
+    {
+     "id": 869,
+     "variantName": "Ducati Red",
+     "variantSlug": "ducati-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/869.json"
+    },
+    {
+     "id": 870,
+     "variantName": "S - Street Grey",
+     "variantSlug": "s-street-grey",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "16.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/870.json"
+    },
+    {
+     "id": 871,
+     "variantName": "S - Ducati Red",
+     "variantSlug": "s-ducati-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "17.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/871.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 518,
+   "modelName": "Ducati Multistrada V4",
+   "modelSlug": "ducati-multistrada-v4",
+   "exShowroomPrice": "20.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-v4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-v4/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-multistrada-v4/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1728,
+     "colorName": "Ducati Red",
+     "hex": "BB0006"
+    },
+    {
+     "id": 1729,
+     "colorName": "Ducati Red (S)",
+     "hex": "D60000"
+    },
+    {
+     "id": 1730,
+     "colorName": "Aviator Grey",
+     "hex": "4D4F4C"
+    },
+    {
+     "id": 1731,
+     "colorName": "Sport Livery",
+     "hex": "575757/D8D8D8/C70000"
+    },
+    {
+     "id": 1732,
+     "colorName": "Pikes Peak Livery",
+     "hex": "CE0000/C8C8C8/080808"
+    },
+    {
+     "id": 1733,
+     "colorName": "Iceberg White",
+     "hex": "E5E6E8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 872,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,158 cc",
+     "mileage": "",
+     "variantPrice": "20.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/872.json"
+    },
+    {
+     "id": 873,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,158 cc",
+     "mileage": "",
+     "variantPrice": "25.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/873.json"
+    },
+    {
+     "id": 874,
+     "variantName": "Pikes Peak",
+     "variantSlug": "pikes-peak",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,158 cc",
+     "mileage": "",
+     "variantPrice": "31.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/874.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 444,
+   "modelName": "Ducati Panigale V2",
+   "modelSlug": "ducati-panigale-v2",
+   "exShowroomPrice": "16.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v2/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v2/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v2/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1446,
+     "colorName": "Ducati Red",
+     "hex": "B80004"
+    },
+    {
+     "id": 1447,
+     "colorName": "White Riosso Livery",
+     "hex": "D1D1D1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 761,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "955 cc",
+     "mileage": "",
+     "variantPrice": "16.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/761.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 275,
+   "modelName": "Ducati Panigale V4",
+   "modelSlug": "ducati-panigale-v4",
+   "exShowroomPrice": "20.57L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1010,
+     "colorName": "Red",
+     "hex": "CC021F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 504,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,103 cc",
+     "mileage": "",
+     "variantPrice": "20.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/504.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 278,
+   "modelName": "Ducati Panigale V4 R",
+   "modelSlug": "ducati-panigale-v4-r",
+   "exShowroomPrice": "51.87L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4-r/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1016,
+     "colorName": "Red",
+     "hex": "BF0614"
+    }
+   ],
+   "variants": [
+    {
+     "id": 505,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "51.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/505.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 282,
+   "modelName": "Ducati Panigale V4 S",
+   "modelSlug": "ducati-panigale-v4-s",
+   "exShowroomPrice": "25.34L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4-s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4-s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-panigale-v4-s/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1020,
+     "colorName": "Red",
+     "hex": "B40117"
+    }
+   ],
+   "variants": [
+    {
+     "id": 506,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,103 cc",
+     "mileage": "",
+     "variantPrice": "25.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/506.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 287,
+   "modelName": "Ducati Scrambler 1100",
+   "modelSlug": "ducati-scrambler-1100",
+   "exShowroomPrice": "10.91L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-1100/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-1100/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-1100/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1031,
+     "colorName": "Yellow",
+     "hex": "FFDF01"
+    },
+    {
+     "id": 1032,
+     "colorName": "Grey",
+     "hex": "61666B"
+    },
+    {
+     "id": 1033,
+     "colorName": "Black",
+     "hex": "090909"
+    }
+   ],
+   "variants": [
+    {
+     "id": 507,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,079 cc",
+     "mileage": "",
+     "variantPrice": "10.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/507.json"
+    },
+    {
+     "id": 508,
+     "variantName": "Special",
+     "variantSlug": "special",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,079 cc",
+     "mileage": "",
+     "variantPrice": "11.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/508.json"
+    },
+    {
+     "id": 509,
+     "variantName": "Sport",
+     "variantSlug": "sport",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,079 cc",
+     "mileage": "",
+     "variantPrice": "11.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/509.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 281,
+   "modelName": "Ducati Scrambler Cafe Racer",
+   "modelSlug": "ducati-scrambler-cafe-racer",
+   "exShowroomPrice": "9.32L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-cafe-racer/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-cafe-racer/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-cafe-racer/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1019,
+     "colorName": "Black",
+     "hex": "0E0C0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 510,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "9.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/510.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 285,
+   "modelName": "Ducati Scrambler Classic",
+   "modelSlug": "ducati-scrambler-classic",
+   "exShowroomPrice": "8.53L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1028,
+     "colorName": "Yellow",
+     "hex": "F6B900"
+    },
+    {
+     "id": 1029,
+     "colorName": "White",
+     "hex": "E2E2E2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 511,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "8.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/511.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 293,
+   "modelName": "Ducati Scrambler Desert Sled",
+   "modelSlug": "ducati-scrambler-desert-sled",
+   "exShowroomPrice": "9.32L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-desert-sled/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-desert-sled/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-desert-sled/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1041,
+     "colorName": "White",
+     "hex": "EBE9EA"
+    },
+    {
+     "id": 1042,
+     "colorName": "Black",
+     "hex": "080806"
+    }
+   ],
+   "variants": [
+    {
+     "id": 512,
+     "variantName": "Black",
+     "variantSlug": "black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "9.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/512.json"
+    },
+    {
+     "id": 513,
+     "variantName": "White",
+     "variantSlug": "white",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "9.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/513.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 286,
+   "modelName": "Ducati Scrambler Full Throttle",
+   "modelSlug": "ducati-scrambler-full-throttle",
+   "exShowroomPrice": "8.53L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-full-throttle/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-full-throttle/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-full-throttle/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1030,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 514,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "8.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/514.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 276,
+   "modelName": "Ducati Scrambler Icon",
+   "modelSlug": "ducati-scrambler-icon",
+   "exShowroomPrice": "7.27L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-icon/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-icon/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-icon/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1011,
+     "colorName": "Yellow",
+     "hex": "ECC200"
+    },
+    {
+     "id": 1012,
+     "colorName": "Red",
+     "hex": "A0020C"
+    },
+    {
+     "id": 1013,
+     "colorName": "Silver",
+     "hex": "DADADB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 515,
+     "variantName": "Red",
+     "variantSlug": "red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "7.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/515.json"
+    },
+    {
+     "id": 516,
+     "variantName": "Silver",
+     "variantSlug": "silver",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "7.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/516.json"
+    },
+    {
+     "id": 517,
+     "variantName": "Yellow",
+     "variantSlug": "yellow",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "7.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/517.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 291,
+   "modelName": "Ducati Scrambler Mach 2.0",
+   "modelSlug": "ducati-scrambler-mach-20",
+   "exShowroomPrice": "8.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-mach-20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-mach-20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-mach-20/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1039,
+     "colorName": "White with Yellow",
+     "hex": "FFFFFF/FFD23C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 518,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "8.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/518.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 519,
+   "modelName": "Ducati Scrambler Nightshift",
+   "modelSlug": "ducati-scrambler-nightshift",
+   "exShowroomPrice": "11.19L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-nightshift/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-nightshift/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-nightshift/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1734,
+     "colorName": "Aviator Grey",
+     "hex": "6F7578"
+    }
+   ],
+   "variants": [
+    {
+     "id": 875,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "11.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/875.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 521,
+   "modelName": "Ducati Scrambler Urban Motard",
+   "modelSlug": "ducati-scrambler-urban-motard",
+   "exShowroomPrice": "11.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-urban-motard/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-urban-motard/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-scrambler-urban-motard/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1738,
+     "colorName": "Star White Silk and Ducati GP’19 Red",
+     "hex": "CA2E20/E1E4E9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 876,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "803 cc",
+     "mileage": "",
+     "variantPrice": "11.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/876.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 517,
+   "modelName": "Ducati Streetfighter V2",
+   "modelSlug": "ducati-streetfighter-v2",
+   "exShowroomPrice": "17.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-streetfighter-v2/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-streetfighter-v2/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-streetfighter-v2/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1727,
+     "colorName": "Ducati Red",
+     "hex": "EA0019"
+    }
+   ],
+   "variants": [
+    {
+     "id": 877,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "955 cc",
+     "mileage": "",
+     "variantPrice": "17.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/877.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 516,
+   "modelName": "Ducati Streetfighter V4",
+   "modelSlug": "ducati-streetfighter-v4",
+   "exShowroomPrice": "22.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-streetfighter-v4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-streetfighter-v4/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-streetfighter-v4/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1723,
+     "colorName": "Ducati Red (Standard)",
+     "hex": "AD0000"
+    },
+    {
+     "id": 1724,
+     "colorName": "Dark Stealth",
+     "hex": "0F1011"
+    },
+    {
+     "id": 1725,
+     "colorName": "Ducati Red (S)",
+     "hex": "8D0000"
+    },
+    {
+     "id": 1726,
+     "colorName": "Matte Black, Matte Carbon and Red",
+     "hex": "101011/FFFFFF/FF3E39"
+    }
+   ],
+   "variants": [
+    {
+     "id": 878,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,103 cc",
+     "mileage": "",
+     "variantPrice": "22.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/878.json"
+    },
+    {
+     "id": 879,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,103 cc",
+     "mileage": "",
+     "variantPrice": "25.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/879.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 274,
+   "modelName": "Ducati SuperSport",
+   "modelSlug": "ducati-supersport",
+   "exShowroomPrice": "12.08L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-supersport/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-supersport/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-supersport/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1008,
+     "colorName": "White",
+     "hex": "E3E3E3"
+    },
+    {
+     "id": 1009,
+     "colorName": "Red",
+     "hex": "BB1911"
+    }
+   ],
+   "variants": [
+    {
+     "id": 519,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "12.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/519.json"
+    },
+    {
+     "id": 520,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "937 cc",
+     "mileage": "",
+     "variantPrice": "13.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/520.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 277,
+   "modelName": "Ducati XDiavel",
+   "modelSlug": "ducati-xdiavel",
+   "exShowroomPrice": "16.53L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-xdiavel/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-xdiavel/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ducati/ducati-xdiavel/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1014,
+     "colorName": "Dark Stealth",
+     "hex": "252525"
+    },
+    {
+     "id": 1015,
+     "colorName": "Thrilling Black",
+     "hex": "050608"
+    }
+   ],
+   "variants": [
+    {
+     "id": 521,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "16.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/521.json"
+    },
+    {
+     "id": 522,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,262 cc",
+     "mileage": "",
+     "variantPrice": "19.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/522.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

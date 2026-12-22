@@ -1,0 +1,3657 @@
+{
+ "id": 12,
+ "brandName": "Mercedes Benz",
+ "brandSlug": "mercedes-benz",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mercedes-benz.png",
+ "modelCount": 50,
+ "models": [
+  {
+   "id": 104,
+   "modelName": "A-Class",
+   "modelSlug": "a-class",
+   "exShowroomPrice": "27.83L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/a-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/a-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/a-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 663,
+     "colorName": "Cirrus White",
+     "hex": "ced0c5"
+    },
+    {
+     "id": 664,
+     "colorName": "Elbait Green",
+     "hex": "3c642e"
+    },
+    {
+     "id": 665,
+     "colorName": "Jupiter Red",
+     "hex": "801416"
+    },
+    {
+     "id": 666,
+     "colorName": "Polar Silver",
+     "hex": "9e9e9b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 701,
+     "variantName": "A 180",
+     "variantSlug": "a-180",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1595 cc",
+     "mileage": "15.5 kmpl",
+     "variantPrice": "27.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/701.json"
+    },
+    {
+     "id": 702,
+     "variantName": "A 200d",
+     "variantSlug": "a-200d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "28.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/702.json"
+    },
+    {
+     "id": 703,
+     "variantName": "A 180 Night Edition",
+     "variantSlug": "a-180-night-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1595 cc",
+     "mileage": "15.5 kmpl",
+     "variantPrice": "29.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/703.json"
+    },
+    {
+     "id": 704,
+     "variantName": "A 200d Night Edition",
+     "variantSlug": "a-200d-night-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "30.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/704.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 293,
+   "modelName": "A-Class Limousine",
+   "modelSlug": "a-class-limousine",
+   "exShowroomPrice": "46.05L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/a-class-limousine/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/a-class-limousine/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/a-class-limousine/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2275,
+     "colorName": "Cosmos Black",
+     "hex": "04050a"
+    },
+    {
+     "id": 2276,
+     "colorName": "Mountain Grey",
+     "hex": "5b5e65"
+    },
+    {
+     "id": 2277,
+     "colorName": "Denim Blue",
+     "hex": "20354b"
+    },
+    {
+     "id": 2278,
+     "colorName": "Mojave Silver",
+     "hex": "706f74"
+    },
+    {
+     "id": 2279,
+     "colorName": "Polar White",
+     "hex": "d4d4d4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1461,
+     "variantName": "A-Class Limousine 200",
+     "variantSlug": "a-class-limousine-200",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1332 cc",
+     "mileage": "17.5 kmpl",
+     "variantPrice": "39.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1461.json"
+    },
+    {
+     "id": 1462,
+     "variantName": "A-Class Limousine 200d",
+     "variantSlug": "a-class-limousine-200d",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "21.35 kmpl",
+     "variantPrice": "40.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1462.json"
+    },
+    {
+     "id": 1463,
+     "variantName": "A-Class Limousine AMG 35 4MATIC",
+     "variantSlug": "a-class-limousine-amg-35-4matic",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "13.39 kmpl",
+     "variantPrice": "56.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1463.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 311,
+   "modelName": "AMG A35",
+   "modelSlug": "amg-a35",
+   "exShowroomPrice": "58.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-a35/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-a35/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-a35/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2411,
+     "colorName": "Denim Blue",
+     "hex": "122a3f"
+    },
+    {
+     "id": 2412,
+     "colorName": "Cosmos Black",
+     "hex": "2b2e36"
+    },
+    {
+     "id": 2413,
+     "colorName": "Mojave Silver",
+     "hex": "78777c"
+    },
+    {
+     "id": 2414,
+     "colorName": "Iridium Silver",
+     "hex": "e3e3e3"
+    },
+    {
+     "id": 2415,
+     "colorName": "Mountain Grey",
+     "hex": "60636a"
+    },
+    {
+     "id": 2416,
+     "colorName": "Polar White",
+     "hex": "f3f3f3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1558,
+     "variantName": "4MATIC",
+     "variantSlug": "4matic",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "13.39 kmpl",
+     "variantPrice": "57.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1558.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 316,
+   "modelName": "AMG A45 S",
+   "modelSlug": "amg-a45-s",
+   "exShowroomPrice": "93.65L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-a45-s/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-a45-s/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2444,
+     "colorName": "Sun Yellow",
+     "hex": "BF9C06"
+    },
+    {
+     "id": 2445,
+     "colorName": "Night Black",
+     "hex": "07090a"
+    },
+    {
+     "id": 2446,
+     "colorName": "Denim blue",
+     "hex": "23415C"
+    },
+    {
+     "id": 2447,
+     "colorName": "Mountain Grey",
+     "hex": "50545b"
+    },
+    {
+     "id": 2448,
+     "colorName": "Polar White",
+     "hex": "dadada"
+    },
+    {
+     "id": 2449,
+     "colorName": "Cosmos Black",
+     "hex": "04070d"
+    },
+    {
+     "id": 2450,
+     "colorName": "Iridium Silver",
+     "hex": "B8BCBD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1559,
+     "variantName": "4Matic Plus",
+     "variantSlug": "4matic-plus",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "12.05 kmpl",
+     "variantPrice": "79.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1559.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 389,
+   "modelName": "AMG C 43",
+   "modelSlug": "amg-c-43",
+   "exShowroomPrice": "98.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-c-43/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-c-43/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-c-43/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2959,
+     "colorName": "Polar White",
+     "hex": "ececeb"
+    },
+    {
+     "id": 2960,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "292929"
+    },
+    {
+     "id": 2961,
+     "colorName": "Selenite Grey Metallic",
+     "hex": "515558"
+    },
+    {
+     "id": 2962,
+     "colorName": "Sodalite Blue Metallic",
+     "hex": "39406e"
+    },
+    {
+     "id": 2963,
+     "colorName": "Iridium Silver",
+     "hex": "666972"
+    },
+    {
+     "id": 2964,
+     "colorName": "Spectral Blue",
+     "hex": "2e4974"
+    },
+    {
+     "id": 2965,
+     "colorName": "Graphite Grey",
+     "hex": "3b3d48"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2043,
+     "variantName": "4MATIC",
+     "variantSlug": "4matic",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "kmpl",
+     "variantPrice": "98.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2043.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 317,
+   "modelName": "AMG E53",
+   "modelSlug": "amg-e53",
+   "exShowroomPrice": "1.06Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e53/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e53/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e53/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2451,
+     "colorName": "Selenite Grey",
+     "hex": "7d7f88"
+    },
+    {
+     "id": 2452,
+     "colorName": "Polar White",
+     "hex": "e1e1e1"
+    },
+    {
+     "id": 2453,
+     "colorName": "Graphite Grey",
+     "hex": "3b3e44"
+    },
+    {
+     "id": 2454,
+     "colorName": "Obsidian Black",
+     "hex": "2c2a31"
+    },
+    {
+     "id": 2455,
+     "colorName": "Cavansite Blue",
+     "hex": "0d1a2f"
+    },
+    {
+     "id": 2456,
+     "colorName": "Hi-Tech Silver",
+     "hex": "e0dfe6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1560,
+     "variantName": "4MATIC Plus",
+     "variantSlug": "4matic-plus",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2999 cc",
+     "mileage": "11.76 kmpl",
+     "variantPrice": "1.04Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1560.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 367,
+   "modelName": "AMG E53 Cabriolet",
+   "modelSlug": "amg-e53-cabriolet",
+   "exShowroomPrice": "1.30Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e53-cabriolet/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e53-cabriolet/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e53-cabriolet/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2792,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "242529"
+    },
+    {
+     "id": 2793,
+     "colorName": "Selenite Grey",
+     "hex": "93969E"
+    },
+    {
+     "id": 2794,
+     "colorName": "Opalite White Bright",
+     "hex": "E2E2E0"
+    },
+    {
+     "id": 2795,
+     "colorName": "Patagonia Red Bright",
+     "hex": "C32534"
+    },
+    {
+     "id": 2796,
+     "colorName": "Spectral Blue Magno",
+     "hex": "43618D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1804,
+     "variantName": "4MATIC",
+     "variantSlug": "4matic",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2999 cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.30Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1804.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 315,
+   "modelName": "AMG E63",
+   "modelSlug": "amg-e63",
+   "exShowroomPrice": "1.77Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e63/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-e63/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2438,
+     "colorName": "Selenite Grey",
+     "hex": "7d7f88"
+    },
+    {
+     "id": 2439,
+     "colorName": "Graphite Grey",
+     "hex": "3b3e44"
+    },
+    {
+     "id": 2440,
+     "colorName": "Obsidian Black",
+     "hex": "2c2a31"
+    },
+    {
+     "id": 2441,
+     "colorName": "Cavansite Blue",
+     "hex": "0d1a2f"
+    },
+    {
+     "id": 2442,
+     "colorName": "Hi-Tech Silver",
+     "hex": "e0dfe6"
+    },
+    {
+     "id": 2443,
+     "colorName": "Mojave Silver",
+     "hex": "787c7b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1561,
+     "variantName": "S 4MATIC Plus",
+     "variantSlug": "s-4matic-plus",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "8.62 kmpl",
+     "variantPrice": "1.74Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1561.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 340,
+   "modelName": "AMG EQS",
+   "modelSlug": "amg-eqs",
+   "exShowroomPrice": "2.45Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-eqs/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-eqs/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-eqs/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2613,
+     "colorName": "Nautic Blue",
+     "hex": "243561"
+    },
+    {
+     "id": 2614,
+     "colorName": "Graphite Grey Metallic",
+     "hex": "5A5D66"
+    },
+    {
+     "id": 2615,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "5D5D5D"
+    },
+    {
+     "id": 2616,
+     "colorName": "Polar White",
+     "hex": "EDEDED"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1714,
+     "variantName": "53 4MATIC Plus",
+     "variantSlug": "53-4matic-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "2.45Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1714.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 313,
+   "modelName": "AMG GLA35",
+   "modelSlug": "amg-gla35",
+   "exShowroomPrice": "63.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gla35/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gla35/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gla35/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2423,
+     "colorName": "Cosmos Black",
+     "hex": "1b2029"
+    },
+    {
+     "id": 2424,
+     "colorName": "Mountain Grey",
+     "hex": "5e6268"
+    },
+    {
+     "id": 2425,
+     "colorName": "Denim Blue",
+     "hex": "4e6a7f"
+    },
+    {
+     "id": 2426,
+     "colorName": "Iridium Silver",
+     "hex": "c5c4c7"
+    },
+    {
+     "id": 2427,
+     "colorName": "Designo Patagonia Red",
+     "hex": "d41334"
+    },
+    {
+     "id": 2428,
+     "colorName": "Polar White",
+     "hex": "f2f2ee"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1562,
+     "variantName": "4MATIC",
+     "variantSlug": "4matic",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "13.47 kmpl",
+     "variantPrice": "58.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1562.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 312,
+   "modelName": "AMG GLC43 Coupe",
+   "modelSlug": "amg-glc43-coupe",
+   "exShowroomPrice": "87.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-glc43-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-glc43-coupe/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-glc43-coupe/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2417,
+     "colorName": "Obsidian Black",
+     "hex": "423d3b"
+    },
+    {
+     "id": 2418,
+     "colorName": "Brilliant Blue",
+     "hex": "293259"
+    },
+    {
+     "id": 2419,
+     "colorName": "Graphite Grey",
+     "hex": "504f4a"
+    },
+    {
+     "id": 2420,
+     "colorName": "Polar White",
+     "hex": "b2b8cb"
+    },
+    {
+     "id": 2421,
+     "colorName": "Designo Hyacinth Red",
+     "hex": "772820"
+    },
+    {
+     "id": 2422,
+     "colorName": "Designo Salenite Grey Magno",
+     "hex": "605f62"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1563,
+     "variantName": "4MATIC",
+     "variantSlug": "4matic",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "9.5 kmpl",
+     "variantPrice": "85.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1563.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 314,
+   "modelName": "AMG GLE Coupe",
+   "modelSlug": "amg-gle-coupe",
+   "exShowroomPrice": "1.71Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gle-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gle-coupe/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gle-coupe/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2429,
+     "colorName": "Polar White",
+     "hex": "d2dae6"
+    },
+    {
+     "id": 2430,
+     "colorName": "Brilliant Blue",
+     "hex": "273860"
+    },
+    {
+     "id": 2431,
+     "colorName": "Cavansite Blue",
+     "hex": "22293f"
+    },
+    {
+     "id": 2432,
+     "colorName": "Emerald Green",
+     "hex": "232b30"
+    },
+    {
+     "id": 2433,
+     "colorName": "Mojave Silver",
+     "hex": "787775"
+    },
+    {
+     "id": 2434,
+     "colorName": "Obsidian Black",
+     "hex": "231e1b"
+    },
+    {
+     "id": 2435,
+     "colorName": "Selenite Grey",
+     "hex": "534e4b"
+    },
+    {
+     "id": 2436,
+     "colorName": "Designo Hyacinth Red Metallic",
+     "hex": "7f3c33"
+    },
+    {
+     "id": 2437,
+     "colorName": "High-tech Silver",
+     "hex": "aaadb3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1564,
+     "variantName": "53 4Matic Plus",
+     "variantSlug": "53-4matic-plus",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2999 cc",
+     "mileage": "9.52 kmpl",
+     "variantPrice": "1.56Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1564.json"
+    },
+    {
+     "id": 1565,
+     "variantName": "63 S 4Matic Plus",
+     "variantSlug": "63-s-4matic-plus",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3892 cc",
+     "mileage": "8.26 kmpl",
+     "variantPrice": "2.10Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1565.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 113,
+   "modelName": "AMG GT",
+   "modelSlug": "amg-gt",
+   "exShowroomPrice": "2.16Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 731,
+     "colorName": "Magnetite Black",
+     "hex": "161a19"
+    },
+    {
+     "id": 732,
+     "colorName": "Iridium Silver",
+     "hex": "c8cbcd"
+    },
+    {
+     "id": 733,
+     "colorName": "Brilliant Blue",
+     "hex": "18305d"
+    },
+    {
+     "id": 734,
+     "colorName": "Selerite Grey",
+     "hex": "343739"
+    },
+    {
+     "id": 735,
+     "colorName": "AMG Solarbeam",
+     "hex": "f6b41a"
+    },
+    {
+     "id": 736,
+     "colorName": "Designo Hyacinth Red Metallic",
+     "hex": "7e1518"
+    },
+    {
+     "id": 737,
+     "colorName": "Designo Diamond White Bright",
+     "hex": "CFCBC5"
+    },
+    {
+     "id": 738,
+     "colorName": "Designo Iridium Silver Magno",
+     "hex": "8C8C8C"
+    },
+    {
+     "id": 739,
+     "colorName": "Designo Selenite Grey Magno",
+     "hex": "44494A"
+    },
+    {
+     "id": 740,
+     "colorName": "Amg Green Hell Magno",
+     "hex": "0C6830"
+    }
+   ],
+   "variants": [
+    {
+     "id": 705,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "2.16Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/705.json"
+    },
+    {
+     "id": 706,
+     "variantName": "Roadster",
+     "variantSlug": "roadster",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "2.28Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/706.json"
+    },
+    {
+     "id": 707,
+     "variantName": "R",
+     "variantSlug": "r",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "2.33Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/707.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 258,
+   "modelName": "AMG GT 4-Door Coupe",
+   "modelSlug": "amg-gt-4-door-coupe",
+   "exShowroomPrice": "2.42Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-4-door-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-4-door-coupe/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2049,
+     "colorName": "Brilliant Blue",
+     "hex": "000e3b"
+    },
+    {
+     "id": 2050,
+     "colorName": "Graphite Grey",
+     "hex": "131419"
+    },
+    {
+     "id": 2051,
+     "colorName": "Iridium Silver",
+     "hex": "666972"
+    },
+    {
+     "id": 2052,
+     "colorName": "Jupiter Red",
+     "hex": "7a0001"
+    },
+    {
+     "id": 2053,
+     "colorName": "Obsidian Black",
+     "hex": "030406"
+    },
+    {
+     "id": 2054,
+     "colorName": "Polar White",
+     "hex": "dfdfdf"
+    },
+    {
+     "id": 2055,
+     "colorName": "Designo Brilliant Blue Magno",
+     "hex": "0b193f"
+    },
+    {
+     "id": 2056,
+     "colorName": "Designo Diamond White Bright",
+     "hex": "eceae8"
+    },
+    {
+     "id": 2057,
+     "colorName": "Designo Graphite Grey Magno",
+     "hex": "121318"
+    },
+    {
+     "id": 2058,
+     "colorName": "Designo Selenite Grey Magno",
+     "hex": "585b62"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1322,
+     "variantName": "63 S",
+     "variantSlug": "63-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "2.42Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1322.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 368,
+   "modelName": "AMG GT 63 S 4MATIC Plus",
+   "modelSlug": "amg-gt-63-s-4matic-plus",
+   "exShowroomPrice": "2.70Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-63-s-4matic-plus/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-63-s-4matic-plus/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-63-s-4matic-plus/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2797,
+     "colorName": "Brilliant Blue",
+     "hex": "000e3b"
+    },
+    {
+     "id": 2798,
+     "colorName": "Graphite Grey",
+     "hex": "131419"
+    },
+    {
+     "id": 2799,
+     "colorName": "Iridium Silver",
+     "hex": "666972"
+    },
+    {
+     "id": 2800,
+     "colorName": "Jupiter Red",
+     "hex": "7a0001"
+    },
+    {
+     "id": 2801,
+     "colorName": "Obsidian Black",
+     "hex": "030406"
+    },
+    {
+     "id": 2802,
+     "colorName": "Polar White",
+     "hex": "dfdfdf"
+    },
+    {
+     "id": 2803,
+     "colorName": "Designo Brilliant Blue Magno",
+     "hex": "0b193f"
+    },
+    {
+     "id": 2804,
+     "colorName": "Designo Diamond White Bright",
+     "hex": "eceae8"
+    },
+    {
+     "id": 2805,
+     "colorName": "Designo Graphite Grey Magno",
+     "hex": "121318"
+    },
+    {
+     "id": 2806,
+     "colorName": "Designo Selenite Grey Magno",
+     "hex": "585b62"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1805,
+     "variantName": "Limousine",
+     "variantSlug": "limousine",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "8.8 kmpl",
+     "variantPrice": "2.70Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1805.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 366,
+   "modelName": "AMG GT 63 S E Performance",
+   "modelSlug": "amg-gt-63-s-e-performance",
+   "exShowroomPrice": "3.30Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-63-s-e-performance/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-63-s-e-performance/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-gt-63-s-e-performance/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2787,
+     "colorName": "Polar White",
+     "hex": "dfdfdf"
+    },
+    {
+     "id": 2788,
+     "colorName": "Hi-Tech Silver",
+     "hex": "e0dfe6"
+    },
+    {
+     "id": 2789,
+     "colorName": "Obsidian Black",
+     "hex": "3f3f3f"
+    },
+    {
+     "id": 2790,
+     "colorName": "Graphite Grey Metallic",
+     "hex": "131419"
+    },
+    {
+     "id": 2791,
+     "colorName": "Spectral Blue",
+     "hex": "2e4974"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1806,
+     "variantName": "Limousine",
+     "variantSlug": "limousine",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "kmpl",
+     "variantPrice": "3.30Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1806.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 390,
+   "modelName": "AMG S 63 E Performance",
+   "modelSlug": "amg-s-63-e-performance",
+   "exShowroomPrice": "3.30Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-s-63-e-performance/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-s-63-e-performance/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-s-63-e-performance/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2966,
+     "colorName": "Black",
+     "hex": "252525"
+    },
+    {
+     "id": 2967,
+     "colorName": "Nautic blue",
+     "hex": "595B5D"
+    },
+    {
+     "id": 2968,
+     "colorName": "Salenite Grey",
+     "hex": "7C8081"
+    },
+    {
+     "id": 2969,
+     "colorName": "High-Tech Silver",
+     "hex": "AAB1B7"
+    },
+    {
+     "id": 2970,
+     "colorName": "Emerald Green",
+     "hex": "A2A6A7"
+    },
+    {
+     "id": 2971,
+     "colorName": "Obsidian black",
+     "hex": "131313"
+    },
+    {
+     "id": 2972,
+     "colorName": "Graphite Grey",
+     "hex": "6B6D6C"
+    },
+    {
+     "id": 2973,
+     "colorName": "Alpine Grey",
+     "hex": "A2A2A2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2044,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Plug-in Hybrid (Electric + Petrol)",
+     "engineDisplacement": "3982 cc",
+     "mileage": "kmpl",
+     "variantPrice": "3.30Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2044.json"
+    },
+    {
+     "id": 2045,
+     "variantName": "Edition 1",
+     "variantSlug": "edition-1",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Plug-in Hybrid (Electric + Petrol)",
+     "engineDisplacement": "3982 cc",
+     "mileage": "kmpl",
+     "variantPrice": "3.80Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2045.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 373,
+   "modelName": "AMG SL55 Roadster",
+   "modelSlug": "amg-sl55-roadster",
+   "exShowroomPrice": "2.44Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-sl55-roadster/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-sl55-roadster/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/amg-sl55-roadster/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2832,
+     "colorName": "Hyper Blue Metallic",
+     "hex": "055974"
+    },
+    {
+     "id": 2833,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "090909"
+    },
+    {
+     "id": 2834,
+     "colorName": "Selenite Grey Metallic",
+     "hex": "303437"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1844,
+     "variantName": "4MATIC+",
+     "variantSlug": "4maticplus",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.35Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1844.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 114,
+   "modelName": "B-Class",
+   "modelSlug": "b-class",
+   "exShowroomPrice": "29.87L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/b-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/b-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/b-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 741,
+     "colorName": "Jupiter Red",
+     "hex": "940400"
+    },
+    {
+     "id": 742,
+     "colorName": "Cirrus White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 743,
+     "colorName": "Polar Silver Metallic",
+     "hex": "738284"
+    },
+    {
+     "id": 744,
+     "colorName": "Mountain Grey",
+     "hex": "404443"
+    }
+   ],
+   "variants": [
+    {
+     "id": 708,
+     "variantName": "B 180 Sport",
+     "variantSlug": "b-180-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1595 cc",
+     "mileage": "14.8 kmpl",
+     "variantPrice": "29.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/708.json"
+    },
+    {
+     "id": 709,
+     "variantName": "B 200 Sport CDI",
+     "variantSlug": "b-200-sport-cdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "30.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/709.json"
+    },
+    {
+     "id": 710,
+     "variantName": "B 180 Night Edition",
+     "variantSlug": "b-180-night-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1595 cc",
+     "mileage": "14.8 kmpl",
+     "variantPrice": "31.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/710.json"
+    },
+    {
+     "id": 711,
+     "variantName": "B 200 Night Edition",
+     "variantSlug": "b-200-night-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "32.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/711.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 103,
+   "modelName": "C-Class",
+   "modelSlug": "c-class",
+   "exShowroomPrice": "61.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 653,
+     "colorName": "Polar White",
+     "hex": "daded6"
+    },
+    {
+     "id": 654,
+     "colorName": "Mojave Silver",
+     "hex": "878787"
+    },
+    {
+     "id": 655,
+     "colorName": "Obsidian Black",
+     "hex": "3f3f3f"
+    },
+    {
+     "id": 656,
+     "colorName": "Selenite grey",
+     "hex": "65686a"
+    },
+    {
+     "id": 657,
+     "colorName": "Cavansite Blue",
+     "hex": "3b415c"
+    },
+    {
+     "id": 658,
+     "colorName": "Designo Hyancith Red",
+     "hex": "b2181d"
+    },
+    {
+     "id": 659,
+     "colorName": "Graphite Grey",
+     "hex": "3D4348"
+    },
+    {
+     "id": 660,
+     "colorName": "Brilliant Blue",
+     "hex": "1F2454"
+    },
+    {
+     "id": 661,
+     "colorName": "Designo Diamond White Bright",
+     "hex": "FCFCF8"
+    },
+    {
+     "id": 662,
+     "colorName": "Designo Selenite Grey Magno",
+     "hex": "3D3F48"
+    }
+   ],
+   "variants": [
+    {
+     "id": 712,
+     "variantName": "C 220d Prime",
+     "variantSlug": "c-220d-prime",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "12.06 kmpl",
+     "variantPrice": "40.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/712.json"
+    },
+    {
+     "id": 713,
+     "variantName": "C 200 Progressive",
+     "variantSlug": "c-200-progressive",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "",
+     "variantPrice": "43.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/713.json"
+    },
+    {
+     "id": 714,
+     "variantName": "C 220d Progressive",
+     "variantSlug": "c-220d-progressive",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "12.06 kmpl",
+     "variantPrice": "44.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/714.json"
+    },
+    {
+     "id": 715,
+     "variantName": "C 300d AMG Line",
+     "variantSlug": "c-300d-amg-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "",
+     "variantPrice": "48.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/715.json"
+    },
+    {
+     "id": 716,
+     "variantName": "C 43 AMG Coupe",
+     "variantSlug": "c-43-amg-coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "14.49 kmpl",
+     "variantPrice": "75.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/716.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 118,
+   "modelName": "C-Class Cabriolet",
+   "modelSlug": "c-class-cabriolet",
+   "exShowroomPrice": "65.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-class-cabriolet/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-class-cabriolet/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 758,
+     "colorName": "Mojave Silver",
+     "hex": "878787"
+    },
+    {
+     "id": 759,
+     "colorName": "Selenite grey",
+     "hex": "65686a"
+    }
+   ],
+   "variants": [
+    {
+     "id": 717,
+     "variantName": "C 300",
+     "variantSlug": "c-300",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "",
+     "variantPrice": "65.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/717.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 259,
+   "modelName": "C-Coupe",
+   "modelSlug": "c-coupe",
+   "exShowroomPrice": "75.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-coupe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-coupe/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/c-coupe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2059,
+     "colorName": "Polar White",
+     "hex": "daded6"
+    },
+    {
+     "id": 2060,
+     "colorName": "Mojave Silver",
+     "hex": "878787"
+    },
+    {
+     "id": 2061,
+     "colorName": "Obsidian Black",
+     "hex": "3f3f3f"
+    },
+    {
+     "id": 2062,
+     "colorName": "Designo Hyancith Red",
+     "hex": "b2181d"
+    },
+    {
+     "id": 2063,
+     "colorName": "Graphite Grey",
+     "hex": "3D4348"
+    },
+    {
+     "id": 2064,
+     "colorName": "Brilliant Blue",
+     "hex": "1F2454"
+    },
+    {
+     "id": 2065,
+     "colorName": "Designo Diamond White Bright",
+     "hex": "FCFCF8"
+    },
+    {
+     "id": 2066,
+     "colorName": "Designo Selenite Grey Magno",
+     "hex": "3D3F48"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1323,
+     "variantName": "43 AMG",
+     "variantSlug": "43-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "75.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1323.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 102,
+   "modelName": "CLA",
+   "modelSlug": "cla",
+   "exShowroomPrice": "31.72L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/cla/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/cla/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/cla/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 647,
+     "colorName": "Cirrus White",
+     "hex": "EAE9E7"
+    },
+    {
+     "id": 648,
+     "colorName": "Jupiter Red",
+     "hex": "A22120"
+    },
+    {
+     "id": 649,
+     "colorName": "Cavansite Blue",
+     "hex": "3A3E52"
+    },
+    {
+     "id": 650,
+     "colorName": "Polar Silver",
+     "hex": "B1AFAC"
+    },
+    {
+     "id": 651,
+     "colorName": "Mountain Grey",
+     "hex": "727071"
+    },
+    {
+     "id": 652,
+     "colorName": "Cosmos Black",
+     "hex": "171F21"
+    }
+   ],
+   "variants": [
+    {
+     "id": 718,
+     "variantName": "200 CDI Style",
+     "variantSlug": "200-cdi-style",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "31.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/718.json"
+    },
+    {
+     "id": 719,
+     "variantName": "200 Petrol Sport",
+     "variantSlug": "200-petrol-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "15.04 kmpl",
+     "variantPrice": "34.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/719.json"
+    },
+    {
+     "id": 720,
+     "variantName": "200 CDI Sport",
+     "variantSlug": "200-cdi-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "35.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/720.json"
+    },
+    {
+     "id": 721,
+     "variantName": "200 Urban Sport",
+     "variantSlug": "200-urban-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "15.04 kmpl",
+     "variantPrice": "35.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/721.json"
+    },
+    {
+     "id": 722,
+     "variantName": "200 D Urban Sport",
+     "variantSlug": "200-d-urban-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "36.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/722.json"
+    },
+    {
+     "id": 723,
+     "variantName": "45 AMG 4MATIC",
+     "variantSlug": "45-amg-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "15.04 kmpl",
+     "variantPrice": "75.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/723.json"
+    },
+    {
+     "id": 724,
+     "variantName": "45 Aero Edition",
+     "variantSlug": "45-aero-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "15.04 kmpl",
+     "variantPrice": "77.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/724.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 112,
+   "modelName": "CLS",
+   "modelSlug": "cls",
+   "exShowroomPrice": "84.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/cls/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/cls/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/cls/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 722,
+     "colorName": "Designo Diamond White",
+     "hex": "F4F5EE"
+    },
+    {
+     "id": 723,
+     "colorName": "Designo Hyacinth Red",
+     "hex": "58040B"
+    },
+    {
+     "id": 724,
+     "colorName": "Designo Selenite Grey Magno",
+     "hex": "999BA1"
+    },
+    {
+     "id": 725,
+     "colorName": "Ruby Black Metallic",
+     "hex": "13080E"
+    },
+    {
+     "id": 726,
+     "colorName": "Polar White Metallic",
+     "hex": "ECECEC"
+    },
+    {
+     "id": 727,
+     "colorName": "Graphite Grey Metallic",
+     "hex": "919399"
+    },
+    {
+     "id": 728,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "15171C"
+    },
+    {
+     "id": 729,
+     "colorName": "Cavansite Blue Metallic",
+     "hex": "172338"
+    },
+    {
+     "id": 730,
+     "colorName": "Iridium Silver Metallic",
+     "hex": "70767C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 725,
+     "variantName": "300d",
+     "variantSlug": "300d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "",
+     "variantPrice": "84.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/725.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 105,
+   "modelName": "E-Class",
+   "modelSlug": "e-class",
+   "exShowroomPrice": "76.05L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/e-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/e-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/e-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 667,
+     "colorName": "Obsidian Black",
+     "hex": "0F181C"
+    },
+    {
+     "id": 668,
+     "colorName": "Iridium Silver",
+     "hex": "A4A4A5"
+    },
+    {
+     "id": 669,
+     "colorName": "Citrine Brown",
+     "hex": "644d4b"
+    },
+    {
+     "id": 670,
+     "colorName": "Selenite Grey",
+     "hex": "9A9FA1"
+    },
+    {
+     "id": 671,
+     "colorName": "Polar White",
+     "hex": "e6eee5"
+    },
+    {
+     "id": 672,
+     "colorName": "Cavansite Blue",
+     "hex": "494F67"
+    },
+    {
+     "id": 673,
+     "colorName": "Kallaite Green",
+     "hex": "2B4E56"
+    },
+    {
+     "id": 674,
+     "colorName": "Diamond Silver",
+     "hex": "9B9A9E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 726,
+     "variantName": "E 200",
+     "variantSlug": "e-200",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "12.06 kmpl",
+     "variantPrice": "58.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/726.json"
+    },
+    {
+     "id": 727,
+     "variantName": "E 220 d",
+     "variantSlug": "e-220-d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "12.06 kmpl",
+     "variantPrice": "59.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/727.json"
+    },
+    {
+     "id": 728,
+     "variantName": "E 350 d",
+     "variantSlug": "e-350-d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "72.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/728.json"
+    },
+    {
+     "id": 729,
+     "variantName": "E 63 AMG",
+     "variantSlug": "e-63-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "1.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/729.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 121,
+   "modelName": "E-Class All Terrain",
+   "modelSlug": "e-class-all-terrain",
+   "exShowroomPrice": "75.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/e-class-all-terrain/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/e-class-all-terrain/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/e-class-all-terrain/02.jpg"
+   ],
+   "colors": [],
+   "variants": [
+    {
+     "id": 730,
+     "variantName": "E 220 d",
+     "variantSlug": "e-220-d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "12.06 kmpl",
+     "variantPrice": "75.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/730.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 352,
+   "modelName": "EQB",
+   "modelSlug": "eqb",
+   "exShowroomPrice": "74.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqb/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqb/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2670,
+     "colorName": "Cosmos Black",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 2671,
+     "colorName": "Rose Gold",
+     "hex": "70442B"
+    },
+    {
+     "id": 2672,
+     "colorName": "Digital White",
+     "hex": "E6E3DC"
+    },
+    {
+     "id": 2673,
+     "colorName": "Mountain Grey",
+     "hex": "504D46"
+    },
+    {
+     "id": 2674,
+     "colorName": "Iridium Silver",
+     "hex": "C6C4B5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1740,
+     "variantName": "300 4MATIC",
+     "variantSlug": "300-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "74.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1740.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 392,
+   "modelName": "EQE SUV",
+   "modelSlug": "eqe-suv",
+   "exShowroomPrice": "1.39Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqe-suv/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqe-suv/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqe-suv/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2979,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "0c0b10"
+    },
+    {
+     "id": 2980,
+     "colorName": "Sodalite Blue Metallic",
+     "hex": "2a2f54"
+    },
+    {
+     "id": 2981,
+     "colorName": "Emerald Green Metallic",
+     "hex": "565f62"
+    },
+    {
+     "id": 2982,
+     "colorName": "Velvet Brown Metallic",
+     "hex": "a19c99"
+    },
+    {
+     "id": 2983,
+     "colorName": "High-Tech Silver Metallic",
+     "hex": "9a9da5"
+    },
+    {
+     "id": 2984,
+     "colorName": "Selenite Grey Metallic",
+     "hex": "15191c"
+    },
+    {
+     "id": 2985,
+     "colorName": "Polar White",
+     "hex": "e8e8ed"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2046,
+     "variantName": "500 4MATIC",
+     "variantSlug": "500-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.39Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2046.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 391,
+   "modelName": "EQS",
+   "modelSlug": "eqs",
+   "exShowroomPrice": "1.62Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqs/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqs/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/eqs/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2974,
+     "colorName": "Obsidian Black",
+     "hex": "5D5D5D"
+    },
+    {
+     "id": 2975,
+     "colorName": "Graphite Grey",
+     "hex": "5A5D66"
+    },
+    {
+     "id": 2976,
+     "colorName": "Diamond White Bright",
+     "hex": "EDEDED"
+    },
+    {
+     "id": 2977,
+     "colorName": "Sodallte Blue",
+     "hex": "545A7C"
+    },
+    {
+     "id": 2978,
+     "colorName": "High-Tech Silver",
+     "hex": "ACAFB6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2047,
+     "variantName": "580 4MATIC",
+     "variantSlug": "580-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.62Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2047.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 111,
+   "modelName": "G-Class",
+   "modelSlug": "g-class",
+   "exShowroomPrice": "2.55Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/g-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/g-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/g-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 714,
+     "colorName": "Polar White",
+     "hex": "E6E8E1"
+    },
+    {
+     "id": 715,
+     "colorName": "Periclase Green",
+     "hex": "102820"
+    },
+    {
+     "id": 716,
+     "colorName": "Indium Grey",
+     "hex": "56544E"
+    },
+    {
+     "id": 717,
+     "colorName": "Citrine Brown",
+     "hex": "3B2717"
+    },
+    {
+     "id": 718,
+     "colorName": "Magnetite Black",
+     "hex": "1B1B1B"
+    },
+    {
+     "id": 719,
+     "colorName": "Obsidian Black",
+     "hex": "222125"
+    },
+    {
+     "id": 720,
+     "colorName": "Iridium Silver",
+     "hex": "B2B2B2"
+    },
+    {
+     "id": 721,
+     "colorName": "Diamond Silver",
+     "hex": "A0A0A0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 731,
+     "variantName": "G63 AMG",
+     "variantSlug": "g63-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3998 cc",
+     "mileage": "",
+     "variantPrice": "2.19Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/731.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 423,
+   "modelName": "G580 with EQ technology",
+   "modelSlug": "g580-with-eq-technology",
+   "exShowroomPrice": "3.00Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/g580-with-eq-technology/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/g580-with-eq-technology/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/g580-with-eq-technology/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3265,
+     "colorName": "Obsidian Black",
+     "hex": "04050a"
+    },
+    {
+     "id": 3266,
+     "colorName": "Opalite White Bright",
+     "hex": "D5D7D8"
+    },
+    {
+     "id": 3267,
+     "colorName": "Classic Grey",
+     "hex": "A5A6A1"
+    },
+    {
+     "id": 3268,
+     "colorName": "Opalite White Magno",
+     "hex": "D7D9DB"
+    },
+    {
+     "id": 3269,
+     "colorName": "South Seas Blue Magno",
+     "hex": "175074"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2267,
+     "variantName": "580 Edition One",
+     "variantSlug": "580-edition-one",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "3.00Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2267.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 107,
+   "modelName": "GLA",
+   "modelSlug": "gla",
+   "exShowroomPrice": "51.75L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gla/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gla/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gla/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 689,
+     "colorName": "Polar Silver",
+     "hex": "bcb8b5"
+    },
+    {
+     "id": 690,
+     "colorName": "Jupiter Red",
+     "hex": "a02223"
+    },
+    {
+     "id": 691,
+     "colorName": "Mountain Grey",
+     "hex": "404443"
+    },
+    {
+     "id": 692,
+     "colorName": "Cirrus White",
+     "hex": "f3f5ea"
+    }
+   ],
+   "variants": [
+    {
+     "id": 732,
+     "variantName": "200 d Style",
+     "variantSlug": "200-d-style",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "32.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/732.json"
+    },
+    {
+     "id": 733,
+     "variantName": "200 Sport",
+     "variantSlug": "200-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "13.7 kmpl",
+     "variantPrice": "34.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/733.json"
+    },
+    {
+     "id": 734,
+     "variantName": "200 d Sport",
+     "variantSlug": "200-d-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "35.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/734.json"
+    },
+    {
+     "id": 735,
+     "variantName": "220 d 4MATIC",
+     "variantSlug": "220-d-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "38.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/735.json"
+    },
+    {
+     "id": 736,
+     "variantName": "45 AMG 4MATIC",
+     "variantSlug": "45-amg-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "",
+     "variantPrice": "77.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/736.json"
+    },
+    {
+     "id": 737,
+     "variantName": "45 Aero Edition",
+     "variantSlug": "45-aero-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "",
+     "variantPrice": "80.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/737.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 351,
+   "modelName": "GLB",
+   "modelSlug": "glb",
+   "exShowroomPrice": "60.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glb/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glb/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glb/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2665,
+     "colorName": "Polar White",
+     "hex": "E3E3DD"
+    },
+    {
+     "id": 2666,
+     "colorName": "Cosmos Black",
+     "hex": "05060A"
+    },
+    {
+     "id": 2667,
+     "colorName": "Denim Blue",
+     "hex": "081828"
+    },
+    {
+     "id": 2668,
+     "colorName": "Mountain Grey",
+     "hex": "3A3D46"
+    },
+    {
+     "id": 2669,
+     "colorName": "Patagonia Red",
+     "hex": "6D1422"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1741,
+     "variantName": "200 Progressive Line",
+     "variantSlug": "200-progressive-line",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1332 cc",
+     "mileage": "kmpl",
+     "variantPrice": "63.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1741.json"
+    },
+    {
+     "id": 1742,
+     "variantName": "220d Progressive Line",
+     "variantSlug": "220d-progressive-line",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "kmpl",
+     "variantPrice": "66.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1742.json"
+    },
+    {
+     "id": 1743,
+     "variantName": "220d 4MATIC AMG Line",
+     "variantSlug": "220d-4matic-amg-line",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1950 cc",
+     "mileage": "kmpl",
+     "variantPrice": "69.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1743.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 110,
+   "modelName": "GLC",
+   "modelSlug": "glc",
+   "exShowroomPrice": "75.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glc/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glc/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glc/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 705,
+     "colorName": "Obsidian Black",
+     "hex": "131C20"
+    },
+    {
+     "id": 706,
+     "colorName": "Iridium Silver",
+     "hex": "7B8186"
+    },
+    {
+     "id": 707,
+     "colorName": "Citrine Brown",
+     "hex": "342718"
+    },
+    {
+     "id": 708,
+     "colorName": "Diamond White Bright",
+     "hex": "E5DEC5"
+    },
+    {
+     "id": 709,
+     "colorName": "Hyacinth Red Metallic",
+     "hex": "7A241A"
+    },
+    {
+     "id": 710,
+     "colorName": "Cavansite Blue",
+     "hex": "2e4778"
+    },
+    {
+     "id": 711,
+     "colorName": "Selenite Grey",
+     "hex": "9A9FA1"
+    },
+    {
+     "id": 712,
+     "colorName": "Polar White",
+     "hex": "c4c9bc"
+    },
+    {
+     "id": 713,
+     "colorName": "Designo Hyacinth Red",
+     "hex": "d50019"
+    }
+   ],
+   "variants": [
+    {
+     "id": 738,
+     "variantName": "220 d Style",
+     "variantSlug": "220-d-style",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "50.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/738.json"
+    },
+    {
+     "id": 739,
+     "variantName": "Celebration Edition Diesel",
+     "variantSlug": "celebration-edition-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "50.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/739.json"
+    },
+    {
+     "id": 740,
+     "variantName": "Celebration Edition Petrol",
+     "variantSlug": "celebration-edition-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "",
+     "variantPrice": "51.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/740.json"
+    },
+    {
+     "id": 741,
+     "variantName": "220 d Sport",
+     "variantSlug": "220-d-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "54.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/741.json"
+    },
+    {
+     "id": 742,
+     "variantName": "300 Sport",
+     "variantSlug": "300-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1991 cc",
+     "mileage": "",
+     "variantPrice": "54.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/742.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 116,
+   "modelName": "GLC Coupe",
+   "modelSlug": "glc-coupe",
+   "exShowroomPrice": "72.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glc-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glc-coupe/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/glc-coupe/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 749,
+     "colorName": "Obsidian Black",
+     "hex": "131C20"
+    },
+    {
+     "id": 750,
+     "colorName": "Iridium Silver",
+     "hex": "7B8186"
+    },
+    {
+     "id": 751,
+     "colorName": "Cavansite Blue",
+     "hex": "2e4778"
+    },
+    {
+     "id": 752,
+     "colorName": "Selenite Grey",
+     "hex": "9A9FA1"
+    },
+    {
+     "id": 753,
+     "colorName": "Polar White",
+     "hex": "c4c9bc"
+    }
+   ],
+   "variants": [
+    {
+     "id": 743,
+     "variantName": "43 AMG",
+     "variantSlug": "43-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "78.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/743.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 109,
+   "modelName": "GLE",
+   "modelSlug": "gle",
+   "exShowroomPrice": "96.65L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gle/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gle/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gle/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 699,
+     "colorName": "Obsidian Black",
+     "hex": "111111"
+    },
+    {
+     "id": 700,
+     "colorName": "Tenorite Grey",
+     "hex": "414047"
+    },
+    {
+     "id": 701,
+     "colorName": "Citrine Brown",
+     "hex": "43311e"
+    },
+    {
+     "id": 702,
+     "colorName": "Cavansite Blue",
+     "hex": "191830"
+    },
+    {
+     "id": 703,
+     "colorName": "Iridium Silver",
+     "hex": "969696"
+    },
+    {
+     "id": 704,
+     "colorName": "Polar White",
+     "hex": "bebfb8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 744,
+     "variantName": "250 d",
+     "variantSlug": "250-d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "66.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/744.json"
+    },
+    {
+     "id": 1313,
+     "variantName": "300d",
+     "variantSlug": "300d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "73.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1313.json"
+    },
+    {
+     "id": 745,
+     "variantName": "350 d",
+     "variantSlug": "350-d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "77.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/745.json"
+    },
+    {
+     "id": 746,
+     "variantName": "400 4MATIC",
+     "variantSlug": "400-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "77.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/746.json"
+    },
+    {
+     "id": 1314,
+     "variantName": "400d 4MATIC Hip...",
+     "variantSlug": "400d-4matic-hip",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "1.25Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1314.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 119,
+   "modelName": "GLE Coupe",
+   "modelSlug": "gle-coupe",
+   "exShowroomPrice": "99.24L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gle-coupe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gle-coupe/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gle-coupe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 760,
+     "colorName": "Obsidian Black",
+     "hex": "1a1f24"
+    },
+    {
+     "id": 761,
+     "colorName": "Polar White",
+     "hex": "e6eee5"
+    },
+    {
+     "id": 762,
+     "colorName": "Cavansite Blue",
+     "hex": "0e355a"
+    },
+    {
+     "id": 763,
+     "colorName": "Tenorite Grey",
+     "hex": "64636a"
+    }
+   ],
+   "variants": [
+    {
+     "id": 747,
+     "variantName": "43 4MATIC",
+     "variantSlug": "43-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "99.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/747.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 108,
+   "modelName": "GLS",
+   "modelSlug": "gls",
+   "exShowroomPrice": "1.32Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gls/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gls/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/gls/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 693,
+     "colorName": "Obsidian Black",
+     "hex": "0F0F0F"
+    },
+    {
+     "id": 694,
+     "colorName": "Cavansite Blue",
+     "hex": "00003e"
+    },
+    {
+     "id": 695,
+     "colorName": "Citrine Brown",
+     "hex": "43311e"
+    },
+    {
+     "id": 696,
+     "colorName": "Iridium Silver",
+     "hex": "969696"
+    },
+    {
+     "id": 697,
+     "colorName": "Diamond White Bright",
+     "hex": "F2F3F8"
+    },
+    {
+     "id": 698,
+     "colorName": "Selenite Grey",
+     "hex": "9A9FA1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 748,
+     "variantName": "400 4MATIC",
+     "variantSlug": "400-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "85.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/748.json"
+    },
+    {
+     "id": 749,
+     "variantName": "350 d",
+     "variantSlug": "350-d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "85.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/749.json"
+    },
+    {
+     "id": 750,
+     "variantName": "Grand Edition Petrol",
+     "variantSlug": "grand-edition-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "86.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/750.json"
+    },
+    {
+     "id": 751,
+     "variantName": "Grand Edition Diesel",
+     "variantSlug": "grand-edition-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "86.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/751.json"
+    },
+    {
+     "id": 752,
+     "variantName": "63 AMG",
+     "variantSlug": "63-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5461 cc",
+     "mileage": "",
+     "variantPrice": "1.92Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/752.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 425,
+   "modelName": "Maybach EQS SUV",
+   "modelSlug": "maybach-eqs-suv",
+   "exShowroomPrice": "2.28Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-eqs-suv/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-eqs-suv/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-eqs-suv/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3272,
+     "colorName": "Emerald Green",
+     "hex": "3D4947"
+    },
+    {
+     "id": 3273,
+     "colorName": "Sodalite Blue",
+     "hex": "31435F"
+    },
+    {
+     "id": 3274,
+     "colorName": "Obsidian black",
+     "hex": "131313"
+    },
+    {
+     "id": 3275,
+     "colorName": "Velvet Brown",
+     "hex": "AD9F94"
+    },
+    {
+     "id": 3276,
+     "colorName": "High-Tech Silver",
+     "hex": "D7DBDE"
+    },
+    {
+     "id": 3277,
+     "colorName": "Selenite Grey",
+     "hex": "BABCBE"
+    },
+    {
+     "id": 3278,
+     "colorName": "Opalite white bright",
+     "hex": "E1E1E1"
+    },
+    {
+     "id": 3279,
+     "colorName": "Alpine Grey",
+     "hex": "A6A5A8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2268,
+     "variantName": "680",
+     "variantSlug": "680",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "2.28Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2268.json"
+    },
+    {
+     "id": 2269,
+     "variantName": "Night Series",
+     "variantSlug": "night-series",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "2.63Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2269.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 309,
+   "modelName": "Maybach GLS",
+   "modelSlug": "maybach-gls",
+   "exShowroomPrice": "3.35Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-gls/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-gls/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-gls/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2390,
+     "colorName": "Brilliant Blue Metallic",
+     "hex": "031b51"
+    },
+    {
+     "id": 2391,
+     "colorName": "Cavansite Blue Metallic",
+     "hex": "363d4d"
+    },
+    {
+     "id": 2392,
+     "colorName": "Emerald Green Metallic",
+     "hex": "667374"
+    },
+    {
+     "id": 2393,
+     "colorName": "Iridium Silver Metallic",
+     "hex": "d4d4d6"
+    },
+    {
+     "id": 2394,
+     "colorName": "Mojave Silver Metallic",
+     "hex": "79787d"
+    },
+    {
+     "id": 2395,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "30333e"
+    },
+    {
+     "id": 2396,
+     "colorName": "Polar White (Non Metallic)",
+     "hex": "ebe9ea"
+    },
+    {
+     "id": 2397,
+     "colorName": "Selenite Silver Metallic",
+     "hex": "555962"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1566,
+     "variantName": "600 4MATIC",
+     "variantSlug": "600-4matic",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "8.5 kmpl",
+     "variantPrice": "2.47Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1566.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 365,
+   "modelName": "Maybach S-Class",
+   "modelSlug": "maybach-s-class",
+   "exShowroomPrice": "2.72Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-s-class/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-s-class/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-s-class/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2780,
+     "colorName": "Emerald Green",
+     "hex": "132a26"
+    },
+    {
+     "id": 2781,
+     "colorName": "Nautic Blue",
+     "hex": "102643"
+    },
+    {
+     "id": 2782,
+     "colorName": "designo Diamond White Bright",
+     "hex": "c5c2bf"
+    },
+    {
+     "id": 2783,
+     "colorName": "Onyx Black",
+     "hex": "120c08"
+    },
+    {
+     "id": 2784,
+     "colorName": "Obsidian Black",
+     "hex": "040405"
+    },
+    {
+     "id": 2785,
+     "colorName": "Mojave Silver",
+     "hex": "9a9697"
+    },
+    {
+     "id": 2786,
+     "colorName": "Graphite Grey",
+     "hex": "28292e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1807,
+     "variantName": "S 580 4MATIC",
+     "variantSlug": "s-580-4matic",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "3982 cc",
+     "mileage": "9.8 kmpl",
+     "variantPrice": "2.69Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1807.json"
+    },
+    {
+     "id": 1808,
+     "variantName": "S 680 4MATIC",
+     "variantSlug": "s-680-4matic",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5980 cc",
+     "mileage": "7.5 kmpl",
+     "variantPrice": "3.40Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1808.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 424,
+   "modelName": "Maybach SL 680",
+   "modelSlug": "maybach-sl-680",
+   "exShowroomPrice": "4.20Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-sl-680/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-sl-680/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/maybach-sl-680/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3270,
+     "colorName": " Garnet Red Metallic",
+     "hex": "B11B27"
+    },
+    {
+     "id": 3271,
+     "colorName": "Opalite Magno White",
+     "hex": "D6D8D9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2270,
+     "variantName": "Monogram Series",
+     "variantSlug": "monogram-series",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "3982 cc",
+     "mileage": "kmpl",
+     "variantPrice": "4.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2270.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 279,
+   "modelName": "Mercedes-Benz AMG GLC 43 Coupe",
+   "modelSlug": "mercedes-benz-amg-glc-43-coupe",
+   "exShowroomPrice": "76.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/mercedes-benz-amg-glc-43-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/mercedes-benz-amg-glc-43-coupe/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2156,
+     "colorName": "Obsidian Black",
+     "hex": "423d3b"
+    },
+    {
+     "id": 2157,
+     "colorName": "Brilliant Blue",
+     "hex": "293259"
+    },
+    {
+     "id": 2158,
+     "colorName": "Graphite Grey",
+     "hex": "504f4a"
+    },
+    {
+     "id": 2159,
+     "colorName": "Polar White",
+     "hex": "b2b8cb"
+    },
+    {
+     "id": 2160,
+     "colorName": "Designo Hyacinth Red",
+     "hex": "772820"
+    },
+    {
+     "id": 2161,
+     "colorName": "Designo Salenite Grey Magno",
+     "hex": "605f62"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1404,
+     "variantName": "AMG GLC 43 Coupe 4MATIC",
+     "variantSlug": "amg-glc-43-coupe-4matic",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "76.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1404.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 280,
+   "modelName": "Mercedes-Benz EQC",
+   "modelSlug": "mercedes-benz-eqc",
+   "exShowroomPrice": "99.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/mercedes-benz-eqc/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/mercedes-benz-eqc/01.jpeg"
+   ],
+   "colors": [],
+   "variants": [
+    {
+     "id": 1403,
+     "variantName": "EQC 400 4MATIC",
+     "variantSlug": "eqc-400-4matic",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "99.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1403.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 106,
+   "modelName": "S-Class",
+   "modelSlug": "s-class",
+   "exShowroomPrice": "1.77Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 675,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "323742"
+    },
+    {
+     "id": 676,
+     "colorName": "Iridium Silver Metallic",
+     "hex": "b9c2cb"
+    },
+    {
+     "id": 677,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 678,
+     "colorName": "Magnetite Black Metallic",
+     "hex": "0B0504"
+    },
+    {
+     "id": 679,
+     "colorName": "Diamond Silver Metallic",
+     "hex": "C3BDB0"
+    },
+    {
+     "id": 680,
+     "colorName": "Ruby Black Metallic",
+     "hex": "070A12"
+    },
+    {
+     "id": 681,
+     "colorName": "Selenite Grey Metallic",
+     "hex": "64605F"
+    },
+    {
+     "id": 682,
+     "colorName": "Emerald Green Metallic",
+     "hex": "21200C"
+    },
+    {
+     "id": 683,
+     "colorName": "Anthracite Blue Metallic",
+     "hex": "2A1605"
+    },
+    {
+     "id": 684,
+     "colorName": "Lunar Blue Metallic",
+     "hex": "4B2D22"
+    },
+    {
+     "id": 685,
+     "colorName": "Designo Diamond White Metallic",
+     "hex": "CEDDE3"
+    },
+    {
+     "id": 686,
+     "colorName": "Designo Mocha Black Metallic",
+     "hex": "23282B"
+    },
+    {
+     "id": 687,
+     "colorName": "Designo Alanite Grey Magno",
+     "hex": "75716C"
+    },
+    {
+     "id": 688,
+     "colorName": "Designo Cashmere White",
+     "hex": "D5D9DE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 753,
+     "variantName": "S 350D",
+     "variantSlug": "s-350d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "1.33Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/753.json"
+    },
+    {
+     "id": 754,
+     "variantName": "S 450",
+     "variantSlug": "s-450",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "1.37Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/754.json"
+    },
+    {
+     "id": 755,
+     "variantName": "Maybach S 560",
+     "variantSlug": "maybach-s-560",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "1.95Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/755.json"
+    },
+    {
+     "id": 756,
+     "variantName": "Maybach S 650",
+     "variantSlug": "maybach-s-650",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5980 cc",
+     "mileage": "",
+     "variantPrice": "2.73Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/756.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 310,
+   "modelName": "S-Class (W222)",
+   "modelSlug": "s-class-w222",
+   "exShowroomPrice": "2.29Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class-w222/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class-w222/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class-w222/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2398,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "323742"
+    },
+    {
+     "id": 2399,
+     "colorName": "Ruby Black Metallic",
+     "hex": "070A12"
+    },
+    {
+     "id": 2400,
+     "colorName": "Cavansite Blue Metallic",
+     "hex": "002440"
+    },
+    {
+     "id": 2401,
+     "colorName": "Anthracite Blue",
+     "hex": "1C2331"
+    },
+    {
+     "id": 2402,
+     "colorName": "Designo Diamond White Bright",
+     "hex": "fbfaf6"
+    },
+    {
+     "id": 2403,
+     "colorName": "Designo Mocha Black Metallic",
+     "hex": "0a0a0c"
+    },
+    {
+     "id": 2404,
+     "colorName": "Designo Allanite Grey Magno",
+     "hex": "50545d"
+    },
+    {
+     "id": 2405,
+     "colorName": "Designo Cashmere White Magno",
+     "hex": "eeeeec"
+    },
+    {
+     "id": 2406,
+     "colorName": "Magnetic black",
+     "hex": "111216"
+    },
+    {
+     "id": 2407,
+     "colorName": "Diamond silver",
+     "hex": "555e69"
+    },
+    {
+     "id": 2408,
+     "colorName": "Selenite Grey",
+     "hex": "30343d"
+    },
+    {
+     "id": 2409,
+     "colorName": "Emerald Green",
+     "hex": "394243"
+    },
+    {
+     "id": 2410,
+     "colorName": "Iridium Silver",
+     "hex": "c2c3c6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1567,
+     "variantName": "Maybach S 560 Maestro Edition",
+     "variantSlug": "maybach-s-560-maestro-edition",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "9.8 kmpl",
+     "variantPrice": "2.29Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1567.json"
+    },
+    {
+     "id": 1568,
+     "variantName": "Maybach S 650",
+     "variantSlug": "maybach-s-650",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5980 cc",
+     "mileage": "7.09 kmpl",
+     "variantPrice": "2.79Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1568.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 122,
+   "modelName": "S-Class Cabriolet",
+   "modelSlug": "s-class-cabriolet",
+   "exShowroomPrice": "2.33Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class-cabriolet/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class-cabriolet/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-class-cabriolet/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 773,
+     "colorName": "Selenite grey metallic",
+     "hex": "7A7D81"
+    },
+    {
+     "id": 774,
+     "colorName": "Magnetite black metallic",
+     "hex": "1D1D1D"
+    },
+    {
+     "id": 775,
+     "colorName": "Iridium silver metallic",
+     "hex": "A2A1A5"
+    },
+    {
+     "id": 776,
+     "colorName": "Cavansite blue metallic",
+     "hex": "2A2F46"
+    },
+    {
+     "id": 777,
+     "colorName": "Ruby black metallic",
+     "hex": "593534"
+    },
+    {
+     "id": 778,
+     "colorName": "Emerald green metallic",
+     "hex": "34544D"
+    },
+    {
+     "id": 779,
+     "colorName": "Anthracite blue metallic",
+     "hex": "32465B"
+    },
+    {
+     "id": 780,
+     "colorName": "Designo diamond white bright",
+     "hex": "FBFBFB"
+    },
+    {
+     "id": 781,
+     "colorName": "Designo mocha black metallic",
+     "hex": "100E0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 757,
+     "variantName": "S 500 Cabriolet",
+     "variantSlug": "s-500-cabriolet",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4663 cc",
+     "mileage": "",
+     "variantPrice": "2.33Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/757.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 120,
+   "modelName": "S-Coupe",
+   "modelSlug": "s-coupe",
+   "exShowroomPrice": "1.98Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-coupe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-coupe/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/s-coupe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 764,
+     "colorName": "Metallic Obsidian Black",
+     "hex": "181821"
+    },
+    {
+     "id": 765,
+     "colorName": "Polar White",
+     "hex": "E1E2CE"
+    },
+    {
+     "id": 766,
+     "colorName": "Cavansite Blue ",
+     "hex": "1B1D32"
+    },
+    {
+     "id": 767,
+     "colorName": "Kallaite Green",
+     "hex": "2A3C40"
+    },
+    {
+     "id": 768,
+     "colorName": "Diamond Silver",
+     "hex": "939395"
+    },
+    {
+     "id": 769,
+     "colorName": "Iridium Silver",
+     "hex": "9B9C9E"
+    },
+    {
+     "id": 770,
+     "colorName": "Designo Selenite Grey Magno  ",
+     "hex": "4C4D51"
+    },
+    {
+     "id": 771,
+     "colorName": "Designo Diamond White Bright  ",
+     "hex": "FDFDFD"
+    },
+    {
+     "id": 772,
+     "colorName": "Designo Hyacinth Red Metallic  ",
+     "hex": "8C181B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 758,
+     "variantName": "S 500",
+     "variantSlug": "s-500",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4663 cc",
+     "mileage": "",
+     "variantPrice": "1.98Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/758.json"
+    },
+    {
+     "id": 759,
+     "variantName": "S 63 AMG",
+     "variantSlug": "s-63-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "2.55Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/759.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 117,
+   "modelName": "SLC",
+   "modelSlug": "slc",
+   "exShowroomPrice": "82.86L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/slc/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/slc/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/slc/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 754,
+     "colorName": "Polar White",
+     "hex": "FAF9F4"
+    },
+    {
+     "id": 755,
+     "colorName": "Obsidian Black",
+     "hex": "111517"
+    },
+    {
+     "id": 756,
+     "colorName": "Brilliant Blue",
+     "hex": "003B70"
+    },
+    {
+     "id": 757,
+     "colorName": "Designo Hyacinth Red Metallic",
+     "hex": "81120F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 760,
+     "variantName": "43 AMG",
+     "variantSlug": "43-amg",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2996 cc",
+     "mileage": "",
+     "variantPrice": "82.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/760.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 115,
+   "modelName": "V-Class",
+   "modelSlug": "v-class",
+   "exShowroomPrice": "68.41L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/v-class/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/v-class/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mercedes-benz/v-class/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 745,
+     "colorName": "Obsidian Black Metallic",
+     "hex": "070508"
+    },
+    {
+     "id": 746,
+     "colorName": "Cavansite Blue Metallic",
+     "hex": "26315D"
+    },
+    {
+     "id": 747,
+     "colorName": "Brilliant Silver Metallic",
+     "hex": "7B8186"
+    },
+    {
+     "id": 748,
+     "colorName": "Mountain Crystal White Metallic",
+     "hex": "F8F7F4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 761,
+     "variantName": "Expression ELWB",
+     "variantSlug": "expression-elwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "68.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/761.json"
+    },
+    {
+     "id": 762,
+     "variantName": "Exclusive LWB",
+     "variantSlug": "exclusive-lwb",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2143 cc",
+     "mileage": "",
+     "variantPrice": "81.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/762.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

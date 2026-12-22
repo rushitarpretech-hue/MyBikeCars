@@ -1,0 +1,198 @@
+{
+ "id": 51,
+ "brandName": "OLA",
+ "brandSlug": "ola",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ola.jpg",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 475,
+   "modelName": "OLA S1",
+   "modelSlug": "ola-s1",
+   "exShowroomPrice": "97.71K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1551,
+     "colorName": "Red",
+     "hex": "C82F2A"
+    },
+    {
+     "id": 1552,
+     "colorName": "Blue",
+     "hex": "9DB8CD"
+    },
+    {
+     "id": 1553,
+     "colorName": "Yellow",
+     "hex": "FDD362"
+    },
+    {
+     "id": 1554,
+     "colorName": "Black",
+     "hex": "2D2A2A"
+    },
+    {
+     "id": 1555,
+     "colorName": "White",
+     "hex": "F5F4F2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 802,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "97.71K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/802.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 490,
+   "modelName": "OLA S1 Air",
+   "modelSlug": "ola-s1-air",
+   "exShowroomPrice": "80.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1-air/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1-air/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1611,
+     "colorName": "Jet Black",
+     "hex": "121212"
+    },
+    {
+     "id": 1612,
+     "colorName": "Coral Glam",
+     "hex": "C7262C"
+    },
+    {
+     "id": 1613,
+     "colorName": "Liquid Silver",
+     "hex": "877E7F"
+    },
+    {
+     "id": 1614,
+     "colorName": "Porcelain White",
+     "hex": "CBC8C1"
+    },
+    {
+     "id": 1615,
+     "colorName": "Neo Mint",
+     "hex": "506D8B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 832,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "80.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/832.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 476,
+   "modelName": "OLA S1 Pro",
+   "modelSlug": "ola-s1-pro",
+   "exShowroomPrice": "1.28L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1-pro/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1-pro/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ola/ola-s1-pro/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1556,
+     "colorName": "Red",
+     "hex": "CF302D"
+    },
+    {
+     "id": 1557,
+     "colorName": "Blue",
+     "hex": "9AB8CC"
+    },
+    {
+     "id": 1558,
+     "colorName": "Yellow",
+     "hex": "FFD46F"
+    },
+    {
+     "id": 1559,
+     "colorName": "Pink",
+     "hex": "E5B7B1"
+    },
+    {
+     "id": 1560,
+     "colorName": "Black",
+     "hex": "2D2A2A"
+    },
+    {
+     "id": 1561,
+     "colorName": "White",
+     "hex": "F5F4F2"
+    },
+    {
+     "id": 1562,
+     "colorName": "Grey",
+     "hex": "52524F"
+    },
+    {
+     "id": 1563,
+     "colorName": "Bidge",
+     "hex": "8D817A"
+    },
+    {
+     "id": 1564,
+     "colorName": "Dark Blue",
+     "hex": "2D3446"
+    },
+    {
+     "id": 1565,
+     "colorName": "Dark Grey",
+     "hex": "43413F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 803,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/803.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

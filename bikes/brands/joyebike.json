@@ -1,0 +1,199 @@
+{
+ "id": 43,
+ "brandName": "Joy e-bike",
+ "brandSlug": "joyebike",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/joyebike.jpg",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 456,
+   "modelName": "Joy e-bike Gen Nxt",
+   "modelSlug": "joy-e-bike-gen-nxt",
+   "exShowroomPrice": "68.25K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-gen-nxt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-gen-nxt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-gen-nxt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1480,
+     "colorName": "Black",
+     "hex": "202020"
+    },
+    {
+     "id": 1481,
+     "colorName": "White",
+     "hex": "F2EEEC"
+    },
+    {
+     "id": 1482,
+     "colorName": "Red",
+     "hex": "A71D2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 773,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "68.25K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/773.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 455,
+   "modelName": "Joy e-bike Glob",
+   "modelSlug": "joy-e-bike-glob",
+   "exShowroomPrice": "69.75K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-glob/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-glob/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-glob/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1479,
+     "colorName": "Silver",
+     "hex": "BCC0C2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 774,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "69.75K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/774.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 454,
+   "modelName": "Joy e-bike Honeybee",
+   "modelSlug": "joy-e-bike-honeybee",
+   "exShowroomPrice": "42.20K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-honeybee/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-honeybee/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-honeybee/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1478,
+     "colorName": "Blue",
+     "hex": "458BA7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 775,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "42.20K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/775.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 453,
+   "modelName": "Joy e-bike Monster",
+   "modelSlug": "joy-e-bike-monster",
+   "exShowroomPrice": "99.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-monster/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-monster/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-monster/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1476,
+     "colorName": "Black",
+     "hex": "090909"
+    },
+    {
+     "id": 1477,
+     "colorName": "Red",
+     "hex": "F90132"
+    }
+   ],
+   "variants": [
+    {
+     "id": 776,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "99.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/776.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 457,
+   "modelName": "Joy e-bike Wolf",
+   "modelSlug": "joy-e-bike-wolf",
+   "exShowroomPrice": "72.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-wolf/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-wolf/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/joyebike/joy-e-bike-wolf/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1483,
+     "colorName": "Black and Red",
+     "hex": "454545/F90132"
+    }
+   ],
+   "variants": [
+    {
+     "id": 777,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "72.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/777.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

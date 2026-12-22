@@ -1,0 +1,2267 @@
+{
+ "id": 14,
+ "brandName": "Audi",
+ "brandSlug": "audi",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/audi.png",
+ "modelCount": 27,
+ "models": [
+  {
+   "id": 132,
+   "modelName": "A3",
+   "modelSlug": "a3",
+   "exShowroomPrice": "33.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 830,
+     "colorName": "Glacier White Metallic",
+     "hex": "EEEDF6"
+    },
+    {
+     "id": 831,
+     "colorName": "Cosmos Blue",
+     "hex": "1C3747"
+    },
+    {
+     "id": 832,
+     "colorName": "Florett Silver Metallic",
+     "hex": "C1C3C5"
+    },
+    {
+     "id": 833,
+     "colorName": "Tango Red",
+     "hex": "A11F24"
+    },
+    {
+     "id": 834,
+     "colorName": "Brilliant Black",
+     "hex": "010101"
+    }
+   ],
+   "variants": [
+    {
+     "id": 804,
+     "variantName": "35 TFSI Premium Plus",
+     "variantSlug": "35-tfsi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "",
+     "variantPrice": "33.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/804.json"
+    },
+    {
+     "id": 805,
+     "variantName": "35 TDI Premium Plus",
+     "variantSlug": "35-tdi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "20.37 kmpl",
+     "variantPrice": "34.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/805.json"
+    },
+    {
+     "id": 806,
+     "variantName": "35 TFSI Technology",
+     "variantSlug": "35-tfsi-technology",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "",
+     "variantPrice": "35.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/806.json"
+    },
+    {
+     "id": 807,
+     "variantName": "35 TDI Technology",
+     "variantSlug": "35-tdi-technology",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "20.37 kmpl",
+     "variantPrice": "36.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/807.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 135,
+   "modelName": "A3 Cabriolet",
+   "modelSlug": "a3-cabriolet",
+   "exShowroomPrice": "50.35L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a3-cabriolet/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a3-cabriolet/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a3-cabriolet/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 850,
+     "colorName": "Brilliant Black",
+     "hex": "221f20"
+    },
+    {
+     "id": 851,
+     "colorName": "Beluga Brown Metallic",
+     "hex": "3b2116"
+    },
+    {
+     "id": 852,
+     "colorName": "Daytona Grey",
+     "hex": "44494a"
+    },
+    {
+     "id": 853,
+     "colorName": "Monsoon Grey Metallic",
+     "hex": "3b4749"
+    },
+    {
+     "id": 854,
+     "colorName": "Glacier White Metallic",
+     "hex": "eef1ef"
+    },
+    {
+     "id": 855,
+     "colorName": "Ibis White",
+     "hex": "EDEDDA"
+    },
+    {
+     "id": 856,
+     "colorName": "Vegas Yellow",
+     "hex": "D1AD53"
+    },
+    {
+     "id": 857,
+     "colorName": "Mythos Black",
+     "hex": "010101"
+    },
+    {
+     "id": 858,
+     "colorName": "Cosmos Blue",
+     "hex": "13426B"
+    },
+    {
+     "id": 859,
+     "colorName": "Ara Blue Crystal",
+     "hex": "036398"
+    },
+    {
+     "id": 860,
+     "colorName": "Floret Silver Metallic",
+     "hex": "C1C3C5"
+    },
+    {
+     "id": 861,
+     "colorName": "Nano Grey",
+     "hex": "1B2A2A"
+    },
+    {
+     "id": 862,
+     "colorName": "Tango Red",
+     "hex": "96141D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 808,
+     "variantName": "35 TFSI",
+     "variantSlug": "35-tfsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "50.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/808.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 130,
+   "modelName": "A4",
+   "modelSlug": "a4",
+   "exShowroomPrice": "46.02L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a4/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a4/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a4/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 819,
+     "colorName": "Ibis White",
+     "hex": "F5F6F1"
+    },
+    {
+     "id": 820,
+     "colorName": "Mythos Black Metallic",
+     "hex": "0A0D12"
+    },
+    {
+     "id": 821,
+     "colorName": "Floret Silver Metallic",
+     "hex": "B2BCBE"
+    },
+    {
+     "id": 822,
+     "colorName": "Moonshine Blue Metallic",
+     "hex": "122E3B"
+    },
+    {
+     "id": 823,
+     "colorName": "Tango Red Metallic",
+     "hex": "B1282F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 809,
+     "variantName": "30 TFSI Premium Plus",
+     "variantSlug": "30-tfsi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "17.84 kmpl",
+     "variantPrice": "41.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/809.json"
+    },
+    {
+     "id": 810,
+     "variantName": "35 TDI Premium Plus",
+     "variantSlug": "35-tdi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.84 kmpl",
+     "variantPrice": "43.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/810.json"
+    },
+    {
+     "id": 811,
+     "variantName": "30 TFSI Technology Pack",
+     "variantSlug": "30-tfsi-technology-pack",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "17.84 kmpl",
+     "variantPrice": "45.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/811.json"
+    },
+    {
+     "id": 812,
+     "variantName": "35 TDI Technology",
+     "variantSlug": "35-tdi-technology",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.84 kmpl",
+     "variantPrice": "46.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/812.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 136,
+   "modelName": "A5",
+   "modelSlug": "a5",
+   "exShowroomPrice": "60.42L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a5/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a5/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a5/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 863,
+     "colorName": "Daytona Grey pearl effect",
+     "hex": "3c4548"
+    },
+    {
+     "id": 864,
+     "colorName": "Moonlight Blue Metallic",
+     "hex": "001834"
+    },
+    {
+     "id": 865,
+     "colorName": "Matador Red Metallic",
+     "hex": "6A0110"
+    },
+    {
+     "id": 866,
+     "colorName": "Gotland Green Metallic",
+     "hex": "12332F"
+    },
+    {
+     "id": 867,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "002756"
+    },
+    {
+     "id": 868,
+     "colorName": "Floret Silver Metallic",
+     "hex": "A0AAB0"
+    },
+    {
+     "id": 869,
+     "colorName": "Argus Brown Metallic",
+     "hex": "362C28"
+    }
+   ],
+   "variants": [
+    {
+     "id": 813,
+     "variantName": "Sportback",
+     "variantSlug": "sportback",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "60.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/813.json"
+    },
+    {
+     "id": 814,
+     "variantName": "S5",
+     "variantSlug": "s5",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "13.57 kmpl",
+     "variantPrice": "72.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/814.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 140,
+   "modelName": "A5 Cabriolet",
+   "modelSlug": "a5-cabriolet",
+   "exShowroomPrice": "69.24L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a5-cabriolet/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a5-cabriolet/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a5-cabriolet/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 893,
+     "colorName": "Brilliant Black",
+     "hex": "000001"
+    },
+    {
+     "id": 894,
+     "colorName": "Ibis White",
+     "hex": "F8F7F3"
+    },
+    {
+     "id": 895,
+     "colorName": "Argus Brown",
+     "hex": "382B22"
+    },
+    {
+     "id": 896,
+     "colorName": "Floret Silver",
+     "hex": "94999C"
+    },
+    {
+     "id": 897,
+     "colorName": "Glacier White",
+     "hex": "DADEDF"
+    },
+    {
+     "id": 898,
+     "colorName": "Gotland green",
+     "hex": "000F05"
+    },
+    {
+     "id": 899,
+     "colorName": "Manhattan Gray",
+     "hex": "111717"
+    },
+    {
+     "id": 900,
+     "colorName": "Matador Red",
+     "hex": "450102"
+    },
+    {
+     "id": 901,
+     "colorName": "Monsoon Gray",
+     "hex": "3E494B"
+    },
+    {
+     "id": 902,
+     "colorName": "Moonlight Blue",
+     "hex": "001D2B"
+    },
+    {
+     "id": 903,
+     "colorName": "Mythos Black",
+     "hex": "000000"
+    },
+    {
+     "id": 904,
+     "colorName": "Scuba Blue",
+     "hex": "002343"
+    },
+    {
+     "id": 905,
+     "colorName": "Tango Red",
+     "hex": "790B04"
+    },
+    {
+     "id": 906,
+     "colorName": "Daytona Gray Pearlescent",
+     "hex": "313536"
+    },
+    {
+     "id": 907,
+     "colorName": "Tofana White",
+     "hex": "EBEDEA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 815,
+     "variantName": "2.0 TDI",
+     "variantSlug": "20-tdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.2 kmpl",
+     "variantPrice": "69.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/815.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 131,
+   "modelName": "A6",
+   "modelSlug": "a6",
+   "exShowroomPrice": "64.39L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a6/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a6/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a6/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 824,
+     "colorName": "Ibis White",
+     "hex": "f1f3e8"
+    },
+    {
+     "id": 825,
+     "colorName": "Mysthos Black Metallic",
+     "hex": "0d1a20"
+    },
+    {
+     "id": 826,
+     "colorName": "Dakota Grey Metallic",
+     "hex": "646057"
+    },
+    {
+     "id": 827,
+     "colorName": "Garnet Red",
+     "hex": "991523"
+    },
+    {
+     "id": 828,
+     "colorName": "Floret Silver Metallic",
+     "hex": "9aa7ad"
+    },
+    {
+     "id": 829,
+     "colorName": "Moonlight Blue Metallic",
+     "hex": "1c333b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 816,
+     "variantName": "35 TFSI Matrix",
+     "variantSlug": "35-tfsi-matrix",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "",
+     "variantPrice": "55.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/816.json"
+    },
+    {
+     "id": 817,
+     "variantName": "35 TDI Matrix",
+     "variantSlug": "35-tdi-matrix",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "16.66 kmpl",
+     "variantPrice": "56.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/817.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 256,
+   "modelName": "A8 L",
+   "modelSlug": "a8-l",
+   "exShowroomPrice": "1.34Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a8-l/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a8-l/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/a8-l/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2026,
+     "colorName": "Brilliant Black",
+     "hex": "160c0a"
+    },
+    {
+     "id": 2027,
+     "colorName": "Floret Silver Metallic",
+     "hex": "babec1"
+    },
+    {
+     "id": 2028,
+     "colorName": "Glacier White Metallic",
+     "hex": "d1dad7"
+    },
+    {
+     "id": 2029,
+     "colorName": "Monsoon Gray Metallic",
+     "hex": "4d585a"
+    },
+    {
+     "id": 2030,
+     "colorName": "Moonlight Blue Metallic",
+     "hex": "0a2632"
+    },
+    {
+     "id": 2031,
+     "colorName": "Myth Black Metallic",
+     "hex": "091717"
+    },
+    {
+     "id": 2032,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "0a264d"
+    },
+    {
+     "id": 2033,
+     "colorName": "Seville Red Metallic",
+     "hex": "1e0c1c"
+    },
+    {
+     "id": 2034,
+     "colorName": "Terra Gray Metallic",
+     "hex": "5d6268"
+    },
+    {
+     "id": 2035,
+     "colorName": "Vesuvius Gray Metallic",
+     "hex": "212d32"
+    },
+    {
+     "id": 2036,
+     "colorName": "Daytona Gray Pearlescent",
+     "hex": "525657"
+    },
+    {
+     "id": 2037,
+     "colorName": "Impala Beige Pearlescent",
+     "hex": "ccb997"
+    },
+    {
+     "id": 2038,
+     "colorName": "Quantumgrau",
+     "hex": "656660"
+    },
+    {
+     "id": 2039,
+     "colorName": "Suzukagrau Metallic",
+     "hex": "d6dadd"
+    },
+    {
+     "id": 2040,
+     "colorName": "Ipanemabraun Metallic",
+     "hex": "a05b1f"
+    },
+    {
+     "id": 2041,
+     "colorName": "Teakbraun Metallic",
+     "hex": "4c301a"
+    },
+    {
+     "id": 2042,
+     "colorName": "Goodwoodgrun Perleffekt",
+     "hex": "13331e"
+    },
+    {
+     "id": 2043,
+     "colorName": "Misanorot Perleffekt",
+     "hex": "d72126"
+    },
+    {
+     "id": 2044,
+     "colorName": "Kirschschwarz Perleffekt",
+     "hex": "0b0415"
+    },
+    {
+     "id": 2045,
+     "colorName": "Sandbeige Perleffekt",
+     "hex": "d2bd97"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1316,
+     "variantName": "55 TFSI",
+     "variantSlug": "55-tfsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "1.56Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1316.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 287,
+   "modelName": "Audi Q2",
+   "modelSlug": "audi-q2",
+   "exShowroomPrice": "35.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/audi-q2/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/audi-q2/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2225,
+     "colorName": "Tango Red Metallic",
+     "hex": "ad1922"
+    },
+    {
+     "id": 2226,
+     "colorName": "Quantum Gray Metallic",
+     "hex": "5c5d58"
+    },
+    {
+     "id": 2227,
+     "colorName": "Nano Gray Metallic",
+     "hex": "2c302f"
+    },
+    {
+     "id": 2228,
+     "colorName": "Mythos Black Metallic",
+     "hex": "11110c"
+    },
+    {
+     "id": 2229,
+     "colorName": "Arabian Blue Crystal",
+     "hex": "0062a4"
+    },
+    {
+     "id": 2230,
+     "colorName": "Daytona Gray Pearl Effect",
+     "hex": "424748"
+    },
+    {
+     "id": 2231,
+     "colorName": "Floret Silver Metallic",
+     "hex": "bbc0c3"
+    },
+    {
+     "id": 2232,
+     "colorName": "Ibis White",
+     "hex": "f5f7ef"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1418,
+     "variantName": "Q2 Standard 40 TFSI quattro",
+     "variantSlug": "q2-standard-40-tfsi-quattro",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "35.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1418.json"
+    },
+    {
+     "id": 1419,
+     "variantName": "Q2 Premium 40 TFSI quattro",
+     "variantSlug": "q2-premium-40-tfsi-quattro",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "40.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1419.json"
+    },
+    {
+     "id": 1420,
+     "variantName": "Q2 Premium Plus I 40 TFSI quattro",
+     "variantSlug": "q2-premium-plus-i-40-tfsi-quattro",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "44.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1420.json"
+    },
+    {
+     "id": 1421,
+     "variantName": "Q2 Premium Plus II 40 TFSI quattro",
+     "variantSlug": "q2-premium-plus-ii-40-tfsi-quattro",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "45.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1421.json"
+    },
+    {
+     "id": 1422,
+     "variantName": "Q2 Technology 40 TFSI quattro",
+     "variantSlug": "q2-technology-40-tfsi-quattro",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "48.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1422.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 274,
+   "modelName": "Audi RS Q8",
+   "modelSlug": "audi-rs-q8",
+   "exShowroomPrice": "2.07Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/audi-rs-q8/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/audi-rs-q8/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2128,
+     "colorName": "Deep Black",
+     "hex": "060304"
+    },
+    {
+     "id": 2129,
+     "colorName": "Dragon Orange Metallic",
+     "hex": "DC7304"
+    },
+    {
+     "id": 2130,
+     "colorName": "Floret Silver Metallic",
+     "hex": "A8ADB0"
+    },
+    {
+     "id": 2131,
+     "colorName": "Galaxy Blue Metallic",
+     "hex": "06343B"
+    },
+    {
+     "id": 2132,
+     "colorName": "Glacier White Metallic",
+     "hex": "EAEAE8"
+    },
+    {
+     "id": 2133,
+     "colorName": "Matador Red Metallic",
+     "hex": "AF2D1F"
+    },
+    {
+     "id": 2134,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "1B3D76"
+    },
+    {
+     "id": 2135,
+     "colorName": "Orca Black Metallic",
+     "hex": "24292C"
+    },
+    {
+     "id": 2136,
+     "colorName": "Daytona Grey Pearl Effect",
+     "hex": "494D4E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1379,
+     "variantName": "RS Q8 4.0L TFSI",
+     "variantSlug": "rs-q8-40l-tfsi",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "8.26 kmpl",
+     "variantPrice": "2.07Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1379.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 319,
+   "modelName": "e-tron",
+   "modelSlug": "e-tron",
+   "exShowroomPrice": "1.02Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2466,
+     "colorName": "Catalunya Red Metallic",
+     "hex": "D92810"
+    },
+    {
+     "id": 2467,
+     "colorName": "Floret Silver Metallic",
+     "hex": "B9BDC0"
+    },
+    {
+     "id": 2468,
+     "colorName": "Galaxy Blue Metallic",
+     "hex": "0A4748"
+    },
+    {
+     "id": 2469,
+     "colorName": "Glacier White Metallic",
+     "hex": "C5CAC4"
+    },
+    {
+     "id": 2470,
+     "colorName": "Mythos Black Metallic",
+     "hex": "0C1818"
+    },
+    {
+     "id": 2471,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "152D56"
+    },
+    {
+     "id": 2472,
+     "colorName": "Siam Beige Metallic",
+     "hex": "DFDDD8"
+    },
+    {
+     "id": 2473,
+     "colorName": "Typhoon Gray Metallic",
+     "hex": "676767"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1569,
+     "variantName": "50",
+     "variantSlug": "50",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.01Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1569.json"
+    },
+    {
+     "id": 1570,
+     "variantName": "55",
+     "variantSlug": "55",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.17Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1570.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 318,
+   "modelName": "e-tron GT",
+   "modelSlug": "e-tron-gt",
+   "exShowroomPrice": "1.72Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron-gt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron-gt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron-gt/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2457,
+     "colorName": "Ibis White",
+     "hex": "e7e9ec"
+    },
+    {
+     "id": 2458,
+     "colorName": "Ascari Blue Metallic",
+     "hex": "044176"
+    },
+    {
+     "id": 2459,
+     "colorName": "Floret Silver Metallic",
+     "hex": "7b7c84"
+    },
+    {
+     "id": 2460,
+     "colorName": "Kemora Grey Metallic",
+     "hex": "a7bbd0"
+    },
+    {
+     "id": 2461,
+     "colorName": "Mythos Black Metallic",
+     "hex": "000000"
+    },
+    {
+     "id": 2462,
+     "colorName": "Suzuka Grey Metallic",
+     "hex": "dbe0e4"
+    },
+    {
+     "id": 2463,
+     "colorName": "Tactics Green Metallic",
+     "hex": "c5b378"
+    },
+    {
+     "id": 2464,
+     "colorName": "Tango Red Metallic",
+     "hex": "e20000"
+    },
+    {
+     "id": 2465,
+     "colorName": "Daytona Gray Pearl Effect",
+     "hex": "4b4a4e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1571,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.80Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1571.json"
+    },
+    {
+     "id": 1572,
+     "variantName": "RS",
+     "variantSlug": "rs",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.05Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1572.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 320,
+   "modelName": "e-tron Sportback",
+   "modelSlug": "e-tron-sportback",
+   "exShowroomPrice": "1.20Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron-sportback/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron-sportback/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/e-tron-sportback/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2474,
+     "colorName": "Catalunya Red Metallic",
+     "hex": "D92810"
+    },
+    {
+     "id": 2475,
+     "colorName": "Floret Silver Metallic",
+     "hex": "B9BDC0"
+    },
+    {
+     "id": 2476,
+     "colorName": "Galaxy Blue Metallic",
+     "hex": "0A4748"
+    },
+    {
+     "id": 2477,
+     "colorName": "Glacier White Metallic",
+     "hex": "C5CAC4"
+    },
+    {
+     "id": 2478,
+     "colorName": "Mythos Black Metallic",
+     "hex": "0C1818"
+    },
+    {
+     "id": 2479,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "152D56"
+    },
+    {
+     "id": 2480,
+     "colorName": "Siam Beige Metallic",
+     "hex": "DFDDD8"
+    },
+    {
+     "id": 2481,
+     "colorName": "Typhoon Gray Metallic",
+     "hex": "676767"
+    },
+    {
+     "id": 2482,
+     "colorName": "Plasma Blue Metallic",
+     "hex": "2C3651"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1573,
+     "variantName": "55",
+     "variantSlug": "55",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.19Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1573.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 129,
+   "modelName": "Q3",
+   "modelSlug": "q3",
+   "exShowroomPrice": "44.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 814,
+     "colorName": "Cortina White",
+     "hex": "F2F1EE"
+    },
+    {
+     "id": 815,
+     "colorName": "Floret Silver",
+     "hex": "BBBEC3"
+    },
+    {
+     "id": 816,
+     "colorName": "Mythos Black",
+     "hex": "0A171D"
+    },
+    {
+     "id": 817,
+     "colorName": "Misano Red",
+     "hex": "DA3038"
+    },
+    {
+     "id": 818,
+     "colorName": "Hainan Blue",
+     "hex": "00769E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 818,
+     "variantName": "30 TFSI Premium",
+     "variantSlug": "30-tfsi-premium",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "16.9 kmpl",
+     "variantPrice": "34.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/818.json"
+    },
+    {
+     "id": 819,
+     "variantName": "30 TDI Premium FWD",
+     "variantSlug": "30-tdi-premium-fwd",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "18.51 kmpl",
+     "variantPrice": "36.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/819.json"
+    },
+    {
+     "id": 820,
+     "variantName": "35 TDI quattro Premium Plus",
+     "variantSlug": "35-tdi-quattro-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "15.17 kmpl",
+     "variantPrice": "39.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/820.json"
+    },
+    {
+     "id": 821,
+     "variantName": "35 TDI quattro Technology",
+     "variantSlug": "35-tdi-quattro-technology",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "15.17 kmpl",
+     "variantPrice": "42.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/821.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 378,
+   "modelName": "Q3 Sportback",
+   "modelSlug": "q3-sportback",
+   "exShowroomPrice": "54.76L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q3-sportback/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q3-sportback/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q3-sportback/02.png"
+   ],
+   "colors": [
+    {
+     "id": 2861,
+     "colorName": "Turbo Blue",
+     "hex": "115476"
+    },
+    {
+     "id": 2862,
+     "colorName": "Glacier White Metallic",
+     "hex": "E7E9ED"
+    },
+    {
+     "id": 2863,
+     "colorName": "Chronos Grey Metallic",
+     "hex": "4F504D"
+    },
+    {
+     "id": 2864,
+     "colorName": "Mythos Black Metallic",
+     "hex": "121215"
+    },
+    {
+     "id": 2865,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "0A1031"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1916,
+     "variantName": "Technology Plus S-line",
+     "variantSlug": "technology-plus-s-line",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "kmpl",
+     "variantPrice": "51.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1916.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 137,
+   "modelName": "Q5",
+   "modelSlug": "q5",
+   "exShowroomPrice": "65.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q5/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q5/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q5/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 870,
+     "colorName": "Mythos Black Metallic",
+     "hex": "151515"
+    },
+    {
+     "id": 871,
+     "colorName": "Ibis White",
+     "hex": "e4e4e2"
+    },
+    {
+     "id": 872,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "1d5d8b"
+    },
+    {
+     "id": 873,
+     "colorName": "Floret Silver Metallic",
+     "hex": "cdc7b7"
+    },
+    {
+     "id": 874,
+     "colorName": "Monsoon Grey Metallic",
+     "hex": "494d4e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 822,
+     "variantName": "45 TFSI Premium Plus",
+     "variantSlug": "45-tfsi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "12.44 kmpl",
+     "variantPrice": "55.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/822.json"
+    },
+    {
+     "id": 823,
+     "variantName": "35 TDI Premium Plus",
+     "variantSlug": "35-tdi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "",
+     "variantPrice": "58.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/823.json"
+    },
+    {
+     "id": 824,
+     "variantName": "35 TDI Technology",
+     "variantSlug": "35-tdi-technology",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "",
+     "variantPrice": "59.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/824.json"
+    },
+    {
+     "id": 825,
+     "variantName": "45 TFSI Technology",
+     "variantSlug": "45-tfsi-technology",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "12.44 kmpl",
+     "variantPrice": "59.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/825.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 133,
+   "modelName": "Q7",
+   "modelSlug": "q7",
+   "exShowroomPrice": "88.66L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q7/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q7/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q7/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 835,
+     "colorName": "Carrara white",
+     "hex": "CCD0CF"
+    },
+    {
+     "id": 836,
+     "colorName": "Floret Silver",
+     "hex": "BCBFC4"
+    },
+    {
+     "id": 837,
+     "colorName": "Orca Black",
+     "hex": "090C11"
+    },
+    {
+     "id": 838,
+     "colorName": "Graphite grey",
+     "hex": "5F6362"
+    },
+    {
+     "id": 839,
+     "colorName": "Ink Blue",
+     "hex": "000D2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 826,
+     "variantName": "40 TFSI Premium Plus",
+     "variantSlug": "40-tfsi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "11.68 kmpl",
+     "variantPrice": "73.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/826.json"
+    },
+    {
+     "id": 827,
+     "variantName": "45 TDI Premium Plus",
+     "variantSlug": "45-tdi-premium-plus",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2967 cc",
+     "mileage": "14.75 kmpl",
+     "variantPrice": "77.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/827.json"
+    },
+    {
+     "id": 828,
+     "variantName": "40 TFSI Technology Pack",
+     "variantSlug": "40-tfsi-technology-pack",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "11.68 kmpl",
+     "variantPrice": "81.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/828.json"
+    },
+    {
+     "id": 829,
+     "variantName": "45 TDI Technology Pack",
+     "variantSlug": "45-tdi-technology-pack",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2967 cc",
+     "mileage": "14.75 kmpl",
+     "variantPrice": "85.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/829.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 247,
+   "modelName": "Q8",
+   "modelSlug": "q8",
+   "exShowroomPrice": "1.07Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1955,
+     "colorName": "Carrara White",
+     "hex": "ECEEE9"
+    },
+    {
+     "id": 1956,
+     "colorName": "Deep Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1957,
+     "colorName": "Argus Brown Metallic",
+     "hex": "3D3027"
+    },
+    {
+     "id": 1958,
+     "colorName": "Barrique Brown Metallic",
+     "hex": "482B22"
+    },
+    {
+     "id": 1959,
+     "colorName": "Cobra Beige Metallic",
+     "hex": "C6B098"
+    },
+    {
+     "id": 1960,
+     "colorName": "Dragon Orange Metallic",
+     "hex": "D76E03"
+    },
+    {
+     "id": 1961,
+     "colorName": "Floret Silver Metallic",
+     "hex": "A9ADB0"
+    },
+    {
+     "id": 1962,
+     "colorName": "Galaxy Blue Metallic",
+     "hex": "116769"
+    },
+    {
+     "id": 1963,
+     "colorName": "Glacier White Metallic",
+     "hex": "C8CDC9"
+    },
+    {
+     "id": 1964,
+     "colorName": "Matador Red Metallic",
+     "hex": "650B17"
+    },
+    {
+     "id": 1965,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "1A294A"
+    },
+    {
+     "id": 1966,
+     "colorName": "Orca Black Metallic",
+     "hex": "0D1114"
+    },
+    {
+     "id": 1967,
+     "colorName": "Samurai Gray Metallic",
+     "hex": "485359"
+    },
+    {
+     "id": 1968,
+     "colorName": "Vicuna Beige Metallic",
+     "hex": "BBB2A1"
+    },
+    {
+     "id": 1969,
+     "colorName": "Daytona Gray Pearlescent",
+     "hex": "4B4F50"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1255,
+     "variantName": "55 TFSI quattro",
+     "variantSlug": "55-tfsi-quattro",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "1.34Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1255.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 379,
+   "modelName": "Q8 e-tron",
+   "modelSlug": "q8-e-tron",
+   "exShowroomPrice": "1.15Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8-e-tron/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8-e-tron/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8-e-tron/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2866,
+     "colorName": "Magnet Gray",
+     "hex": "3e3f44"
+    },
+    {
+     "id": 2867,
+     "colorName": "Chronos Gray Metallic",
+     "hex": "545653"
+    },
+    {
+     "id": 2868,
+     "colorName": "Glacier White Metallic",
+     "hex": "e0e4e5"
+    },
+    {
+     "id": 2869,
+     "colorName": "Madeira Brown Metallic",
+     "hex": "372e2f"
+    },
+    {
+     "id": 2870,
+     "colorName": "Manhattan Gray Metallic",
+     "hex": "1f262c"
+    },
+    {
+     "id": 2871,
+     "colorName": "Mythos Black Metallic",
+     "hex": "030303"
+    },
+    {
+     "id": 2872,
+     "colorName": "Plasma Blue Metallic",
+     "hex": "2a3c50"
+    },
+    {
+     "id": 2873,
+     "colorName": "Siam Beige Metallic",
+     "hex": "9f9b8e"
+    },
+    {
+     "id": 2874,
+     "colorName": "Soneira Red Metallic",
+     "hex": "eb0404"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1917,
+     "variantName": "50",
+     "variantSlug": "50",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.14Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1917.json"
+    },
+    {
+     "id": 1918,
+     "variantName": "55",
+     "variantSlug": "55",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.26Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1918.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 381,
+   "modelName": "Q8 Sportback e-tron",
+   "modelSlug": "q8-sportback-e-tron",
+   "exShowroomPrice": "1.19Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8-sportback-e-tron/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8-sportback-e-tron/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/q8-sportback-e-tron/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2882,
+     "colorName": "Magnet Gray",
+     "hex": "3e3f44"
+    },
+    {
+     "id": 2883,
+     "colorName": "Chronos Gray Metallic",
+     "hex": "545653"
+    },
+    {
+     "id": 2884,
+     "colorName": "Glacier White Metallic",
+     "hex": "e0e4e5"
+    },
+    {
+     "id": 2885,
+     "colorName": "Madeira Brown Metallic",
+     "hex": "372e2f"
+    },
+    {
+     "id": 2886,
+     "colorName": "Manhattan Gray Metallic",
+     "hex": "1f262c"
+    },
+    {
+     "id": 2887,
+     "colorName": "Mythos Black Metallic",
+     "hex": "030303"
+    },
+    {
+     "id": 2888,
+     "colorName": "Plasma Blue Metallic",
+     "hex": "2a3c50"
+    },
+    {
+     "id": 2889,
+     "colorName": "Siam Beige Metallic",
+     "hex": "9f9b8e"
+    },
+    {
+     "id": 2890,
+     "colorName": "Soneira Red Metallic",
+     "hex": "eb0404"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1919,
+     "variantName": "50",
+     "variantSlug": "50",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.18Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1919.json"
+    },
+    {
+     "id": 1920,
+     "variantName": "55",
+     "variantSlug": "55",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1920.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 134,
+   "modelName": "R8",
+   "modelSlug": "r8",
+   "exShowroomPrice": "2.72Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/r8/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/r8/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/r8/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 840,
+     "colorName": "Vegas Yellow",
+     "hex": "FAB802"
+    },
+    {
+     "id": 841,
+     "colorName": "Ibis White",
+     "hex": "EEEEEE"
+    },
+    {
+     "id": 842,
+     "colorName": "Dynamite Red",
+     "hex": "CC161B"
+    },
+    {
+     "id": 843,
+     "colorName": "Floret Silver",
+     "hex": "C7C7C7"
+    },
+    {
+     "id": 844,
+     "colorName": "Camouflage Green",
+     "hex": "413F30"
+    },
+    {
+     "id": 845,
+     "colorName": "Daytona Grey",
+     "hex": "424645"
+    },
+    {
+     "id": 846,
+     "colorName": "Suzuka Grey",
+     "hex": "d3d5d6"
+    },
+    {
+     "id": 847,
+     "colorName": "Mythos Black",
+     "hex": "1F1F1F"
+    },
+    {
+     "id": 848,
+     "colorName": "Tango Red",
+     "hex": "8F121E"
+    },
+    {
+     "id": 849,
+     "colorName": "Macaw Blue",
+     "hex": "004E74"
+    }
+   ],
+   "variants": [
+    {
+     "id": 830,
+     "variantName": "5.2 V10 Plus",
+     "variantSlug": "52-v10-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "6.71 kmpl",
+     "variantPrice": "2.72Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/830.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 380,
+   "modelName": "RS Q8",
+   "modelSlug": "rs-q8",
+   "exShowroomPrice": "2.22Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs-q8/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs-q8/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs-q8/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2875,
+     "colorName": "Dragon Orange Metallic",
+     "hex": "DC7304"
+    },
+    {
+     "id": 2876,
+     "colorName": "Waitomo Blue Metallic",
+     "hex": "172840"
+    },
+    {
+     "id": 2877,
+     "colorName": "Glacier White Metallic",
+     "hex": "EAEAE8"
+    },
+    {
+     "id": 2878,
+     "colorName": "Matador Red Metallic",
+     "hex": "AF2D1F"
+    },
+    {
+     "id": 2879,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "1B3D76"
+    },
+    {
+     "id": 2880,
+     "colorName": "Mythos Black Metallic",
+     "hex": "24292C"
+    },
+    {
+     "id": 2881,
+     "colorName": "Nardo Gray",
+     "hex": "54575e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1921,
+     "variantName": "4.0L TFSI",
+     "variantSlug": "40l-tfsi",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "2.22Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1921.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 430,
+   "modelName": "RS Q8 Performance",
+   "modelSlug": "rs-q8-performance",
+   "exShowroomPrice": "2.49Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs-q8-performance/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs-q8-performance/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs-q8-performance/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3299,
+     "colorName": "Mythos Black Metallic",
+     "hex": "24292C"
+    },
+    {
+     "id": 3300,
+     "colorName": "Glacier White Metallic",
+     "hex": "EAEAE8"
+    },
+    {
+     "id": 3301,
+     "colorName": "Chili Red Metallic",
+     "hex": "D92810"
+    },
+    {
+     "id": 3302,
+     "colorName": "Sakhir Gold Metallic",
+     "hex": "A28961"
+    },
+    {
+     "id": 3303,
+     "colorName": "Satellite Silver Metallic",
+     "hex": "B9BDC0"
+    },
+    {
+     "id": 3304,
+     "colorName": "Waitomo Blue Metallic",
+     "hex": "0F2238"
+    },
+    {
+     "id": 3305,
+     "colorName": "Ascari Blue Metallic",
+     "hex": "788B99"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2282,
+     "variantName": "4.0L TFSI",
+     "variantSlug": "40l-tfsi",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "3996 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.49Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2282.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 141,
+   "modelName": "RS5",
+   "modelSlug": "rs5",
+   "exShowroomPrice": "1.13Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs5/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs5/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs5/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 908,
+     "colorName": "Nardo Gray",
+     "hex": "50545D"
+    },
+    {
+     "id": 909,
+     "colorName": "Floret Silver Metallic",
+     "hex": "BEBEC0"
+    },
+    {
+     "id": 910,
+     "colorName": "Glacier White Metallic",
+     "hex": "EEF3F7"
+    },
+    {
+     "id": 911,
+     "colorName": "Mythos Black Metallic",
+     "hex": "1C1D21"
+    },
+    {
+     "id": 912,
+     "colorName": "Navarra Blue Metallic",
+     "hex": "09152E"
+    },
+    {
+     "id": 913,
+     "colorName": "Sonoma Green Metallic",
+     "hex": "2A3626"
+    },
+    {
+     "id": 914,
+     "colorName": "Daytona Gray Pearlescent",
+     "hex": "484C4B"
+    },
+    {
+     "id": 915,
+     "colorName": "Misano Red Pearlescent",
+     "hex": "9E0B16"
+    }
+   ],
+   "variants": [
+    {
+     "id": 831,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2894 cc",
+     "mileage": "",
+     "variantPrice": "1.11Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/831.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 142,
+   "modelName": "RS6",
+   "modelSlug": "rs6",
+   "exShowroomPrice": "1.59Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs6/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs6/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs6/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 916,
+     "colorName": "Glacier White",
+     "hex": "c5c9c8"
+    },
+    {
+     "id": 917,
+     "colorName": "Daytona Grey",
+     "hex": "485254"
+    },
+    {
+     "id": 918,
+     "colorName": "Prisma Silver",
+     "hex": "c6c7c2"
+    },
+    {
+     "id": 919,
+     "colorName": "Floret Silver",
+     "hex": "abb5b7"
+    },
+    {
+     "id": 920,
+     "colorName": "Misano Red",
+     "hex": "d11b27"
+    },
+    {
+     "id": 921,
+     "colorName": "Panther Black",
+     "hex": "1e171f"
+    },
+    {
+     "id": 922,
+     "colorName": "Sepang Blue",
+     "hex": "0e4a86"
+    },
+    {
+     "id": 923,
+     "colorName": "Mythos Black",
+     "hex": "061012"
+    },
+    {
+     "id": 924,
+     "colorName": "Nardo Grey",
+     "hex": "656A6D"
+    },
+    {
+     "id": 925,
+     "colorName": "Daytona Grey Matte Effect",
+     "hex": "464F51"
+    }
+   ],
+   "variants": [
+    {
+     "id": 832,
+     "variantName": "Avant",
+     "variantSlug": "avant",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "10.42 kmpl",
+     "variantPrice": "1.59Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/832.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 139,
+   "modelName": "RS7 Sportback",
+   "modelSlug": "rs7-sportback",
+   "exShowroomPrice": "1.71Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs7-sportback/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs7-sportback/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/rs7-sportback/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 883,
+     "colorName": "Nardo Grey",
+     "hex": "939399"
+    },
+    {
+     "id": 884,
+     "colorName": "Daytona Grey pearl effect",
+     "hex": "3c4548"
+    },
+    {
+     "id": 885,
+     "colorName": "Misano Red Pearl Effect",
+     "hex": "b1271e"
+    },
+    {
+     "id": 886,
+     "colorName": "Daytona Grey Matt Effect",
+     "hex": "9f9f9f"
+    },
+    {
+     "id": 887,
+     "colorName": "Glacier White Metallic",
+     "hex": "C7CBCA"
+    },
+    {
+     "id": 888,
+     "colorName": "Floret Silver Metallic",
+     "hex": "BCBFC4"
+    },
+    {
+     "id": 889,
+     "colorName": "Mythos Black Metallic",
+     "hex": "090C11"
+    },
+    {
+     "id": 890,
+     "colorName": "Sepang Blue Pearl Effect",
+     "hex": "0e4a86"
+    },
+    {
+     "id": 891,
+     "colorName": "Prisma Silver Crystal Effect",
+     "hex": "c6c7c2"
+    },
+    {
+     "id": 892,
+     "colorName": "Panther Black Crystal Effect",
+     "hex": "1e171f"
+    }
+   ],
+   "variants": [
+    {
+     "id": 833,
+     "variantName": "4.0 TFSI Performance",
+     "variantSlug": "40-tfsi-performance",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "10.2 kmpl",
+     "variantPrice": "1.71Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/833.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 291,
+   "modelName": "S5 Sportback",
+   "modelSlug": "s5-sportback",
+   "exShowroomPrice": "77.32L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/s5-sportback/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/s5-sportback/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/s5-sportback/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2255,
+     "colorName": "Quantum Grey Solid",
+     "hex": "5e6662"
+    },
+    {
+     "id": 2256,
+     "colorName": "Turbo BLue Solid",
+     "hex": "0579b9"
+    },
+    {
+     "id": 2257,
+     "colorName": "Tango Red Metallic",
+     "hex": "c9332e"
+    },
+    {
+     "id": 2258,
+     "colorName": "Mythos Black Metallic",
+     "hex": "0f1312"
+    },
+    {
+     "id": 2259,
+     "colorName": "Ibis White Solid",
+     "hex": "f5f8f1"
+    },
+    {
+     "id": 2260,
+     "colorName": "Navara Blue Metallic",
+     "hex": "122c54"
+    },
+    {
+     "id": 2261,
+     "colorName": "District Green Metallic",
+     "hex": "5a6245"
+    },
+    {
+     "id": 2262,
+     "colorName": "Daytona Grey Pearl",
+     "hex": "4a535a"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1457,
+     "variantName": "S5 Sportback 3.0 TFSI Quattro",
+     "variantSlug": "s5-sportback-30-tfsi-quattro",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2994 cc",
+     "mileage": "10.6 kmpl",
+     "variantPrice": "79.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1457.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 138,
+   "modelName": "TT",
+   "modelSlug": "tt",
+   "exShowroomPrice": "65.43L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/tt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/tt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/audi/tt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 875,
+     "colorName": "Ibis white",
+     "hex": "CCD0CF"
+    },
+    {
+     "id": 876,
+     "colorName": "Glacier White",
+     "hex": "C7CBCA"
+    },
+    {
+     "id": 877,
+     "colorName": "Floret Silver",
+     "hex": "BCBFC4"
+    },
+    {
+     "id": 878,
+     "colorName": "Mythos Black",
+     "hex": "090C11"
+    },
+    {
+     "id": 879,
+     "colorName": "Monsoon Grey",
+     "hex": "49565C"
+    },
+    {
+     "id": 880,
+     "colorName": "Scuba Blue",
+     "hex": "073D63"
+    },
+    {
+     "id": 881,
+     "colorName": "Nano Grey",
+     "hex": "283234"
+    },
+    {
+     "id": 882,
+     "colorName": "Tango Red",
+     "hex": "B0232B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 834,
+     "variantName": "45 TFSI",
+     "variantSlug": "45-tfsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "14.33 kmpl",
+     "variantPrice": "65.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/834.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

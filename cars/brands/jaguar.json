@@ -1,0 +1,712 @@
+{
+ "id": 20,
+ "brandName": "Jaguar",
+ "brandSlug": "jaguar",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/jaguar.png",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 171,
+   "modelName": "F-Pace",
+   "modelSlug": "f-pace",
+   "exShowroomPrice": "63.17L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/f-pace/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/f-pace/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/f-pace/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1192,
+     "colorName": "Polaris White",
+     "hex": "EFF0EC"
+    },
+    {
+     "id": 1193,
+     "colorName": "Ebony Black",
+     "hex": "050505"
+    },
+    {
+     "id": 1194,
+     "colorName": "Glacier White",
+     "hex": "D7DADF"
+    },
+    {
+     "id": 1195,
+     "colorName": "Quartzite",
+     "hex": "A5978E"
+    },
+    {
+     "id": 1196,
+     "colorName": "Ammonite Grey",
+     "hex": "737373"
+    },
+    {
+     "id": 1197,
+     "colorName": "Dark Sapphire Blue",
+     "hex": "102C54"
+    },
+    {
+     "id": 1198,
+     "colorName": "British Racing Green",
+     "hex": "1A3330"
+    },
+    {
+     "id": 1199,
+     "colorName": "Ultimate Black",
+     "hex": "363732"
+    }
+   ],
+   "variants": [
+    {
+     "id": 985,
+     "variantName": "Prestige Petrol",
+     "variantSlug": "prestige-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "63.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/985.json"
+    },
+    {
+     "id": 986,
+     "variantName": "Prestige",
+     "variantSlug": "prestige",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "16.38 kmpl",
+     "variantPrice": "63.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/986.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 172,
+   "modelName": "F-Type",
+   "modelSlug": "f-type",
+   "exShowroomPrice": "90.93L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/f-type/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/f-type/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/f-type/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1200,
+     "colorName": "Narvik Black",
+     "hex": "040609"
+    },
+    {
+     "id": 1201,
+     "colorName": "Fuji White",
+     "hex": "ECF0EB"
+    },
+    {
+     "id": 1202,
+     "colorName": "Caldera Red",
+     "hex": "D32428"
+    },
+    {
+     "id": 1203,
+     "colorName": "Santorini Black Metallic",
+     "hex": "29302F"
+    },
+    {
+     "id": 1204,
+     "colorName": "Yulong White Metallic",
+     "hex": "CDDCDE"
+    },
+    {
+     "id": 1205,
+     "colorName": "Corris Grey Metallic",
+     "hex": "666E71"
+    },
+    {
+     "id": 1206,
+     "colorName": "Indus Silver",
+     "hex": "CED8D6"
+    },
+    {
+     "id": 1207,
+     "colorName": "British Racing Green Metallic",
+     "hex": "0E2E2A"
+    },
+    {
+     "id": 1208,
+     "colorName": "Loire Blue Metallic",
+     "hex": "0C325A"
+    },
+    {
+     "id": 1209,
+     "colorName": "Ultra Blue Metallic",
+     "hex": "4DB6E2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 987,
+     "variantName": "2.0 Coupe",
+     "variantSlug": "20-coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "15.3 kmpl",
+     "variantPrice": "90.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/987.json"
+    },
+    {
+     "id": 988,
+     "variantName": "2.0 Coupe R Dynamic",
+     "variantSlug": "20-coupe-r-dynamic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "10.85 kmpl",
+     "variantPrice": "93.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/988.json"
+    },
+    {
+     "id": 989,
+     "variantName": "2.0 Convertible",
+     "variantSlug": "20-convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "",
+     "variantPrice": "1.01Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/989.json"
+    },
+    {
+     "id": 990,
+     "variantName": "2.0 Convertible R Dynamic",
+     "variantSlug": "20-convertible-r-dynamic",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "10.7 kmpl",
+     "variantPrice": "1.04Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/990.json"
+    },
+    {
+     "id": 991,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "15.3 kmpl",
+     "variantPrice": "1.38Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/991.json"
+    },
+    {
+     "id": 992,
+     "variantName": "S Coupe",
+     "variantSlug": "s-coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.49Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/992.json"
+    },
+    {
+     "id": 993,
+     "variantName": "S Convertible",
+     "variantSlug": "s-convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2995 cc",
+     "mileage": "",
+     "variantPrice": "1.64Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/993.json"
+    },
+    {
+     "id": 994,
+     "variantName": "R Coupe",
+     "variantSlug": "r-coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5000 cc",
+     "mileage": "10.85 kmpl",
+     "variantPrice": "2.22Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/994.json"
+    },
+    {
+     "id": 995,
+     "variantName": "R Convertible",
+     "variantSlug": "r-convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5000 cc",
+     "mileage": "10.7 kmpl",
+     "variantPrice": "2.37Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/995.json"
+    },
+    {
+     "id": 996,
+     "variantName": "SVR Coupe",
+     "variantSlug": "svr-coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5000 cc",
+     "mileage": "10.85 kmpl",
+     "variantPrice": "2.65Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/996.json"
+    },
+    {
+     "id": 997,
+     "variantName": "SVR Convertible",
+     "variantSlug": "svr-convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5000 cc",
+     "mileage": "10.7 kmpl",
+     "variantPrice": "2.80Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/997.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 292,
+   "modelName": "I-Pace",
+   "modelSlug": "i-pace",
+   "exShowroomPrice": "1.06Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/i-pace/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/i-pace/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/i-pace/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2263,
+     "colorName": "Fuji White",
+     "hex": "eaece7"
+    },
+    {
+     "id": 2264,
+     "colorName": "Caldera Red",
+     "hex": "991427"
+    },
+    {
+     "id": 2265,
+     "colorName": "Firenze Red Metallic",
+     "hex": "841525"
+    },
+    {
+     "id": 2266,
+     "colorName": "Caesium Blue Metallic",
+     "hex": "2c3988"
+    },
+    {
+     "id": 2267,
+     "colorName": "Portofino Blue Metallic",
+     "hex": "0d1e32"
+    },
+    {
+     "id": 2268,
+     "colorName": "Yulong White Metallic",
+     "hex": "cbced3"
+    },
+    {
+     "id": 2269,
+     "colorName": "Indus Silver Metallic",
+     "hex": "afb0ab"
+    },
+    {
+     "id": 2270,
+     "colorName": "Borasco Grey Metallic",
+     "hex": "cbccc7"
+    },
+    {
+     "id": 2271,
+     "colorName": "Eiger Grey Metallic",
+     "hex": "656565"
+    },
+    {
+     "id": 2272,
+     "colorName": "Santorini Black Metallic",
+     "hex": "1b1b19"
+    },
+    {
+     "id": 2273,
+     "colorName": "Aruba Premium Metallic",
+     "hex": "97948f"
+    },
+    {
+     "id": 2274,
+     "colorName": "Farallon Pearl Black Premium Metallic",
+     "hex": "141821"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1458,
+     "variantName": "I-Pace S",
+     "variantSlug": "i-pace-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.06Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1458.json"
+    },
+    {
+     "id": 1459,
+     "variantName": "I-Pace SE",
+     "variantSlug": "i-pace-se",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.08Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1459.json"
+    },
+    {
+     "id": 1460,
+     "variantName": "I-Pace HSE",
+     "variantSlug": "i-pace-hse",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.12Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1460.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 168,
+   "modelName": "XE",
+   "modelSlug": "xe",
+   "exShowroomPrice": "40.61L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xe/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1168,
+     "colorName": "Polaris White",
+     "hex": "eaece7"
+    },
+    {
+     "id": 1169,
+     "colorName": "Rhodium Silver",
+     "hex": "b0b0b0"
+    },
+    {
+     "id": 1170,
+     "colorName": "Dark Sapphire",
+     "hex": "13233c"
+    },
+    {
+     "id": 1171,
+     "colorName": "Odyssey Red",
+     "hex": "600b12"
+    },
+    {
+     "id": 1172,
+     "colorName": "Italian Racing Red",
+     "hex": "970d1d"
+    },
+    {
+     "id": 1173,
+     "colorName": "Ultimate Black",
+     "hex": "0b0b0b"
+    },
+    {
+     "id": 1174,
+     "colorName": "Storm Grey",
+     "hex": "31302e"
+    },
+    {
+     "id": 1175,
+     "colorName": "Caesium Blue",
+     "hex": "0f2a57"
+    }
+   ],
+   "variants": [
+    {
+     "id": 998,
+     "variantName": "Pure",
+     "variantSlug": "pure",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "13.06 kmpl",
+     "variantPrice": "40.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/998.json"
+    },
+    {
+     "id": 999,
+     "variantName": "Pure Diesel",
+     "variantSlug": "pure-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "13.06 kmpl",
+     "variantPrice": "41.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/999.json"
+    },
+    {
+     "id": 1000,
+     "variantName": "Prestige",
+     "variantSlug": "prestige",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "13.06 kmpl",
+     "variantPrice": "44.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1000.json"
+    },
+    {
+     "id": 1001,
+     "variantName": "Prestige Diesel",
+     "variantSlug": "prestige-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "13.06 kmpl",
+     "variantPrice": "45.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1001.json"
+    },
+    {
+     "id": 1002,
+     "variantName": "Portfolio",
+     "variantSlug": "portfolio",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "13.05 kmpl",
+     "variantPrice": "46.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1002.json"
+    },
+    {
+     "id": 1003,
+     "variantName": "Portfolio Diesel",
+     "variantSlug": "portfolio-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "13.06 kmpl",
+     "variantPrice": "47.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1003.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 169,
+   "modelName": "XF",
+   "modelSlug": "xf",
+   "exShowroomPrice": "49.77L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xf/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xf/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xf/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1176,
+     "colorName": "Polaris White",
+     "hex": "EDEEE9"
+    },
+    {
+     "id": 1177,
+     "colorName": "Ultimate Black",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 1178,
+     "colorName": "Rhodium Silver",
+     "hex": "CACAC9"
+    },
+    {
+     "id": 1179,
+     "colorName": "Dark Sapphire Blue",
+     "hex": "293450"
+    },
+    {
+     "id": 1180,
+     "colorName": "Caesium Blue",
+     "hex": "304390"
+    },
+    {
+     "id": 1181,
+     "colorName": "Italian Racing Red",
+     "hex": "A92940"
+    },
+    {
+     "id": 1182,
+     "colorName": "Storm Grey",
+     "hex": "31302e"
+    },
+    {
+     "id": 1183,
+     "colorName": "Aurora Red",
+     "hex": "5a3d3f"
+    },
+    {
+     "id": 1184,
+     "colorName": "Odyssey Red",
+     "hex": "600b12"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1004,
+     "variantName": "Pure Diesel",
+     "variantSlug": "pure-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "49.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1004.json"
+    },
+    {
+     "id": 1005,
+     "variantName": "Prestige Petrol",
+     "variantSlug": "prestige-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "53.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1005.json"
+    },
+    {
+     "id": 1006,
+     "variantName": "Prestige Diesel",
+     "variantSlug": "prestige-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "55.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1006.json"
+    },
+    {
+     "id": 1007,
+     "variantName": "Portfolio Petrol",
+     "variantSlug": "portfolio-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "60.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1007.json"
+    },
+    {
+     "id": 1008,
+     "variantName": "Portfolio Diesel",
+     "variantSlug": "portfolio-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1999 cc",
+     "mileage": "",
+     "variantPrice": "61.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1008.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 170,
+   "modelName": "XJ L",
+   "modelSlug": "xj-l",
+   "exShowroomPrice": "1.10Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xj-l/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xj-l/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/jaguar/xj-l/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1185,
+     "colorName": "Fuji White",
+     "hex": "F1F3ED"
+    },
+    {
+     "id": 1186,
+     "colorName": "Yulong White Metallic",
+     "hex": "DADDE2"
+    },
+    {
+     "id": 1187,
+     "colorName": "Corris Grey Metallic",
+     "hex": "696D6C"
+    },
+    {
+     "id": 1188,
+     "colorName": "Loire Blue Metallic",
+     "hex": "0E2C50"
+    },
+    {
+     "id": 1189,
+     "colorName": "Rosello Red Metallic",
+     "hex": "530310"
+    },
+    {
+     "id": 1190,
+     "colorName": "Santorini Black Metallic",
+     "hex": "22231E"
+    },
+    {
+     "id": 1191,
+     "colorName": "Farallon Black",
+     "hex": "0C0E1B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1009,
+     "variantName": "3.0 Portfolio",
+     "variantSlug": "30-portfolio",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "12.9 kmpl",
+     "variantPrice": "1.10Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1009.json"
+    },
+    {
+     "id": 1010,
+     "variantName": "50",
+     "variantSlug": "50",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "12.9 kmpl",
+     "variantPrice": "1.11Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1010.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

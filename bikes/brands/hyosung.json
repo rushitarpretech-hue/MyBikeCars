@@ -1,0 +1,199 @@
+{
+ "id": 22,
+ "brandName": "Hyosung",
+ "brandSlug": "hyosung",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hyosung.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 223,
+   "modelName": "Hyosung Aquila GV250",
+   "modelSlug": "hyosung-aquila-gv250",
+   "exShowroomPrice": "3.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-aquila-gv250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-aquila-gv250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-aquila-gv250/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 881,
+     "colorName": "Black",
+     "hex": "2A2627"
+    },
+    {
+     "id": 882,
+     "colorName": "Matte Green",
+     "hex": "344036"
+    },
+    {
+     "id": 883,
+     "colorName": "Carbon Black",
+     "hex": "28292D"
+    },
+    {
+     "id": 884,
+     "colorName": "Desert Brown",
+     "hex": "7D6F48"
+    },
+    {
+     "id": 885,
+     "colorName": "Blue",
+     "hex": "343046"
+    },
+    {
+     "id": 886,
+     "colorName": "Red",
+     "hex": "720105"
+    }
+   ],
+   "variants": [
+    {
+     "id": 292,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "30 kmpl",
+     "variantPrice": "3.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/292.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 224,
+   "modelName": "Hyosung Aquila Pro650",
+   "modelSlug": "hyosung-aquila-pro650",
+   "exShowroomPrice": "5.62L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-aquila-pro650/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-aquila-pro650/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-aquila-pro650/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 887,
+     "colorName": "Black",
+     "hex": "2A2627"
+    },
+    {
+     "id": 888,
+     "colorName": "Red",
+     "hex": "B52024"
+    },
+    {
+     "id": 889,
+     "colorName": "Silver",
+     "hex": "C9C8CA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 293,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "647 cc",
+     "mileage": "16 kmpl",
+     "variantPrice": "5.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/293.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 221,
+   "modelName": "Hyosung GT250R",
+   "modelSlug": "hyosung-gt250r",
+   "exShowroomPrice": "3.44L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-gt250r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-gt250r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-gt250r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 876,
+     "colorName": "Black",
+     "hex": "242021"
+    },
+    {
+     "id": 877,
+     "colorName": "Red",
+     "hex": "C3040B"
+    },
+    {
+     "id": 878,
+     "colorName": "White",
+     "hex": "FDFDFD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 294,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "30 kmpl",
+     "variantPrice": "3.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/294.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 222,
+   "modelName": "Hyosung GT650R",
+   "modelSlug": "hyosung-gt650r",
+   "exShowroomPrice": "5.24L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-gt650r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-gt650r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hyosung/hyosung-gt650r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 879,
+     "colorName": "Black & Red",
+     "hex": "241F1D/E6020A"
+    },
+    {
+     "id": 880,
+     "colorName": "Black & White",
+     "hex": "110E0F/EFEFEF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 295,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "647 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "5.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/295.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

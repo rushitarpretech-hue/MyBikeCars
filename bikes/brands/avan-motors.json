@@ -1,0 +1,131 @@
+{
+ "id": 17,
+ "brandName": "Avan Motors",
+ "brandSlug": "avan-motors",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/avan-motors.png",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 240,
+   "modelName": "Avan Motors Trend E",
+   "modelSlug": "avan-motors-trend-e",
+   "exShowroomPrice": "56.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/avan-motors/avan-motors-trend-e/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/avan-motors/avan-motors-trend-e/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 920,
+     "colorName": "Red-Black",
+     "hex": "A50005/26303B"
+    },
+    {
+     "id": 921,
+     "colorName": "Black-Red",
+     "hex": "26303B/AB010A"
+    },
+    {
+     "id": 922,
+     "colorName": "White-Blue",
+     "hex": "FFFFFF/003FB6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 279,
+     "variantName": "Single Battery",
+     "variantSlug": "single-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "56.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/279.json"
+    },
+    {
+     "id": 280,
+     "variantName": "Dual Battery",
+     "variantSlug": "dual-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "81.27K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/280.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 241,
+   "modelName": "Avan Motors Xero+",
+   "modelSlug": "avan-motors-xero",
+   "exShowroomPrice": "47.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/avan-motors/avan-motors-xero/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/avan-motors/avan-motors-xero/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/avan-motors/avan-motors-xero/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 923,
+     "colorName": "White",
+     "hex": "C4C6C4"
+    },
+    {
+     "id": 924,
+     "colorName": "Blue",
+     "hex": "1143BB"
+    },
+    {
+     "id": 925,
+     "colorName": "Red",
+     "hex": "B10A15"
+    }
+   ],
+   "variants": [
+    {
+     "id": 666,
+     "variantName": "Single Battery",
+     "variantSlug": "single-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "47.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/666.json"
+    },
+    {
+     "id": 281,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "55.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/281.json"
+    },
+    {
+     "id": 667,
+     "variantName": "Dual Battery",
+     "variantSlug": "dual-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "66.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/667.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

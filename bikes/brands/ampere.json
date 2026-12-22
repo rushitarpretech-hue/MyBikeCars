@@ -1,0 +1,493 @@
+{
+ "id": 40,
+ "brandName": "Ampere",
+ "brandSlug": "ampere",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ampere.png",
+ "modelCount": 9,
+ "models": [
+  {
+   "id": 377,
+   "modelName": "Ampere REO",
+   "modelSlug": "ampere-reo",
+   "exShowroomPrice": "39.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-reo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-reo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-reo/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1220,
+     "colorName": "Red",
+     "hex": "7A0C1E"
+    },
+    {
+     "id": 1221,
+     "colorName": "Yellow",
+     "hex": "F3A51C"
+    },
+    {
+     "id": 1222,
+     "colorName": "Orange",
+     "hex": "BC4825"
+    },
+    {
+     "id": 1223,
+     "colorName": "Blue",
+     "hex": "294F84"
+    }
+   ],
+   "variants": [
+    {
+     "id": 645,
+     "variantName": "Lead Acid Battery",
+     "variantSlug": "lead-acid-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "39.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/645.json"
+    },
+    {
+     "id": 646,
+     "variantName": "Li Battery",
+     "variantSlug": "li-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "52.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/646.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 384,
+   "modelName": "Ampere Reo Elite",
+   "modelSlug": "ampere-reo-elite",
+   "exShowroomPrice": "45.10K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-reo-elite/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-reo-elite/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-reo-elite/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1244,
+     "colorName": "Glossy Red",
+     "hex": "FF2B39"
+    },
+    {
+     "id": 1245,
+     "colorName": "Glossy Blue",
+     "hex": "428AF3"
+    },
+    {
+     "id": 1246,
+     "colorName": "Glossy White",
+     "hex": "EFEFEF"
+    },
+    {
+     "id": 1247,
+     "colorName": "Glossy Black",
+     "hex": "0C0C0C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 650,
+     "variantName": "Lead Acid Battery",
+     "variantSlug": "lead-acid-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "45.10K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/650.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 378,
+   "modelName": "Ampere V 48",
+   "modelSlug": "ampere-v-48",
+   "exShowroomPrice": "34.30K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-v-48/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-v-48/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-v-48/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1224,
+     "colorName": "Red",
+     "hex": "C80012"
+    },
+    {
+     "id": 1225,
+     "colorName": "Blue",
+     "hex": "0078DB"
+    },
+    {
+     "id": 1226,
+     "colorName": "Purple",
+     "hex": "1E212F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 647,
+     "variantName": "Lead Acid Battery",
+     "variantSlug": "lead-acid-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "34.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/647.json"
+    },
+    {
+     "id": 648,
+     "variantName": "Li Battery",
+     "variantSlug": "li-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "50.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/648.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 380,
+   "modelName": "Ampere Zeal",
+   "modelSlug": "ampere-zeal",
+   "exShowroomPrice": "67.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-zeal/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-zeal/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/ampere-zeal/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1228,
+     "colorName": "Red",
+     "hex": "B11D24"
+    },
+    {
+     "id": 1229,
+     "colorName": "White",
+     "hex": "D1D2D2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 649,
+     "variantName": "Li Battery",
+     "variantSlug": "li-battery",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "67.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/649.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 561,
+   "modelName": "Magnus",
+   "modelSlug": "magnus",
+   "exShowroomPrice": "79.91K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/magnus/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/magnus/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/magnus/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1924,
+     "colorName": "Metallic Red",
+     "hex": "A80108"
+    },
+    {
+     "id": 1925,
+     "colorName": "Galactic Grey",
+     "hex": "9AACC4"
+    },
+    {
+     "id": 1926,
+     "colorName": "Graphite Black",
+     "hex": "252328"
+    },
+    {
+     "id": 1927,
+     "colorName": "Glacial White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1928,
+     "colorName": "Ocean Blue",
+     "hex": "313B53"
+    },
+    {
+     "id": 1929,
+     "colorName": "Graphite Black (LT)",
+     "hex": "252626"
+    },
+    {
+     "id": 1930,
+     "colorName": "Lunar White (LT)",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1931,
+     "colorName": "Ocean Blue (LT)",
+     "hex": "23428C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 915,
+     "variantName": "LT",
+     "variantSlug": "lt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "79.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/915.json"
+    },
+    {
+     "id": 916,
+     "variantName": "EX",
+     "variantSlug": "ex",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "94.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/916.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 565,
+   "modelName": "Nexus",
+   "modelSlug": "nexus",
+   "exShowroomPrice": "1.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/nexus/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/nexus/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/nexus/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1941,
+     "colorName": "Zanskar Aqua",
+     "hex": "81DFE4"
+    },
+    {
+     "id": 1942,
+     "colorName": "Lunar White",
+     "hex": "A3A3A3"
+    },
+    {
+     "id": 1943,
+     "colorName": "Steel Grey",
+     "hex": "48575B"
+    },
+    {
+     "id": 1944,
+     "colorName": "Indian Red",
+     "hex": "501B1F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 917,
+     "variantName": "EX",
+     "variantSlug": "ex",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/917.json"
+    },
+    {
+     "id": 918,
+     "variantName": "ST",
+     "variantSlug": "st",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/918.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 564,
+   "modelName": "Primus",
+   "modelSlug": "primus",
+   "exShowroomPrice": "1.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/primus/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/primus/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/primus/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1937,
+     "colorName": "Royal Orange",
+     "hex": "EE3111"
+    },
+    {
+     "id": 1938,
+     "colorName": "Havelock Blue",
+     "hex": "00397E"
+    },
+    {
+     "id": 1939,
+     "colorName": "Himalayan White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1940,
+     "colorName": "Buck Black",
+     "hex": "010101"
+    }
+   ],
+   "variants": [
+    {
+     "id": 919,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/919.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 562,
+   "modelName": "Reo Li Plus",
+   "modelSlug": "reo-li-plus",
+   "exShowroomPrice": "59.91K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/reo-li-plus/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/reo-li-plus/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/reo-li-plus/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1932,
+     "colorName": "Red",
+     "hex": "E8001A"
+    },
+    {
+     "id": 1933,
+     "colorName": "Orange",
+     "hex": "E18402"
+    },
+    {
+     "id": 1934,
+     "colorName": "Blue",
+     "hex": "016BBF"
+    },
+    {
+     "id": 1935,
+     "colorName": "Yellow",
+     "hex": "E7D501"
+    }
+   ],
+   "variants": [
+    {
+     "id": 920,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "59.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/920.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 563,
+   "modelName": "Zeal EX",
+   "modelSlug": "zeal-ex",
+   "exShowroomPrice": "86.70K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/zeal-ex/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/zeal-ex/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ampere/zeal-ex/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1936,
+     "colorName": "Blue",
+     "hex": "3D4C6E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 921,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "86.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/921.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

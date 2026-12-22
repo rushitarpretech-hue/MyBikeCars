@@ -1,0 +1,5486 @@
+{
+ "id": 8,
+ "brandName": "Mahindra",
+ "brandSlug": "mahindra",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mahindra.png",
+ "modelCount": 28,
+ "models": [
+  {
+   "id": 69,
+   "modelName": "Alturas G4",
+   "modelSlug": "alturas-g4",
+   "exShowroomPrice": "26.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/alturas-g4/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/alturas-g4/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/alturas-g4/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 427,
+     "colorName": "Pearl White",
+     "hex": "DBDBCE"
+    },
+    {
+     "id": 428,
+     "colorName": "D Sat Silver",
+     "hex": "6B7073"
+    },
+    {
+     "id": 429,
+     "colorName": "LakeSide Brown",
+     "hex": "382E27"
+    },
+    {
+     "id": 430,
+     "colorName": "Napoli Black",
+     "hex": "191918"
+    },
+    {
+     "id": 431,
+     "colorName": "Regal Blue",
+     "hex": "2c415e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 470,
+     "variantName": "2WD AT",
+     "variantSlug": "2wd-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2157 cc",
+     "mileage": "",
+     "variantPrice": "26.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/470.json"
+    },
+    {
+     "id": 2407,
+     "variantName": "2WD AT [2018-2020]",
+     "variantSlug": "2wd-at-2018-2020",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "2157 cc",
+     "mileage": "11.5 kmpl",
+     "variantPrice": "27.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2407.json"
+    },
+    {
+     "id": 471,
+     "variantName": "4WD AT",
+     "variantSlug": "4wd-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2157 cc",
+     "mileage": "",
+     "variantPrice": "29.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/471.json"
+    },
+    {
+     "id": 2408,
+     "variantName": "2WD High AT",
+     "variantSlug": "2wd-high-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2157 cc",
+     "mileage": "12.03 kmpl",
+     "variantPrice": "30.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2408.json"
+    },
+    {
+     "id": 2409,
+     "variantName": "4WD AT [2018-2020]",
+     "variantSlug": "4wd-at-2018-2020",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "2157 cc",
+     "mileage": "11.5 kmpl",
+     "variantPrice": "30.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2409.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 436,
+   "modelName": "BE 6",
+   "modelSlug": "be-6",
+   "exShowroomPrice": "18.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/be-6/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/be-6/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/be-6/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3349,
+     "colorName": "Desert Myst",
+     "hex": "858778"
+    },
+    {
+     "id": 3350,
+     "colorName": "Everest White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 3351,
+     "colorName": "Firestorm Orange",
+     "hex": "DD6D51"
+    },
+    {
+     "id": 3352,
+     "colorName": "Tango Red",
+     "hex": "9E2C33"
+    },
+    {
+     "id": 3353,
+     "colorName": "Desert Myst Satin",
+     "hex": "636468"
+    },
+    {
+     "id": 3354,
+     "colorName": "Deep Forest",
+     "hex": "4B6073"
+    },
+    {
+     "id": 3355,
+     "colorName": "Everest White Satin",
+     "hex": "FFFEFF"
+    },
+    {
+     "id": 3356,
+     "colorName": "Stealth Black",
+     "hex": "14202E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2361,
+     "variantName": "Pack One",
+     "variantSlug": "pack-one",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "18.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2361.json"
+    },
+    {
+     "id": 2362,
+     "variantName": "Pack One Above",
+     "variantSlug": "pack-one-above",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "20.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2362.json"
+    },
+    {
+     "id": 2363,
+     "variantName": "Pack Two",
+     "variantSlug": "pack-two",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "21.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2363.json"
+    },
+    {
+     "id": 2364,
+     "variantName": "Pack Three Select",
+     "variantSlug": "pack-three-select",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "24.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2364.json"
+    },
+    {
+     "id": 2365,
+     "variantName": "Pack Three",
+     "variantSlug": "pack-three",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "26.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2365.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 63,
+   "modelName": "Bolero",
+   "modelSlug": "bolero",
+   "exShowroomPrice": "9.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 384,
+     "colorName": "Diamond White",
+     "hex": "FAF1E0"
+    },
+    {
+     "id": 385,
+     "colorName": "Rocky Beige",
+     "hex": "756346"
+    },
+    {
+     "id": 386,
+     "colorName": "Mist Silver",
+     "hex": "C7B9AE"
+    },
+    {
+     "id": 387,
+     "colorName": "Java Brown",
+     "hex": "745452"
+    },
+    {
+     "id": 388,
+     "colorName": "Fiery Black",
+     "hex": "050708"
+    },
+    {
+     "id": 389,
+     "colorName": "Toreador Red",
+     "hex": "650D0F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 472,
+     "variantName": "Power Plus SLE",
+     "variantSlug": "power-plus-sle",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "16.5 kmpl",
+     "variantPrice": "7.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/472.json"
+    },
+    {
+     "id": 473,
+     "variantName": "EX BS IV",
+     "variantSlug": "ex-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "7.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/473.json"
+    },
+    {
+     "id": 474,
+     "variantName": "EX AC BS IV",
+     "variantSlug": "ex-ac-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "8.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/474.json"
+    },
+    {
+     "id": 475,
+     "variantName": "Plus BS IV",
+     "variantSlug": "plus-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "8.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/475.json"
+    },
+    {
+     "id": 476,
+     "variantName": "Power Plus SLX",
+     "variantSlug": "power-plus-slx",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "16.5 kmpl",
+     "variantPrice": "8.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/476.json"
+    },
+    {
+     "id": 477,
+     "variantName": "SLE BS IV",
+     "variantSlug": "sle-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "8.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/477.json"
+    },
+    {
+     "id": 478,
+     "variantName": "Plus AC BS IV",
+     "variantSlug": "plus-ac-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "8.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/478.json"
+    },
+    {
+     "id": 479,
+     "variantName": "Power Plus ZLX",
+     "variantSlug": "power-plus-zlx",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "16.5 kmpl",
+     "variantPrice": "8.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/479.json"
+    },
+    {
+     "id": 480,
+     "variantName": "SLX BS IV",
+     "variantSlug": "slx-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "9.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/480.json"
+    },
+    {
+     "id": 481,
+     "variantName": "ZLX BS IV",
+     "variantSlug": "zlx-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "15.96 kmpl",
+     "variantPrice": "9.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/481.json"
+    },
+    {
+     "id": 2410,
+     "variantName": "B4",
+     "variantSlug": "b4",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "9.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2410.json"
+    },
+    {
+     "id": 2411,
+     "variantName": "B6",
+     "variantSlug": "b6",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2411.json"
+    },
+    {
+     "id": 2412,
+     "variantName": "B6 (O)",
+     "variantSlug": "b6-o",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "10.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2412.json"
+    }
+   ],
+   "variantCount": 13,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 305,
+   "modelName": "Bolero Neo",
+   "modelSlug": "bolero-neo",
+   "exShowroomPrice": "9.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero-neo/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero-neo/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero-neo/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2356,
+     "colorName": "Napoli Black",
+     "hex": "231f20"
+    },
+    {
+     "id": 2357,
+     "colorName": "Majestic Silver",
+     "hex": "bbc7cc"
+    },
+    {
+     "id": 2358,
+     "colorName": "Highway Red",
+     "hex": "e9232d"
+    },
+    {
+     "id": 2359,
+     "colorName": "Pearl White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 2360,
+     "colorName": "Diamond White",
+     "hex": "fffef5"
+    },
+    {
+     "id": 2361,
+     "colorName": "Rocky Beige",
+     "hex": "6b6c59"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1526,
+     "variantName": "N4",
+     "variantSlug": "n4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.29 kmpl",
+     "variantPrice": "9.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1526.json"
+    },
+    {
+     "id": 1527,
+     "variantName": "N8",
+     "variantSlug": "n8",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.29 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1527.json"
+    },
+    {
+     "id": 1528,
+     "variantName": "N10",
+     "variantSlug": "n10",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.29 kmpl",
+     "variantPrice": "10.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1528.json"
+    },
+    {
+     "id": 1529,
+     "variantName": "N10 (O)",
+     "variantSlug": "n10-o",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.29 kmpl",
+     "variantPrice": "11.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1529.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 396,
+   "modelName": "Bolero Neo Plus",
+   "modelSlug": "bolero-neo-plus",
+   "exShowroomPrice": "11.39L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero-neo-plus/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero-neo-plus/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/bolero-neo-plus/02.png"
+   ],
+   "colors": [
+    {
+     "id": 3016,
+     "colorName": "Napoli Black",
+     "hex": "231f20"
+    },
+    {
+     "id": 3017,
+     "colorName": "Majestic Silver",
+     "hex": "858585"
+    },
+    {
+     "id": 3018,
+     "colorName": "Diamond White",
+     "hex": "FFFFFD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2053,
+     "variantName": "P4",
+     "variantSlug": "p4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "11.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2053.json"
+    },
+    {
+     "id": 2054,
+     "variantName": "P10",
+     "variantSlug": "p10",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2054.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 74,
+   "modelName": "e2o PLUS",
+   "modelSlug": "e2o-plus",
+   "exShowroomPrice": "7.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/e2o-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/e2o-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/e2o-plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 458,
+     "colorName": "Coral Blue",
+     "hex": "146D9B"
+    },
+    {
+     "id": 459,
+     "colorName": "Wine Red",
+     "hex": "622126"
+    },
+    {
+     "id": 460,
+     "colorName": "Arctic Silver",
+     "hex": "ACAFB6"
+    },
+    {
+     "id": 461,
+     "colorName": "Solid White",
+     "hex": "F2F3F7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 482,
+     "variantName": "P4",
+     "variantSlug": "p4",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "7.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/482.json"
+    },
+    {
+     "id": 483,
+     "variantName": "P6",
+     "variantSlug": "p6",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "8.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/483.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 66,
+   "modelName": "KUV100 NXT",
+   "modelSlug": "kuv100-nxt",
+   "exShowroomPrice": "4.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/kuv100-nxt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/kuv100-nxt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/kuv100-nxt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 403,
+     "colorName": "Flamboyant Red",
+     "hex": "c62626"
+    },
+    {
+     "id": 404,
+     "colorName": "Pearl White",
+     "hex": "fcfcfc"
+    },
+    {
+     "id": 405,
+     "colorName": "Designer Grey",
+     "hex": "96928b"
+    },
+    {
+     "id": 406,
+     "colorName": "Dazzling silver",
+     "hex": "cdcdcd"
+    },
+    {
+     "id": 407,
+     "colorName": "Fiery Orange",
+     "hex": "dc3f16"
+    },
+    {
+     "id": 408,
+     "colorName": "Midnight Black",
+     "hex": "0d0d0d"
+    },
+    {
+     "id": 409,
+     "colorName": "Flamboyant Red/Metallic Black",
+     "hex": "d12027/0e0e0e"
+    },
+    {
+     "id": 410,
+     "colorName": "Dazzling silver/Metallic Black",
+     "hex": "757778/0e0e0e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 484,
+     "variantName": "K2 6 STR",
+     "variantSlug": "k2-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "4.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/484.json"
+    },
+    {
+     "id": 485,
+     "variantName": "K2 Plus 6 STR",
+     "variantSlug": "k2-plus-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "5.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/485.json"
+    },
+    {
+     "id": 486,
+     "variantName": "K4 Plus 5 STR",
+     "variantSlug": "k4-plus-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "5.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/486.json"
+    },
+    {
+     "id": 487,
+     "variantName": "K4 Plus 6 STR",
+     "variantSlug": "k4-plus-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "5.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/487.json"
+    },
+    {
+     "id": 488,
+     "variantName": "K2 D 6 STR",
+     "variantSlug": "k2-d-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "5.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/488.json"
+    },
+    {
+     "id": 489,
+     "variantName": "K2 Plus D 6 STR",
+     "variantSlug": "k2-plus-d-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "6.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/489.json"
+    },
+    {
+     "id": 490,
+     "variantName": "K6 Plus 5 STR",
+     "variantSlug": "k6-plus-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "6.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/490.json"
+    },
+    {
+     "id": 491,
+     "variantName": "K6 Plus 6 STR",
+     "variantSlug": "k6-plus-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "6.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/491.json"
+    },
+    {
+     "id": 492,
+     "variantName": "K4 Plus D 5 STR",
+     "variantSlug": "k4-plus-d-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "6.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/492.json"
+    },
+    {
+     "id": 493,
+     "variantName": "K4 Plus D 6 STR",
+     "variantSlug": "k4-plus-d-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "6.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/493.json"
+    },
+    {
+     "id": 494,
+     "variantName": "K8 5 STR",
+     "variantSlug": "k8-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "6.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/494.json"
+    },
+    {
+     "id": 495,
+     "variantName": "K8 6 STR",
+     "variantSlug": "k8-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "6.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/495.json"
+    },
+    {
+     "id": 496,
+     "variantName": "K8 6 STR Dual Tone",
+     "variantSlug": "k8-6-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "6.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/496.json"
+    },
+    {
+     "id": 497,
+     "variantName": "K6 Plus D 5 STR",
+     "variantSlug": "k6-plus-d-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "7.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/497.json"
+    },
+    {
+     "id": 498,
+     "variantName": "K6 Plus D 6 STR",
+     "variantSlug": "k6-plus-d-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "7.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/498.json"
+    },
+    {
+     "id": 499,
+     "variantName": "K8 D 5 STR",
+     "variantSlug": "k8-d-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "7.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/499.json"
+    },
+    {
+     "id": 500,
+     "variantName": "K8 D 6 STR",
+     "variantSlug": "k8-d-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "7.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/500.json"
+    },
+    {
+     "id": 501,
+     "variantName": "K8 D 6 STR Dual Tone",
+     "variantSlug": "k8-d-6-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1198 cc",
+     "mileage": "25.32 kmpl",
+     "variantPrice": "7.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/501.json"
+    }
+   ],
+   "variantCount": 18,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 65,
+   "modelName": "Marazzo",
+   "modelSlug": "marazzo",
+   "exShowroomPrice": "14.39L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/marazzo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/marazzo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/marazzo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 397,
+     "colorName": "Aqua Marine",
+     "hex": "245277"
+    },
+    {
+     "id": 398,
+     "colorName": "Iceberg White",
+     "hex": "FEFFFF"
+    },
+    {
+     "id": 399,
+     "colorName": "Poseidon Purple",
+     "hex": "2A2542"
+    },
+    {
+     "id": 400,
+     "colorName": "Mariner Maroon",
+     "hex": "7C1C28"
+    },
+    {
+     "id": 401,
+     "colorName": "Oceanic Black",
+     "hex": "0D0E0E"
+    },
+    {
+     "id": 402,
+     "colorName": "Shimmering Silver",
+     "hex": "E0D9D9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 502,
+     "variantName": "M2 7 STR",
+     "variantSlug": "m2-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/502.json"
+    },
+    {
+     "id": 503,
+     "variantName": "M2 8 STR",
+     "variantSlug": "m2-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/503.json"
+    },
+    {
+     "id": 504,
+     "variantName": "M4 7 STR",
+     "variantSlug": "m4-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "11.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/504.json"
+    },
+    {
+     "id": 505,
+     "variantName": "M4 8 STR",
+     "variantSlug": "m4-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "11.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/505.json"
+    },
+    {
+     "id": 506,
+     "variantName": "M6 7 STR",
+     "variantSlug": "m6-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "12.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/506.json"
+    },
+    {
+     "id": 507,
+     "variantName": "M6 8 STR",
+     "variantSlug": "m6-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "12.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/507.json"
+    },
+    {
+     "id": 508,
+     "variantName": "M8 7 STR",
+     "variantSlug": "m8-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "14.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/508.json"
+    },
+    {
+     "id": 509,
+     "variantName": "M8 8 STR",
+     "variantSlug": "m8-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17.3 kmpl",
+     "variantPrice": "14.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/509.json"
+    },
+    {
+     "id": 2357,
+     "variantName": "M4 Plus 7 STR",
+     "variantSlug": "m4-plus-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2357.json"
+    },
+    {
+     "id": 2358,
+     "variantName": "M4 Plus 8 STR",
+     "variantSlug": "m4-plus-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2358.json"
+    },
+    {
+     "id": 2359,
+     "variantName": "M6 Plus 7 STR",
+     "variantSlug": "m6-plus-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2359.json"
+    },
+    {
+     "id": 2360,
+     "variantName": "M6 Plus 8 STR",
+     "variantSlug": "m6-plus-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2360.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 72,
+   "modelName": "NuvoSport",
+   "modelSlug": "nuvosport",
+   "exShowroomPrice": "7.97L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/nuvosport/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/nuvosport/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/nuvosport/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 447,
+     "colorName": "Molten Red",
+     "hex": "651817"
+    },
+    {
+     "id": 448,
+     "colorName": "Rust Orange",
+     "hex": "8a2914"
+    },
+    {
+     "id": 449,
+     "colorName": "Diamond White",
+     "hex": "eaeaea"
+    },
+    {
+     "id": 450,
+     "colorName": "Regal Blue",
+     "hex": "1b192e"
+    },
+    {
+     "id": 451,
+     "colorName": "Mist Silver",
+     "hex": "7f8690"
+    },
+    {
+     "id": 452,
+     "colorName": "Fiery Black",
+     "hex": "100f18"
+    }
+   ],
+   "variants": [
+    {
+     "id": 510,
+     "variantName": "N4",
+     "variantSlug": "n4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "7.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/510.json"
+    },
+    {
+     "id": 511,
+     "variantName": "N4 Plus",
+     "variantSlug": "n4-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "8.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/511.json"
+    },
+    {
+     "id": 512,
+     "variantName": "N6",
+     "variantSlug": "n6",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "9.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/512.json"
+    },
+    {
+     "id": 513,
+     "variantName": "N6 AMT",
+     "variantSlug": "n6-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "9.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/513.json"
+    },
+    {
+     "id": 514,
+     "variantName": "N8",
+     "variantSlug": "n8",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "9.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/514.json"
+    },
+    {
+     "id": 515,
+     "variantName": "N8 AMT",
+     "variantSlug": "n8-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "10.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/515.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 62,
+   "modelName": "Scorpio",
+   "modelSlug": "scorpio",
+   "exShowroomPrice": "13.62L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 380,
+     "colorName": "Pearl White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 381,
+     "colorName": "Napoli Black",
+     "hex": "060707"
+    },
+    {
+     "id": 382,
+     "colorName": "Molten Red",
+     "hex": "651817"
+    },
+    {
+     "id": 383,
+     "colorName": "DSat Silver",
+     "hex": "696967"
+    }
+   ],
+   "variants": [
+    {
+     "id": 516,
+     "variantName": "S3 2WD 7 STR",
+     "variantSlug": "s3-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "",
+     "variantPrice": "10.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/516.json"
+    },
+    {
+     "id": 517,
+     "variantName": "S3 2WD 9 STR",
+     "variantSlug": "s3-2wd-9-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "",
+     "variantPrice": "10.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/517.json"
+    },
+    {
+     "id": 518,
+     "variantName": "S5 2WD 7 STR",
+     "variantSlug": "s5-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "12.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/518.json"
+    },
+    {
+     "id": 519,
+     "variantName": "S5 2WD 9 STR",
+     "variantSlug": "s5-2wd-9-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "12.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/519.json"
+    },
+    {
+     "id": 520,
+     "variantName": "S7 120 2WD 7 STR",
+     "variantSlug": "s7-120-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "13.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/520.json"
+    },
+    {
+     "id": 521,
+     "variantName": "S7 120 2WD 8 STR",
+     "variantSlug": "s7-120-2wd-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "13.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/521.json"
+    },
+    {
+     "id": 522,
+     "variantName": "S7 140 2WD 7 STR",
+     "variantSlug": "s7-140-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "13.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/522.json"
+    },
+    {
+     "id": 523,
+     "variantName": "S7 140 2WD 8 STR",
+     "variantSlug": "s7-140-2wd-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "13.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/523.json"
+    },
+    {
+     "id": 524,
+     "variantName": "S9 2WD 7 STR",
+     "variantSlug": "s9-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "14.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/524.json"
+    },
+    {
+     "id": 525,
+     "variantName": "S9 2WD 8 STR",
+     "variantSlug": "s9-2wd-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "14.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/525.json"
+    },
+    {
+     "id": 526,
+     "variantName": "S11 2WD 7 STR",
+     "variantSlug": "s11-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "15.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/526.json"
+    },
+    {
+     "id": 527,
+     "variantName": "S11 2WD 8 STR",
+     "variantSlug": "s11-2wd-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "15.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/527.json"
+    },
+    {
+     "id": 528,
+     "variantName": "S11 4WD 7 STR",
+     "variantSlug": "s11-4wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "16.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/528.json"
+    },
+    {
+     "id": 529,
+     "variantName": "S11 4WD 8 STR",
+     "variantSlug": "s11-4wd-8-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "16.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/529.json"
+    }
+   ],
+   "variantCount": 14,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 344,
+   "modelName": "Scorpio 2021",
+   "modelSlug": "scorpio-2021",
+   "exShowroomPrice": "13.53L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-2021/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-2021/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-2021/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2635,
+     "colorName": "Pearl White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 2636,
+     "colorName": "Napoli Black",
+     "hex": "060707"
+    },
+    {
+     "id": 2637,
+     "colorName": "Molten Red",
+     "hex": "651817"
+    },
+    {
+     "id": 2638,
+     "colorName": "DSat Silver",
+     "hex": "696967"
+    },
+    {
+     "id": 2639,
+     "colorName": "Diamond White",
+     "hex": "dad8d3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1727,
+     "variantName": "S3 Plus",
+     "variantSlug": "s3-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "13.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1727.json"
+    },
+    {
+     "id": 1728,
+     "variantName": "S5",
+     "variantSlug": "s5",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "14.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1728.json"
+    },
+    {
+     "id": 1729,
+     "variantName": "S7",
+     "variantSlug": "s7",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "16.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1729.json"
+    },
+    {
+     "id": 1730,
+     "variantName": "S9",
+     "variantSlug": "s9",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "17.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1730.json"
+    },
+    {
+     "id": 1731,
+     "variantName": "S11",
+     "variantSlug": "s11",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "18.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1731.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 343,
+   "modelName": "Scorpio Classic",
+   "modelSlug": "scorpio-classic",
+   "exShowroomPrice": "11.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2630,
+     "colorName": "Napoli Black",
+     "hex": "060707"
+    },
+    {
+     "id": 2631,
+     "colorName": "Pearl White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 2632,
+     "colorName": "DSat Silver",
+     "hex": "696967"
+    },
+    {
+     "id": 2633,
+     "colorName": "Molten Red Rage",
+     "hex": "ad0b0b"
+    },
+    {
+     "id": 2634,
+     "colorName": "Dark Grey",
+     "hex": "4b4b4b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1723,
+     "variantName": "S MT 7STR",
+     "variantSlug": "s-mt-7str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "11.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1723.json"
+    },
+    {
+     "id": 1724,
+     "variantName": "S MT 9STR",
+     "variantSlug": "s-mt-9str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "11.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1724.json"
+    },
+    {
+     "id": 1725,
+     "variantName": "S11 MT 7S",
+     "variantSlug": "s11-mt-7s",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1725.json"
+    },
+    {
+     "id": 1726,
+     "variantName": "S11 MT 7S CC",
+     "variantSlug": "s11-mt-7s-cc",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1726.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 75,
+   "modelName": "Scorpio Getaway",
+   "modelSlug": "scorpio-getaway",
+   "exShowroomPrice": "10.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-getaway/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-getaway/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-getaway/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 462,
+     "colorName": "Fiery Black",
+     "hex": "4B4F4E"
+    },
+    {
+     "id": 463,
+     "colorName": "Rocky Beige",
+     "hex": "BDBB90"
+    },
+    {
+     "id": 464,
+     "colorName": "Mist Silver",
+     "hex": "889190"
+    }
+   ],
+   "variants": [
+    {
+     "id": 530,
+     "variantName": "2WD BS IV",
+     "variantSlug": "2wd-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "10.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/530.json"
+    },
+    {
+     "id": 531,
+     "variantName": "4WD BS IV",
+     "variantSlug": "4wd-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "12.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/531.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 395,
+   "modelName": "Scorpio N",
+   "modelSlug": "scorpio-n",
+   "exShowroomPrice": "13.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-n/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-n/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/scorpio-n/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3010,
+     "colorName": "Everest White",
+     "hex": "fbfbfb"
+    },
+    {
+     "id": 3011,
+     "colorName": "Dazzling Silver",
+     "hex": "d6d5db"
+    },
+    {
+     "id": 3012,
+     "colorName": "Red Rage",
+     "hex": "ad0b0b"
+    },
+    {
+     "id": 3013,
+     "colorName": "Deep Forest",
+     "hex": "657260"
+    },
+    {
+     "id": 3014,
+     "colorName": "Napoli Black",
+     "hex": "393939"
+    },
+    {
+     "id": 3015,
+     "colorName": "Midnight Black",
+     "hex": "00020A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2055,
+     "variantName": "Z2 Petrol MT 7 STR",
+     "variantSlug": "z2-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2055.json"
+    },
+    {
+     "id": 2056,
+     "variantName": "Z2 Diesel MT 7 STR",
+     "variantSlug": "z2-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2056.json"
+    },
+    {
+     "id": 2057,
+     "variantName": "Z2 Petrol MT 7 STR (ESP)",
+     "variantSlug": "z2-petrol-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2057.json"
+    },
+    {
+     "id": 2058,
+     "variantName": "Z2 Diesel MT 7 STR (ESP)",
+     "variantSlug": "z2-diesel-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2058.json"
+    },
+    {
+     "id": 2059,
+     "variantName": "Z4 Petrol MT 7 STR",
+     "variantSlug": "z4-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2059.json"
+    },
+    {
+     "id": 2060,
+     "variantName": "Z4 Diesel MT 2WD 7 STR",
+     "variantSlug": "z4-diesel-mt-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2060.json"
+    },
+    {
+     "id": 2061,
+     "variantName": "Z4 Petrol MT 7 STR (ESP)",
+     "variantSlug": "z4-petrol-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2061.json"
+    },
+    {
+     "id": 2062,
+     "variantName": "Z4 Diesel MT 2WD 7 STR (ESP)",
+     "variantSlug": "z4-diesel-mt-2wd-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2062.json"
+    },
+    {
+     "id": 2063,
+     "variantName": "Z6 Diesel MT 2WD 7 STR",
+     "variantSlug": "z6-diesel-mt-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2063.json"
+    },
+    {
+     "id": 2064,
+     "variantName": "Z4 Petrol AT 7 STR",
+     "variantSlug": "z4-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2064.json"
+    },
+    {
+     "id": 2065,
+     "variantName": "Z8 Select Petrol MT",
+     "variantSlug": "z8-select-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2065.json"
+    },
+    {
+     "id": 2066,
+     "variantName": "Z4 Diesel AT 2WD 7 STR",
+     "variantSlug": "z4-diesel-at-2wd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2066.json"
+    },
+    {
+     "id": 2067,
+     "variantName": "Z4 Diesel MT 4WD 7 STR",
+     "variantSlug": "z4-diesel-mt-4wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2067.json"
+    },
+    {
+     "id": 2068,
+     "variantName": "Z8 Select Diesel MT 2WD",
+     "variantSlug": "z8-select-diesel-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2068.json"
+    },
+    {
+     "id": 2069,
+     "variantName": "Z4 Diesel MT 4WD 7 STR (ESP)",
+     "variantSlug": "z4-diesel-mt-4wd-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2069.json"
+    },
+    {
+     "id": 2070,
+     "variantName": "Z6 Diesel AT 2WD 7 STR",
+     "variantSlug": "z6-diesel-at-2wd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2070.json"
+    },
+    {
+     "id": 2071,
+     "variantName": "Z8 Select Petrol AT",
+     "variantSlug": "z8-select-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2071.json"
+    },
+    {
+     "id": 2072,
+     "variantName": "Z8 Petrol MT 7 STR",
+     "variantSlug": "z8-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2072.json"
+    },
+    {
+     "id": 2073,
+     "variantName": "Z8 Select Diesel AT 2WD",
+     "variantSlug": "z8-select-diesel-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2073.json"
+    },
+    {
+     "id": 2074,
+     "variantName": "Z8 Diesel MT 2WD 7 STR",
+     "variantSlug": "z8-diesel-mt-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2074.json"
+    },
+    {
+     "id": 2075,
+     "variantName": "Z8 Petrol AT 7 STR",
+     "variantSlug": "z8-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2075.json"
+    },
+    {
+     "id": 2076,
+     "variantName": "Z8 L Petrol MT 7 STR",
+     "variantSlug": "z8-l-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2076.json"
+    },
+    {
+     "id": 2077,
+     "variantName": "Z8 L Petrol MT 6 STR",
+     "variantSlug": "z8-l-petrol-mt-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2077.json"
+    },
+    {
+     "id": 2078,
+     "variantName": "Z8 Diesel AT 2WD 7 STR",
+     "variantSlug": "z8-diesel-at-2wd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2078.json"
+    },
+    {
+     "id": 2079,
+     "variantName": "Z8 L Diesel MT 2WD 7 STR",
+     "variantSlug": "z8-l-diesel-mt-2wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2079.json"
+    },
+    {
+     "id": 2080,
+     "variantName": "Z8 L Diesel MT 2WD 6 STR",
+     "variantSlug": "z8-l-diesel-mt-2wd-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2080.json"
+    },
+    {
+     "id": 2081,
+     "variantName": "Z8 Diesel MT 4WD 7 STR",
+     "variantSlug": "z8-diesel-mt-4wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2081.json"
+    },
+    {
+     "id": 2082,
+     "variantName": "Z8 L Petrol AT 7 STR",
+     "variantSlug": "z8-l-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2082.json"
+    },
+    {
+     "id": 2083,
+     "variantName": "Z8 L Petrol AT 6 STR",
+     "variantSlug": "z8-l-petrol-at-6-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2083.json"
+    },
+    {
+     "id": 2084,
+     "variantName": "Z8 L Diesel AT 2WD 7 STR",
+     "variantSlug": "z8-l-diesel-at-2wd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2084.json"
+    },
+    {
+     "id": 2085,
+     "variantName": "Z8 L Diesel AT 2WD 6 STR",
+     "variantSlug": "z8-l-diesel-at-2wd-6-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2085.json"
+    },
+    {
+     "id": 2086,
+     "variantName": "Z8 L Diesel MT 4WD 7 STR",
+     "variantSlug": "z8-l-diesel-mt-4wd-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2086.json"
+    },
+    {
+     "id": 2087,
+     "variantName": "Z8 Diesel AT 4WD 7 STR",
+     "variantSlug": "z8-diesel-at-4wd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2087.json"
+    },
+    {
+     "id": 2088,
+     "variantName": "Z8 L Diesel AT 4WD 7 STR",
+     "variantSlug": "z8-l-diesel-at-4wd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2088.json"
+    }
+   ],
+   "variantCount": 34,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 67,
+   "modelName": "Thar",
+   "modelSlug": "thar",
+   "exShowroomPrice": "11.35L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/thar/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/thar/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/thar/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 411,
+     "colorName": "Diamond White",
+     "hex": "e7ebec"
+    },
+    {
+     "id": 412,
+     "colorName": "Mist Silver",
+     "hex": "a8a9ad"
+    },
+    {
+     "id": 413,
+     "colorName": "Fiery Black",
+     "hex": "000000"
+    },
+    {
+     "id": 414,
+     "colorName": "Red Rage",
+     "hex": "800203"
+    },
+    {
+     "id": 415,
+     "colorName": "Rocky Beige",
+     "hex": "b9a195"
+    },
+    {
+     "id": 416,
+     "colorName": "Champagne",
+     "hex": "DDD9C0"
+    },
+    {
+     "id": 417,
+     "colorName": "Sunny Beige",
+     "hex": "BBC1B4"
+    },
+    {
+     "id": 418,
+     "colorName": "Arctic White",
+     "hex": "F3F4F2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 532,
+     "variantName": "DI 2WD BS IV",
+     "variantSlug": "di-2wd-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "13 kmpl",
+     "variantPrice": "6.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/532.json"
+    },
+    {
+     "id": 533,
+     "variantName": "DI 4WD BS IV",
+     "variantSlug": "di-4wd-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2523 cc",
+     "mileage": "13 kmpl",
+     "variantPrice": "7.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/533.json"
+    },
+    {
+     "id": 534,
+     "variantName": "CRDe 4x4 AC",
+     "variantSlug": "crde-4x4-ac",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2498 cc",
+     "mileage": "13 kmpl",
+     "variantPrice": "9.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/534.json"
+    },
+    {
+     "id": 2400,
+     "variantName": "AX (O) Hard Top Diesel MT RWD",
+     "variantSlug": "ax-o-hard-top-diesel-mt-rwd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "11.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2400.json"
+    },
+    {
+     "id": 2401,
+     "variantName": "LX Hard Top Diesel MT RWD",
+     "variantSlug": "lx-hard-top-diesel-mt-rwd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2401.json"
+    },
+    {
+     "id": 2402,
+     "variantName": "LX Hard Top Petrol AT RWD",
+     "variantSlug": "lx-hard-top-petrol-at-rwd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2402.json"
+    },
+    {
+     "id": 2403,
+     "variantName": "LX Hard Top Petrol MT 4WD",
+     "variantSlug": "lx-hard-top-petrol-mt-4wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2403.json"
+    },
+    {
+     "id": 2404,
+     "variantName": "LX Hard Top Diesel MT 4WD",
+     "variantSlug": "lx-hard-top-diesel-mt-4wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2404.json"
+    },
+    {
+     "id": 2405,
+     "variantName": "LX Hard Top Petrol AT 4WD",
+     "variantSlug": "lx-hard-top-petrol-at-4wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2405.json"
+    },
+    {
+     "id": 2406,
+     "variantName": "LX Hard Top Diesel AT 4WD",
+     "variantSlug": "lx-hard-top-diesel-at-4wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2406.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 437,
+   "modelName": "Thar Roxx",
+   "modelSlug": "thar-roxx",
+   "exShowroomPrice": "12.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/thar-roxx/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/thar-roxx/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/thar-roxx/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3357,
+     "colorName": "Tango Red",
+     "hex": "c20d0e"
+    },
+    {
+     "id": 3358,
+     "colorName": "Stealth Black",
+     "hex": "110c0a"
+    },
+    {
+     "id": 3359,
+     "colorName": "Everest White",
+     "hex": "fbfbfb"
+    },
+    {
+     "id": 3360,
+     "colorName": "Deep Forest",
+     "hex": "141414"
+    },
+    {
+     "id": 3361,
+     "colorName": "Nebula Blue",
+     "hex": "101D28"
+    },
+    {
+     "id": 3362,
+     "colorName": "Battleship Grey",
+     "hex": "3F4754"
+    },
+    {
+     "id": 3363,
+     "colorName": "Burnt Sienna",
+     "hex": "331F16"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2366,
+     "variantName": "MX1 Petrol MT 2WD",
+     "variantSlug": "mx1-petrol-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "12.4 kmpl",
+     "variantPrice": "12.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2366.json"
+    },
+    {
+     "id": 2367,
+     "variantName": "MX1 Diesel MT 2WD",
+     "variantSlug": "mx1-diesel-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2367.json"
+    },
+    {
+     "id": 2368,
+     "variantName": "MX3 Petrol AT 2WD",
+     "variantSlug": "mx3-petrol-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "12.4 kmpl",
+     "variantPrice": "14.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2368.json"
+    },
+    {
+     "id": 2369,
+     "variantName": "MX3 Diesel MT 2WD",
+     "variantSlug": "mx3-diesel-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "15.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2369.json"
+    },
+    {
+     "id": 2370,
+     "variantName": "MX5 Petrol MT 2WD",
+     "variantSlug": "mx5-petrol-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "12.4 kmpl",
+     "variantPrice": "16.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2370.json"
+    },
+    {
+     "id": 2371,
+     "variantName": "AX3 L Diesel MT 2WD",
+     "variantSlug": "ax3-l-diesel-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "16.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2371.json"
+    },
+    {
+     "id": 2372,
+     "variantName": "MX5 Diesel MT 2WD",
+     "variantSlug": "mx5-diesel-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "16.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2372.json"
+    },
+    {
+     "id": 2373,
+     "variantName": "MX3 Diesel AT 2WD",
+     "variantSlug": "mx3-diesel-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "17.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2373.json"
+    },
+    {
+     "id": 2374,
+     "variantName": "MX5 Petrol AT 2WD",
+     "variantSlug": "mx5-petrol-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "12.4 kmpl",
+     "variantPrice": "17.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2374.json"
+    },
+    {
+     "id": 2375,
+     "variantName": "MX5 Diesel AT 2WD",
+     "variantSlug": "mx5-diesel-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "18.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2375.json"
+    },
+    {
+     "id": 2376,
+     "variantName": "AX5 L Diesel AT 2WD",
+     "variantSlug": "ax5-l-diesel-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "18.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2376.json"
+    },
+    {
+     "id": 2377,
+     "variantName": "MX5 Diesel MT 4WD Mocha Intrs",
+     "variantSlug": "mx5-diesel-mt-4wd-mocha-intrs",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2377.json"
+    },
+    {
+     "id": 2378,
+     "variantName": "MX5 Diesel MT 4WD",
+     "variantSlug": "mx5-diesel-mt-4wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2378.json"
+    },
+    {
+     "id": 2379,
+     "variantName": "AX7 L Diesel MT 2WD",
+     "variantSlug": "ax7-l-diesel-mt-2wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "19.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2379.json"
+    },
+    {
+     "id": 2380,
+     "variantName": "AX7 L Petrol AT 2WD",
+     "variantSlug": "ax7-l-petrol-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "12.4 kmpl",
+     "variantPrice": "20.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2380.json"
+    },
+    {
+     "id": 2381,
+     "variantName": "AX7 L Diesel AT 2WD",
+     "variantSlug": "ax7-l-diesel-at-2wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "15.2 kmpl",
+     "variantPrice": "20.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2381.json"
+    },
+    {
+     "id": 2382,
+     "variantName": "AX5 L Diesel AT 4WD",
+     "variantSlug": "ax5-l-diesel-at-4wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2382.json"
+    },
+    {
+     "id": 2383,
+     "variantName": "AX5 L Diesel AT 4WD Mocha Intrs",
+     "variantSlug": "ax5-l-diesel-at-4wd-mocha-intrs",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2383.json"
+    },
+    {
+     "id": 2384,
+     "variantName": "AX7 L Diesel MT 4WD",
+     "variantSlug": "ax7-l-diesel-mt-4wd",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2384.json"
+    },
+    {
+     "id": 2385,
+     "variantName": "AX7 L Diesel MT 4WD Mocha Intrs",
+     "variantSlug": "ax7-l-diesel-mt-4wd-mocha-intrs",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2385.json"
+    },
+    {
+     "id": 2386,
+     "variantName": "AX7 L Diesel AT 4WD",
+     "variantSlug": "ax7-l-diesel-at-4wd",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2386.json"
+    },
+    {
+     "id": 2387,
+     "variantName": "AX7 L Diesel AT 4WD Mocha Intrs",
+     "variantSlug": "ax7-l-diesel-at-4wd-mocha-intrs",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2387.json"
+    }
+   ],
+   "variantCount": 22,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 68,
+   "modelName": "TUV300",
+   "modelSlug": "tuv300",
+   "exShowroomPrice": "8.44L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/tuv300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/tuv300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/tuv300/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 419,
+     "colorName": "Bold Black",
+     "hex": "090200"
+    },
+    {
+     "id": 420,
+     "colorName": "Molten Orange",
+     "hex": "ff422e"
+    },
+    {
+     "id": 421,
+     "colorName": "Majestic Silver",
+     "hex": "ccd4d9"
+    },
+    {
+     "id": 422,
+     "colorName": "Dynamo Red",
+     "hex": "d12a1a"
+    },
+    {
+     "id": 423,
+     "colorName": "Glacier White",
+     "hex": "fffdf5"
+    },
+    {
+     "id": 424,
+     "colorName": "Silver/Black",
+     "hex": "ccd4d9/090200"
+    },
+    {
+     "id": 425,
+     "colorName": "Red/Black",
+     "hex": "CD2A1E/090200"
+    },
+    {
+     "id": 426,
+     "colorName": "Pearl White",
+     "hex": "e5fffb"
+    }
+   ],
+   "variants": [
+    {
+     "id": 535,
+     "variantName": "T4 Plus",
+     "variantSlug": "t4-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "8.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/535.json"
+    },
+    {
+     "id": 536,
+     "variantName": "T6 Plus",
+     "variantSlug": "t6-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "9.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/536.json"
+    },
+    {
+     "id": 537,
+     "variantName": "T8 mHAWK100",
+     "variantSlug": "t8-mhawk100",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "9.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/537.json"
+    },
+    {
+     "id": 538,
+     "variantName": "T8 mHAWK100 Dual Tone",
+     "variantSlug": "t8-mhawk100-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "9.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/538.json"
+    },
+    {
+     "id": 539,
+     "variantName": "T10",
+     "variantSlug": "t10",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "10.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/539.json"
+    },
+    {
+     "id": 540,
+     "variantName": "T10 Dual Tone",
+     "variantSlug": "t10-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "10.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/540.json"
+    },
+    {
+     "id": 541,
+     "variantName": "T8 AMT mHAWK100",
+     "variantSlug": "t8-amt-mhawk100",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "10.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/541.json"
+    },
+    {
+     "id": 542,
+     "variantName": "T10 AMT",
+     "variantSlug": "t10-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "",
+     "variantPrice": "10.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/542.json"
+    },
+    {
+     "id": 543,
+     "variantName": "T10 AMT Dual Tone",
+     "variantSlug": "t10-amt-dual-tone",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "",
+     "variantPrice": "11.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/543.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 73,
+   "modelName": "TUV300 PLUS",
+   "modelSlug": "tuv300-plus",
+   "exShowroomPrice": "9.82L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/tuv300-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/tuv300-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/tuv300-plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 453,
+     "colorName": "Majestic Silver",
+     "hex": "C6CFD4"
+    },
+    {
+     "id": 454,
+     "colorName": "Bold Black",
+     "hex": "000000"
+    },
+    {
+     "id": 455,
+     "colorName": "Dynamo Red",
+     "hex": "BE1E1A"
+    },
+    {
+     "id": 456,
+     "colorName": "Molten Orange",
+     "hex": "EB423E"
+    },
+    {
+     "id": 457,
+     "colorName": "Glacier White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 544,
+     "variantName": "P4",
+     "variantSlug": "p4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "9.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/544.json"
+    },
+    {
+     "id": 545,
+     "variantName": "P6",
+     "variantSlug": "p6",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "10.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/545.json"
+    },
+    {
+     "id": 546,
+     "variantName": "P8",
+     "variantSlug": "p8",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "18.49 kmpl",
+     "variantPrice": "11.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/546.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 70,
+   "modelName": "Verito",
+   "modelSlug": "verito",
+   "exShowroomPrice": "7.46L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/verito/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/verito/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/verito/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 432,
+     "colorName": "Toreador Red",
+     "hex": "600f0c"
+    },
+    {
+     "id": 433,
+     "colorName": "Fiery Black",
+     "hex": "020407"
+    },
+    {
+     "id": 434,
+     "colorName": "Java Brown",
+     "hex": "533b33"
+    },
+    {
+     "id": 435,
+     "colorName": "Mist Silver",
+     "hex": "999b9c"
+    },
+    {
+     "id": 436,
+     "colorName": "Diamond White",
+     "hex": "fffdf4"
+    },
+    {
+     "id": 437,
+     "colorName": "Rocky Beige",
+     "hex": "75796a"
+    },
+    {
+     "id": 438,
+     "colorName": "Dolphin Grey",
+     "hex": "3B3F43"
+    },
+    {
+     "id": 439,
+     "colorName": "Twilight Blue",
+     "hex": "92A0AC"
+    },
+    {
+     "id": 440,
+     "colorName": "Desat Silvar",
+     "hex": "E0DFDF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 547,
+     "variantName": "1.5 D2 BS-IV",
+     "variantSlug": "15-d2-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21 kmpl",
+     "variantPrice": "7.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/547.json"
+    },
+    {
+     "id": 548,
+     "variantName": "1.5 D4 BS-IV",
+     "variantSlug": "15-d4-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21 kmpl",
+     "variantPrice": "7.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/548.json"
+    },
+    {
+     "id": 549,
+     "variantName": "1.5 D6 BS-IV",
+     "variantSlug": "15-d6-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "21 kmpl",
+     "variantPrice": "8.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/549.json"
+    },
+    {
+     "id": 550,
+     "variantName": "E D2",
+     "variantSlug": "e-d2",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "11.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/550.json"
+    },
+    {
+     "id": 551,
+     "variantName": "E D4",
+     "variantSlug": "e-d4",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "11.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/551.json"
+    },
+    {
+     "id": 552,
+     "variantName": "E D6",
+     "variantSlug": "e-d6",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "11.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/552.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 76,
+   "modelName": "Verito Vibe CS",
+   "modelSlug": "verito-vibe-cs",
+   "exShowroomPrice": "6.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/verito-vibe-cs/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/verito-vibe-cs/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/verito-vibe-cs/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 465,
+     "colorName": "Aqua Rush",
+     "hex": "1c85ae"
+    },
+    {
+     "id": 466,
+     "colorName": "Toreador Red",
+     "hex": "630006"
+    },
+    {
+     "id": 467,
+     "colorName": "Dolphin Grey",
+     "hex": "69737C"
+    },
+    {
+     "id": 468,
+     "colorName": "Diamond White",
+     "hex": "e9eaec"
+    },
+    {
+     "id": 469,
+     "colorName": "Java Brown",
+     "hex": "6D5553"
+    },
+    {
+     "id": 470,
+     "colorName": "Fiery Black",
+     "hex": "020202"
+    },
+    {
+     "id": 471,
+     "colorName": "Mist Silver",
+     "hex": "e7e7e7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 553,
+     "variantName": "1.5 D2",
+     "variantSlug": "15-d2",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.8 kmpl",
+     "variantPrice": "6.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/553.json"
+    },
+    {
+     "id": 554,
+     "variantName": "1.5 D4",
+     "variantSlug": "15-d4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.8 kmpl",
+     "variantPrice": "6.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/554.json"
+    },
+    {
+     "id": 555,
+     "variantName": "1.5 D6",
+     "variantSlug": "15-d6",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.8 kmpl",
+     "variantPrice": "7.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/555.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 438,
+   "modelName": "XEV 9e",
+   "modelSlug": "xev-9e",
+   "exShowroomPrice": "21.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xev-9e/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xev-9e/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xev-9e/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3364,
+     "colorName": "Desert Myst",
+     "hex": "858778"
+    },
+    {
+     "id": 3365,
+     "colorName": "Everest White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 3366,
+     "colorName": "Tango Red",
+     "hex": "9E2C33"
+    },
+    {
+     "id": 3367,
+     "colorName": "Deep Forest",
+     "hex": "4B6073"
+    },
+    {
+     "id": 3368,
+     "colorName": "Nebula Blue",
+     "hex": "344C51"
+    },
+    {
+     "id": 3369,
+     "colorName": "Ruby Velvet",
+     "hex": "733437"
+    },
+    {
+     "id": 3370,
+     "colorName": "Stealth Black",
+     "hex": "14202E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2388,
+     "variantName": "Pack One No Charger",
+     "variantSlug": "pack-one-no-charger",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "21.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2388.json"
+    },
+    {
+     "id": 2389,
+     "variantName": "Pack One 7.2kw",
+     "variantSlug": "pack-one-72kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "22.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2389.json"
+    },
+    {
+     "id": 2390,
+     "variantName": "Pack Two 11.2kw",
+     "variantSlug": "pack-two-112kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "22.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2390.json"
+    },
+    {
+     "id": 2391,
+     "variantName": "Pack One 11.2kw",
+     "variantSlug": "pack-one-112kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "22.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2391.json"
+    },
+    {
+     "id": 2392,
+     "variantName": "Pack Two No Charger",
+     "variantSlug": "pack-two-no-charger",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "24.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2392.json"
+    },
+    {
+     "id": 2393,
+     "variantName": "Pack Two 7.2kw",
+     "variantSlug": "pack-two-72kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "25.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2393.json"
+    },
+    {
+     "id": 2394,
+     "variantName": "Pack Three Select No Charger",
+     "variantSlug": "pack-three-select-no-charger",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "27.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2394.json"
+    },
+    {
+     "id": 2395,
+     "variantName": "Pack Three Select 7.2kw",
+     "variantSlug": "pack-three-select-72kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "28.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2395.json"
+    },
+    {
+     "id": 2396,
+     "variantName": "Pack Three Select 11.2kw",
+     "variantSlug": "pack-three-select-112kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "28.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2396.json"
+    },
+    {
+     "id": 2397,
+     "variantName": "Pack Three No Charger",
+     "variantSlug": "pack-three-no-charger",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "30.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2397.json"
+    },
+    {
+     "id": 2398,
+     "variantName": "Pack Three 7.2kw",
+     "variantSlug": "pack-three-72kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "31.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2398.json"
+    },
+    {
+     "id": 2399,
+     "variantName": "Pack Three 11.2kw",
+     "variantSlug": "pack-three-112kw",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "31.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2399.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 394,
+   "modelName": "XUV 3XO",
+   "modelSlug": "xuv-3xo",
+   "exShowroomPrice": "7.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv-3xo/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv-3xo/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv-3xo/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2994,
+     "colorName": "Citrine Yellow",
+     "hex": "9A8319"
+    },
+    {
+     "id": 2995,
+     "colorName": " Deep Forest",
+     "hex": "696F65"
+    },
+    {
+     "id": 2996,
+     "colorName": "Dune Beige",
+     "hex": "786355"
+    },
+    {
+     "id": 2997,
+     "colorName": "Everest White",
+     "hex": "BBB9BA"
+    },
+    {
+     "id": 2998,
+     "colorName": "Galaxy Grey",
+     "hex": "484846"
+    },
+    {
+     "id": 2999,
+     "colorName": "Nebula Blue",
+     "hex": "394657"
+    },
+    {
+     "id": 3000,
+     "colorName": "Stealth Black",
+     "hex": "2D2D2D"
+    },
+    {
+     "id": 3001,
+     "colorName": "Tango Red",
+     "hex": "96131E"
+    },
+    {
+     "id": 3002,
+     "colorName": "Citrine Yellow with Stealth Black",
+     "hex": "9A8319/3C3934"
+    },
+    {
+     "id": 3003,
+     "colorName": "Deep Forest with Galvono Grey",
+     "hex": "696F65/484846"
+    },
+    {
+     "id": 3004,
+     "colorName": "Dune Beige with Stealth Black",
+     "hex": "786355/3C3934"
+    },
+    {
+     "id": 3005,
+     "colorName": "Everest White with Stealth Black",
+     "hex": "BBB9BA/3C3934"
+    },
+    {
+     "id": 3006,
+     "colorName": "Galvono Grey with Stealth Black",
+     "hex": "484846/3C3934"
+    },
+    {
+     "id": 3007,
+     "colorName": "Nebula Blue with Galvano Grey",
+     "hex": "394657/484846"
+    },
+    {
+     "id": 3008,
+     "colorName": "Stealth Black with Galvono Grey",
+     "hex": "2D2D2D/484846"
+    },
+    {
+     "id": 3009,
+     "colorName": "Tango Red with Stealth Black",
+     "hex": "96131E/3C3934"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2089,
+     "variantName": "MX1 1.2 L TCMPFi",
+     "variantSlug": "mx1-12-l-tcmpfi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "7.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2089.json"
+    },
+    {
+     "id": 2090,
+     "variantName": "MX2 Pro 1.2 L TCMPFi",
+     "variantSlug": "mx2-pro-12-l-tcmpfi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "8.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2090.json"
+    },
+    {
+     "id": 2091,
+     "variantName": "MX3 1.2 L TCMPFi",
+     "variantSlug": "mx3-12-l-tcmpfi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "9.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2091.json"
+    },
+    {
+     "id": 2092,
+     "variantName": "MX2 1.5 Turbo Diesel",
+     "variantSlug": "mx2-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2092.json"
+    },
+    {
+     "id": 2093,
+     "variantName": "MX2 Pro 1.2 L TCMPFi AT",
+     "variantSlug": "mx2-pro-12-l-tcmpfi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2093.json"
+    },
+    {
+     "id": 2094,
+     "variantName": "MX3 Pro 1.2 L TCMPFi",
+     "variantSlug": "mx3-pro-12-l-tcmpfi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2094.json"
+    },
+    {
+     "id": 2095,
+     "variantName": "MX2 Pro 1.5 Turbo Diesel",
+     "variantSlug": "mx2-pro-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "10.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2095.json"
+    },
+    {
+     "id": 2096,
+     "variantName": "AX5 1.2 L TCMPFi",
+     "variantSlug": "ax5-12-l-tcmpfi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "10.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2096.json"
+    },
+    {
+     "id": 2097,
+     "variantName": "MX3 1.5 Turbo Diesel",
+     "variantSlug": "mx3-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "10.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2097.json"
+    },
+    {
+     "id": 2098,
+     "variantName": "MX3 1.2 L TCMPFi AT",
+     "variantSlug": "mx3-12-l-tcmpfi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "10.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2098.json"
+    },
+    {
+     "id": 2099,
+     "variantName": "MX3 Pro 1.5 Turbo Diesel",
+     "variantSlug": "mx3-pro-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "11.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2099.json"
+    },
+    {
+     "id": 2100,
+     "variantName": "MX3 Pro 1.2 L TCMPFi AT",
+     "variantSlug": "mx3-pro-12-l-tcmpfi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "11.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2100.json"
+    },
+    {
+     "id": 2101,
+     "variantName": "MX3 1.5 Turbo Diesel Autoshift Plus",
+     "variantSlug": "mx3-15-turbo-diesel-autoshift-plus",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "21.2 kmpl",
+     "variantPrice": "11.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2101.json"
+    },
+    {
+     "id": 2102,
+     "variantName": "AX5L 1.2 TGDi",
+     "variantSlug": "ax5l-12-tgdi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "11.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2102.json"
+    },
+    {
+     "id": 2103,
+     "variantName": "AX5 1.5 Turbo Diesel",
+     "variantSlug": "ax5-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "12.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2103.json"
+    },
+    {
+     "id": 2104,
+     "variantName": "AX5 1.2 L TCMPFi AT",
+     "variantSlug": "ax5-12-l-tcmpfi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "12.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2104.json"
+    },
+    {
+     "id": 2105,
+     "variantName": "AX7 1.2 TGDi",
+     "variantSlug": "ax7-12-tgdi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "12.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2105.json"
+    },
+    {
+     "id": 2106,
+     "variantName": "AX5 1.5 Turbo Diesel Autoshift Plus",
+     "variantSlug": "ax5-15-turbo-diesel-autoshift-plus",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "21.2 kmpl",
+     "variantPrice": "12.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2106.json"
+    },
+    {
+     "id": 2107,
+     "variantName": "AX5L 1.2 TGDi AT",
+     "variantSlug": "ax5l-12-tgdi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "13.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2107.json"
+    },
+    {
+     "id": 2108,
+     "variantName": "AX7 1.5 Turbo Diesel",
+     "variantSlug": "ax7-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "13.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2108.json"
+    },
+    {
+     "id": 2109,
+     "variantName": "AX7L 1.2 TGDi",
+     "variantSlug": "ax7l-12-tgdi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2109.json"
+    },
+    {
+     "id": 2110,
+     "variantName": "AX7 1.2 TGDi AT",
+     "variantSlug": "ax7-12-tgdi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2110.json"
+    },
+    {
+     "id": 2111,
+     "variantName": "AX7 1.5 Turbo Diesel Autoshift Plus",
+     "variantSlug": "ax7-15-turbo-diesel-autoshift-plus",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "21.2 kmpl",
+     "variantPrice": "14.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2111.json"
+    },
+    {
+     "id": 2112,
+     "variantName": "AX7L 1.5 Turbo Diesel",
+     "variantSlug": "ax7l-15-turbo-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "14.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2112.json"
+    },
+    {
+     "id": 2113,
+     "variantName": "AX7L 1.2 TGDi AT",
+     "variantSlug": "ax7l-12-tgdi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2113.json"
+    }
+   ],
+   "variantCount": 25,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 61,
+   "modelName": "XUV300",
+   "modelSlug": "xuv300",
+   "exShowroomPrice": "7.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv300/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 372,
+     "colorName": "Red Rage",
+     "hex": "78000F"
+    },
+    {
+     "id": 373,
+     "colorName": "Sun Burst Orange",
+     "hex": "BF2701"
+    },
+    {
+     "id": 374,
+     "colorName": "Pearl White",
+     "hex": "E7E5E5"
+    },
+    {
+     "id": 375,
+     "colorName": "Napoli Black",
+     "hex": "201F22"
+    },
+    {
+     "id": 376,
+     "colorName": "Dsat Silver",
+     "hex": "717172"
+    },
+    {
+     "id": 377,
+     "colorName": "Aquamarine",
+     "hex": "364543"
+    },
+    {
+     "id": 378,
+     "colorName": "Red Rage / Pearl White",
+     "hex": "78000F/E7E5E5"
+    },
+    {
+     "id": 379,
+     "colorName": "Aquamarine / Pearl White",
+     "hex": "364543/E7E5E5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 556,
+     "variantName": "1.2 W4",
+     "variantSlug": "12-w4",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "",
+     "variantPrice": "7.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/556.json"
+    },
+    {
+     "id": 2479,
+     "variantName": "MX1 1.2 Petrol",
+     "variantSlug": "mx1-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "7.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2479.json"
+    },
+    {
+     "id": 557,
+     "variantName": "1.5 W4",
+     "variantSlug": "15-w4",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "",
+     "variantPrice": "8.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/557.json"
+    },
+    {
+     "id": 558,
+     "variantName": "1.2 W6",
+     "variantSlug": "12-w6",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "",
+     "variantPrice": "8.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/558.json"
+    },
+    {
+     "id": 559,
+     "variantName": "1.5 W6",
+     "variantSlug": "15-w6",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "",
+     "variantPrice": "9.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/559.json"
+    },
+    {
+     "id": 2480,
+     "variantName": "MX2 Pro 1.2 Petrol",
+     "variantSlug": "mx2-pro-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "9.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2480.json"
+    },
+    {
+     "id": 2481,
+     "variantName": "MX3 1.2 Petrol",
+     "variantSlug": "mx3-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "9.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2481.json"
+    },
+    {
+     "id": 2482,
+     "variantName": "MX2 1.5 Diesel",
+     "variantSlug": "mx2-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2482.json"
+    },
+    {
+     "id": 2483,
+     "variantName": "MX3 Pro 1.2 Petrol",
+     "variantSlug": "mx3-pro-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2483.json"
+    },
+    {
+     "id": 560,
+     "variantName": "1.2 W8",
+     "variantSlug": "12-w8",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "",
+     "variantPrice": "10.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/560.json"
+    },
+    {
+     "id": 2484,
+     "variantName": "MX2 Pro 1.2 Petrol AT",
+     "variantSlug": "mx2-pro-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "10.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2484.json"
+    },
+    {
+     "id": 2485,
+     "variantName": "MX2 Pro 1.5 Diesel",
+     "variantSlug": "mx2-pro-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "10.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2485.json"
+    },
+    {
+     "id": 561,
+     "variantName": "1.5 W8",
+     "variantSlug": "15-w8",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "",
+     "variantPrice": "10.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/561.json"
+    },
+    {
+     "id": 2486,
+     "variantName": "MX3 1.5 Diesel",
+     "variantSlug": "mx3-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "10.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2486.json"
+    },
+    {
+     "id": 2487,
+     "variantName": "AX5 1.2 Petrol",
+     "variantSlug": "ax5-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.89 kmpl",
+     "variantPrice": "11.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2487.json"
+    },
+    {
+     "id": 2488,
+     "variantName": "MX3 Pro 1.5 Diesel",
+     "variantSlug": "mx3-pro-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "11.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2488.json"
+    },
+    {
+     "id": 2489,
+     "variantName": "MX3 1.2 Petrol AT",
+     "variantSlug": "mx3-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "11.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2489.json"
+    },
+    {
+     "id": 562,
+     "variantName": "1.2 W8 (O)",
+     "variantSlug": "12-w8-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "",
+     "variantPrice": "11.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/562.json"
+    },
+    {
+     "id": 2490,
+     "variantName": "MX3 Pro 1.2 Petrol AT",
+     "variantSlug": "mx3-pro-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "11.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2490.json"
+    },
+    {
+     "id": 2491,
+     "variantName": "MX3 1.5 Diesel Autoshift Plus",
+     "variantSlug": "mx3-15-diesel-autoshift-plus",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "21.2 kmpl",
+     "variantPrice": "11.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2491.json"
+    },
+    {
+     "id": 563,
+     "variantName": "1.5 W8 (O)",
+     "variantSlug": "15-w8-o",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1497 cc",
+     "mileage": "",
+     "variantPrice": "11.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/563.json"
+    },
+    {
+     "id": 2492,
+     "variantName": "AX5 1.5 Diesel",
+     "variantSlug": "ax5-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "12.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2492.json"
+    },
+    {
+     "id": 2493,
+     "variantName": "AX5L 1.2 Petrol",
+     "variantSlug": "ax5l-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "12.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2493.json"
+    },
+    {
+     "id": 2494,
+     "variantName": "AX7 1.2 Petrol",
+     "variantSlug": "ax7-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "12.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2494.json"
+    },
+    {
+     "id": 2495,
+     "variantName": "AX5 1.2 Petrol AT",
+     "variantSlug": "ax5-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.96 kmpl",
+     "variantPrice": "12.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2495.json"
+    },
+    {
+     "id": 2496,
+     "variantName": "AX5 1.5 Diesel Autoshift Plus",
+     "variantSlug": "ax5-15-diesel-autoshift-plus",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "21.2 kmpl",
+     "variantPrice": "12.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2496.json"
+    },
+    {
+     "id": 2497,
+     "variantName": "AX7 1.5 Diesel",
+     "variantSlug": "ax7-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "13.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2497.json"
+    },
+    {
+     "id": 2498,
+     "variantName": "AX5L 1.2 Petrol AT",
+     "variantSlug": "ax5l-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "13.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2498.json"
+    },
+    {
+     "id": 2499,
+     "variantName": "AX7L 1.2 Petrol",
+     "variantSlug": "ax7l-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2499.json"
+    },
+    {
+     "id": 2500,
+     "variantName": "AX7 1.2 Petrol AT",
+     "variantSlug": "ax7-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2500.json"
+    },
+    {
+     "id": 2501,
+     "variantName": "AX7 1.5 Diesel Autoshift Plus",
+     "variantSlug": "ax7-15-diesel-autoshift-plus",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "21.2 kmpl",
+     "variantPrice": "14.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2501.json"
+    },
+    {
+     "id": 2502,
+     "variantName": "AX7L 1.5 Diesel",
+     "variantSlug": "ax7l-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1497 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "14.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2502.json"
+    },
+    {
+     "id": 2503,
+     "variantName": "AX7L 1.2 Petrol AT",
+     "variantSlug": "ax7l-12-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "15.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2503.json"
+    }
+   ],
+   "variantCount": 33,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 356,
+   "modelName": "XUV300 TurboSport",
+   "modelSlug": "xuv300-turbosport",
+   "exShowroomPrice": "10.35L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv300-turbosport/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv300-turbosport/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv300-turbosport/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2703,
+     "colorName": "Blazing Bronze",
+     "hex": "F7AE53"
+    },
+    {
+     "id": 2704,
+     "colorName": "Pearl white",
+     "hex": "EBEBEB"
+    },
+    {
+     "id": 2705,
+     "colorName": "Napoli Black",
+     "hex": "3C3934"
+    },
+    {
+     "id": 2706,
+     "colorName": "Blazing Bronze with black roof",
+     "hex": "F7AE53/3C3934"
+    },
+    {
+     "id": 2707,
+     "colorName": "Napoli Black with white roof",
+     "hex": "3C3934/EBEBEB"
+    },
+    {
+     "id": 2708,
+     "colorName": "Pearl White with black roof",
+     "hex": "EBEBEB/3C3934"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1747,
+     "variantName": "W6",
+     "variantSlug": "w6",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "10.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1747.json"
+    },
+    {
+     "id": 1748,
+     "variantName": "W8",
+     "variantSlug": "w8",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "11.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1748.json"
+    },
+    {
+     "id": 1749,
+     "variantName": "W8 Dual Tone",
+     "variantSlug": "w8-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "11.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1749.json"
+    },
+    {
+     "id": 1750,
+     "variantName": "W8(O)",
+     "variantSlug": "w8o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "12.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1750.json"
+    },
+    {
+     "id": 1751,
+     "variantName": "W8(O) Dual Tone",
+     "variantSlug": "w8o-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "12.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1751.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 397,
+   "modelName": "XUV400",
+   "modelSlug": "xuv400",
+   "exShowroomPrice": "15.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv400/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv400/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv400/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3019,
+     "colorName": "Arctic Blue",
+     "hex": "53778d"
+    },
+    {
+     "id": 3020,
+     "colorName": "Everest White",
+     "hex": "fbfbfb"
+    },
+    {
+     "id": 3021,
+     "colorName": "Galaxy Grey",
+     "hex": "65686f"
+    },
+    {
+     "id": 3022,
+     "colorName": "Napoli Black",
+     "hex": "110c0a"
+    },
+    {
+     "id": 3023,
+     "colorName": "Infinity Blue",
+     "hex": "0350af"
+    },
+    {
+     "id": 3024,
+     "colorName": "Satin Copper, Napoli Black",
+     "hex": "d7977d/110c0a"
+    },
+    {
+     "id": 3025,
+     "colorName": "Satin Copper, Galaxy Grey",
+     "hex": "d7977d/65686f"
+    },
+    {
+     "id": 3026,
+     "colorName": "Satin Copper, Infinity Blue",
+     "hex": "d7977d/0350af"
+    },
+    {
+     "id": 3027,
+     "colorName": "Satin Copper, Everest White",
+     "hex": "d7977d/fbfbfb"
+    },
+    {
+     "id": 3028,
+     "colorName": "Satin Copper, Arctic Blue",
+     "hex": "d7977d/53778d"
+    },
+    {
+     "id": 3029,
+     "colorName": "Nebula Blue",
+     "hex": "002540"
+    },
+    {
+     "id": 3030,
+     "colorName": "Satin Copper, Nebula Blue",
+     "hex": "d7977d/002540"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2114,
+     "variantName": "EC Pro 34.5 KWH",
+     "variantSlug": "ec-pro-345-kwh",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2114.json"
+    },
+    {
+     "id": 2115,
+     "variantName": "EL Pro 34.5 KWH",
+     "variantSlug": "el-pro-345-kwh",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "16.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2115.json"
+    },
+    {
+     "id": 2116,
+     "variantName": "EL Pro 34.5 KWH Dual Tone",
+     "variantSlug": "el-pro-345-kwh-dual-tone",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "16.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2116.json"
+    },
+    {
+     "id": 2117,
+     "variantName": "EL Pro 39.4 KWH",
+     "variantSlug": "el-pro-394-kwh",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "17.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2117.json"
+    },
+    {
+     "id": 2118,
+     "variantName": "EL Pro 39.4 KWH Dual Tone",
+     "variantSlug": "el-pro-394-kwh-dual-tone",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "17.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2118.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 64,
+   "modelName": "XUV500",
+   "modelSlug": "xuv500",
+   "exShowroomPrice": "12.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv500/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv500/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv500/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 390,
+     "colorName": "Crimson Red",
+     "hex": "6D1415"
+    },
+    {
+     "id": 391,
+     "colorName": "Mystic Copper",
+     "hex": "5B1C0E"
+    },
+    {
+     "id": 392,
+     "colorName": "Opulent Purple",
+     "hex": "442232"
+    },
+    {
+     "id": 393,
+     "colorName": "Volcano Black",
+     "hex": "191919"
+    },
+    {
+     "id": 394,
+     "colorName": "Lake Side Brown",
+     "hex": "382E28"
+    },
+    {
+     "id": 395,
+     "colorName": "Pearl White",
+     "hex": "DBDBCE"
+    },
+    {
+     "id": 396,
+     "colorName": "Moondust Silver",
+     "hex": "6B7073"
+    }
+   ],
+   "variants": [
+    {
+     "id": 564,
+     "variantName": "W5",
+     "variantSlug": "w5",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "12.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/564.json"
+    },
+    {
+     "id": 565,
+     "variantName": "W7",
+     "variantSlug": "w7",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "14.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/565.json"
+    },
+    {
+     "id": 566,
+     "variantName": "W7 AT",
+     "variantSlug": "w7-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "15.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/566.json"
+    },
+    {
+     "id": 567,
+     "variantName": "W9",
+     "variantSlug": "w9",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "15.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/567.json"
+    },
+    {
+     "id": 568,
+     "variantName": "G AT",
+     "variantSlug": "g-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "15.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/568.json"
+    },
+    {
+     "id": 569,
+     "variantName": "W9 AT",
+     "variantSlug": "w9-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "16.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/569.json"
+    },
+    {
+     "id": 570,
+     "variantName": "W11",
+     "variantSlug": "w11",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "17.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/570.json"
+    },
+    {
+     "id": 571,
+     "variantName": "W11(O)",
+     "variantSlug": "w11o",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "17.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/571.json"
+    },
+    {
+     "id": 572,
+     "variantName": "W11 AT",
+     "variantSlug": "w11-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "18.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/572.json"
+    },
+    {
+     "id": 573,
+     "variantName": "W11 (O) AWD",
+     "variantSlug": "w11-o-awd",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "18.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/573.json"
+    },
+    {
+     "id": 574,
+     "variantName": "W11 (O) AT",
+     "variantSlug": "w11-o-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "18.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/574.json"
+    },
+    {
+     "id": 575,
+     "variantName": "W11 (O) AWD AT",
+     "variantSlug": "w11-o-awd-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "",
+     "variantPrice": "19.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/575.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 304,
+   "modelName": "XUV700",
+   "modelSlug": "xuv700",
+   "exShowroomPrice": "13.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv700/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv700/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xuv700/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2351,
+     "colorName": "Midnight Black",
+     "hex": "12192c"
+    },
+    {
+     "id": 2352,
+     "colorName": "Everest White",
+     "hex": "efefef"
+    },
+    {
+     "id": 2353,
+     "colorName": "Dazzling Silver",
+     "hex": "a4a4a4"
+    },
+    {
+     "id": 2354,
+     "colorName": "Red Rage",
+     "hex": "bb080b"
+    },
+    {
+     "id": 2355,
+     "colorName": "Electric Blue",
+     "hex": "1d038a"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1530,
+     "variantName": "MX Petrol MT 5 STR",
+     "variantSlug": "mx-petrol-mt-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1530.json"
+    },
+    {
+     "id": 1531,
+     "variantName": "MX Diesel MT 5 STR",
+     "variantSlug": "mx-diesel-mt-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1531.json"
+    },
+    {
+     "id": 2413,
+     "variantName": "MX Petrol MT 7 STR",
+     "variantSlug": "mx-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2413.json"
+    },
+    {
+     "id": 2414,
+     "variantName": "MX Diesel MT 7 STR",
+     "variantSlug": "mx-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2414.json"
+    },
+    {
+     "id": 2415,
+     "variantName": "MX Petrol MT 7 STR (ESP)",
+     "variantSlug": "mx-petrol-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2415.json"
+    },
+    {
+     "id": 1532,
+     "variantName": "AX 3 Petrol MT 5 STR",
+     "variantSlug": "ax-3-petrol-mt-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1532.json"
+    },
+    {
+     "id": 2416,
+     "variantName": "MX Diesel MT 7 STR (ESP)",
+     "variantSlug": "mx-diesel-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2416.json"
+    },
+    {
+     "id": 1533,
+     "variantName": "AX 3 Diesel MT 5 STR",
+     "variantSlug": "ax-3-diesel-mt-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1533.json"
+    },
+    {
+     "id": 1534,
+     "variantName": "AX 5 Petrol MT 5 STR",
+     "variantSlug": "ax-5-petrol-mt-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1534.json"
+    },
+    {
+     "id": 1535,
+     "variantName": "AX 3 Diesel MT 7 STR",
+     "variantSlug": "ax-3-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1535.json"
+    },
+    {
+     "id": 1536,
+     "variantName": "AX 3 Petrol AT 5 STR",
+     "variantSlug": "ax-3-petrol-at-5-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1536.json"
+    },
+    {
+     "id": 1537,
+     "variantName": "AX 5 Diesel MT 5 STR",
+     "variantSlug": "ax-5-diesel-mt-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1537.json"
+    },
+    {
+     "id": 1538,
+     "variantName": "AX 5 Petrol MT 7 STR",
+     "variantSlug": "ax-5-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1538.json"
+    },
+    {
+     "id": 2417,
+     "variantName": "AX5 Select Petrol MT 7 STR",
+     "variantSlug": "ax5-select-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2417.json"
+    },
+    {
+     "id": 1539,
+     "variantName": "AX 5 Diesel MT 7 STR",
+     "variantSlug": "ax-5-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1539.json"
+    },
+    {
+     "id": 1540,
+     "variantName": "AX 3 Diesel AT 5 STR",
+     "variantSlug": "ax-3-diesel-at-5-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1540.json"
+    },
+    {
+     "id": 2418,
+     "variantName": "AX5 Select Petrol MT 7 STR (ESP)",
+     "variantSlug": "ax5-select-petrol-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2418.json"
+    },
+    {
+     "id": 1541,
+     "variantName": "AX 5 Petrol AT 5 STR",
+     "variantSlug": "ax-5-petrol-at-5-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1541.json"
+    },
+    {
+     "id": 2419,
+     "variantName": "AX5 Select Diesel MT 7 STR",
+     "variantSlug": "ax5-select-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2419.json"
+    },
+    {
+     "id": 2420,
+     "variantName": "AX5 Select Diesel MT 7 STR (ESP)",
+     "variantSlug": "ax5-select-diesel-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2420.json"
+    },
+    {
+     "id": 1542,
+     "variantName": "AX 5 Diesel AT 5 STR",
+     "variantSlug": "ax-5-diesel-at-5-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1542.json"
+    },
+    {
+     "id": 2421,
+     "variantName": "AX5 Petrol MT 7 STR",
+     "variantSlug": "ax5-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2421.json"
+    },
+    {
+     "id": 1543,
+     "variantName": "AX 7 Petrol MT 7 STR",
+     "variantSlug": "ax-7-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1543.json"
+    },
+    {
+     "id": 2422,
+     "variantName": "AX5 Select Petrol AT 7 STR",
+     "variantSlug": "ax5-select-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2422.json"
+    },
+    {
+     "id": 2423,
+     "variantName": "AX5 Petrol MT 7 STR (ESP)",
+     "variantSlug": "ax5-petrol-mt-7-str-esp",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2423.json"
+    },
+    {
+     "id": 1544,
+     "variantName": "AX 5 Diesel AT 7 STR",
+     "variantSlug": "ax-5-diesel-at-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1544.json"
+    },
+    {
+     "id": 2424,
+     "variantName": "AX5 Diesel MT 7 STR",
+     "variantSlug": "ax5-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2424.json"
+    },
+    {
+     "id": 2425,
+     "variantName": "AX5 Select Diesel AT 7 STR",
+     "variantSlug": "ax5-select-diesel-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2425.json"
+    },
+    {
+     "id": 1545,
+     "variantName": "AX 7 Diesel MT 7 STR",
+     "variantSlug": "ax-7-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1545.json"
+    },
+    {
+     "id": 2426,
+     "variantName": "AX7 Petrol MT 7 STR",
+     "variantSlug": "ax7-petrol-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2426.json"
+    },
+    {
+     "id": 2427,
+     "variantName": "AX7 Petrol MT 7 STR Dual Tone",
+     "variantSlug": "ax7-petrol-mt-7-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2427.json"
+    },
+    {
+     "id": 2428,
+     "variantName": "AX7 Petrol MT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-petrol-mt-7-str-ebony-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2428.json"
+    },
+    {
+     "id": 2429,
+     "variantName": "AX7 Petrol MT 6 STR",
+     "variantSlug": "ax7-petrol-mt-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2429.json"
+    },
+    {
+     "id": 2430,
+     "variantName": "AX7 Petrol MT 6 STR Dual Tone",
+     "variantSlug": "ax7-petrol-mt-6-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2430.json"
+    },
+    {
+     "id": 2431,
+     "variantName": "AX7 Petrol MT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-petrol-mt-6-str-ebony-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2431.json"
+    },
+    {
+     "id": 2432,
+     "variantName": "AX5 Petrol AT 7 STR",
+     "variantSlug": "ax5-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2432.json"
+    },
+    {
+     "id": 2433,
+     "variantName": "AX7 Diesel MT 7 STR",
+     "variantSlug": "ax7-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2433.json"
+    },
+    {
+     "id": 2434,
+     "variantName": "AX7 Diesel MT 7 STR Dual Tone",
+     "variantSlug": "ax7-diesel-mt-7-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2434.json"
+    },
+    {
+     "id": 2435,
+     "variantName": "AX7 Diesel MT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-diesel-mt-7-str-ebony-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2435.json"
+    },
+    {
+     "id": 2436,
+     "variantName": "AX7 Diesel MT 6 STR",
+     "variantSlug": "ax7-diesel-mt-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2436.json"
+    },
+    {
+     "id": 1546,
+     "variantName": "AX 7 Petrol AT 7 STR",
+     "variantSlug": "ax-7-petrol-at-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1546.json"
+    },
+    {
+     "id": 2437,
+     "variantName": "AX7 Diesel MT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-diesel-mt-6-str-ebony-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2437.json"
+    },
+    {
+     "id": 2438,
+     "variantName": "AX7 Diesel MT 6 STR Dual Tone",
+     "variantSlug": "ax7-diesel-mt-6-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2438.json"
+    },
+    {
+     "id": 2439,
+     "variantName": "AX5 Diesel AT 7 STR",
+     "variantSlug": "ax5-diesel-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2439.json"
+    },
+    {
+     "id": 1547,
+     "variantName": "AX 7 Diesel AT 7 STR",
+     "variantSlug": "ax-7-diesel-at-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1547.json"
+    },
+    {
+     "id": 2440,
+     "variantName": "AX7 Petrol AT 7 STR",
+     "variantSlug": "ax7-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2440.json"
+    },
+    {
+     "id": 1548,
+     "variantName": "AX 7 Diesel MT Luxury Pack 7 STR",
+     "variantSlug": "ax-7-diesel-mt-luxury-pack-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1548.json"
+    },
+    {
+     "id": 2441,
+     "variantName": "AX7 Petrol AT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-petrol-at-7-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2441.json"
+    },
+    {
+     "id": 2442,
+     "variantName": "AX7 Petrol AT 6 STR",
+     "variantSlug": "ax7-petrol-at-6-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2442.json"
+    },
+    {
+     "id": 2443,
+     "variantName": "AX7 Petrol AT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-petrol-at-6-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2443.json"
+    },
+    {
+     "id": 2444,
+     "variantName": "AX7 Petrol AT 7 STR Dual Tone",
+     "variantSlug": "ax7-petrol-at-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2444.json"
+    },
+    {
+     "id": 2445,
+     "variantName": "AX7 Petrol AT 6 STR Dual Tone",
+     "variantSlug": "ax7-petrol-at-6-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2445.json"
+    },
+    {
+     "id": 2446,
+     "variantName": "AX7 Diesel AT 7 STR",
+     "variantSlug": "ax7-diesel-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2446.json"
+    },
+    {
+     "id": 2447,
+     "variantName": "AX7 Diesel AT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-diesel-at-7-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2447.json"
+    },
+    {
+     "id": 2448,
+     "variantName": "AX7 Diesel AT 6 STR",
+     "variantSlug": "ax7-diesel-at-6-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2448.json"
+    },
+    {
+     "id": 2449,
+     "variantName": "AX7 Diesel AT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-diesel-at-6-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2449.json"
+    },
+    {
+     "id": 1549,
+     "variantName": "AX 7 Petrol AT Luxury Pack 7 STR",
+     "variantSlug": "ax-7-petrol-at-luxury-pack-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1549.json"
+    },
+    {
+     "id": 2450,
+     "variantName": "AX7 Luxury Pack Diesel MT 7 STR",
+     "variantSlug": "ax7-luxury-pack-diesel-mt-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2450.json"
+    },
+    {
+     "id": 1550,
+     "variantName": "AX 7 Diesel AT AWD 7 STR",
+     "variantSlug": "ax-7-diesel-at-awd-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1550.json"
+    },
+    {
+     "id": 2451,
+     "variantName": "AX7 Diesel AT 7 STR Dual Tone",
+     "variantSlug": "ax7-diesel-at-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2451.json"
+    },
+    {
+     "id": 2452,
+     "variantName": "AX7 Luxury Pack Diesel MT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-diesel-mt-7-str-ebony-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2452.json"
+    },
+    {
+     "id": 2453,
+     "variantName": "AX7 Luxury Pack Diesel MT 6 STR",
+     "variantSlug": "ax7-luxury-pack-diesel-mt-6-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2453.json"
+    },
+    {
+     "id": 2454,
+     "variantName": "AX7 Diesel AT 6 STR Dual Tone",
+     "variantSlug": "ax7-diesel-at-6-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2454.json"
+    },
+    {
+     "id": 2455,
+     "variantName": "AX7 Luxury Pack Diesel MT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-diesel-mt-6-str-ebony-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2455.json"
+    },
+    {
+     "id": 1551,
+     "variantName": "AX 7 Diesel  AT Luxury Pack 7 STR",
+     "variantSlug": "ax-7-diesel-at-luxury-pack-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1551.json"
+    },
+    {
+     "id": 2456,
+     "variantName": "AX7 Luxury Pack Diesel 7 STR Blaze Editon MT",
+     "variantSlug": "ax7-luxury-pack-diesel-7-str-blaze-editon-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2456.json"
+    },
+    {
+     "id": 2457,
+     "variantName": "AX7 Diesel AT AWD 7 STR",
+     "variantSlug": "ax7-diesel-at-awd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2457.json"
+    },
+    {
+     "id": 2458,
+     "variantName": "AX7 Diesel AT AWD 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-diesel-at-awd-7-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2458.json"
+    },
+    {
+     "id": 2459,
+     "variantName": "AX7 Luxury Pack Diesel MT 7 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-diesel-mt-7-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2459.json"
+    },
+    {
+     "id": 2460,
+     "variantName": "AX7 Luxury Pack Petrol AT 7 STR",
+     "variantSlug": "ax7-luxury-pack-petrol-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2460.json"
+    },
+    {
+     "id": 2461,
+     "variantName": "AX7 Luxury Pack Petrol AT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-petrol-at-7-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2461.json"
+    },
+    {
+     "id": 2462,
+     "variantName": "AX7 Luxury Pack Petrol AT 6 STR",
+     "variantSlug": "ax7-luxury-pack-petrol-at-6-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2462.json"
+    },
+    {
+     "id": 2463,
+     "variantName": "AX7 Luxury Pack Diesel MT 6 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-diesel-mt-6-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2463.json"
+    },
+    {
+     "id": 2464,
+     "variantName": "AX7 Diesel AT AWD 7 STR Dual Tone",
+     "variantSlug": "ax7-diesel-at-awd-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2464.json"
+    },
+    {
+     "id": 2465,
+     "variantName": "AX7 Luxury Pack Petrol AT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-petrol-at-6-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2465.json"
+    },
+    {
+     "id": 2466,
+     "variantName": "AX7 Luxury Pack Petrol 7 STR Blaze Editon AT",
+     "variantSlug": "ax7-luxury-pack-petrol-7-str-blaze-editon-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2466.json"
+    },
+    {
+     "id": 1552,
+     "variantName": "AX 7 Diesel AT AWD Luxury Pack 7 STR",
+     "variantSlug": "ax-7-diesel-at-awd-luxury-pack-7-str",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1552.json"
+    },
+    {
+     "id": 2467,
+     "variantName": "AX7 Luxury Pack Diesel AT 7 STR",
+     "variantSlug": "ax7-luxury-pack-diesel-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2467.json"
+    },
+    {
+     "id": 2468,
+     "variantName": "AX7 Luxury Pack Petrol AT 7 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-petrol-at-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2468.json"
+    },
+    {
+     "id": 2469,
+     "variantName": "AX7 Luxury Pack Diesel 7 STR Blaze Editon AT",
+     "variantSlug": "ax7-luxury-pack-diesel-7-str-blaze-editon-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2469.json"
+    },
+    {
+     "id": 2470,
+     "variantName": "AX7 Luxury Pack Diesel AT 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-diesel-at-7-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2470.json"
+    },
+    {
+     "id": 2471,
+     "variantName": "AX7 Luxury Pack Diesel AT 6 STR",
+     "variantSlug": "ax7-luxury-pack-diesel-at-6-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2471.json"
+    },
+    {
+     "id": 2472,
+     "variantName": "AX7 Luxury Pack Petrol AT 6 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-petrol-at-6-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1997 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2472.json"
+    },
+    {
+     "id": 2473,
+     "variantName": "AX7 Luxury Pack Diesel AT 6 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-diesel-at-6-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2473.json"
+    },
+    {
+     "id": 2474,
+     "variantName": "AX7 Luxury Pack Diesel AT 7 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-diesel-at-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2474.json"
+    },
+    {
+     "id": 2475,
+     "variantName": "AX7 Luxury Pack Diesel AT AWD 7 STR",
+     "variantSlug": "ax7-luxury-pack-diesel-at-awd-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "24.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2475.json"
+    },
+    {
+     "id": 2476,
+     "variantName": "AX7 Luxury Pack Diesel AT 6 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-diesel-at-6-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "25.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2476.json"
+    },
+    {
+     "id": 2477,
+     "variantName": "AX7 Luxury Pack Diesel AT AWD 7 STR Ebony Limited Edition",
+     "variantSlug": "ax7-luxury-pack-diesel-at-awd-7-str-ebony-limited-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "25.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2477.json"
+    },
+    {
+     "id": 2478,
+     "variantName": "AX7 Luxury Pack Diesel AT AWD 7 STR Dual Tone",
+     "variantSlug": "ax7-luxury-pack-diesel-at-awd-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2184 cc",
+     "mileage": "kmpl",
+     "variantPrice": "25.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2478.json"
+    }
+   ],
+   "variantCount": 89,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 71,
+   "modelName": "Xylo",
+   "modelSlug": "xylo",
+   "exShowroomPrice": "9.34L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xylo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xylo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mahindra/xylo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 441,
+     "colorName": "Fiery Black",
+     "hex": "303030"
+    },
+    {
+     "id": 442,
+     "colorName": "Java Brown",
+     "hex": "5A4A45"
+    },
+    {
+     "id": 443,
+     "colorName": "Mist Sliver",
+     "hex": "B8B8B8"
+    },
+    {
+     "id": 444,
+     "colorName": "Diamond White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 445,
+     "colorName": "Dolphin Grey",
+     "hex": "95a0ae"
+    },
+    {
+     "id": 446,
+     "colorName": "Molten Red",
+     "hex": "9E1F18"
+    }
+   ],
+   "variants": [
+    {
+     "id": 576,
+     "variantName": "D2 BS-IV",
+     "variantSlug": "d2-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2489 cc",
+     "mileage": "13.9 kmpl",
+     "variantPrice": "9.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/576.json"
+    },
+    {
+     "id": 577,
+     "variantName": "D4 BS-IV",
+     "variantSlug": "d4-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2489 cc",
+     "mileage": "13.9 kmpl",
+     "variantPrice": "9.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/577.json"
+    },
+    {
+     "id": 578,
+     "variantName": "H4 BS IV",
+     "variantSlug": "h4-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "14.02 kmpl",
+     "variantPrice": "9.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/578.json"
+    },
+    {
+     "id": 579,
+     "variantName": "H4 ABS Airbag BS IV",
+     "variantSlug": "h4-abs-airbag-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "14.02 kmpl",
+     "variantPrice": "10.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/579.json"
+    },
+    {
+     "id": 580,
+     "variantName": "H8 ABS Airbag BS IV",
+     "variantSlug": "h8-abs-airbag-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2179 cc",
+     "mileage": "14.02 kmpl",
+     "variantPrice": "11.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/580.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

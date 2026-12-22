@@ -1,0 +1,1079 @@
+{
+ "id": 18,
+ "brandName": "Nissan",
+ "brandSlug": "nissan",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/nissan.png",
+ "modelCount": 8,
+ "models": [
+  {
+   "id": 160,
+   "modelName": "GT-R",
+   "modelSlug": "gt-r",
+   "exShowroomPrice": "2.12Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/gt-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/gt-r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/gt-r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1043,
+     "colorName": "Katsura Orange",
+     "hex": "AA4D16"
+    },
+    {
+     "id": 1044,
+     "colorName": "Pearl Black",
+     "hex": "353638"
+    },
+    {
+     "id": 1045,
+     "colorName": "Gun Metallic",
+     "hex": "8E9397"
+    },
+    {
+     "id": 1046,
+     "colorName": "Ultimate Silver",
+     "hex": "DEDFE3"
+    },
+    {
+     "id": 1047,
+     "colorName": "Pearl Blue",
+     "hex": "2A3668"
+    },
+    {
+     "id": 1048,
+     "colorName": "Vibrant Red",
+     "hex": "D63935"
+    },
+    {
+     "id": 1049,
+     "colorName": "Pearl White",
+     "hex": "F2F2F2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 894,
+     "variantName": "Sport",
+     "variantSlug": "sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3799 cc",
+     "mileage": "",
+     "variantPrice": "2.12Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/894.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 156,
+   "modelName": "Kicks",
+   "modelSlug": "kicks",
+   "exShowroomPrice": "9.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/kicks/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/kicks/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/kicks/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1014,
+     "colorName": "Pearl White",
+     "hex": "DCDCDA"
+    },
+    {
+     "id": 1015,
+     "colorName": "Blade Silver",
+     "hex": "727682"
+    },
+    {
+     "id": 1016,
+     "colorName": "Bronze Grey",
+     "hex": "9A9693"
+    },
+    {
+     "id": 1017,
+     "colorName": "Amber Orange",
+     "hex": "B84300"
+    },
+    {
+     "id": 1018,
+     "colorName": "Deep Blue Pearl",
+     "hex": "003263"
+    },
+    {
+     "id": 1019,
+     "colorName": "Night Shade",
+     "hex": "332E34"
+    },
+    {
+     "id": 1020,
+     "colorName": "Fire Red",
+     "hex": "9A0000"
+    },
+    {
+     "id": 1021,
+     "colorName": "Pearl White/Onyx Black",
+     "hex": "DCDCDA/1b1b19"
+    },
+    {
+     "id": 1022,
+     "colorName": "Bronze Grey/Amber Orange",
+     "hex": "9A9693/B84300"
+    },
+    {
+     "id": 1023,
+     "colorName": "Fire Red/Onyx Black",
+     "hex": "9A0000/1b1b19"
+    },
+    {
+     "id": 1024,
+     "colorName": "Pearl White/Amber Orange",
+     "hex": "DCDCDA/B84300"
+    }
+   ],
+   "variants": [
+    {
+     "id": 895,
+     "variantName": "XL 1.5",
+     "variantSlug": "xl-15",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "14.23 kmpl",
+     "variantPrice": "9.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/895.json"
+    },
+    {
+     "id": 896,
+     "variantName": "XL 1.5 D",
+     "variantSlug": "xl-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.45 kmpl",
+     "variantPrice": "10.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/896.json"
+    },
+    {
+     "id": 897,
+     "variantName": "XV 1.5",
+     "variantSlug": "xv-15",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "14.23 kmpl",
+     "variantPrice": "10.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/897.json"
+    },
+    {
+     "id": 898,
+     "variantName": "XV 1.5 D",
+     "variantSlug": "xv-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.39 kmpl",
+     "variantPrice": "12.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/898.json"
+    },
+    {
+     "id": 899,
+     "variantName": "XV Pre 1.5 D",
+     "variantSlug": "xv-pre-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.39 kmpl",
+     "variantPrice": "13.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/899.json"
+    },
+    {
+     "id": 900,
+     "variantName": "XV Pre (O) 1.5 D",
+     "variantSlug": "xv-pre-o-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.39 kmpl",
+     "variantPrice": "14.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/900.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 433,
+   "modelName": "Magnite",
+   "modelSlug": "magnite",
+   "exShowroomPrice": "6.14L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/magnite/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/magnite/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/magnite/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3325,
+     "colorName": "Storm White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 3326,
+     "colorName": "Blade Silver",
+     "hex": "BCBEC0"
+    },
+    {
+     "id": 3327,
+     "colorName": "Sunrise Cooper Orange",
+     "hex": "F78B01"
+    },
+    {
+     "id": 3328,
+     "colorName": "Flare Garnet Red",
+     "hex": "E70000"
+    },
+    {
+     "id": 3329,
+     "colorName": "Onyx Black",
+     "hex": "000000"
+    },
+    {
+     "id": 3330,
+     "colorName": "Pearl White",
+     "hex": "FFFEF2"
+    },
+    {
+     "id": 3331,
+     "colorName": "Vivid Blue",
+     "hex": "0072BC"
+    },
+    {
+     "id": 3332,
+     "colorName": "Sunrise Cooper Orange with Onyx black roof",
+     "hex": "F78B01/000000"
+    },
+    {
+     "id": 3333,
+     "colorName": "Pearl White with Onyx black roof",
+     "hex": "EEECE6/000000"
+    },
+    {
+     "id": 3334,
+     "colorName": "Flare Garnet Red with Onyx black roof",
+     "hex": "E70000/000000"
+    },
+    {
+     "id": 3335,
+     "colorName": "Blade Silver with Onyx black roof",
+     "hex": "BCBEC0/000000"
+    },
+    {
+     "id": 3336,
+     "colorName": "Vivid Blue with Onyx black roof",
+     "hex": "0170BF/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2285,
+     "variantName": "Visia B4D 1.0 Petrol MT",
+     "variantSlug": "visia-b4d-10-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "6.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2285.json"
+    },
+    {
+     "id": 2286,
+     "variantName": "Visia Plus B4D 1.0 Petrol MT",
+     "variantSlug": "visia-plus-b4d-10-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "6.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2286.json"
+    },
+    {
+     "id": 2287,
+     "variantName": "Visia B4D 1.0 Petrol AMT",
+     "variantSlug": "visia-b4d-10-petrol-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "6.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2287.json"
+    },
+    {
+     "id": 2288,
+     "variantName": "Acenta B4D 1.0 Petrol MT",
+     "variantSlug": "acenta-b4d-10-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "7.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2288.json"
+    },
+    {
+     "id": 2289,
+     "variantName": "Acenta B4D 1.0 Petrol AMT",
+     "variantSlug": "acenta-b4d-10-petrol-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "7.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2289.json"
+    },
+    {
+     "id": 2290,
+     "variantName": "N-Connecta B4D 1.0 Petrol MT",
+     "variantSlug": "n-connecta-b4d-10-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "7.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2290.json"
+    },
+    {
+     "id": 2291,
+     "variantName": "N-Connecta B4D 1.0 Petrol MT Dual Tone",
+     "variantSlug": "n-connecta-b4d-10-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "8.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2291.json"
+    },
+    {
+     "id": 2292,
+     "variantName": "N-Connecta B4D 1.0 Petrol AMT",
+     "variantSlug": "n-connecta-b4d-10-petrol-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "8.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2292.json"
+    },
+    {
+     "id": 2293,
+     "variantName": "N-Connecta B4D 1.0 Petrol AMT Dual Tone",
+     "variantSlug": "n-connecta-b4d-10-petrol-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "8.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2293.json"
+    },
+    {
+     "id": 2294,
+     "variantName": "Tekna B4D 1.0 Petrol MT",
+     "variantSlug": "tekna-b4d-10-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "8.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2294.json"
+    },
+    {
+     "id": 2295,
+     "variantName": "Tekna B4D 1.0 Petrol MT Dual Tone",
+     "variantSlug": "tekna-b4d-10-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "9.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2295.json"
+    },
+    {
+     "id": 2296,
+     "variantName": "Tekna Plus B4D 1.0 Petrol MT",
+     "variantSlug": "tekna-plus-b4d-10-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "9.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2296.json"
+    },
+    {
+     "id": 2297,
+     "variantName": "N-Connecta HRAO 1.0 Turbo Petrol MT",
+     "variantSlug": "n-connecta-hrao-10-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.9 kmpl",
+     "variantPrice": "9.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2297.json"
+    },
+    {
+     "id": 2298,
+     "variantName": "Tekna Plus B4D 1.0 Petrol MT Dual Tone",
+     "variantSlug": "tekna-plus-b4d-10-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "9.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2298.json"
+    },
+    {
+     "id": 2299,
+     "variantName": "Tekna B4D 1.0 Petrol AMT",
+     "variantSlug": "tekna-b4d-10-petrol-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "9.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2299.json"
+    },
+    {
+     "id": 2300,
+     "variantName": "N-Connecta HRAO 1.0 Turbo Petrol MT Dual Tone",
+     "variantSlug": "n-connecta-hrao-10-turbo-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.9 kmpl",
+     "variantPrice": "9.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2300.json"
+    },
+    {
+     "id": 2301,
+     "variantName": "Tekna B4D 1.0 Petrol AMT Dual Tone",
+     "variantSlug": "tekna-b4d-10-petrol-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "9.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2301.json"
+    },
+    {
+     "id": 2302,
+     "variantName": "Tekna Plus B4D 1.0 Petrol AMT",
+     "variantSlug": "tekna-plus-b4d-10-petrol-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "9.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2302.json"
+    },
+    {
+     "id": 2303,
+     "variantName": "Tekna Plus B4D 1.0 Petrol AMT Dual Tone",
+     "variantSlug": "tekna-plus-b4d-10-petrol-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.7 kmpl",
+     "variantPrice": "9.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2303.json"
+    },
+    {
+     "id": 2304,
+     "variantName": "Acenta HRAO 1.0 Turbo Petrol CVT",
+     "variantSlug": "acenta-hrao-10-turbo-petrol-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2304.json"
+    },
+    {
+     "id": 2305,
+     "variantName": "Tekna HRAO 1.0 Turbo Petrol MT",
+     "variantSlug": "tekna-hrao-10-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.9 kmpl",
+     "variantPrice": "10.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2305.json"
+    },
+    {
+     "id": 2306,
+     "variantName": "Tekna HRAO 1.0 Turbo Petrol MT Dual Tone",
+     "variantSlug": "tekna-hrao-10-turbo-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.9 kmpl",
+     "variantPrice": "10.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2306.json"
+    },
+    {
+     "id": 2307,
+     "variantName": "N-Connecta HRAO 1.0 Turbo Petrol CVT",
+     "variantSlug": "n-connecta-hrao-10-turbo-petrol-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "10.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2307.json"
+    },
+    {
+     "id": 2308,
+     "variantName": "Tekna Plus HRAO 1.0 Turbo Petrol MT",
+     "variantSlug": "tekna-plus-hrao-10-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.9 kmpl",
+     "variantPrice": "10.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2308.json"
+    },
+    {
+     "id": 2309,
+     "variantName": "N-Connecta HRAO 1.0 Turbo Petrol CVT Dual Tone",
+     "variantSlug": "n-connecta-hrao-10-turbo-petrol-cvt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "10.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2309.json"
+    },
+    {
+     "id": 2310,
+     "variantName": "Tekna Plus HRAO 1.0 Turbo Petrol MT Dual Tone",
+     "variantSlug": "tekna-plus-hrao-10-turbo-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.9 kmpl",
+     "variantPrice": "10.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2310.json"
+    },
+    {
+     "id": 2311,
+     "variantName": "Tekna HRAO 1.0 Turbo Petrol CVT",
+     "variantSlug": "tekna-hrao-10-turbo-petrol-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "11.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2311.json"
+    },
+    {
+     "id": 2312,
+     "variantName": "Tekna HRAO 1.0 Turbo Petrol CVT Dual Tone",
+     "variantSlug": "tekna-hrao-10-turbo-petrol-cvt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "11.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2312.json"
+    },
+    {
+     "id": 2313,
+     "variantName": "Tekna Plus HRAO 1.0 Turbo Petrol CVT",
+     "variantSlug": "tekna-plus-hrao-10-turbo-petrol-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "11.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2313.json"
+    },
+    {
+     "id": 2314,
+     "variantName": "Tekna Plus HRAO 1.0 Turbo Petrol CVT Dual Tone",
+     "variantSlug": "tekna-plus-hrao-10-turbo-petrol-cvt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.9 kmpl",
+     "variantPrice": "11.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2314.json"
+    }
+   ],
+   "variantCount": 30,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 158,
+   "modelName": "Micra",
+   "modelSlug": "micra",
+   "exShowroomPrice": "6.63L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/micra/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/micra/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/micra/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1031,
+     "colorName": "Brick Red",
+     "hex": "B23038"
+    },
+    {
+     "id": 1032,
+     "colorName": "Blade Silver",
+     "hex": "A0B2CD"
+    },
+    {
+     "id": 1033,
+     "colorName": "Storm White",
+     "hex": "F9FAFC"
+    },
+    {
+     "id": 1034,
+     "colorName": "Night Shade",
+     "hex": "564857"
+    },
+    {
+     "id": 1035,
+     "colorName": "Onyx Black",
+     "hex": "0A0C10"
+    },
+    {
+     "id": 1036,
+     "colorName": "Turquoise Blue",
+     "hex": "11657e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 901,
+     "variantName": "XL (O) CVT",
+     "variantSlug": "xl-o-cvt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.15 kmpl",
+     "variantPrice": "6.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/901.json"
+    },
+    {
+     "id": 902,
+     "variantName": "XL (O) DSL",
+     "variantSlug": "xl-o-dsl",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "23.19 kmpl",
+     "variantPrice": "7.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/902.json"
+    },
+    {
+     "id": 903,
+     "variantName": "XV CVT",
+     "variantSlug": "xv-cvt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.15 kmpl",
+     "variantPrice": "7.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/903.json"
+    },
+    {
+     "id": 904,
+     "variantName": "XV DSL",
+     "variantSlug": "xv-dsl",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "23.19 kmpl",
+     "variantPrice": "8.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/904.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 161,
+   "modelName": "Micra Active",
+   "modelSlug": "micra-active",
+   "exShowroomPrice": "5.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/micra-active/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/micra-active/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/micra-active/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1050,
+     "colorName": "Turquoise Blue",
+     "hex": "00667B"
+    },
+    {
+     "id": 1051,
+     "colorName": "Onyx Black",
+     "hex": "1b1b19"
+    },
+    {
+     "id": 1052,
+     "colorName": "Storm White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 1053,
+     "colorName": "Brick Red",
+     "hex": "8b1f2f"
+    },
+    {
+     "id": 1054,
+     "colorName": "Blade Silver",
+     "hex": "989696"
+    }
+   ],
+   "variants": [
+    {
+     "id": 905,
+     "variantName": "XL",
+     "variantSlug": "xl",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "5.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/905.json"
+    },
+    {
+     "id": 906,
+     "variantName": "XL O",
+     "variantSlug": "xl-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "5.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/906.json"
+    },
+    {
+     "id": 907,
+     "variantName": "XV",
+     "variantSlug": "xv",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.69 kmpl",
+     "variantPrice": "6.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/907.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 159,
+   "modelName": "Sunny",
+   "modelSlug": "sunny",
+   "exShowroomPrice": "6.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/sunny/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/sunny/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/sunny/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1037,
+     "colorName": "Onyx Black",
+     "hex": "0A0C10"
+    },
+    {
+     "id": 1038,
+     "colorName": "Night Shade",
+     "hex": "3a1949"
+    },
+    {
+     "id": 1039,
+     "colorName": "Blade Silver",
+     "hex": "A0B2CD"
+    },
+    {
+     "id": 1040,
+     "colorName": "Bronze Grey",
+     "hex": "6b6051"
+    },
+    {
+     "id": 1041,
+     "colorName": "Pearl White",
+     "hex": "eeeee2"
+    },
+    {
+     "id": 1042,
+     "colorName": "Sandstone Brown",
+     "hex": "45322A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 908,
+     "variantName": "XE",
+     "variantSlug": "xe",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "16.95 kmpl",
+     "variantPrice": "6.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/908.json"
+    },
+    {
+     "id": 909,
+     "variantName": "XE D",
+     "variantSlug": "xe-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "22.71 kmpl",
+     "variantPrice": "8.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/909.json"
+    },
+    {
+     "id": 910,
+     "variantName": "XL",
+     "variantSlug": "xl",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "16.95 kmpl",
+     "variantPrice": "8.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/910.json"
+    },
+    {
+     "id": 911,
+     "variantName": "XL D",
+     "variantSlug": "xl-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "22.71 kmpl",
+     "variantPrice": "8.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/911.json"
+    },
+    {
+     "id": 912,
+     "variantName": "Special Edition",
+     "variantSlug": "special-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "22.71 kmpl",
+     "variantPrice": "8.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/912.json"
+    },
+    {
+     "id": 913,
+     "variantName": "XV CVT",
+     "variantSlug": "xv-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "17.97 kmpl",
+     "variantPrice": "9.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/913.json"
+    },
+    {
+     "id": 914,
+     "variantName": "XV D",
+     "variantSlug": "xv-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "22.71 kmpl",
+     "variantPrice": "9.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/914.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 157,
+   "modelName": "Terrano",
+   "modelSlug": "terrano",
+   "exShowroomPrice": "10.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/terrano/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/terrano/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/terrano/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1025,
+     "colorName": "Sandstone Brown",
+     "hex": "533A33"
+    },
+    {
+     "id": 1026,
+     "colorName": "Bronze Grey",
+     "hex": "604E46"
+    },
+    {
+     "id": 1027,
+     "colorName": "Sapphire Black",
+     "hex": "0C0D10"
+    },
+    {
+     "id": 1028,
+     "colorName": "Blade Silver",
+     "hex": "BBBCC0"
+    },
+    {
+     "id": 1029,
+     "colorName": "Pearl White",
+     "hex": "F9F9FD"
+    },
+    {
+     "id": 1030,
+     "colorName": "Fire Red",
+     "hex": "D50C0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 915,
+     "variantName": "XL (P)",
+     "variantSlug": "xl-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "13.2 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/915.json"
+    },
+    {
+     "id": 916,
+     "variantName": "XE (D)",
+     "variantSlug": "xe-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.5 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/916.json"
+    },
+    {
+     "id": 917,
+     "variantName": "XL O (D)",
+     "variantSlug": "xl-o-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "20.5 kmpl",
+     "variantPrice": "12.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/917.json"
+    },
+    {
+     "id": 918,
+     "variantName": "Sport Edition",
+     "variantSlug": "sport-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "12.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/918.json"
+    },
+    {
+     "id": 919,
+     "variantName": "XV Premium D",
+     "variantSlug": "xv-premium-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "14.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/919.json"
+    },
+    {
+     "id": 920,
+     "variantName": "XV Premium Auto Drive",
+     "variantSlug": "xv-premium-auto-drive",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1461 cc",
+     "mileage": "19.61 kmpl",
+     "variantPrice": "14.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/920.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 434,
+   "modelName": "X-Trail",
+   "modelSlug": "x-trail",
+   "exShowroomPrice": "49.92L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/x-trail/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/x-trail/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/nissan/x-trail/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3337,
+     "colorName": "Pearl White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 3338,
+     "colorName": "Diamond Black",
+     "hex": "3e4148"
+    },
+    {
+     "id": 3339,
+     "colorName": "Champagne silver",
+     "hex": "b7babf"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2315,
+     "variantName": "Mild Hybrid CVT",
+     "variantSlug": "mild-hybrid-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "",
+     "engineDisplacement": "1498 cc",
+     "mileage": "13.7 kmpl",
+     "variantPrice": "49.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2315.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

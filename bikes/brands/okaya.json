@@ -1,0 +1,364 @@
+{
+ "id": 56,
+ "brandName": "Okaya",
+ "brandSlug": "okaya",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/okaya.jpg",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 505,
+   "modelName": "Okaya ClassIQ",
+   "modelSlug": "okaya-classiq",
+   "exShowroomPrice": "74.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-classiq/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-classiq/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-classiq/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1676,
+     "colorName": "Silver",
+     "hex": "B9B9B9"
+    },
+    {
+     "id": 1677,
+     "colorName": "Red",
+     "hex": "FA2E31"
+    },
+    {
+     "id": 1678,
+     "colorName": "Grey",
+     "hex": "575556"
+    },
+    {
+     "id": 1679,
+     "colorName": "Green",
+     "hex": "008C75"
+    },
+    {
+     "id": 1680,
+     "colorName": "Coffee",
+     "hex": "84523B"
+    },
+    {
+     "id": 1681,
+     "colorName": "Blue",
+     "hex": "0068AA"
+    },
+    {
+     "id": 1682,
+     "colorName": "Black",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 1683,
+     "colorName": "White",
+     "hex": "F7F9F8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 851,
+     "variantName": "150+",
+     "variantSlug": "150",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "74.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/851.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 504,
+   "modelName": "Okaya Faast",
+   "modelSlug": "okaya-faast",
+   "exShowroomPrice": "1.09L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1665,
+     "colorName": "Matte Green",
+     "hex": "5C8752"
+    },
+    {
+     "id": 1666,
+     "colorName": "Metallic Black",
+     "hex": "181818"
+    },
+    {
+     "id": 1667,
+     "colorName": "Metallic Blue",
+     "hex": "14479E"
+    },
+    {
+     "id": 1668,
+     "colorName": "Metallic Cyan",
+     "hex": "45B9CE"
+    },
+    {
+     "id": 1669,
+     "colorName": "Metallic Green",
+     "hex": "446A3D"
+    },
+    {
+     "id": 1670,
+     "colorName": "Metallic Grey",
+     "hex": "7A7A7A"
+    },
+    {
+     "id": 1671,
+     "colorName": "Metallic Red",
+     "hex": "EC2720"
+    },
+    {
+     "id": 1672,
+     "colorName": "Metallic Rust",
+     "hex": "F39B40"
+    },
+    {
+     "id": 1673,
+     "colorName": "Metallic Silver",
+     "hex": "CFD1D0"
+    },
+    {
+     "id": 1674,
+     "colorName": "Metallic White",
+     "hex": "F5F5F5"
+    },
+    {
+     "id": 1675,
+     "colorName": "Metallic Yellow",
+     "hex": "EFC841"
+    }
+   ],
+   "variants": [
+    {
+     "id": 852,
+     "variantName": "F4",
+     "variantSlug": "f4",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/852.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 503,
+   "modelName": "Okaya Faast F2B",
+   "modelSlug": "okaya-faast-f2b",
+   "exShowroomPrice": "90.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast-f2b/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast-f2b/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast-f2b/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1659,
+     "colorName": "Grungy Greeny",
+     "hex": "485950"
+    },
+    {
+     "id": 1660,
+     "colorName": "Boldly Black",
+     "hex": "202123"
+    },
+    {
+     "id": 1661,
+     "colorName": "Silver",
+     "hex": "F0EFF4"
+    },
+    {
+     "id": 1662,
+     "colorName": "Winter White",
+     "hex": "D2D5D4"
+    },
+    {
+     "id": 1663,
+     "colorName": "Groovy Grey",
+     "hex": "87878A"
+    },
+    {
+     "id": 1664,
+     "colorName": "Catty Cyan",
+     "hex": "318291"
+    }
+   ],
+   "variants": [
+    {
+     "id": 853,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "90.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/853.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 522,
+   "modelName": "Okaya Faast F2T",
+   "modelSlug": "okaya-faast-f2t",
+   "exShowroomPrice": "85.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast-f2t/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast-f2t/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-faast-f2t/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1739,
+     "colorName": "GRUNGY GREENY",
+     "hex": "202B29"
+    },
+    {
+     "id": 1740,
+     "colorName": "BOLDLY BLACK",
+     "hex": "0E0F11"
+    },
+    {
+     "id": 1741,
+     "colorName": "Silver",
+     "hex": "F8F8F8"
+    },
+    {
+     "id": 1742,
+     "colorName": "WINTERY WHITE",
+     "hex": "BFC0C2"
+    },
+    {
+     "id": 1743,
+     "colorName": "GROOVY GREY",
+     "hex": "525254"
+    },
+    {
+     "id": 1744,
+     "colorName": "CATTY CYAN",
+     "hex": "3C8596"
+    }
+   ],
+   "variants": [
+    {
+     "id": 880,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "85.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/880.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 506,
+   "modelName": "Okaya Freedum",
+   "modelSlug": "okaya-freedum",
+   "exShowroomPrice": "74.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-freedum/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-freedum/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okaya/okaya-freedum/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1684,
+     "colorName": "Black",
+     "hex": "040404"
+    },
+    {
+     "id": 1685,
+     "colorName": "Grey",
+     "hex": "777777"
+    },
+    {
+     "id": 1686,
+     "colorName": "Matte Blue",
+     "hex": "425C98"
+    },
+    {
+     "id": 1687,
+     "colorName": "Matte Green",
+     "hex": "6E9A67"
+    },
+    {
+     "id": 1688,
+     "colorName": "Matte Grey",
+     "hex": "909090"
+    },
+    {
+     "id": 1689,
+     "colorName": "Metallic Green",
+     "hex": "4D7644"
+    },
+    {
+     "id": 1690,
+     "colorName": "Metallic Blue",
+     "hex": "334583"
+    },
+    {
+     "id": 1691,
+     "colorName": "Red",
+     "hex": "C61821"
+    },
+    {
+     "id": 1692,
+     "colorName": "Silver",
+     "hex": "C7CCCF"
+    },
+    {
+     "id": 1693,
+     "colorName": "White",
+     "hex": "DDDFDE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 854,
+     "variantName": "LI-2",
+     "variantSlug": "li-2",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "74.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/854.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

@@ -1,0 +1,4651 @@
+{
+ "id": 4,
+ "brandName": "Hyundai",
+ "brandSlug": "hyundai",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/hyundai.png",
+ "modelCount": 23,
+ "models": [
+  {
+   "id": 299,
+   "modelName": "Alcazar",
+   "modelSlug": "alcazar",
+   "exShowroomPrice": "16.78L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/alcazar/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/alcazar/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/alcazar/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2313,
+     "colorName": "Taiga Brown",
+     "hex": "332222"
+    },
+    {
+     "id": 2314,
+     "colorName": "Polar White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 2315,
+     "colorName": "Phantom Black",
+     "hex": "0c0a0d"
+    },
+    {
+     "id": 2316,
+     "colorName": "Typhoon Silver",
+     "hex": "bcbec6"
+    },
+    {
+     "id": 2317,
+     "colorName": "Starry Night",
+     "hex": "434d67"
+    },
+    {
+     "id": 2318,
+     "colorName": "Titan Grey",
+     "hex": "7a8689"
+    },
+    {
+     "id": 2319,
+     "colorName": "Polar White with Phantom Black Roof",
+     "hex": "ffffff/0c0a0d"
+    },
+    {
+     "id": 2320,
+     "colorName": "Titan Grey With Phantom Black Roof ",
+     "hex": "7a8689/0c0a0d"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1473,
+     "variantName": "Prestige 7 STR 2.0 Petrol",
+     "variantSlug": "prestige-7-str-20-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.5 kmpl",
+     "variantPrice": "16.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1473.json"
+    },
+    {
+     "id": 1474,
+     "variantName": "Prestige 7 STR 1.5 Diesel",
+     "variantSlug": "prestige-7-str-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "16.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1474.json"
+    },
+    {
+     "id": 1475,
+     "variantName": "Prestige 6 STR 1.5 Diesel",
+     "variantSlug": "prestige-6-str-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "16.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1475.json"
+    },
+    {
+     "id": 2552,
+     "variantName": "Prestige 1.5 Diesel MT 7STR",
+     "variantSlug": "prestige-15-diesel-mt-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2552.json"
+    },
+    {
+     "id": 2553,
+     "variantName": "Prestige 1.5 Petrol MT 7STR",
+     "variantSlug": "prestige-15-petrol-mt-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2553.json"
+    },
+    {
+     "id": 2554,
+     "variantName": "Prestige Matte 1.5 Petrol 7STR",
+     "variantSlug": "prestige-matte-15-petrol-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2554.json"
+    },
+    {
+     "id": 2555,
+     "variantName": "Prestige Matte 1.5 Diesel 7STR",
+     "variantSlug": "prestige-matte-15-diesel-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2555.json"
+    },
+    {
+     "id": 1476,
+     "variantName": "Prestige (O) 7 STR 1.5 Diesel AT",
+     "variantSlug": "prestige-o-7-str-15-diesel-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "18.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1476.json"
+    },
+    {
+     "id": 1477,
+     "variantName": "Platinum 7 STR 2.0 Petrol",
+     "variantSlug": "platinum-7-str-20-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.5 kmpl",
+     "variantPrice": "18.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1477.json"
+    },
+    {
+     "id": 1478,
+     "variantName": "Platinum 7 STR 1.5 Diesel",
+     "variantSlug": "platinum-7-str-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "18.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1478.json"
+    },
+    {
+     "id": 1479,
+     "variantName": "Signature 6 STR 2.0 Petrol",
+     "variantSlug": "signature-6-str-20-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.5 kmpl",
+     "variantPrice": "18.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1479.json"
+    },
+    {
+     "id": 1480,
+     "variantName": "Signature 6 STR 2.0 Petrol Dual Tone",
+     "variantSlug": "signature-6-str-20-petrol-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.5 kmpl",
+     "variantPrice": "18.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1480.json"
+    },
+    {
+     "id": 1481,
+     "variantName": "Signature 6 STR 1.5 Diesel",
+     "variantSlug": "signature-6-str-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "19.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1481.json"
+    },
+    {
+     "id": 1482,
+     "variantName": "Signature 6 STR 1.5 Diesel Dual Tone",
+     "variantSlug": "signature-6-str-15-diesel-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "19.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1482.json"
+    },
+    {
+     "id": 1483,
+     "variantName": "Platinum (O) 7 Seater 2.0 Petrol AT",
+     "variantSlug": "platinum-o-7-seater-20-petrol-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "19.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1483.json"
+    },
+    {
+     "id": 1484,
+     "variantName": "Platinum (O) 6 STR 2.0 Petrol AT",
+     "variantSlug": "platinum-o-6-str-20-petrol-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "19.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1484.json"
+    },
+    {
+     "id": 2556,
+     "variantName": "Platinum 1.5 MT Petrol 7STR",
+     "variantSlug": "platinum-15-mt-petrol-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2556.json"
+    },
+    {
+     "id": 2557,
+     "variantName": "Platinum 1.5 MT Diesel 7STR",
+     "variantSlug": "platinum-15-mt-diesel-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2557.json"
+    },
+    {
+     "id": 2560,
+     "variantName": "Platinum 1.5 Diesel 7STR Dual Tone",
+     "variantSlug": "platinum-15-diesel-7str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2560.json"
+    },
+    {
+     "id": 2561,
+     "variantName": "Platinum Matte 1.5 Diesel 7STR",
+     "variantSlug": "platinum-matte-15-diesel-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2561.json"
+    },
+    {
+     "id": 2558,
+     "variantName": "Platinum 1.5 Petrol 7STR Dual Tone",
+     "variantSlug": "platinum-15-petrol-7str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2558.json"
+    },
+    {
+     "id": 2559,
+     "variantName": "Platinum Matte 1.5 Petrol 7STR",
+     "variantSlug": "platinum-matte-15-petrol-7str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2559.json"
+    },
+    {
+     "id": 1485,
+     "variantName": "Platinum (O) 7 Seater 1.5 Diesel AT",
+     "variantSlug": "platinum-o-7-seater-15-diesel-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "19.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1485.json"
+    },
+    {
+     "id": 1486,
+     "variantName": "Platinum (O) 6 STR 1.5 Diesel AT",
+     "variantSlug": "platinum-o-6-str-15-diesel-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "19.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1486.json"
+    },
+    {
+     "id": 1487,
+     "variantName": "Signature (O) 7 Seater 2.0 Petrol AT",
+     "variantSlug": "signature-o-7-seater-20-petrol-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "19.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1487.json"
+    },
+    {
+     "id": 1488,
+     "variantName": "Signature (O) 6 STR 2.0 Petrol AT",
+     "variantSlug": "signature-o-6-str-20-petrol-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "19.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1488.json"
+    },
+    {
+     "id": 1489,
+     "variantName": "Signature (O) 7 Seater 1.5 Diesel AT",
+     "variantSlug": "signature-o-7-seater-15-diesel-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "20.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1489.json"
+    },
+    {
+     "id": 1490,
+     "variantName": "Signature (O) 6 STR 1.5 Diesel AT",
+     "variantSlug": "signature-o-6-str-15-diesel-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "20.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1490.json"
+    },
+    {
+     "id": 1491,
+     "variantName": "Signature (O) 6 STR 2.0 Petrol AT Dual Tone",
+     "variantSlug": "signature-o-6-str-20-petrol-at-dual-tone",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "20.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1491.json"
+    },
+    {
+     "id": 1492,
+     "variantName": "Signature (O) 6 STR 1.5 Diesel AT Dual Tone",
+     "variantSlug": "signature-o-6-str-15-diesel-at-dual-tone",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "20.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1492.json"
+    },
+    {
+     "id": 2562,
+     "variantName": "Platinum 1.5 Diesel AT 7STR",
+     "variantSlug": "platinum-15-diesel-at-7str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2562.json"
+    },
+    {
+     "id": 2563,
+     "variantName": "Platinum 1.5 Petrol DCT 7STR",
+     "variantSlug": "platinum-15-petrol-dct-7str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2563.json"
+    },
+    {
+     "id": 2564,
+     "variantName": "Platinum 1.5 Petrol DCT 6STR",
+     "variantSlug": "platinum-15-petrol-dct-6str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2564.json"
+    },
+    {
+     "id": 2565,
+     "variantName": "Platinum 1.5 Diesel AT 6STR",
+     "variantSlug": "platinum-15-diesel-at-6str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2565.json"
+    },
+    {
+     "id": 2566,
+     "variantName": "Platinum Matte 1.5 Diesel AT 7STR",
+     "variantSlug": "platinum-matte-15-diesel-at-7str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2566.json"
+    },
+    {
+     "id": 2567,
+     "variantName": "Platinum 1.5 Diesel AT 7STR Dual Tone",
+     "variantSlug": "platinum-15-diesel-at-7str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2567.json"
+    },
+    {
+     "id": 2568,
+     "variantName": "Platinum 1.5 Petrol DCT 7STR Dual Tone",
+     "variantSlug": "platinum-15-petrol-dct-7str-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2568.json"
+    },
+    {
+     "id": 2569,
+     "variantName": "Platinum Matte 1.5 Petrol DCT 7STR",
+     "variantSlug": "platinum-matte-15-petrol-dct-7str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2569.json"
+    },
+    {
+     "id": 2570,
+     "variantName": "Platinum 1.5 Petrol DCT 6STR Dual Tone",
+     "variantSlug": "platinum-15-petrol-dct-6str-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2570.json"
+    },
+    {
+     "id": 2571,
+     "variantName": "Platinum Matte 1.5 Diesel AT 6STR",
+     "variantSlug": "platinum-matte-15-diesel-at-6str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2571.json"
+    },
+    {
+     "id": 2572,
+     "variantName": "Platinum 1.5 Diesel AT 6STR Dual Tone",
+     "variantSlug": "platinum-15-diesel-at-6str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2572.json"
+    },
+    {
+     "id": 2573,
+     "variantName": "Platinum Matte 1.5 Petrol DCT 6STR",
+     "variantSlug": "platinum-matte-15-petrol-dct-6str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2573.json"
+    },
+    {
+     "id": 2574,
+     "variantName": "Signature 1.5 Diesel AT 7STR",
+     "variantSlug": "signature-15-diesel-at-7str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2574.json"
+    },
+    {
+     "id": 2575,
+     "variantName": "Signature 1.5 Petrol DCT 7STR",
+     "variantSlug": "signature-15-petrol-dct-7str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2575.json"
+    },
+    {
+     "id": 2576,
+     "variantName": "Signature 1.5 Petrol DCT 7STR Dual Tone",
+     "variantSlug": "signature-15-petrol-dct-7str-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2576.json"
+    },
+    {
+     "id": 2577,
+     "variantName": "Signature Matte 1.5 Petrol DCT 7STR",
+     "variantSlug": "signature-matte-15-petrol-dct-7str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2577.json"
+    },
+    {
+     "id": 2578,
+     "variantName": "Signature Matte 1.5 Diesel AT 7STR",
+     "variantSlug": "signature-matte-15-diesel-at-7str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2578.json"
+    },
+    {
+     "id": 2579,
+     "variantName": "Signature 1.5 Diesel AT 7STR Dual Tone",
+     "variantSlug": "signature-15-diesel-at-7str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2579.json"
+    },
+    {
+     "id": 2580,
+     "variantName": "Signature 1.5 Diesel AT 6STR",
+     "variantSlug": "signature-15-diesel-at-6str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2580.json"
+    },
+    {
+     "id": 2581,
+     "variantName": "Signature 1.5 Petrol DCT 6STR",
+     "variantSlug": "signature-15-petrol-dct-6str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2581.json"
+    },
+    {
+     "id": 2582,
+     "variantName": "Signature Matte 1.5 Diesel AT 6STR",
+     "variantSlug": "signature-matte-15-diesel-at-6str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2582.json"
+    },
+    {
+     "id": 2583,
+     "variantName": "Signature 1.5 Petrol DCT 6STR Dual Tone",
+     "variantSlug": "signature-15-petrol-dct-6str-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2583.json"
+    },
+    {
+     "id": 2584,
+     "variantName": "Signature Matte 1.5 Petrol DCT 6STR",
+     "variantSlug": "signature-matte-15-petrol-dct-6str",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2584.json"
+    },
+    {
+     "id": 2585,
+     "variantName": "Signature 1.5 Diesel AT 6STR Dual Tone",
+     "variantSlug": "signature-15-diesel-at-6str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2585.json"
+    }
+   ],
+   "variantCount": 54,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 248,
+   "modelName": "Aura",
+   "modelSlug": "aura",
+   "exShowroomPrice": "6.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/aura/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/aura/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/aura/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1970,
+     "colorName": "Fiery Red",
+     "hex": "AD1B2F"
+    },
+    {
+     "id": 1971,
+     "colorName": "Polar White",
+     "hex": "eeeae3"
+    },
+    {
+     "id": 1972,
+     "colorName": "Typhoon Silver",
+     "hex": "A2AEB4"
+    },
+    {
+     "id": 1973,
+     "colorName": "Titan Grey",
+     "hex": "7B838F"
+    },
+    {
+     "id": 1974,
+     "colorName": "Alpha Blue",
+     "hex": "004C99"
+    },
+    {
+     "id": 1975,
+     "colorName": "Vintage Brown",
+     "hex": "8b4a34"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1256,
+     "variantName": "E 1.2 Petrol",
+     "variantSlug": "e-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "5.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1256.json"
+    },
+    {
+     "id": 1257,
+     "variantName": "S 1.2 Petrol",
+     "variantSlug": "s-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "6.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1257.json"
+    },
+    {
+     "id": 1258,
+     "variantName": "S 1.2 AMT Petro...",
+     "variantSlug": "s-12-amt-petro",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "7.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1258.json"
+    },
+    {
+     "id": 1259,
+     "variantName": "S 1.2 CNG Petro...",
+     "variantSlug": "s-12-cng-petro",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "7.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1259.json"
+    },
+    {
+     "id": 1260,
+     "variantName": "SX 1.2 Petrol",
+     "variantSlug": "sx-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "7.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1260.json"
+    },
+    {
+     "id": 1261,
+     "variantName": "S 1.2 CRDi",
+     "variantSlug": "s-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "7.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1261.json"
+    },
+    {
+     "id": 1262,
+     "variantName": "SX 1.2 (O) Petr...",
+     "variantSlug": "sx-12-o-petr",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "7.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1262.json"
+    },
+    {
+     "id": 1263,
+     "variantName": "SX Plus 1.2 AMT...",
+     "variantSlug": "sx-plus-12-amt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "8.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1263.json"
+    },
+    {
+     "id": 1264,
+     "variantName": "S 1.2 AMT CRDi",
+     "variantSlug": "s-12-amt-crdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "8.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1264.json"
+    },
+    {
+     "id": 1265,
+     "variantName": "SX Plus 1.0 Pet...",
+     "variantSlug": "sx-plus-10-pet",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "8.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1265.json"
+    },
+    {
+     "id": 1266,
+     "variantName": "SX 1.2 (O) CRDi",
+     "variantSlug": "sx-12-o-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "9.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1266.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 17,
+   "modelName": "Creta",
+   "modelSlug": "creta",
+   "exShowroomPrice": "11.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/creta/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/creta/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/creta/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 100,
+     "colorName": "Polar White",
+     "hex": "EBE9F0"
+    },
+    {
+     "id": 101,
+     "colorName": "Stardust",
+     "hex": "5D5E61"
+    },
+    {
+     "id": 102,
+     "colorName": "Phantom Black",
+     "hex": "333337"
+    },
+    {
+     "id": 103,
+     "colorName": "Polar White / Phantom Black",
+     "hex": "eeeae3/191919"
+    },
+    {
+     "id": 104,
+     "colorName": "Marina Blue",
+     "hex": "09395d"
+    },
+    {
+     "id": 105,
+     "colorName": "Passion Orange",
+     "hex": "B44A00"
+    },
+    {
+     "id": 106,
+     "colorName": "Passion Orange / Phantom Black",
+     "hex": "191919/B44A00"
+    },
+    {
+     "id": 107,
+     "colorName": "Fiery Red",
+     "hex": "5A0000"
+    },
+    {
+     "id": 108,
+     "colorName": "Typhoon Silver",
+     "hex": "A9B3B5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 140,
+     "variantName": "E 1.6 Petrol",
+     "variantSlug": "e-16-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "9.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/140.json"
+    },
+    {
+     "id": 1336,
+     "variantName": "EX 1.5 Petrol",
+     "variantSlug": "ex-15-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1336.json"
+    },
+    {
+     "id": 1337,
+     "variantName": "E 1.5 Diesel",
+     "variantSlug": "e-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1337.json"
+    },
+    {
+     "id": 141,
+     "variantName": "E Plus 1.4 CRDi",
+     "variantSlug": "e-plus-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "21.38 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/141.json"
+    },
+    {
+     "id": 142,
+     "variantName": "E Plus 1.6 Petrol",
+     "variantSlug": "e-plus-16-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/142.json"
+    },
+    {
+     "id": 2016,
+     "variantName": "E 1.5 Petrol",
+     "variantSlug": "e-15-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "10.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2016.json"
+    },
+    {
+     "id": 1338,
+     "variantName": "EX 1.5 Diesel",
+     "variantSlug": "ex-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "11.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1338.json"
+    },
+    {
+     "id": 1339,
+     "variantName": "S 1.5 Petrol",
+     "variantSlug": "s-15-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "11.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1339.json"
+    },
+    {
+     "id": 143,
+     "variantName": "S 1.4 CRDi",
+     "variantSlug": "s-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "21.38 kmpl",
+     "variantPrice": "11.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/143.json"
+    },
+    {
+     "id": 144,
+     "variantName": "SX 1.6 Petrol",
+     "variantSlug": "sx-16-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "12.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/144.json"
+    },
+    {
+     "id": 1340,
+     "variantName": "S 1.5 Diesel",
+     "variantSlug": "s-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "12.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1340.json"
+    },
+    {
+     "id": 145,
+     "variantName": "SX 1.6 Dual Tone Petrol",
+     "variantSlug": "sx-16-dual-tone-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "12.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/145.json"
+    },
+    {
+     "id": 146,
+     "variantName": "S 1.6 AT CRDi",
+     "variantSlug": "s-16-at-crdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "17.01 kmpl",
+     "variantPrice": "13.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/146.json"
+    },
+    {
+     "id": 1341,
+     "variantName": "SX 1.5 Petrol",
+     "variantSlug": "sx-15-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "13.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1341.json"
+    },
+    {
+     "id": 147,
+     "variantName": "SX 1.6 CRDi",
+     "variantSlug": "sx-16-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "19.67 kmpl",
+     "variantPrice": "13.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/147.json"
+    },
+    {
+     "id": 148,
+     "variantName": "SX 1.6 AT Petrol",
+     "variantSlug": "sx-16-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "13.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/148.json"
+    },
+    {
+     "id": 149,
+     "variantName": "SX 1.6 (O) Petrol",
+     "variantSlug": "sx-16-o-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "13.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/149.json"
+    },
+    {
+     "id": 2017,
+     "variantName": "S Plus 1.5 Petrol Knight Dual Tone",
+     "variantSlug": "s-plus-15-petrol-knight-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2017.json"
+    },
+    {
+     "id": 2018,
+     "variantName": "S Plus 1.5 Petrol Knight",
+     "variantSlug": "s-plus-15-petrol-knight",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2018.json"
+    },
+    {
+     "id": 2019,
+     "variantName": "SX 1.5 Petrol Executive",
+     "variantSlug": "sx-15-petrol-executive",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2019.json"
+    },
+    {
+     "id": 150,
+     "variantName": "SX 1.6 CRDi Dual Tone",
+     "variantSlug": "sx-16-crdi-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "19.67 kmpl",
+     "variantPrice": "14.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/150.json"
+    },
+    {
+     "id": 151,
+     "variantName": "SX 1.6 (O) Executive Petrol",
+     "variantSlug": "sx-16-o-executive-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.29 kmpl",
+     "variantPrice": "14.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/151.json"
+    },
+    {
+     "id": 1342,
+     "variantName": "SX 1.5 Diesel",
+     "variantSlug": "sx-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "14.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1342.json"
+    },
+    {
+     "id": 1343,
+     "variantName": "SX 1.5 Petrol C...",
+     "variantSlug": "sx-15-petrol-c",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic (CVT)",
+     "variantPrice": "14.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1343.json"
+    },
+    {
+     "id": 2020,
+     "variantName": "SX 1.5 Petrol AE",
+     "variantSlug": "sx-15-petrol-ae",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2020.json"
+    },
+    {
+     "id": 152,
+     "variantName": "SX 1.6 AT CRDi",
+     "variantSlug": "sx-16-at-crdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "17.01 kmpl",
+     "variantPrice": "15.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/152.json"
+    },
+    {
+     "id": 153,
+     "variantName": "SX 1.6 (O) CRDi",
+     "variantSlug": "sx-16-o-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "19.67 kmpl",
+     "variantPrice": "15.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/153.json"
+    },
+    {
+     "id": 2021,
+     "variantName": "S Plus 1.5 Diesel Knight Dual Tone",
+     "variantSlug": "s-plus-15-diesel-knight-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2021.json"
+    },
+    {
+     "id": 2022,
+     "variantName": "SX 1.5 Diesel Executive",
+     "variantSlug": "sx-15-diesel-executive",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2022.json"
+    },
+    {
+     "id": 2023,
+     "variantName": "S Plus 1.5 Diesel Knight",
+     "variantSlug": "s-plus-15-diesel-knight",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2023.json"
+    },
+    {
+     "id": 154,
+     "variantName": "SX 1.6 (O) Executive CRDi",
+     "variantSlug": "sx-16-o-executive-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "19.67 kmpl",
+     "variantPrice": "15.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/154.json"
+    },
+    {
+     "id": 1344,
+     "variantName": "SX (O) 1.5 Dies...",
+     "variantSlug": "sx-o-15-dies",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "15.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1344.json"
+    },
+    {
+     "id": 1345,
+     "variantName": "SX 1.5 Diesel A...",
+     "variantSlug": "sx-15-diesel-a",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "15.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1345.json"
+    },
+    {
+     "id": 1346,
+     "variantName": "SX (O)1.5 Petro...",
+     "variantSlug": "sx-o15-petro",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic (CVT)",
+     "variantPrice": "16.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1346.json"
+    },
+    {
+     "id": 1347,
+     "variantName": "SX 1.4 Turbo 7 ...",
+     "variantSlug": "sx-14-turbo-7",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "16.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1347.json"
+    },
+    {
+     "id": 2024,
+     "variantName": "SX 1.5 Petrol CVT",
+     "variantSlug": "sx-15-petrol-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2024.json"
+    },
+    {
+     "id": 1348,
+     "variantName": "SX (O) 1.4 Turb...",
+     "variantSlug": "sx-o-14-turb",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "17.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1348.json"
+    },
+    {
+     "id": 2025,
+     "variantName": "SX (O) 1.5 Petrol CVT",
+     "variantSlug": "sx-o-15-petrol-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2025.json"
+    },
+    {
+     "id": 2026,
+     "variantName": "SX (O) 1.5 Diesel",
+     "variantSlug": "sx-o-15-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2026.json"
+    },
+    {
+     "id": 2027,
+     "variantName": "SX (O) 1.5 Petrol CVT Knight",
+     "variantSlug": "sx-o-15-petrol-cvt-knight",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2027.json"
+    },
+    {
+     "id": 2028,
+     "variantName": "SX (O) 1.5 Petrol CVT Knight Dual Tone",
+     "variantSlug": "sx-o-15-petrol-cvt-knight-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2028.json"
+    },
+    {
+     "id": 2029,
+     "variantName": "SX (O) 1.5 Petrol CVT AE",
+     "variantSlug": "sx-o-15-petrol-cvt-ae",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2029.json"
+    },
+    {
+     "id": 2030,
+     "variantName": "SX (O) 1.5 Diesel Automatic",
+     "variantSlug": "sx-o-15-diesel-automatic",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2030.json"
+    },
+    {
+     "id": 2031,
+     "variantName": "SX (O) 1.5 Diesel Automatic knight",
+     "variantSlug": "sx-o-15-diesel-automatic-knight",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2031.json"
+    },
+    {
+     "id": 2032,
+     "variantName": "SX (O) 1.5 Diesel Automatic knight Dual Tone",
+     "variantSlug": "sx-o-15-diesel-automatic-knight-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2032.json"
+    }
+   ],
+   "variantCount": 45,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 413,
+   "modelName": "Creta N Line",
+   "modelSlug": "creta-n-line",
+   "exShowroomPrice": "16.82L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/creta-n-line/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/creta-n-line/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/creta-n-line/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3161,
+     "colorName": "Abyss Black",
+     "hex": "0C0A0D"
+    },
+    {
+     "id": 3162,
+     "colorName": "Titan Grey Matte",
+     "hex": "676A72"
+    },
+    {
+     "id": 3163,
+     "colorName": "Atlas White with Abyss Black roof",
+     "hex": "EBEBEC/0C0A0D"
+    },
+    {
+     "id": 3164,
+     "colorName": "Thunder Blue with Abyss Black roof",
+     "hex": "13246C/0C0A0D"
+    },
+    {
+     "id": 3165,
+     "colorName": "Atlas white",
+     "hex": "ebebeb"
+    },
+    {
+     "id": 3166,
+     "colorName": "Shadow Grey with Abyss Black roof ",
+     "hex": "6a727a/0C0A0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2183,
+     "variantName": "N8 1.5 Turbo MT",
+     "variantSlug": "n8-15-turbo-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2183.json"
+    },
+    {
+     "id": 2184,
+     "variantName": "N8 1.5 Turbo MT Titan Grey Matte",
+     "variantSlug": "n8-15-turbo-mt-titan-grey-matte",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2184.json"
+    },
+    {
+     "id": 2185,
+     "variantName": "N8 1.5 Turbo MT Dual Tone",
+     "variantSlug": "n8-15-turbo-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2185.json"
+    },
+    {
+     "id": 2186,
+     "variantName": "N8 1.5 Turbo DCT",
+     "variantSlug": "n8-15-turbo-dct",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2186.json"
+    },
+    {
+     "id": 2187,
+     "variantName": "N8 1.5 Turbo DCT Titan Grey Matte",
+     "variantSlug": "n8-15-turbo-dct-titan-grey-matte",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2187.json"
+    },
+    {
+     "id": 2188,
+     "variantName": "N8 1.5 Turbo DCT Dual Tone",
+     "variantSlug": "n8-15-turbo-dct-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2188.json"
+    },
+    {
+     "id": 2189,
+     "variantName": "N10 1.5 Turbo MT",
+     "variantSlug": "n10-15-turbo-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2189.json"
+    },
+    {
+     "id": 2190,
+     "variantName": "N10 1.5 Turbo MT Titan Grey Matte",
+     "variantSlug": "n10-15-turbo-mt-titan-grey-matte",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2190.json"
+    },
+    {
+     "id": 2191,
+     "variantName": "N10 1.5 Turbo MT Dual Tone",
+     "variantSlug": "n10-15-turbo-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2191.json"
+    },
+    {
+     "id": 2192,
+     "variantName": "N10 1.5 Turbo DCT",
+     "variantSlug": "n10-15-turbo-dct",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2192.json"
+    },
+    {
+     "id": 2193,
+     "variantName": "N10 1.5 Turbo DCT Titan Grey Matte",
+     "variantSlug": "n10-15-turbo-dct-titan-grey-matte",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2193.json"
+    },
+    {
+     "id": 2194,
+     "variantName": "N10 1.5 Turbo DCT Dual Tone",
+     "variantSlug": "n10-15-turbo-dct-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "kmpl",
+     "variantPrice": "20.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2194.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 25,
+   "modelName": "Elantra",
+   "modelSlug": "elantra",
+   "exShowroomPrice": "13.81L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/elantra/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/elantra/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/elantra/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 157,
+     "colorName": "Marina Blue",
+     "hex": "09395d"
+    },
+    {
+     "id": 158,
+     "colorName": "Polar White",
+     "hex": "acb0b2"
+    },
+    {
+     "id": 159,
+     "colorName": "Sleek Silver",
+     "hex": "676a72"
+    },
+    {
+     "id": 160,
+     "colorName": "Phantom Black",
+     "hex": "1f2322"
+    },
+    {
+     "id": 161,
+     "colorName": "Red Passion",
+     "hex": "9d1d2d"
+    }
+   ],
+   "variants": [
+    {
+     "id": 155,
+     "variantName": "2.0 S MT",
+     "variantSlug": "20-s-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.59 kmpl",
+     "variantPrice": "13.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/155.json"
+    },
+    {
+     "id": 156,
+     "variantName": "1.6 S MT",
+     "variantSlug": "16-s-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "22.54 kmpl",
+     "variantPrice": "15.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/156.json"
+    },
+    {
+     "id": 157,
+     "variantName": "2.0 SX MT",
+     "variantSlug": "20-sx-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.59 kmpl",
+     "variantPrice": "15.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/157.json"
+    },
+    {
+     "id": 158,
+     "variantName": "2.0 SX AT",
+     "variantSlug": "20-sx-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.59 kmpl",
+     "variantPrice": "17.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/158.json"
+    },
+    {
+     "id": 159,
+     "variantName": "1.6 SX MT",
+     "variantSlug": "16-sx-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "22.54 kmpl",
+     "variantPrice": "17.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/159.json"
+    },
+    {
+     "id": 160,
+     "variantName": "2.0 SX (O) AT",
+     "variantSlug": "20-sx-o-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "14.59 kmpl",
+     "variantPrice": "18.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/160.json"
+    },
+    {
+     "id": 161,
+     "variantName": "1.6 SX (O) AT",
+     "variantSlug": "16-sx-o-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "18.23 kmpl",
+     "variantPrice": "20.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/161.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 19,
+   "modelName": "Elite i20",
+   "modelSlug": "elite-i20",
+   "exShowroomPrice": "5.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/elite-i20/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/elite-i20/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/elite-i20/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 116,
+     "colorName": "Star Dust",
+     "hex": "454545"
+    },
+    {
+     "id": 117,
+     "colorName": "Polar White",
+     "hex": "eeeae3"
+    },
+    {
+     "id": 118,
+     "colorName": "Marina Blue",
+     "hex": "0479D4"
+    },
+    {
+     "id": 119,
+     "colorName": "Passion Orange",
+     "hex": "B44A00"
+    },
+    {
+     "id": 120,
+     "colorName": "Fiery Red",
+     "hex": "5A0000"
+    },
+    {
+     "id": 121,
+     "colorName": "Polar White / Black",
+     "hex": "eeeae3/1C1C1C"
+    },
+    {
+     "id": 122,
+     "colorName": "Fiery Red / Black",
+     "hex": "5A0000/1C1C1C"
+    },
+    {
+     "id": 123,
+     "colorName": "Passion Orange / Black",
+     "hex": "B44A00/1C1C1C"
+    },
+    {
+     "id": 124,
+     "colorName": "Typhoon Silver",
+     "hex": "B5B8BB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 162,
+     "variantName": "Era 1.2",
+     "variantSlug": "era-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "5.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/162.json"
+    },
+    {
+     "id": 163,
+     "variantName": "Magna Plus 1.2",
+     "variantSlug": "magna-plus-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "6.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/163.json"
+    },
+    {
+     "id": 164,
+     "variantName": "Era 1.4 CRDi",
+     "variantSlug": "era-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "6.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/164.json"
+    },
+    {
+     "id": 165,
+     "variantName": "Sportz Plus 1.2",
+     "variantSlug": "sportz-plus-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "7.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/165.json"
+    },
+    {
+     "id": 166,
+     "variantName": "Sportz Plus 1.2 Dual Tone",
+     "variantSlug": "sportz-plus-12-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "7.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/166.json"
+    },
+    {
+     "id": 167,
+     "variantName": "Magna Plus 1.4 CRDi",
+     "variantSlug": "magna-plus-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "7.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/167.json"
+    },
+    {
+     "id": 168,
+     "variantName": "Asta 1.2 (O)",
+     "variantSlug": "asta-12-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "8.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/168.json"
+    },
+    {
+     "id": 169,
+     "variantName": "Sportz Plus 1.2 CVT",
+     "variantSlug": "sportz-plus-12-cvt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "8.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/169.json"
+    },
+    {
+     "id": 170,
+     "variantName": "Sportz Plus 1.4 CRDi",
+     "variantSlug": "sportz-plus-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "8.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/170.json"
+    },
+    {
+     "id": 171,
+     "variantName": "Sportz Plus 1.4 CRDi Dual Tone",
+     "variantSlug": "sportz-plus-14-crdi-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "8.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/171.json"
+    },
+    {
+     "id": 172,
+     "variantName": "Asta 1.2 (O) CVT",
+     "variantSlug": "asta-12-o-cvt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "9.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/172.json"
+    },
+    {
+     "id": 173,
+     "variantName": "Asta 1.4 (O) CRDi",
+     "variantSlug": "asta-14-o-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "9.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/173.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 22,
+   "modelName": "Eon",
+   "modelSlug": "eon",
+   "exShowroomPrice": "3.37L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/eon/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/eon/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/eon/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 140,
+     "colorName": "Sleek Silver",
+     "hex": "aeafab"
+    },
+    {
+     "id": 141,
+     "colorName": "Pristine Blue",
+     "hex": "1b3d8e"
+    },
+    {
+     "id": 142,
+     "colorName": "Polar White",
+     "hex": "ECF0F2"
+    },
+    {
+     "id": 143,
+     "colorName": "Star Dust",
+     "hex": "8A8E8C"
+    },
+    {
+     "id": 144,
+     "colorName": "Fiery Red",
+     "hex": "931320"
+    }
+   ],
+   "variants": [
+    {
+     "id": 174,
+     "variantName": "D-Lite",
+     "variantSlug": "d-lite",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "3.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/174.json"
+    },
+    {
+     "id": 175,
+     "variantName": "Era +",
+     "variantSlug": "era",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "3.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/175.json"
+    },
+    {
+     "id": 176,
+     "variantName": "Era + AirBag",
+     "variantSlug": "era-airbag",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "3.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/176.json"
+    },
+    {
+     "id": 177,
+     "variantName": "Era + SE",
+     "variantSlug": "era-se",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "4.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/177.json"
+    },
+    {
+     "id": 178,
+     "variantName": "Magna +",
+     "variantSlug": "magna",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "4.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/178.json"
+    },
+    {
+     "id": 179,
+     "variantName": "Magna + AirBag",
+     "variantSlug": "magna-airbag",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "4.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/179.json"
+    },
+    {
+     "id": 180,
+     "variantName": "Magna + SE",
+     "variantSlug": "magna-se",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "4.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/180.json"
+    },
+    {
+     "id": 181,
+     "variantName": "1.0 Kappa Era +",
+     "variantSlug": "10-kappa-era",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "4.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/181.json"
+    },
+    {
+     "id": 182,
+     "variantName": "Sportz",
+     "variantSlug": "sportz",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "814 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "4.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/182.json"
+    },
+    {
+     "id": 183,
+     "variantName": "1.0 Kappa Magna (O) AirBag",
+     "variantSlug": "10-kappa-magna-o-airbag",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "4.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/183.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 369,
+   "modelName": "Exter",
+   "modelSlug": "exter",
+   "exShowroomPrice": "6.13L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/exter/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/exter/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/exter/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2807,
+     "colorName": "Atlas White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 2808,
+     "colorName": "Fiery Red",
+     "hex": "AD1B2F"
+    },
+    {
+     "id": 2809,
+     "colorName": "Ranger Khaki",
+     "hex": "868d6b"
+    },
+    {
+     "id": 2810,
+     "colorName": "Starry Night",
+     "hex": "0a1929"
+    },
+    {
+     "id": 2811,
+     "colorName": "Titan Grey",
+     "hex": "7a8689"
+    },
+    {
+     "id": 2812,
+     "colorName": "Ranger khaki with black roof",
+     "hex": "868d6b/090a0f"
+    },
+    {
+     "id": 2813,
+     "colorName": "Atlas white with abyss black roof",
+     "hex": "ffffff/090a0f"
+    },
+    {
+     "id": 2814,
+     "colorName": "Cosmic blue with abyss black roof",
+     "hex": "00225e/090a0f"
+    },
+    {
+     "id": 2815,
+     "colorName": "Cosmic Blue",
+     "hex": "00225e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1809,
+     "variantName": "EX 1.2 MT",
+     "variantSlug": "ex-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "6.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1809.json"
+    },
+    {
+     "id": 1810,
+     "variantName": "EX (O) 1.2 MT",
+     "variantSlug": "ex-o-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "6.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1810.json"
+    },
+    {
+     "id": 1811,
+     "variantName": "S 1.2 MT",
+     "variantSlug": "s-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "7.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1811.json"
+    },
+    {
+     "id": 1812,
+     "variantName": "S (O) 1.2 MT",
+     "variantSlug": "s-o-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "7.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1812.json"
+    },
+    {
+     "id": 1813,
+     "variantName": "S 1.2 AMT",
+     "variantSlug": "s-12-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "7.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1813.json"
+    },
+    {
+     "id": 1814,
+     "variantName": "SX 1.2 MT",
+     "variantSlug": "sx-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "8.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1814.json"
+    },
+    {
+     "id": 1815,
+     "variantName": "SX 1.2 MT Dual Tone",
+     "variantSlug": "sx-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "8.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1815.json"
+    },
+    {
+     "id": 1816,
+     "variantName": "S 1.2 CNG MT",
+     "variantSlug": "s-12-cng-mt",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1197 cc",
+     "mileage": "27.1 km/kg",
+     "variantPrice": "8.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1816.json"
+    },
+    {
+     "id": 1817,
+     "variantName": "SX (O) 1.2 MT",
+     "variantSlug": "sx-o-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "8.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1817.json"
+    },
+    {
+     "id": 1818,
+     "variantName": "SX 1.2 AMT",
+     "variantSlug": "sx-12-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "8.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1818.json"
+    },
+    {
+     "id": 1819,
+     "variantName": "SX 1.2 AMT Dual Tone",
+     "variantSlug": "sx-12-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "8.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1819.json"
+    },
+    {
+     "id": 1820,
+     "variantName": "SX 1.2 CNG MT",
+     "variantSlug": "sx-12-cng-mt",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1197 cc",
+     "mileage": "27.1 km/kg",
+     "variantPrice": "8.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1820.json"
+    },
+    {
+     "id": 1821,
+     "variantName": "SX (O) Connect 1.2 MT",
+     "variantSlug": "sx-o-connect-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "9.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1821.json"
+    },
+    {
+     "id": 1822,
+     "variantName": "SX (O) 1.2 AMT",
+     "variantSlug": "sx-o-12-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "9.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1822.json"
+    },
+    {
+     "id": 1823,
+     "variantName": "SX (O) Connect 1.2 MT Dual Tone",
+     "variantSlug": "sx-o-connect-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "9.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1823.json"
+    },
+    {
+     "id": 1824,
+     "variantName": "SX (O) Connect 1.2 AMT",
+     "variantSlug": "sx-o-connect-12-amt",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1824.json"
+    },
+    {
+     "id": 1825,
+     "variantName": "SX (O) Connect 1.2 AMT Dual Tone",
+     "variantSlug": "sx-o-connect-12-amt-dual-tone",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.2 kmpl",
+     "variantPrice": "10.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1825.json"
+    }
+   ],
+   "variantCount": 17,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 21,
+   "modelName": "Grand i10",
+   "modelSlug": "grand-i10",
+   "exShowroomPrice": "4.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/grand-i10/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/grand-i10/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/grand-i10/02.png"
+   ],
+   "colors": [
+    {
+     "id": 132,
+     "colorName": "Flame Orange",
+     "hex": "ba220e"
+    },
+    {
+     "id": 133,
+     "colorName": "Polar White",
+     "hex": "EFEFF0"
+    },
+    {
+     "id": 134,
+     "colorName": "Fiery Red",
+     "hex": "CB062B"
+    },
+    {
+     "id": 135,
+     "colorName": "Star Dust",
+     "hex": "616263"
+    },
+    {
+     "id": 136,
+     "colorName": "Marina Blue",
+     "hex": "003FAE"
+    },
+    {
+     "id": 137,
+     "colorName": "White/Black",
+     "hex": "EFEFF0/1f252c"
+    },
+    {
+     "id": 138,
+     "colorName": "Fiery Red / Black",
+     "hex": "CB062B/1f252c"
+    },
+    {
+     "id": 139,
+     "colorName": "Typhoon Silver",
+     "hex": "A9B3B5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 184,
+     "variantName": "Era 1.2 Kappa VTVT",
+     "variantSlug": "era-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.77 kmpl",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/184.json"
+    },
+    {
+     "id": 185,
+     "variantName": "Magna 1.2 Kappa VTVT",
+     "variantSlug": "magna-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.77 kmpl",
+     "variantPrice": "5.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/185.json"
+    },
+    {
+     "id": 186,
+     "variantName": "Sportz 1.2 Kappa VTVT",
+     "variantSlug": "sportz-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.77 kmpl",
+     "variantPrice": "6.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/186.json"
+    },
+    {
+     "id": 187,
+     "variantName": "Era U2 1.2 CRDi",
+     "variantSlug": "era-u2-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.95 kmpl",
+     "variantPrice": "6.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/187.json"
+    },
+    {
+     "id": 188,
+     "variantName": "Sportz 1.2 Kappa VTVT Dual Tone",
+     "variantSlug": "sportz-12-kappa-vtvt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.77 kmpl",
+     "variantPrice": "6.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/188.json"
+    },
+    {
+     "id": 189,
+     "variantName": "Magna AT 1.2 Kappa VTVT",
+     "variantSlug": "magna-at-12-kappa-vtvt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.49 kmpl",
+     "variantPrice": "6.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/189.json"
+    },
+    {
+     "id": 190,
+     "variantName": "Asta 1.2 Kappa VTVT",
+     "variantSlug": "asta-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.77 kmpl",
+     "variantPrice": "6.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/190.json"
+    },
+    {
+     "id": 191,
+     "variantName": "Magna U2 1.2 CRDi",
+     "variantSlug": "magna-u2-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.95 kmpl",
+     "variantPrice": "6.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/191.json"
+    },
+    {
+     "id": 192,
+     "variantName": "Sportz (O) AT 1.2 Kappa VTVT",
+     "variantSlug": "sportz-o-at-12-kappa-vtvt",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.49 kmpl",
+     "variantPrice": "7.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/192.json"
+    },
+    {
+     "id": 193,
+     "variantName": "Sportz U2 1.2 CRDi",
+     "variantSlug": "sportz-u2-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.95 kmpl",
+     "variantPrice": "7.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/193.json"
+    },
+    {
+     "id": 194,
+     "variantName": "Sportz U2 1.2 CRDi Dual Tone",
+     "variantSlug": "sportz-u2-12-crdi-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.95 kmpl",
+     "variantPrice": "7.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/194.json"
+    },
+    {
+     "id": 195,
+     "variantName": "Asta U2 1.2 CRDi",
+     "variantSlug": "asta-u2-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.95 kmpl",
+     "variantPrice": "7.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/195.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 252,
+   "modelName": "Grand i10 Nios",
+   "modelSlug": "grand-i10-nios",
+   "exShowroomPrice": "5.92L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/grand-i10-nios/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/grand-i10-nios/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/grand-i10-nios/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1993,
+     "colorName": "Polar White",
+     "hex": "EEF4F4"
+    },
+    {
+     "id": 1994,
+     "colorName": "Typhoon Silver",
+     "hex": "DFE1E3"
+    },
+    {
+     "id": 1995,
+     "colorName": "Fiery Red",
+     "hex": "9F1414"
+    },
+    {
+     "id": 1996,
+     "colorName": "Polar White/Black",
+     "hex": "EEF4F4/000000"
+    },
+    {
+     "id": 1997,
+     "colorName": "Titan Grey",
+     "hex": "4E5359"
+    },
+    {
+     "id": 1998,
+     "colorName": "Alpha Blue",
+     "hex": "003682"
+    },
+    {
+     "id": 1999,
+     "colorName": "Aqua Teal",
+     "hex": "153854"
+    },
+    {
+     "id": 2000,
+     "colorName": "Aqua Teal/Black",
+     "hex": "153854/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1292,
+     "variantName": "Era 1.2 Kappa VTVT",
+     "variantSlug": "era-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "5.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1292.json"
+    },
+    {
+     "id": 1293,
+     "variantName": "Magna 1.2 Kappa VTVT",
+     "variantSlug": "magna-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "5.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1293.json"
+    },
+    {
+     "id": 1294,
+     "variantName": "Magna AMT 1.2 Kappa VTVT",
+     "variantSlug": "magna-amt-12-kappa-vtvt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "AMT",
+     "variantPrice": "6.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1294.json"
+    },
+    {
+     "id": 1295,
+     "variantName": "Sportz 1.2 Kappa VTVT",
+     "variantSlug": "sportz-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "6.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1295.json"
+    },
+    {
+     "id": 1296,
+     "variantName": "Sportz 1.2 Kappa VTVT Dual Tone",
+     "variantSlug": "sportz-12-kappa-vtvt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "6.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1296.json"
+    },
+    {
+     "id": 1297,
+     "variantName": "Magna U2 1.2 CRDi",
+     "variantSlug": "magna-u2-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "26.2 kmpl",
+     "variantPrice": "6.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1297.json"
+    },
+    {
+     "id": 1298,
+     "variantName": "Sportz AMT 1.2 Kappa VTVT",
+     "variantSlug": "sportz-amt-12-kappa-vtvt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "AMT",
+     "variantPrice": "7.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1298.json"
+    },
+    {
+     "id": 1299,
+     "variantName": "Asta 1.2 Kappa VTVT",
+     "variantSlug": "asta-12-kappa-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "7.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1299.json"
+    },
+    {
+     "id": 1300,
+     "variantName": "Sportz AMT 1.2 CRDi",
+     "variantSlug": "sportz-amt-12-crdi",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "26.2 kmpl",
+     "variantPrice": "7.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1300.json"
+    },
+    {
+     "id": 1301,
+     "variantName": "Asta U2 1.2 CRDi",
+     "variantSlug": "asta-u2-12-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "26.2 kmpl",
+     "variantPrice": "8.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1301.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 288,
+   "modelName": "Hyundai i20",
+   "modelSlug": "hyundai-i20",
+   "exShowroomPrice": "6.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/hyundai-i20/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/hyundai-i20/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2233,
+     "colorName": "Polar White",
+     "hex": "eeeae3"
+    },
+    {
+     "id": 2234,
+     "colorName": "Typhoon Silver",
+     "hex": "A2AEB4"
+    },
+    {
+     "id": 2235,
+     "colorName": "Titan Grey",
+     "hex": "7B838F"
+    },
+    {
+     "id": 2236,
+     "colorName": "Fiery Red",
+     "hex": "AD1B2F"
+    },
+    {
+     "id": 2237,
+     "colorName": "Starry Night",
+     "hex": "2C2E43"
+    },
+    {
+     "id": 2238,
+     "colorName": "Metallic Copper",
+     "hex": "9a9da4"
+    },
+    {
+     "id": 2239,
+     "colorName": "Polar White with Black Roof",
+     "hex": "eeeae3/000000"
+    },
+    {
+     "id": 2240,
+     "colorName": "Fiery Red with Black Roof",
+     "hex": "AD1B2F/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1423,
+     "variantName": "Magna 1.2 MT",
+     "variantSlug": "magna-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "6.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1423.json"
+    },
+    {
+     "id": 1424,
+     "variantName": "Sportz 1.2 MT",
+     "variantSlug": "sportz-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "7.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1424.json"
+    },
+    {
+     "id": 1425,
+     "variantName": "Sportz 1.2 MT Dual Tone",
+     "variantSlug": "sportz-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "7.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1425.json"
+    },
+    {
+     "id": 1426,
+     "variantName": "Magna 1.5 MT Diesel",
+     "variantSlug": "magna-15-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "25.2 kmpl",
+     "variantPrice": "8.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1426.json"
+    },
+    {
+     "id": 1427,
+     "variantName": "Sportz 1.2 IVT",
+     "variantSlug": "sportz-12-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.65 kmpl",
+     "variantPrice": "8.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1427.json"
+    },
+    {
+     "id": 1428,
+     "variantName": "Asta 1.2 MT",
+     "variantSlug": "asta-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "8.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1428.json"
+    },
+    {
+     "id": 1429,
+     "variantName": "Sportz 1.2 IVT Dual Tone",
+     "variantSlug": "sportz-12-ivt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.65 kmpl",
+     "variantPrice": "8.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1429.json"
+    },
+    {
+     "id": 1430,
+     "variantName": "Sportz 1.0 Turbo IMT",
+     "variantSlug": "sportz-10-turbo-imt",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "8.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1430.json"
+    },
+    {
+     "id": 1431,
+     "variantName": "Asta 1.2 MT Dual Tone",
+     "variantSlug": "asta-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "8.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1431.json"
+    },
+    {
+     "id": 1432,
+     "variantName": "Sportz 1.0 Turbo IMT Dual Tone",
+     "variantSlug": "sportz-10-turbo-imt-dual-tone",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "8.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1432.json"
+    },
+    {
+     "id": 1433,
+     "variantName": "Sportz 1.5 MT Diesel",
+     "variantSlug": "sportz-15-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "25.2 kmpl",
+     "variantPrice": "9.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1433.json"
+    },
+    {
+     "id": 1434,
+     "variantName": "Sportz 1.5 MT Diesel Dual Tone",
+     "variantSlug": "sportz-15-mt-diesel-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "25.2 kmpl",
+     "variantPrice": "9.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1434.json"
+    },
+    {
+     "id": 1435,
+     "variantName": "Asta (O) 1.2 MT",
+     "variantSlug": "asta-o-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "9.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1435.json"
+    },
+    {
+     "id": 1436,
+     "variantName": "Asta (O) 1.2 MT Dual Tone",
+     "variantSlug": "asta-o-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.35 kmpl",
+     "variantPrice": "9.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1436.json"
+    },
+    {
+     "id": 1437,
+     "variantName": "Asta 1.2 IVT",
+     "variantSlug": "asta-12-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.65 kmpl",
+     "variantPrice": "9.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1437.json"
+    },
+    {
+     "id": 1438,
+     "variantName": "Asta 1.2 IVT Dual Tone",
+     "variantSlug": "asta-12-ivt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.65 kmpl",
+     "variantPrice": "9.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1438.json"
+    },
+    {
+     "id": 1439,
+     "variantName": "Asta 1.0 Turbo IMT",
+     "variantSlug": "asta-10-turbo-imt",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "9.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1439.json"
+    },
+    {
+     "id": 1440,
+     "variantName": "Asta 1.0 Turbo IMT Dual Tone",
+     "variantSlug": "asta-10-turbo-imt-dual-tone",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "10.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1440.json"
+    },
+    {
+     "id": 1441,
+     "variantName": "Asta (O) 1.5 MT Diesel",
+     "variantSlug": "asta-o-15-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "25.2 kmpl",
+     "variantPrice": "10.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1441.json"
+    },
+    {
+     "id": 1442,
+     "variantName": "Asta 1.0 Turbo DCT",
+     "variantSlug": "asta-10-turbo-dct",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "10.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1442.json"
+    },
+    {
+     "id": 1443,
+     "variantName": "Asta (O) 1.5 MT Diesel Dual Tone",
+     "variantSlug": "asta-o-15-mt-diesel-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1493 cc",
+     "mileage": "25.2 kmpl",
+     "variantPrice": "10.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1443.json"
+    },
+    {
+     "id": 1444,
+     "variantName": "Asta 1.0 Turbo DCT Dual Tone",
+     "variantSlug": "asta-10-turbo-dct-dual-tone",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "10.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1444.json"
+    },
+    {
+     "id": 1445,
+     "variantName": "Asta (O) 1.0 Turbo DCT",
+     "variantSlug": "asta-o-10-turbo-dct",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "11.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1445.json"
+    },
+    {
+     "id": 1446,
+     "variantName": "Asta (O) 1.0 Turbo DCT Dual Tone",
+     "variantSlug": "asta-o-10-turbo-dct-dual-tone",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "11.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1446.json"
+    }
+   ],
+   "variantCount": 24,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 412,
+   "modelName": "i20",
+   "modelSlug": "i20",
+   "exShowroomPrice": "7.04L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3153,
+     "colorName": "Amazon Grey",
+     "hex": "555953"
+    },
+    {
+     "id": 3154,
+     "colorName": "Fiery Red",
+     "hex": "AD1B2F"
+    },
+    {
+     "id": 3155,
+     "colorName": "Fiery Red with Abyss Black",
+     "hex": "AD1B2F/000000"
+    },
+    {
+     "id": 3156,
+     "colorName": "Atlas White",
+     "hex": "eef3f4"
+    },
+    {
+     "id": 3157,
+     "colorName": "Atlas White with Abyss Black",
+     "hex": "eef3f4/000000"
+    },
+    {
+     "id": 3158,
+     "colorName": "Typhoon Silver",
+     "hex": "A2AEB4"
+    },
+    {
+     "id": 3159,
+     "colorName": "Starry Night",
+     "hex": "2C2E43"
+    },
+    {
+     "id": 3160,
+     "colorName": "Titan Grey",
+     "hex": "7B838F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2195,
+     "variantName": "Era 1.2 MT",
+     "variantSlug": "era-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "7.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2195.json"
+    },
+    {
+     "id": 2196,
+     "variantName": "Magna 1.2 MT",
+     "variantSlug": "magna-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "7.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2196.json"
+    },
+    {
+     "id": 2197,
+     "variantName": "Sportz 1.2 MT",
+     "variantSlug": "sportz-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "8.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2197.json"
+    },
+    {
+     "id": 2198,
+     "variantName": "Sportz 1.2 MT Dual Tone",
+     "variantSlug": "sportz-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "8.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2198.json"
+    },
+    {
+     "id": 2199,
+     "variantName": "Sportz (O) 1.2 MT",
+     "variantSlug": "sportz-o-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "8.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2199.json"
+    },
+    {
+     "id": 2200,
+     "variantName": "Sportz (O) 1.2 MT Dual Tone",
+     "variantSlug": "sportz-o-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "8.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2200.json"
+    },
+    {
+     "id": 2201,
+     "variantName": "Asta 1.2 MT",
+     "variantSlug": "asta-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "9.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2201.json"
+    },
+    {
+     "id": 2202,
+     "variantName": "Sportz 1.2 IVT",
+     "variantSlug": "sportz-12-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "9.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2202.json"
+    },
+    {
+     "id": 2203,
+     "variantName": "Sportz (O) 1.2 IVT",
+     "variantSlug": "sportz-o-12-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "9.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2203.json"
+    },
+    {
+     "id": 2204,
+     "variantName": "Asta (O) 1.2 MT",
+     "variantSlug": "asta-o-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2204.json"
+    },
+    {
+     "id": 2205,
+     "variantName": "Asta (O) 1.2 MT Dual Tone",
+     "variantSlug": "asta-o-12-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "10.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2205.json"
+    },
+    {
+     "id": 2206,
+     "variantName": "Asta (O) 1.2 IVT",
+     "variantSlug": "asta-o-12-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "11.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2206.json"
+    },
+    {
+     "id": 2207,
+     "variantName": "Asta (O) 1.2 IVT Dual Tone",
+     "variantSlug": "asta-o-12-ivt-dual-tone",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "kmpl",
+     "variantPrice": "11.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2207.json"
+    }
+   ],
+   "variantCount": 13,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 24,
+   "modelName": "i20 Active",
+   "modelSlug": "i20-active",
+   "exShowroomPrice": "7.78L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20-active/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20-active/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20-active/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 150,
+     "colorName": "Fiery Red",
+     "hex": "8b2429"
+    },
+    {
+     "id": 151,
+     "colorName": " Earth Brown",
+     "hex": "8b4a34"
+    },
+    {
+     "id": 152,
+     "colorName": "Polar White",
+     "hex": "e9e5e1"
+    },
+    {
+     "id": 153,
+     "colorName": "Marina Blue/Polar White",
+     "hex": "007acd/eceded"
+    },
+    {
+     "id": 154,
+     "colorName": " Polar White/Black",
+     "hex": "e9e5e1/0a060a"
+    },
+    {
+     "id": 155,
+     "colorName": " Earth Brown/Black",
+     "hex": "8b4a34/0a060a"
+    },
+    {
+     "id": 156,
+     "colorName": "Typhoon Silver",
+     "hex": "989DA0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 196,
+     "variantName": "1.2 S",
+     "variantSlug": "12-s",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.19 kmpl",
+     "variantPrice": "7.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/196.json"
+    },
+    {
+     "id": 197,
+     "variantName": "1.2 SX",
+     "variantSlug": "12-sx",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.19 kmpl",
+     "variantPrice": "8.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/197.json"
+    },
+    {
+     "id": 198,
+     "variantName": "1.2 SX Dual Tone",
+     "variantSlug": "12-sx-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.19 kmpl",
+     "variantPrice": "8.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/198.json"
+    },
+    {
+     "id": 199,
+     "variantName": "1.4 SX",
+     "variantSlug": "14-sx",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "21.19 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/199.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 300,
+   "modelName": "i20 N Line",
+   "modelSlug": "i20-n-line",
+   "exShowroomPrice": "10.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20-n-line/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20-n-line/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/i20-n-line/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2321,
+     "colorName": "Polar White",
+     "hex": "d7d7d7"
+    },
+    {
+     "id": 2322,
+     "colorName": "Thunder Blue",
+     "hex": "313691"
+    },
+    {
+     "id": 2323,
+     "colorName": "Titan Grey",
+     "hex": "47484a"
+    },
+    {
+     "id": 2324,
+     "colorName": "Fiery Red",
+     "hex": "c61323"
+    },
+    {
+     "id": 2325,
+     "colorName": "Thunder Blue with Black roof",
+     "hex": "313691/272624"
+    },
+    {
+     "id": 2326,
+     "colorName": "Fiery Red with Black roof",
+     "hex": "c61323/272624"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1493,
+     "variantName": "N6 1.0 Turbo iMT",
+     "variantSlug": "n6-10-turbo-imt",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "9.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1493.json"
+    },
+    {
+     "id": 1494,
+     "variantName": "N6 1.0 Turbo iMT Dual Tone",
+     "variantSlug": "n6-10-turbo-imt-dual-tone",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1494.json"
+    },
+    {
+     "id": 1495,
+     "variantName": "N8 1.0 Turbo iMT",
+     "variantSlug": "n8-10-turbo-imt",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "10.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1495.json"
+    },
+    {
+     "id": 1496,
+     "variantName": "N8 1.0 Turbo iMT Dual Tone",
+     "variantSlug": "n8-10-turbo-imt-dual-tone",
+     "transmissionType": "Clutchless Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "11.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1496.json"
+    },
+    {
+     "id": 1497,
+     "variantName": "N8 1.0 Turbo DCT",
+     "variantSlug": "n8-10-turbo-dct",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "11.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1497.json"
+    },
+    {
+     "id": 1498,
+     "variantName": "N8 1.0 Turbo DCT Dual Tone",
+     "variantSlug": "n8-10-turbo-dct-dual-tone",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.25 kmpl",
+     "variantPrice": "11.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1498.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 371,
+   "modelName": "Ioniq 5",
+   "modelSlug": "ioniq-5",
+   "exShowroomPrice": "46.05L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/ioniq-5/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/ioniq-5/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/ioniq-5/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2825,
+     "colorName": "Gravity Gold Matte",
+     "hex": "757978"
+    },
+    {
+     "id": 2826,
+     "colorName": "Optic White",
+     "hex": "CED1DA"
+    },
+    {
+     "id": 2827,
+     "colorName": "Midnight Black Pearl",
+     "hex": "29363C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1826,
+     "variantName": "RWD",
+     "variantSlug": "rwd",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "45.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1826.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 238,
+   "modelName": "Kona Electric",
+   "modelSlug": "kona-electric",
+   "exShowroomPrice": "23.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/kona-electric/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/kona-electric/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/kona-electric/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1869,
+     "colorName": "Marina Blue",
+     "hex": "024386"
+    },
+    {
+     "id": 1870,
+     "colorName": "Phantom Black",
+     "hex": "212122"
+    },
+    {
+     "id": 1871,
+     "colorName": "Polar White / Phantom Black",
+     "hex": "EFF3F4/212122"
+    },
+    {
+     "id": 1872,
+     "colorName": "Typhoon Silver",
+     "hex": "DFE2E3"
+    },
+    {
+     "id": 1873,
+     "colorName": "Polar White",
+     "hex": "EFF3F4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2586,
+     "variantName": "Premium Dual Tone",
+     "variantSlug": "premium-dual-tone",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "24.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2586.json"
+    },
+    {
+     "id": 1197,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "25.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1197.json"
+    },
+    {
+     "id": 1198,
+     "variantName": "Premium Dual To...",
+     "variantSlug": "premium-dual-to",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "25.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1198.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 18,
+   "modelName": "Santro",
+   "modelSlug": "santro",
+   "exShowroomPrice": "3.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/santro/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/santro/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/santro/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 109,
+     "colorName": "Star Dust",
+     "hex": "545455"
+    },
+    {
+     "id": 110,
+     "colorName": "Marina Blue",
+     "hex": "004C99"
+    },
+    {
+     "id": 111,
+     "colorName": "Fiery Red",
+     "hex": "9D121E"
+    },
+    {
+     "id": 112,
+     "colorName": "Polar White",
+     "hex": "F8F6F2"
+    },
+    {
+     "id": 113,
+     "colorName": "Imperial Beige",
+     "hex": "B5B19F"
+    },
+    {
+     "id": 114,
+     "colorName": "Typhoon Silver",
+     "hex": "A8B5BD"
+    },
+    {
+     "id": 115,
+     "colorName": "Diana Green",
+     "hex": "7BA530"
+    }
+   ],
+   "variants": [
+    {
+     "id": 200,
+     "variantName": "Dlite",
+     "variantSlug": "dlite",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "3.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/200.json"
+    },
+    {
+     "id": 201,
+     "variantName": "Era",
+     "variantSlug": "era",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "4.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/201.json"
+    },
+    {
+     "id": 202,
+     "variantName": "Magna",
+     "variantSlug": "magna",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "4.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/202.json"
+    },
+    {
+     "id": 203,
+     "variantName": "Sportz",
+     "variantSlug": "sportz",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "5.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/203.json"
+    },
+    {
+     "id": 204,
+     "variantName": "Magna AMT",
+     "variantSlug": "magna-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "5.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/204.json"
+    },
+    {
+     "id": 205,
+     "variantName": "Magna CNG",
+     "variantSlug": "magna-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1086 cc",
+     "mileage": "30.48 kmpl",
+     "variantPrice": "5.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/205.json"
+    },
+    {
+     "id": 206,
+     "variantName": "Asta",
+     "variantSlug": "asta",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "5.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/206.json"
+    },
+    {
+     "id": 207,
+     "variantName": "Sportz AMT",
+     "variantSlug": "sportz-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1086 cc",
+     "mileage": "20.3 kmpl",
+     "variantPrice": "5.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/207.json"
+    },
+    {
+     "id": 208,
+     "variantName": "Sportz CNG",
+     "variantSlug": "sportz-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1086 cc",
+     "mileage": "30.48 kmpl",
+     "variantPrice": "5.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/208.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 26,
+   "modelName": "Tucson",
+   "modelSlug": "tucson",
+   "exShowroomPrice": "29.02L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/tucson/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/tucson/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/tucson/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 162,
+     "colorName": "Star Dust",
+     "hex": "696D73"
+    },
+    {
+     "id": 163,
+     "colorName": "Polar White",
+     "hex": "ECEDEE"
+    },
+    {
+     "id": 164,
+     "colorName": "Phantom Black",
+     "hex": "080808"
+    },
+    {
+     "id": 165,
+     "colorName": "Typhoon Silver",
+     "hex": "989DA0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 209,
+     "variantName": "2WD MT Petrol",
+     "variantSlug": "2wd-mt-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "13.3 kmpl",
+     "variantPrice": "18.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/209.json"
+    },
+    {
+     "id": 210,
+     "variantName": "2WD MT Diesel",
+     "variantSlug": "2wd-mt-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "18.42 kmpl",
+     "variantPrice": "20.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/210.json"
+    },
+    {
+     "id": 211,
+     "variantName": "GL 2WD AT Petrol",
+     "variantSlug": "gl-2wd-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "12.95 kmpl",
+     "variantPrice": "21.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/211.json"
+    },
+    {
+     "id": 212,
+     "variantName": "GL (O) 2WD AT Petrol",
+     "variantSlug": "gl-o-2wd-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "12.95 kmpl",
+     "variantPrice": "22.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/212.json"
+    },
+    {
+     "id": 213,
+     "variantName": "GL 2WD AT Diesel",
+     "variantSlug": "gl-2wd-at-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "16.38 kmpl",
+     "variantPrice": "23.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/213.json"
+    },
+    {
+     "id": 214,
+     "variantName": "GLS 2WD AT Petrol",
+     "variantSlug": "gls-2wd-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1999 cc",
+     "mileage": "12.95 kmpl",
+     "variantPrice": "23.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/214.json"
+    },
+    {
+     "id": 215,
+     "variantName": "GL (O) 2WD AT Diesel",
+     "variantSlug": "gl-o-2wd-at-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "16.38 kmpl",
+     "variantPrice": "24.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/215.json"
+    },
+    {
+     "id": 216,
+     "variantName": "GLS 4WD AT Diesel",
+     "variantSlug": "gls-4wd-at-diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "16.38 kmpl",
+     "variantPrice": "26.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/216.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 235,
+   "modelName": "Venue",
+   "modelSlug": "venue",
+   "exShowroomPrice": "7.94L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/venue/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/venue/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/venue/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1844,
+     "colorName": "Star Dust",
+     "hex": "5D5E61"
+    },
+    {
+     "id": 1845,
+     "colorName": "Fiery Red",
+     "hex": "CB062B"
+    },
+    {
+     "id": 1846,
+     "colorName": "Polar White",
+     "hex": "EBE9F0"
+    },
+    {
+     "id": 1847,
+     "colorName": "Typhoon Silver",
+     "hex": "A9B3B5"
+    },
+    {
+     "id": 1848,
+     "colorName": "Polar White / Phantom Black",
+     "hex": "eeeae3/191919"
+    },
+    {
+     "id": 1849,
+     "colorName": "Denim Blue",
+     "hex": "262E53"
+    },
+    {
+     "id": 1850,
+     "colorName": "Denim Blue / Polar White",
+     "hex": "262E53/EBE9F0"
+    },
+    {
+     "id": 1851,
+     "colorName": "Lava Orange",
+     "hex": "B94B38"
+    },
+    {
+     "id": 1852,
+     "colorName": "Lava Orange / Phantom Black",
+     "hex": "B94B38/191919"
+    },
+    {
+     "id": 1853,
+     "colorName": "Deep Forest",
+     "hex": "2F2F27"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1169,
+     "variantName": "E 1.2 Petrol",
+     "variantSlug": "e-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.52 kmpl",
+     "variantPrice": "6.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1169.json"
+    },
+    {
+     "id": 1170,
+     "variantName": "S 1.2 Petrol",
+     "variantSlug": "s-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "17.52 kmpl",
+     "variantPrice": "7.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1170.json"
+    },
+    {
+     "id": 1171,
+     "variantName": "E 1.4 CRDi",
+     "variantSlug": "e-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "23.7 kmpl",
+     "variantPrice": "7.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1171.json"
+    },
+    {
+     "id": 1172,
+     "variantName": "S 1.0 Petrol",
+     "variantSlug": "s-10-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "8.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1172.json"
+    },
+    {
+     "id": 1173,
+     "variantName": "S 1.4 CRDi",
+     "variantSlug": "s-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "23.7 kmpl",
+     "variantPrice": "8.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1173.json"
+    },
+    {
+     "id": 1174,
+     "variantName": "S 1.0 AT Petrol",
+     "variantSlug": "s-10-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "9.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1174.json"
+    },
+    {
+     "id": 1175,
+     "variantName": "SX 1.0 Petrol",
+     "variantSlug": "sx-10-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "9.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1175.json"
+    },
+    {
+     "id": 1176,
+     "variantName": "SX 1.0 Dual Tone Petrol",
+     "variantSlug": "sx-10-dual-tone-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "9.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1176.json"
+    },
+    {
+     "id": 1177,
+     "variantName": "SX 1.4 CRDi",
+     "variantSlug": "sx-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "23.7 kmpl",
+     "variantPrice": "9.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1177.json"
+    },
+    {
+     "id": 1178,
+     "variantName": "SX 1.4 CRDi Dual Tone",
+     "variantSlug": "sx-14-crdi-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "23.7 kmpl",
+     "variantPrice": "9.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1178.json"
+    },
+    {
+     "id": 1179,
+     "variantName": "SX 1.0 (O) Petrol",
+     "variantSlug": "sx-10-o-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "18.2 kmpl",
+     "variantPrice": "10.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1179.json"
+    },
+    {
+     "id": 1180,
+     "variantName": "SX 1.4 (O) CRDi",
+     "variantSlug": "sx-14-o-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "23.7 kmpl",
+     "variantPrice": "10.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1180.json"
+    },
+    {
+     "id": 1181,
+     "variantName": "SX Plus 1.0 AT Petrol",
+     "variantSlug": "sx-plus-10-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "18.15 kmpl",
+     "variantPrice": "11.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1181.json"
+    }
+   ],
+   "variantCount": 13,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 341,
+   "modelName": "Venue N Line",
+   "modelSlug": "venue-n-line",
+   "exShowroomPrice": "12.08L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/venue-n-line/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/venue-n-line/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/venue-n-line/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2617,
+     "colorName": "Thunder blue with phantom black roof",
+     "hex": "13246C/000000"
+    },
+    {
+     "id": 2618,
+     "colorName": "Polar White",
+     "hex": "EFF3F5"
+    },
+    {
+     "id": 2619,
+     "colorName": "Polar white with Phantom black roof",
+     "hex": "EFF3F5/000000"
+    },
+    {
+     "id": 2620,
+     "colorName": "Shadow grey",
+     "hex": "424348"
+    },
+    {
+     "id": 2621,
+     "colorName": "Shadow grey with phantom black roof",
+     "hex": "424348/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1715,
+     "variantName": "N6 DCT",
+     "variantSlug": "n6-dct",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1715.json"
+    },
+    {
+     "id": 1716,
+     "variantName": "N6 DCT Dual Tone",
+     "variantSlug": "n6-dct-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1716.json"
+    },
+    {
+     "id": 1717,
+     "variantName": "N8 DCT",
+     "variantSlug": "n8-dct",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1717.json"
+    },
+    {
+     "id": 1718,
+     "variantName": "N8 DCT Dual Tone",
+     "variantSlug": "n8-dct-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1718.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 20,
+   "modelName": "Verna",
+   "modelSlug": "verna",
+   "exShowroomPrice": "11.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/verna/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/verna/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/verna/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 125,
+     "colorName": "Fiery Red",
+     "hex": "7f0001"
+    },
+    {
+     "id": 126,
+     "colorName": "Stardust",
+     "hex": "3d3c3d"
+    },
+    {
+     "id": 127,
+     "colorName": "Polar White",
+     "hex": "F2F3F8"
+    },
+    {
+     "id": 128,
+     "colorName": "Siena Brown",
+     "hex": "70645e"
+    },
+    {
+     "id": 129,
+     "colorName": "Phantom Black",
+     "hex": "1C201F"
+    },
+    {
+     "id": 130,
+     "colorName": "Typhoon Silver",
+     "hex": "87939F"
+    },
+    {
+     "id": 131,
+     "colorName": "Marina Blue",
+     "hex": "013256"
+    }
+   ],
+   "variants": [
+    {
+     "id": 217,
+     "variantName": "E 1.4 VTVT",
+     "variantSlug": "e-14-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "8.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/217.json"
+    },
+    {
+     "id": 218,
+     "variantName": "EX 1.4 VTVT",
+     "variantSlug": "ex-14-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1368 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "9.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/218.json"
+    },
+    {
+     "id": 219,
+     "variantName": "E 1.4 CRDi",
+     "variantSlug": "e-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "24.0 kmpl",
+     "variantPrice": "9.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/219.json"
+    },
+    {
+     "id": 220,
+     "variantName": "SX 1.6 VTVT",
+     "variantSlug": "sx-16-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/220.json"
+    },
+    {
+     "id": 221,
+     "variantName": "EX 1.4 CRDi",
+     "variantSlug": "ex-14-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1396 cc",
+     "mileage": "24.0 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/221.json"
+    },
+    {
+     "id": 222,
+     "variantName": "SX Plus 1.6 VTVT AT",
+     "variantSlug": "sx-plus-16-vtvt-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "15.92 kmpl",
+     "variantPrice": "11.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/222.json"
+    },
+    {
+     "id": 223,
+     "variantName": "SX 1.6 CRDi",
+     "variantSlug": "sx-16-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "24.75 kmpl",
+     "variantPrice": "11.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/223.json"
+    },
+    {
+     "id": 224,
+     "variantName": "SX (O)1.6 VTVT",
+     "variantSlug": "sx-o16-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "11.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/224.json"
+    },
+    {
+     "id": 225,
+     "variantName": "SX (O) Anniversary Edition 1.6 VTVT",
+     "variantSlug": "sx-o-anniversary-edition-16-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "11.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/225.json"
+    },
+    {
+     "id": 226,
+     "variantName": "SX (O) 1.6 VTVT AT",
+     "variantSlug": "sx-o-16-vtvt-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1591 cc",
+     "mileage": "17.4 kmpl",
+     "variantPrice": "12.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/226.json"
+    },
+    {
+     "id": 227,
+     "variantName": "SX (O) 1.6 CRDi",
+     "variantSlug": "sx-o-16-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "24.75 kmpl",
+     "variantPrice": "12.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/227.json"
+    },
+    {
+     "id": 228,
+     "variantName": "SX Plus 1.6 CRDi AT",
+     "variantSlug": "sx-plus-16-crdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "21.02 kmpl",
+     "variantPrice": "13.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/228.json"
+    },
+    {
+     "id": 229,
+     "variantName": "SX (O) 1.6 CRDi  AT",
+     "variantSlug": "sx-o-16-crdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1582 cc",
+     "mileage": "21.02 kmpl",
+     "variantPrice": "14.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/229.json"
+    }
+   ],
+   "variantCount": 13,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 370,
+   "modelName": "Verna 2023",
+   "modelSlug": "verna-2023",
+   "exShowroomPrice": "10.96L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/verna-2023/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/verna-2023/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/verna-2023/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2816,
+     "colorName": "Titan Grey",
+     "hex": "404348"
+    },
+    {
+     "id": 2817,
+     "colorName": "Abyss Black",
+     "hex": "1C201F"
+    },
+    {
+     "id": 2818,
+     "colorName": "Atlas White",
+     "hex": "F2F3F8"
+    },
+    {
+     "id": 2819,
+     "colorName": "Typhoon Silver",
+     "hex": "87939F"
+    },
+    {
+     "id": 2820,
+     "colorName": "Starry Night",
+     "hex": "2C2E43"
+    },
+    {
+     "id": 2821,
+     "colorName": "Fiery Red",
+     "hex": "7f0001"
+    },
+    {
+     "id": 2822,
+     "colorName": "Tellurian Brown",
+     "hex": "47423f"
+    },
+    {
+     "id": 2823,
+     "colorName": "Atlas White with Black Roof",
+     "hex": "F2F3F8/1C201F"
+    },
+    {
+     "id": 2824,
+     "colorName": "Fiery Red with Black Roof",
+     "hex": "7f0001/1C201F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1827,
+     "variantName": "EX 1.5 VTVT",
+     "variantSlug": "ex-15-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "10.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1827.json"
+    },
+    {
+     "id": 1828,
+     "variantName": "S 1.5 VTVT",
+     "variantSlug": "s-15-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "11.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1828.json"
+    },
+    {
+     "id": 1829,
+     "variantName": "SX 1.5 VTVT",
+     "variantSlug": "sx-15-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "12.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1829.json"
+    },
+    {
+     "id": 1830,
+     "variantName": "SX 1.5 VTVT IVT",
+     "variantSlug": "sx-15-vtvt-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "19.6 kmpl",
+     "variantPrice": "14.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1830.json"
+    },
+    {
+     "id": 1831,
+     "variantName": "SX (O)1.5 VTVT",
+     "variantSlug": "sx-o15-vtvt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "14.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1831.json"
+    },
+    {
+     "id": 1832,
+     "variantName": "SX 1.5 Turbo Petrol MT",
+     "variantSlug": "sx-15-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "14.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1832.json"
+    },
+    {
+     "id": 1833,
+     "variantName": "SX 1.5 Turbo Petrol MT Dual Tone",
+     "variantSlug": "sx-15-turbo-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "14.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1833.json"
+    },
+    {
+     "id": 1834,
+     "variantName": "SX (O) 1.5 Turbo Petrol MT",
+     "variantSlug": "sx-o-15-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "15.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1834.json"
+    },
+    {
+     "id": 1835,
+     "variantName": "SX (O) 1.5 Turbo Petrol MT Dual Tone",
+     "variantSlug": "sx-o-15-turbo-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "15.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1835.json"
+    },
+    {
+     "id": 1836,
+     "variantName": "SX 1.5 Turbo Petrol DCT",
+     "variantSlug": "sx-15-turbo-petrol-dct",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "16.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1836.json"
+    },
+    {
+     "id": 1837,
+     "variantName": "SX 1.5 Turbo Petrol DCT Dual Tone",
+     "variantSlug": "sx-15-turbo-petrol-dct-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "16.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1837.json"
+    },
+    {
+     "id": 1838,
+     "variantName": "SX (O) 1.5 VTVT IVT",
+     "variantSlug": "sx-o-15-vtvt-ivt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "19.6 kmpl",
+     "variantPrice": "16.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1838.json"
+    },
+    {
+     "id": 1839,
+     "variantName": "SX (O) 1.5 Turbo Petrol DCT",
+     "variantSlug": "sx-o-15-turbo-petrol-dct",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "17.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1839.json"
+    },
+    {
+     "id": 1840,
+     "variantName": "SX (O) 1.5 Turbo Petrol DCT Dual Tone",
+     "variantSlug": "sx-o-15-turbo-petrol-dct-dual-tone",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1482 cc",
+     "mileage": "20.6 kmpl",
+     "variantPrice": "17.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1840.json"
+    }
+   ],
+   "variantCount": 14,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 23,
+   "modelName": "Xcent",
+   "modelSlug": "xcent",
+   "exShowroomPrice": "5.73L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/xcent/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/xcent/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/hyundai/xcent/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 145,
+     "colorName": "Star Dust",
+     "hex": "3d3c3d"
+    },
+    {
+     "id": 146,
+     "colorName": "Fiery Red",
+     "hex": "AD1B2F"
+    },
+    {
+     "id": 147,
+     "colorName": "Polar White",
+     "hex": "eeeae3"
+    },
+    {
+     "id": 148,
+     "colorName": "Marina Blue",
+     "hex": "004C99"
+    },
+    {
+     "id": 149,
+     "colorName": "Typhoon Silver",
+     "hex": "A2AEB4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 230,
+     "variantName": "E",
+     "variantSlug": "e",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "5.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/230.json"
+    },
+    {
+     "id": 231,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "6.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/231.json"
+    },
+    {
+     "id": 232,
+     "variantName": "E CRDi",
+     "variantSlug": "e-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "6.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/232.json"
+    },
+    {
+     "id": 233,
+     "variantName": "SX",
+     "variantSlug": "sx",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "7.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/233.json"
+    },
+    {
+     "id": 234,
+     "variantName": "S AT",
+     "variantSlug": "s-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "16.1 kmpl",
+     "variantPrice": "7.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/234.json"
+    },
+    {
+     "id": 235,
+     "variantName": "S CRDi",
+     "variantSlug": "s-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "7.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/235.json"
+    },
+    {
+     "id": 236,
+     "variantName": "SX (O)",
+     "variantSlug": "sx-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "19.1 kmpl",
+     "variantPrice": "7.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/236.json"
+    },
+    {
+     "id": 237,
+     "variantName": "SX CRDi",
+     "variantSlug": "sx-crdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "7.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/237.json"
+    },
+    {
+     "id": 238,
+     "variantName": "SX (O)CRDi",
+     "variantSlug": "sx-ocrdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1186 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "8.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/238.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

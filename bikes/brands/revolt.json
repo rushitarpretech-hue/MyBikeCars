@@ -1,0 +1,100 @@
+{
+ "id": 37,
+ "brandName": "Revolt",
+ "brandSlug": "revolt",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/revolt.png",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 368,
+   "modelName": "Revolt RV 300",
+   "modelSlug": "revolt-rv-300",
+   "exShowroomPrice": "1.11L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/revolt/revolt-rv-300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/revolt/revolt-rv-300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/revolt/revolt-rv-300/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1204,
+     "colorName": "Smokey Grey",
+     "hex": "C4C7CE"
+    },
+    {
+     "id": 1205,
+     "colorName": "Neon Black",
+     "hex": "2E2E2E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 630,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/630.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 367,
+   "modelName": "Revolt RV 400",
+   "modelSlug": "revolt-rv-400",
+   "exShowroomPrice": "1.29L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/revolt/revolt-rv-400/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/revolt/revolt-rv-400/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/revolt/revolt-rv-400/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1202,
+     "colorName": "Red",
+     "hex": "AC1438"
+    },
+    {
+     "id": 1203,
+     "colorName": "Black",
+     "hex": "0B0B13"
+    }
+   ],
+   "variants": [
+    {
+     "id": 631,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/631.json"
+    },
+    {
+     "id": 632,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/632.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

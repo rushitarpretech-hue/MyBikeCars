@@ -1,0 +1,48 @@
+{
+ "id": 21,
+ "brandName": "FB Mondial",
+ "brandSlug": "fb-mondial",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/fb-mondial.jpg",
+ "modelCount": 1,
+ "models": [
+  {
+   "id": 244,
+   "modelName": "F.B Mondial HPS 300",
+   "modelSlug": "fb-mondial-hps-300",
+   "exShowroomPrice": "3.37L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/fb-mondial/fb-mondial-hps-300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/fb-mondial/fb-mondial-hps-300/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 928,
+     "colorName": "Black",
+     "hex": "0F0F0F"
+    },
+    {
+     "id": 929,
+     "colorName": "Silver",
+     "hex": "F1F1F1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 274,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "3.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/274.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

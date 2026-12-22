@@ -1,0 +1,416 @@
+{
+ "id": 23,
+ "brandName": "Mini",
+ "brandSlug": "mini",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mini.png",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 188,
+   "modelName": "Clubman",
+   "modelSlug": "clubman",
+   "exShowroomPrice": "40.71L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/clubman/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/clubman/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/clubman/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1304,
+     "colorName": "Pepper White",
+     "hex": "DDDAD1"
+    },
+    {
+     "id": 1305,
+     "colorName": "Pure Burgundy",
+     "hex": "75343F"
+    },
+    {
+     "id": 1306,
+     "colorName": "Melting Silver",
+     "hex": "AFACAA"
+    },
+    {
+     "id": 1307,
+     "colorName": "Midnight Black",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 1308,
+     "colorName": "British Racing Green II",
+     "hex": "38473C"
+    },
+    {
+     "id": 1309,
+     "colorName": "Moonwalk Grey",
+     "hex": "686764"
+    },
+    {
+     "id": 1310,
+     "colorName": "Blazing Red",
+     "hex": "8C2024"
+    },
+    {
+     "id": 1311,
+     "colorName": "Lapisluxury Blue",
+     "hex": "273A62"
+    },
+    {
+     "id": 1312,
+     "colorName": "Digital Blue",
+     "hex": "A1B5C8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1039,
+     "variantName": "Cooper S",
+     "variantSlug": "cooper-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "13.84 kmpl",
+     "variantPrice": "40.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1039.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 185,
+   "modelName": "Cooper",
+   "modelSlug": "cooper",
+   "exShowroomPrice": "29.82L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1290,
+     "colorName": "Carbon Black",
+     "hex": "000203"
+    },
+    {
+     "id": 1291,
+     "colorName": "Satellite Grey",
+     "hex": "383c3f"
+    },
+    {
+     "id": 1292,
+     "colorName": "Glowing Red",
+     "hex": "902524"
+    },
+    {
+     "id": 1293,
+     "colorName": "Malt Brown",
+     "hex": "712810"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1040,
+     "variantName": "D 3 Door",
+     "variantSlug": "d-3-door",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1496 cc",
+     "mileage": "20.7 kmpl",
+     "variantPrice": "29.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1040.json"
+    },
+    {
+     "id": 1041,
+     "variantName": "S 3 Door",
+     "variantSlug": "s-3-door",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "17.44 kmpl",
+     "variantPrice": "33.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1041.json"
+    },
+    {
+     "id": 1042,
+     "variantName": "D 5 Door",
+     "variantSlug": "d-5-door",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1496 cc",
+     "mileage": "20.7 kmpl",
+     "variantPrice": "35.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1042.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 186,
+   "modelName": "Cooper Convertible",
+   "modelSlug": "cooper-convertible",
+   "exShowroomPrice": "37.63L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-convertible/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-convertible/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1294,
+     "colorName": "Carbon Black",
+     "hex": "000203"
+    },
+    {
+     "id": 1295,
+     "colorName": "Satellite Grey",
+     "hex": "383c3f"
+    },
+    {
+     "id": 1296,
+     "colorName": "Glowing Red",
+     "hex": "902524"
+    },
+    {
+     "id": 1297,
+     "colorName": "Malt Brown",
+     "hex": "712810"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1043,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "16.82 kmpl",
+     "variantPrice": "37.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1043.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 298,
+   "modelName": "Cooper JCW",
+   "modelSlug": "cooper-jcw",
+   "exShowroomPrice": "46.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-jcw/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-jcw/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-jcw/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2303,
+     "colorName": "Pepper White",
+     "hex": "bab7b2"
+    },
+    {
+     "id": 2304,
+     "colorName": "Chilli Red Metallic",
+     "hex": "7f0708"
+    },
+    {
+     "id": 2305,
+     "colorName": "White Silver Metallic",
+     "hex": "b7bdbd"
+    },
+    {
+     "id": 2306,
+     "colorName": "Midnight Black Metallic",
+     "hex": "141414"
+    },
+    {
+     "id": 2307,
+     "colorName": "Rooftop Grey Metallic",
+     "hex": "95948f"
+    },
+    {
+     "id": 2308,
+     "colorName": "Moonwalk Grey",
+     "hex": "797979"
+    },
+    {
+     "id": 2309,
+     "colorName": "Island Blue Metallic",
+     "hex": "254662"
+    },
+    {
+     "id": 2310,
+     "colorName": "British Raving Green IV Metallic",
+     "hex": "053f0b"
+    },
+    {
+     "id": 2311,
+     "colorName": "Engimatic Black Metallic",
+     "hex": "14191f"
+    },
+    {
+     "id": 2312,
+     "colorName": "Rebel Green",
+     "hex": "0c1e18"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1471,
+     "variantName": "Hatchback",
+     "variantSlug": "hatchback",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "46.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1471.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 297,
+   "modelName": "Cooper SE",
+   "modelSlug": "cooper-se",
+   "exShowroomPrice": "47.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-se/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-se/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/cooper-se/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2299,
+     "colorName": "British Racing Green IV Metallic",
+     "hex": "032302"
+    },
+    {
+     "id": 2300,
+     "colorName": "Midnight Black Metallic",
+     "hex": "0F0F0F"
+    },
+    {
+     "id": 2301,
+     "colorName": "Moonwalk Grey",
+     "hex": "808080"
+    },
+    {
+     "id": 2302,
+     "colorName": "White Silver Metallic",
+     "hex": "AAB0B0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1472,
+     "variantName": "3-Door",
+     "variantSlug": "3-door",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "47.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1472.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 187,
+   "modelName": "Countryman",
+   "modelSlug": "countryman",
+   "exShowroomPrice": "34.94L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/countryman/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/countryman/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mini/countryman/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1298,
+     "colorName": "Light White",
+     "hex": "DDDAD1"
+    },
+    {
+     "id": 1299,
+     "colorName": " Thunder Grey",
+     "hex": "686764"
+    },
+    {
+     "id": 1300,
+     "colorName": "Island Blue",
+     "hex": "0f2f53"
+    },
+    {
+     "id": 1301,
+     "colorName": "Chilli Red",
+     "hex": "640000"
+    },
+    {
+     "id": 1302,
+     "colorName": "Melting Silver",
+     "hex": "AFACAA"
+    },
+    {
+     "id": 1303,
+     "colorName": " British Racing Green",
+     "hex": "38473C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1044,
+     "variantName": "Cooper S",
+     "variantSlug": "cooper-s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.41 kmpl",
+     "variantPrice": "34.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1044.json"
+    },
+    {
+     "id": 1045,
+     "variantName": "Cooper SD",
+     "variantSlug": "cooper-sd",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "19.19 kmpl",
+     "variantPrice": "37.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1045.json"
+    },
+    {
+     "id": 1046,
+     "variantName": "Cooper S JCW Inspired",
+     "variantSlug": "cooper-s-jcw-inspired",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.41 kmpl",
+     "variantPrice": "41.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1046.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": 36,
+ "brandName": "Techo Electra",
+ "brandSlug": "techoelectra",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/techoelectra.png",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 364,
+   "modelName": "Techo Electra Emerge",
+   "modelSlug": "techo-electra-emerge",
+   "exShowroomPrice": "74.05K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/techoelectra/techo-electra-emerge/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/techoelectra/techo-electra-emerge/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1190,
+     "colorName": "Red",
+     "hex": "BC0A0A"
+    },
+    {
+     "id": 1191,
+     "colorName": "Yellow",
+     "hex": "F8DF29"
+    },
+    {
+     "id": 1192,
+     "colorName": "Black",
+     "hex": "212121"
+    }
+   ],
+   "variants": [
+    {
+     "id": 627,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "70 km/full charge",
+     "variantPrice": "74.05K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/627.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 365,
+   "modelName": "Techo Electra Neo",
+   "modelSlug": "techo-electra-neo",
+   "exShowroomPrice": "43.97K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/techoelectra/techo-electra-neo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/techoelectra/techo-electra-neo/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1193,
+     "colorName": "Red",
+     "hex": "CA1E1F"
+    },
+    {
+     "id": 1194,
+     "colorName": "Black",
+     "hex": "282828"
+    },
+    {
+     "id": 1195,
+     "colorName": "Green",
+     "hex": "BADE00"
+    },
+    {
+     "id": 1196,
+     "colorName": "White",
+     "hex": "CACACA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 628,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "70 km/full charge",
+     "variantPrice": "74.05K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/628.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 366,
+   "modelName": "Techo Electra Raptor",
+   "modelSlug": "techo-electra-raptor",
+   "exShowroomPrice": "60.77K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/techoelectra/techo-electra-raptor/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/techoelectra/techo-electra-raptor/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1197,
+     "colorName": "Red",
+     "hex": "B8252B"
+    },
+    {
+     "id": 1198,
+     "colorName": "Green",
+     "hex": "8FE50E"
+    },
+    {
+     "id": 1199,
+     "colorName": "White",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 1200,
+     "colorName": "Black",
+     "hex": "131313"
+    },
+    {
+     "id": 1201,
+     "colorName": "Blue",
+     "hex": "3DB1DD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 629,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "70 km/full charge",
+     "variantPrice": "74.05K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/629.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

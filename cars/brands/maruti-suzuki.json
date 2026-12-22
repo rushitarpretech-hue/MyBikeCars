@@ -1,0 +1,3983 @@
+{
+ "id": 3,
+ "brandName": "Maruti Suzuki",
+ "brandSlug": "maruti-suzuki",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/maruti-suzuki.png",
+ "modelCount": 25,
+ "models": [
+  {
+   "id": 234,
+   "modelName": "Alto",
+   "modelSlug": "alto",
+   "exShowroomPrice": "3.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1838,
+     "colorName": "Superior White",
+     "hex": "f6f5f3"
+    },
+    {
+     "id": 1839,
+     "colorName": "Silky Silver",
+     "hex": "c3c2c0"
+    },
+    {
+     "id": 1840,
+     "colorName": "Granite Grey",
+     "hex": "4f565f"
+    },
+    {
+     "id": 1841,
+     "colorName": "Mojito Green",
+     "hex": "619e2e"
+    },
+    {
+     "id": 1842,
+     "colorName": "Cerulian Blue",
+     "hex": "5d80a6"
+    },
+    {
+     "id": 1843,
+     "colorName": "Uptown Red",
+     "hex": "9F1719"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1164,
+     "variantName": "STD",
+     "variantSlug": "std",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "22.05 kmpl",
+     "variantPrice": "3.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1164.json"
+    },
+    {
+     "id": 1165,
+     "variantName": "STD (O)",
+     "variantSlug": "std-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "22.05 kmpl",
+     "variantPrice": "3.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1165.json"
+    },
+    {
+     "id": 1166,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "22.05 kmpl",
+     "variantPrice": "3.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1166.json"
+    },
+    {
+     "id": 1167,
+     "variantName": "LXi (O)",
+     "variantSlug": "lxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "22.05 kmpl",
+     "variantPrice": "3.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1167.json"
+    },
+    {
+     "id": 1168,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "22.05 kmpl",
+     "variantPrice": "3.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1168.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 7,
+   "modelName": "Alto 800",
+   "modelSlug": "alto-800",
+   "exShowroomPrice": "2.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto-800/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto-800/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto-800/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 39,
+     "colorName": "Silky Silver",
+     "hex": "c3c2c0"
+    },
+    {
+     "id": 40,
+     "colorName": "Superior White",
+     "hex": "f6f5f3"
+    },
+    {
+     "id": 41,
+     "colorName": "Granite Grey",
+     "hex": "4f565f"
+    },
+    {
+     "id": 42,
+     "colorName": "Blazing Red",
+     "hex": "c13939"
+    },
+    {
+     "id": 43,
+     "colorName": "Cerulean Blue",
+     "hex": "5d80a6"
+    },
+    {
+     "id": 44,
+     "colorName": "Mojito Green",
+     "hex": "619e2e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1,
+     "variantName": "STD",
+     "variantSlug": "std",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "24.7 kmpl",
+     "variantPrice": "2.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1.json"
+    },
+    {
+     "id": 2,
+     "variantName": "STD (O)",
+     "variantSlug": "std-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "24.7 kmpl",
+     "variantPrice": "2.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2.json"
+    },
+    {
+     "id": 3,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "24.7 kmpl",
+     "variantPrice": "3.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/3.json"
+    },
+    {
+     "id": 4,
+     "variantName": "LXi (O)",
+     "variantSlug": "lxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "24.7 kmpl",
+     "variantPrice": "3.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/4.json"
+    },
+    {
+     "id": 5,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "24.7 kmpl",
+     "variantPrice": "3.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/5.json"
+    },
+    {
+     "id": 6,
+     "variantName": "VXi (O)",
+     "variantSlug": "vxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "24.7 kmpl",
+     "variantPrice": "3.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/6.json"
+    },
+    {
+     "id": 7,
+     "variantName": "LXi CNG",
+     "variantSlug": "lxi-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "796 cc",
+     "mileage": "33.44 kmpl",
+     "variantPrice": "4.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/7.json"
+    },
+    {
+     "id": 8,
+     "variantName": "LXi CNG (O)",
+     "variantSlug": "lxi-cng-o",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "796 cc",
+     "mileage": "33.44 kmpl",
+     "variantPrice": "4.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/8.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 11,
+   "modelName": "Alto K10",
+   "modelSlug": "alto-k10",
+   "exShowroomPrice": "3.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto-k10/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto-k10/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/alto-k10/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 65,
+     "colorName": "Tango Orange",
+     "hex": "e5652d"
+    },
+    {
+     "id": 66,
+     "colorName": "Granite Grey",
+     "hex": "4f565f"
+    },
+    {
+     "id": 67,
+     "colorName": "Fire Brick Red",
+     "hex": "752e40"
+    },
+    {
+     "id": 68,
+     "colorName": "Silky Silver",
+     "hex": "a6a9b5"
+    },
+    {
+     "id": 69,
+     "colorName": "Superior White",
+     "hex": "FDFDFD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 9,
+     "variantName": "LX",
+     "variantSlug": "lx",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "3.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/9.json"
+    },
+    {
+     "id": 10,
+     "variantName": "Lx (Airbag)",
+     "variantSlug": "lx-airbag",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "3.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/10.json"
+    },
+    {
+     "id": 1160,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "3.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1160.json"
+    },
+    {
+     "id": 11,
+     "variantName": "Lxi (Airbag)",
+     "variantSlug": "lxi-airbag",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "3.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/11.json"
+    },
+    {
+     "id": 1161,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "3.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1161.json"
+    },
+    {
+     "id": 1851,
+     "variantName": "Std",
+     "variantSlug": "std",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.39 kmpl",
+     "variantPrice": "3.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1851.json"
+    },
+    {
+     "id": 1162,
+     "variantName": "VXi (O)",
+     "variantSlug": "vxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "4.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1162.json"
+    },
+    {
+     "id": 12,
+     "variantName": "Lxi CNG (Airbag)",
+     "variantSlug": "lxi-cng-airbag",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "32.26 kmpl",
+     "variantPrice": "4.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/12.json"
+    },
+    {
+     "id": 13,
+     "variantName": "VXi AMT (Airbag)",
+     "variantSlug": "vxi-amt-airbag",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.07 kmpl",
+     "variantPrice": "4.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/13.json"
+    },
+    {
+     "id": 1852,
+     "variantName": "VXi Plus",
+     "variantSlug": "vxi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.39 kmpl",
+     "variantPrice": "5.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1852.json"
+    },
+    {
+     "id": 1853,
+     "variantName": "VXi AGS",
+     "variantSlug": "vxi-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.9 kmpl",
+     "variantPrice": "5.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1853.json"
+    },
+    {
+     "id": 1854,
+     "variantName": "VXi Plus AGS",
+     "variantSlug": "vxi-plus-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.9 kmpl",
+     "variantPrice": "5.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1854.json"
+    },
+    {
+     "id": 1855,
+     "variantName": "VXi S-CNG",
+     "variantSlug": "vxi-s-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "33.85 km/kg",
+     "variantPrice": "5.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1855.json"
+    }
+   ],
+   "variantCount": 13,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 1,
+   "modelName": "Baleno",
+   "modelSlug": "baleno",
+   "exShowroomPrice": "6.66L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/baleno/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/baleno/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/baleno/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1,
+     "colorName": "Pearl Arctic White",
+     "hex": "c2c3c3"
+    },
+    {
+     "id": 2,
+     "colorName": "Premium Silver Metallic",
+     "hex": "9d9c9c"
+    },
+    {
+     "id": 3,
+     "colorName": "Nexa Blue",
+     "hex": "284C73"
+    },
+    {
+     "id": 4,
+     "colorName": "Autumn Orange",
+     "hex": "e5652d"
+    },
+    {
+     "id": 5,
+     "colorName": "Phoenix Red",
+     "hex": "8E0B0C"
+    },
+    {
+     "id": 6,
+     "colorName": "Magma Grey Metallic",
+     "hex": "807A75"
+    }
+   ],
+   "variants": [
+    {
+     "id": 14,
+     "variantName": "Sigma 1.2",
+     "variantSlug": "sigma-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "5.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/14.json"
+    },
+    {
+     "id": 15,
+     "variantName": "Delta 1.2",
+     "variantSlug": "delta-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "6.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/15.json"
+    },
+    {
+     "id": 1856,
+     "variantName": "Sigma MT",
+     "variantSlug": "sigma-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.35 kmpl",
+     "variantPrice": "6.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1856.json"
+    },
+    {
+     "id": 16,
+     "variantName": "Sigma 1.3",
+     "variantSlug": "sigma-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "27.39 kmpl",
+     "variantPrice": "6.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/16.json"
+    },
+    {
+     "id": 17,
+     "variantName": "Zeta 1.2",
+     "variantSlug": "zeta-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "6.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/17.json"
+    },
+    {
+     "id": 1857,
+     "variantName": "Delta MT",
+     "variantSlug": "delta-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.35 kmpl",
+     "variantPrice": "7.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1857.json"
+    },
+    {
+     "id": 18,
+     "variantName": "Delta 1.3",
+     "variantSlug": "delta-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "27.39 kmpl",
+     "variantPrice": "7.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/18.json"
+    },
+    {
+     "id": 19,
+     "variantName": "Alpha 1.2",
+     "variantSlug": "alpha-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "7.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/19.json"
+    },
+    {
+     "id": 20,
+     "variantName": "Delta 1.2 AT",
+     "variantSlug": "delta-12-at",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "7.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/20.json"
+    },
+    {
+     "id": 1858,
+     "variantName": "Delta AGS",
+     "variantSlug": "delta-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.9 kmpl",
+     "variantPrice": "8.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1858.json"
+    },
+    {
+     "id": 21,
+     "variantName": "Zeta 1.3",
+     "variantSlug": "zeta-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "27.39 kmpl",
+     "variantPrice": "8.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/21.json"
+    },
+    {
+     "id": 22,
+     "variantName": "Zeta 1.2 AT",
+     "variantSlug": "zeta-12-at",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "8.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/22.json"
+    },
+    {
+     "id": 1859,
+     "variantName": "Delta MT CNG",
+     "variantSlug": "delta-mt-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1197 cc",
+     "mileage": "30.61 km/kg",
+     "variantPrice": "8.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1859.json"
+    },
+    {
+     "id": 1860,
+     "variantName": "Zeta MT",
+     "variantSlug": "zeta-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.35 kmpl",
+     "variantPrice": "8.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1860.json"
+    },
+    {
+     "id": 23,
+     "variantName": "Alpha 1.3",
+     "variantSlug": "alpha-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "27.39 kmpl",
+     "variantPrice": "8.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/23.json"
+    },
+    {
+     "id": 24,
+     "variantName": "RS",
+     "variantSlug": "rs",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "21.1 kmpl",
+     "variantPrice": "8.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/24.json"
+    },
+    {
+     "id": 25,
+     "variantName": "Alpha 1.2 AT",
+     "variantSlug": "alpha-12-at",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.4 kmpl",
+     "variantPrice": "8.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/25.json"
+    },
+    {
+     "id": 1861,
+     "variantName": "Zeta AGS",
+     "variantSlug": "zeta-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.9 kmpl",
+     "variantPrice": "8.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1861.json"
+    },
+    {
+     "id": 1862,
+     "variantName": "Zeta MT CNG",
+     "variantSlug": "zeta-mt-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1197 cc",
+     "mileage": "30.61 km/kg",
+     "variantPrice": "9.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1862.json"
+    },
+    {
+     "id": 1863,
+     "variantName": "Alpha MT",
+     "variantSlug": "alpha-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.35 kmpl",
+     "variantPrice": "9.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1863.json"
+    },
+    {
+     "id": 1864,
+     "variantName": "Alpha AGS",
+     "variantSlug": "alpha-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.9 kmpl",
+     "variantPrice": "9.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1864.json"
+    }
+   ],
+   "variantCount": 21,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 360,
+   "modelName": "Brezza",
+   "modelSlug": "brezza",
+   "exShowroomPrice": "8.34L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/brezza/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/brezza/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/brezza/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2732,
+     "colorName": "Sizzling Red",
+     "hex": "b41725"
+    },
+    {
+     "id": 2733,
+     "colorName": "Brave Khaki",
+     "hex": "6b480f"
+    },
+    {
+     "id": 2734,
+     "colorName": "Exuberant blue",
+     "hex": "0d4da1"
+    },
+    {
+     "id": 2735,
+     "colorName": "Magma Grey",
+     "hex": "777775"
+    },
+    {
+     "id": 2736,
+     "colorName": "Splendid Silver",
+     "hex": "c2cad0"
+    },
+    {
+     "id": 2737,
+     "colorName": "Pearl Arctic White",
+     "hex": "f6f3eb"
+    },
+    {
+     "id": 2738,
+     "colorName": "Splendid Silver with Midnight Black Roof",
+     "hex": "c2cad0/231f20"
+    },
+    {
+     "id": 2739,
+     "colorName": "Brave Khaki with Arctic White Roof",
+     "hex": "6b480f/f6f3eb"
+    },
+    {
+     "id": 2740,
+     "colorName": "Sizziling Red with Midnight Black Roof",
+     "hex": "b41725/231f20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1762,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "7.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1762.json"
+    },
+    {
+     "id": 1763,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.1 kmpl",
+     "variantPrice": "9.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1763.json"
+    },
+    {
+     "id": 1764,
+     "variantName": "ZXi",
+     "variantSlug": "zxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "10.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1764.json"
+    },
+    {
+     "id": 1765,
+     "variantName": "Vxi AT",
+     "variantSlug": "vxi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "10.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1765.json"
+    },
+    {
+     "id": 1766,
+     "variantName": "Zxi Dual Tone",
+     "variantSlug": "zxi-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "11.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1766.json"
+    },
+    {
+     "id": 1767,
+     "variantName": "ZXi Plus",
+     "variantSlug": "zxi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "12.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1767.json"
+    },
+    {
+     "id": 1768,
+     "variantName": "ZXI AT",
+     "variantSlug": "zxi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "12.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1768.json"
+    },
+    {
+     "id": 1769,
+     "variantName": "Zxi Plus Dual Tone",
+     "variantSlug": "zxi-plus-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "12.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1769.json"
+    },
+    {
+     "id": 1770,
+     "variantName": "Zxi AT Dual Tone",
+     "variantSlug": "zxi-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "12.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1770.json"
+    },
+    {
+     "id": 1771,
+     "variantName": "ZXi Plus AT",
+     "variantSlug": "zxi-plus-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "13.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1771.json"
+    },
+    {
+     "id": 1772,
+     "variantName": "Zxi Plus AT Dual Tone",
+     "variantSlug": "zxi-plus-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "13.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1772.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 8,
+   "modelName": "Celerio",
+   "modelSlug": "celerio",
+   "exShowroomPrice": "5.36L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/celerio/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/celerio/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/celerio/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 45,
+     "colorName": "Blazing Red",
+     "hex": "cc2627"
+    },
+    {
+     "id": 46,
+     "colorName": "Silky Silver",
+     "hex": "696a6d"
+    },
+    {
+     "id": 47,
+     "colorName": "Glistening Grey",
+     "hex": "313132"
+    },
+    {
+     "id": 48,
+     "colorName": "Arctic White",
+     "hex": "c9c9c8"
+    },
+    {
+     "id": 49,
+     "colorName": "Torque Blue",
+     "hex": "284C73"
+    },
+    {
+     "id": 50,
+     "colorName": "Tango Orange",
+     "hex": "c94613"
+    }
+   ],
+   "variants": [
+    {
+     "id": 34,
+     "variantName": "Lxi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/34.json"
+    },
+    {
+     "id": 35,
+     "variantName": "Lxi (O)",
+     "variantSlug": "lxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/35.json"
+    },
+    {
+     "id": 36,
+     "variantName": "Vxi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/36.json"
+    },
+    {
+     "id": 37,
+     "variantName": "Vxi (O)",
+     "variantSlug": "vxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/37.json"
+    },
+    {
+     "id": 26,
+     "variantName": "Zxi",
+     "variantSlug": "zxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/26.json"
+    },
+    {
+     "id": 27,
+     "variantName": "Vxi AMT",
+     "variantSlug": "vxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/27.json"
+    },
+    {
+     "id": 28,
+     "variantName": "Vxi (O) AMT",
+     "variantSlug": "vxi-o-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/28.json"
+    },
+    {
+     "id": 29,
+     "variantName": "Vxi CNG",
+     "variantSlug": "vxi-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "31.79 kmpl",
+     "variantPrice": "5.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/29.json"
+    },
+    {
+     "id": 30,
+     "variantName": "Zxi AMT",
+     "variantSlug": "zxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/30.json"
+    },
+    {
+     "id": 31,
+     "variantName": "Zxi (Opt)",
+     "variantSlug": "zxi-opt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/31.json"
+    },
+    {
+     "id": 32,
+     "variantName": "Vxi (O) CNG",
+     "variantSlug": "vxi-o-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "31.79 kmpl",
+     "variantPrice": "5.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/32.json"
+    },
+    {
+     "id": 33,
+     "variantName": "Zxi (O) AMT",
+     "variantSlug": "zxi-o-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/33.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 14,
+   "modelName": "Celerio X",
+   "modelSlug": "celerio-x",
+   "exShowroomPrice": "4.78L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/celerio-x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/celerio-x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/celerio-x/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 83,
+     "colorName": "Arctic White",
+     "hex": "c9c9c8"
+    },
+    {
+     "id": 84,
+     "colorName": "Glistening Grey",
+     "hex": "313132"
+    },
+    {
+     "id": 85,
+     "colorName": "Caffeine Brown",
+     "hex": "6C2E28"
+    },
+    {
+     "id": 86,
+     "colorName": "Torque Blue",
+     "hex": "284C73"
+    },
+    {
+     "id": 87,
+     "colorName": "Paprika Orange",
+     "hex": "df5608"
+    }
+   ],
+   "variants": [
+    {
+     "id": 38,
+     "variantName": "Vxi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/38.json"
+    },
+    {
+     "id": 39,
+     "variantName": "Vxi (O)",
+     "variantSlug": "vxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "4.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/39.json"
+    },
+    {
+     "id": 40,
+     "variantName": "Zxi",
+     "variantSlug": "zxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/40.json"
+    },
+    {
+     "id": 41,
+     "variantName": "Vxi AMT",
+     "variantSlug": "vxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/41.json"
+    },
+    {
+     "id": 42,
+     "variantName": "Vxi (O) AMT",
+     "variantSlug": "vxi-o-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/42.json"
+    },
+    {
+     "id": 43,
+     "variantName": "Zxi AMT",
+     "variantSlug": "zxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/43.json"
+    },
+    {
+     "id": 44,
+     "variantName": "Zxi (Opt)",
+     "variantSlug": "zxi-opt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/44.json"
+    },
+    {
+     "id": 45,
+     "variantName": "Zxi (O) AMT",
+     "variantSlug": "zxi-o-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "23.1 kmpl",
+     "variantPrice": "5.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/45.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 12,
+   "modelName": "Ciaz",
+   "modelSlug": "ciaz",
+   "exShowroomPrice": "9.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ciaz/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ciaz/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ciaz/02.png"
+   ],
+   "colors": [
+    {
+     "id": 70,
+     "colorName": "Pearl Metallic Dignity Brown",
+     "hex": "846452"
+    },
+    {
+     "id": 71,
+     "colorName": "Pearl Midnight Black",
+     "hex": "0b0d08"
+    },
+    {
+     "id": 72,
+     "colorName": "Metallic Premium Silver",
+     "hex": "a6a6a5"
+    },
+    {
+     "id": 73,
+     "colorName": "Pearl Snow White",
+     "hex": "dedede"
+    },
+    {
+     "id": 74,
+     "colorName": "Metallic Magma Gray",
+     "hex": "62625f"
+    },
+    {
+     "id": 75,
+     "colorName": "Nexa Blue",
+     "hex": "0f294b"
+    },
+    {
+     "id": 76,
+     "colorName": "Pearl Sangria Red",
+     "hex": "892d40"
+    }
+   ],
+   "variants": [
+    {
+     "id": 46,
+     "variantName": "Sigma 1.5 MT",
+     "variantSlug": "sigma-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.56 kmpl",
+     "variantPrice": "8.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/46.json"
+    },
+    {
+     "id": 47,
+     "variantName": "Delta 1.5 MT",
+     "variantSlug": "delta-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.56 kmpl",
+     "variantPrice": "8.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/47.json"
+    },
+    {
+     "id": 48,
+     "variantName": "Sigma 1.3",
+     "variantSlug": "sigma-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.09 kmpl",
+     "variantPrice": "9.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/48.json"
+    },
+    {
+     "id": 1865,
+     "variantName": "Sigma 1.5",
+     "variantSlug": "sigma-15",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.65 kmpl",
+     "variantPrice": "9.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1865.json"
+    },
+    {
+     "id": 49,
+     "variantName": "Zeta 1.5 MT",
+     "variantSlug": "zeta-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.56 kmpl",
+     "variantPrice": "9.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/49.json"
+    },
+    {
+     "id": 50,
+     "variantName": "Delta 1.3",
+     "variantSlug": "delta-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.09 kmpl",
+     "variantPrice": "9.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/50.json"
+    },
+    {
+     "id": 51,
+     "variantName": "Delta 1.5 AT",
+     "variantSlug": "delta-15-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.28 kmpl",
+     "variantPrice": "9.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/51.json"
+    },
+    {
+     "id": 1866,
+     "variantName": "Delta 1.5",
+     "variantSlug": "delta-15",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.65 kmpl",
+     "variantPrice": "9.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1866.json"
+    },
+    {
+     "id": 52,
+     "variantName": "Alpha 1.5 MT",
+     "variantSlug": "alpha-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.56 kmpl",
+     "variantPrice": "9.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/52.json"
+    },
+    {
+     "id": 1867,
+     "variantName": "Zeta 1.5",
+     "variantSlug": "zeta-15",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.65 kmpl",
+     "variantPrice": "10.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1867.json"
+    },
+    {
+     "id": 53,
+     "variantName": "Zeta 1.5 AT",
+     "variantSlug": "zeta-15-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.28 kmpl",
+     "variantPrice": "10.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/53.json"
+    },
+    {
+     "id": 54,
+     "variantName": "Zeta 1.3",
+     "variantSlug": "zeta-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.09 kmpl",
+     "variantPrice": "10.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/54.json"
+    },
+    {
+     "id": 55,
+     "variantName": "Alpha 1.5 AT",
+     "variantSlug": "alpha-15-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.28 kmpl",
+     "variantPrice": "10.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/55.json"
+    },
+    {
+     "id": 56,
+     "variantName": "Alpha 1.3",
+     "variantSlug": "alpha-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.09 kmpl",
+     "variantPrice": "11.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/56.json"
+    },
+    {
+     "id": 1868,
+     "variantName": "Alpha 1.5",
+     "variantSlug": "alpha-15",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.65 kmpl",
+     "variantPrice": "11.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1868.json"
+    },
+    {
+     "id": 1869,
+     "variantName": "Alpha 1.5 Dual Tone",
+     "variantSlug": "alpha-15-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.65 kmpl",
+     "variantPrice": "11.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1869.json"
+    },
+    {
+     "id": 1870,
+     "variantName": "Alpha 1.5 AT Dual Tone",
+     "variantSlug": "alpha-15-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.04 kmpl",
+     "variantPrice": "12.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1870.json"
+    }
+   ],
+   "variantCount": 17,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 6,
+   "modelName": "Dzire",
+   "modelSlug": "dzire",
+   "exShowroomPrice": "6.56L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/dzire/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/dzire/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/dzire/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 33,
+     "colorName": "Oxford Blue",
+     "hex": "1251A6"
+    },
+    {
+     "id": 34,
+     "colorName": "Gallant Red",
+     "hex": "761504"
+    },
+    {
+     "id": 35,
+     "colorName": "Sherwood Brown",
+     "hex": "AA8E76"
+    },
+    {
+     "id": 36,
+     "colorName": "Magma Grey",
+     "hex": "575757"
+    },
+    {
+     "id": 37,
+     "colorName": "Silky Silver",
+     "hex": "B2B3AB"
+    },
+    {
+     "id": 38,
+     "colorName": "Pearl Arctic White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 57,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "5.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/57.json"
+    },
+    {
+     "id": 58,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "6.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/58.json"
+    },
+    {
+     "id": 59,
+     "variantName": "LDi",
+     "variantSlug": "ldi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "6.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/59.json"
+    },
+    {
+     "id": 60,
+     "variantName": "VXi AMT",
+     "variantSlug": "vxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "7.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/60.json"
+    },
+    {
+     "id": 61,
+     "variantName": "ZXi",
+     "variantSlug": "zxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "7.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/61.json"
+    },
+    {
+     "id": 62,
+     "variantName": "VDi",
+     "variantSlug": "vdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "7.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/62.json"
+    },
+    {
+     "id": 63,
+     "variantName": "ZXi AMT",
+     "variantSlug": "zxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "7.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/63.json"
+    },
+    {
+     "id": 64,
+     "variantName": "VDi AMT",
+     "variantSlug": "vdi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "8.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/64.json"
+    },
+    {
+     "id": 65,
+     "variantName": "ZXi Plus",
+     "variantSlug": "zxi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "8.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/65.json"
+    },
+    {
+     "id": 66,
+     "variantName": "ZDi",
+     "variantSlug": "zdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "8.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/66.json"
+    },
+    {
+     "id": 67,
+     "variantName": "ZXi Plus AMT",
+     "variantSlug": "zxi-plus-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "8.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/67.json"
+    },
+    {
+     "id": 68,
+     "variantName": "ZDi AMT",
+     "variantSlug": "zdi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "8.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/68.json"
+    },
+    {
+     "id": 69,
+     "variantName": "ZDi Plus",
+     "variantSlug": "zdi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "9.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/69.json"
+    },
+    {
+     "id": 70,
+     "variantName": "ZDi Plus AMT",
+     "variantSlug": "zdi-plus-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "9.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/70.json"
+    }
+   ],
+   "variantCount": 14,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 13,
+   "modelName": "Eeco",
+   "modelSlug": "eeco",
+   "exShowroomPrice": "5.32L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/eeco/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/eeco/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/eeco/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 77,
+     "colorName": "Superior white",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 78,
+     "colorName": "Pearl Midnight Black",
+     "hex": "000000"
+    },
+    {
+     "id": 79,
+     "colorName": "Metallic Silky Silver",
+     "hex": "BFCBC7"
+    },
+    {
+     "id": 80,
+     "colorName": "Metallic Passion Red",
+     "hex": "E40000"
+    },
+    {
+     "id": 81,
+     "colorName": "Metallic Breeze Blue",
+     "hex": "4A82A5"
+    },
+    {
+     "id": 82,
+     "colorName": "Metallic Glistening Grey",
+     "hex": "4B6974"
+    }
+   ],
+   "variants": [
+    {
+     "id": 71,
+     "variantName": "5 STR",
+     "variantSlug": "5-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1196 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "3.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/71.json"
+    },
+    {
+     "id": 72,
+     "variantName": "7 STR",
+     "variantSlug": "7-str",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1196 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "3.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/72.json"
+    },
+    {
+     "id": 73,
+     "variantName": "5 STR WITH A/C+HTR",
+     "variantSlug": "5-str-with-achtr",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1196 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "3.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/73.json"
+    },
+    {
+     "id": 74,
+     "variantName": "5 STR WITH HTR CNG",
+     "variantSlug": "5-str-with-htr-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1196 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "4.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/74.json"
+    },
+    {
+     "id": 75,
+     "variantName": "5 STR WITH A/C+HTR CNG",
+     "variantSlug": "5-str-with-achtr-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1196 cc",
+     "mileage": "16.2 kmpl",
+     "variantPrice": "4.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/75.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 4,
+   "modelName": "Ertiga",
+   "modelSlug": "ertiga",
+   "exShowroomPrice": "8.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ertiga/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ertiga/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ertiga/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 22,
+     "colorName": "Metallic Magma Grey",
+     "hex": "4B4846"
+    },
+    {
+     "id": 23,
+     "colorName": "Pearl Metallic Oxford Blue",
+     "hex": "172C59"
+    },
+    {
+     "id": 24,
+     "colorName": "Pearl Arctic White",
+     "hex": "F1F2F3"
+    },
+    {
+     "id": 25,
+     "colorName": "Metallic Silky Silver",
+     "hex": "868585"
+    },
+    {
+     "id": 26,
+     "colorName": "Pearl Metallic Auburn Red",
+     "hex": "5E1214"
+    }
+   ],
+   "variants": [
+    {
+     "id": 76,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.34 kmpl",
+     "variantPrice": "7.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/76.json"
+    },
+    {
+     "id": 77,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.34 kmpl",
+     "variantPrice": "8.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/77.json"
+    },
+    {
+     "id": 78,
+     "variantName": "LDi",
+     "variantSlug": "ldi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "25.47 kmpl",
+     "variantPrice": "8.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/78.json"
+    },
+    {
+     "id": 79,
+     "variantName": "ZXi",
+     "variantSlug": "zxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.34 kmpl",
+     "variantPrice": "8.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/79.json"
+    },
+    {
+     "id": 80,
+     "variantName": "VXi AT",
+     "variantSlug": "vxi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "18.69 kmpl",
+     "variantPrice": "9.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/80.json"
+    },
+    {
+     "id": 81,
+     "variantName": "ZXi Plus",
+     "variantSlug": "zxi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.34 kmpl",
+     "variantPrice": "9.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/81.json"
+    },
+    {
+     "id": 82,
+     "variantName": "VDi",
+     "variantSlug": "vdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "25.47 kmpl",
+     "variantPrice": "9.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/82.json"
+    },
+    {
+     "id": 83,
+     "variantName": "ZXi AT",
+     "variantSlug": "zxi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "18.69 kmpl",
+     "variantPrice": "9.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/83.json"
+    },
+    {
+     "id": 84,
+     "variantName": "ZDi",
+     "variantSlug": "zdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "25.47 kmpl",
+     "variantPrice": "10.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/84.json"
+    },
+    {
+     "id": 85,
+     "variantName": "ZDi Plus",
+     "variantSlug": "zdi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "25.47 kmpl",
+     "variantPrice": "10.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/85.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 363,
+   "modelName": "Fronx",
+   "modelSlug": "fronx",
+   "exShowroomPrice": "7.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/fronx/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/fronx/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/fronx/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2755,
+     "colorName": "Nexa Blue (Celestial)",
+     "hex": "264495"
+    },
+    {
+     "id": 2756,
+     "colorName": "Arctic White",
+     "hex": "F8F8F8"
+    },
+    {
+     "id": 2757,
+     "colorName": "Splendid Silver",
+     "hex": "C3CFEB"
+    },
+    {
+     "id": 2758,
+     "colorName": "Grandeur Grey",
+     "hex": "616E91"
+    },
+    {
+     "id": 2759,
+     "colorName": "Earthen Brown",
+     "hex": "78645D"
+    },
+    {
+     "id": 2760,
+     "colorName": "Opulent Red",
+     "hex": "9C110F"
+    },
+    {
+     "id": 2761,
+     "colorName": "Earthen Brown with Black roof",
+     "hex": "78645D/192B35"
+    },
+    {
+     "id": 2762,
+     "colorName": "Splendid Silver With Black roof",
+     "hex": "C3CFEB/192B35"
+    },
+    {
+     "id": 2763,
+     "colorName": "Opulent Red with Black roof",
+     "hex": "9C110F/192B35"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1791,
+     "variantName": "Sigma 1.2L MT",
+     "variantSlug": "sigma-12l-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.79 kmpl",
+     "variantPrice": "7.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1791.json"
+    },
+    {
+     "id": 1792,
+     "variantName": "Delta 1.2L MT",
+     "variantSlug": "delta-12l-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.79 kmpl",
+     "variantPrice": "8.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1792.json"
+    },
+    {
+     "id": 1793,
+     "variantName": "Delta Plus 1.2L MT",
+     "variantSlug": "delta-plus-12l-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.79 kmpl",
+     "variantPrice": "8.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1793.json"
+    },
+    {
+     "id": 1794,
+     "variantName": "Delta 1.2L AGS",
+     "variantSlug": "delta-12l-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.89 kmpl",
+     "variantPrice": "8.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1794.json"
+    },
+    {
+     "id": 1795,
+     "variantName": "Delta Plus 1.2L AGS",
+     "variantSlug": "delta-plus-12l-ags",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22.89 kmpl",
+     "variantPrice": "9.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1795.json"
+    },
+    {
+     "id": 1796,
+     "variantName": "Delta Plus 1.0 Turbo MT",
+     "variantSlug": "delta-plus-10-turbo-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "9.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1796.json"
+    },
+    {
+     "id": 1797,
+     "variantName": "Zeta 1.0L Turbo MT",
+     "variantSlug": "zeta-10l-turbo-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "10.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1797.json"
+    },
+    {
+     "id": 1798,
+     "variantName": "Alpha 1.0L Turbo MT",
+     "variantSlug": "alpha-10l-turbo-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "11.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1798.json"
+    },
+    {
+     "id": 1799,
+     "variantName": "Alpha 1.0L Turbo MT Dual Tone",
+     "variantSlug": "alpha-10l-turbo-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "11.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1799.json"
+    },
+    {
+     "id": 1800,
+     "variantName": "Zeta 1.0L Turbo 6 AT",
+     "variantSlug": "zeta-10l-turbo-6-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.01 kmpl",
+     "variantPrice": "12.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1800.json"
+    },
+    {
+     "id": 1801,
+     "variantName": "Alpha 1.0L Turbo 6 AT",
+     "variantSlug": "alpha-10l-turbo-6-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.01 kmpl",
+     "variantPrice": "12.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1801.json"
+    },
+    {
+     "id": 1802,
+     "variantName": "Alpha 1.0L Turbo 6 AT Dual Tone",
+     "variantSlug": "alpha-10l-turbo-6-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "20.01 kmpl",
+     "variantPrice": "13.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1802.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 361,
+   "modelName": "Grand Vitara",
+   "modelSlug": "grand-vitara",
+   "exShowroomPrice": "10.87L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/grand-vitara/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/grand-vitara/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/grand-vitara/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2741,
+     "colorName": "Nexa Blue",
+     "hex": "274774"
+    },
+    {
+     "id": 2742,
+     "colorName": "Arctic White",
+     "hex": "F6F5F3"
+    },
+    {
+     "id": 2743,
+     "colorName": "Splendid Silver",
+     "hex": "C5C9CD"
+    },
+    {
+     "id": 2744,
+     "colorName": "Grandeur Grey",
+     "hex": "5B5C6A"
+    },
+    {
+     "id": 2745,
+     "colorName": "Chestnut Brown",
+     "hex": "513E29"
+    },
+    {
+     "id": 2746,
+     "colorName": "Opulent Red ",
+     "hex": "76161A"
+    },
+    {
+     "id": 2747,
+     "colorName": "Arctic White + Black",
+     "hex": "F6F5F3/1D1D1B"
+    },
+    {
+     "id": 2748,
+     "colorName": "Splendid Silver + Black",
+     "hex": "C5C9CD/1D1D1B"
+    },
+    {
+     "id": 2749,
+     "colorName": "Opulent Red + Black",
+     "hex": "76161A/1D1D1B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1773,
+     "variantName": "Sigma Smart Hybrid",
+     "variantSlug": "sigma-smart-hybrid",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.11 kmpl",
+     "variantPrice": "10.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1773.json"
+    },
+    {
+     "id": 1774,
+     "variantName": "Delta Smart Hybrid",
+     "variantSlug": "delta-smart-hybrid",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.11 kmpl",
+     "variantPrice": "11.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1774.json"
+    },
+    {
+     "id": 1775,
+     "variantName": "Delta Smart Hybrid AT",
+     "variantSlug": "delta-smart-hybrid-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.58 kmpl",
+     "variantPrice": "13.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1775.json"
+    },
+    {
+     "id": 1776,
+     "variantName": "Zeta Smart Hybrid",
+     "variantSlug": "zeta-smart-hybrid",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.11 kmpl",
+     "variantPrice": "13.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1776.json"
+    },
+    {
+     "id": 1777,
+     "variantName": "Alpha Smart Hybrid",
+     "variantSlug": "alpha-smart-hybrid",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.11 kmpl",
+     "variantPrice": "15.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1777.json"
+    },
+    {
+     "id": 1778,
+     "variantName": "Zeta Smart Hybrid AT",
+     "variantSlug": "zeta-smart-hybrid-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.58 kmpl",
+     "variantPrice": "15.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1778.json"
+    },
+    {
+     "id": 1779,
+     "variantName": "Alpha Dual Tone Smart Hybrid",
+     "variantSlug": "alpha-dual-tone-smart-hybrid",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "21.11 kmpl",
+     "variantPrice": "15.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1779.json"
+    },
+    {
+     "id": 1780,
+     "variantName": "Alpha Smart Hybrid AT",
+     "variantSlug": "alpha-smart-hybrid-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.58 kmpl",
+     "variantPrice": "16.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1780.json"
+    },
+    {
+     "id": 1781,
+     "variantName": "Alpha Smart Hybrid AllGrip",
+     "variantSlug": "alpha-smart-hybrid-allgrip",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.38 kmpl",
+     "variantPrice": "16.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1781.json"
+    },
+    {
+     "id": 1782,
+     "variantName": "Alpha Dual Tone Smart Hybrid AllGrip",
+     "variantSlug": "alpha-dual-tone-smart-hybrid-allgrip",
+     "transmissionType": "Manual",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.38 kmpl",
+     "variantPrice": "17.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1782.json"
+    },
+    {
+     "id": 1783,
+     "variantName": "Alpha Dual Tone Smart Hybrid AT",
+     "variantSlug": "alpha-dual-tone-smart-hybrid-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Mild Hybrid(Electric + Petrol)",
+     "engineDisplacement": "1462 cc",
+     "mileage": "20.58 kmpl",
+     "variantPrice": "17.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1783.json"
+    },
+    {
+     "id": 1784,
+     "variantName": "Zeta Plus Intelligent Hybrid eCVT",
+     "variantSlug": "zeta-plus-intelligent-hybrid-ecvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1490 cc",
+     "mileage": "27.97 kmpl",
+     "variantPrice": "17.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1784.json"
+    },
+    {
+     "id": 1785,
+     "variantName": "Zeta Plus Dual Tone Intelligent Hybrid eCVT",
+     "variantSlug": "zeta-plus-dual-tone-intelligent-hybrid-ecvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1490 cc",
+     "mileage": "27.97 kmpl",
+     "variantPrice": "18.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1785.json"
+    },
+    {
+     "id": 1786,
+     "variantName": "Alpha Plus Intelligent Hybrid eCVT",
+     "variantSlug": "alpha-plus-intelligent-hybrid-ecvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1490 cc",
+     "mileage": "27.97 kmpl",
+     "variantPrice": "19.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1786.json"
+    },
+    {
+     "id": 1787,
+     "variantName": "Alpha Plus Dual Tone Intelligent Hybrid eCVT",
+     "variantSlug": "alpha-plus-dual-tone-intelligent-hybrid-ecvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1490 cc",
+     "mileage": "27.97 kmpl",
+     "variantPrice": "19.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1787.json"
+    }
+   ],
+   "variantCount": 15,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 16,
+   "modelName": "Gypsy",
+   "modelSlug": "gypsy",
+   "exShowroomPrice": "6.48L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/gypsy/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/gypsy/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/gypsy/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 95,
+     "colorName": "Silky Silver",
+     "hex": "C8CCD0"
+    },
+    {
+     "id": 96,
+     "colorName": "Superior White",
+     "hex": "DADADA"
+    },
+    {
+     "id": 97,
+     "colorName": "Ruby Red",
+     "hex": "f43829"
+    },
+    {
+     "id": 98,
+     "colorName": "Dolphin Blue",
+     "hex": "294551"
+    },
+    {
+     "id": 99,
+     "colorName": "Harvest Green",
+     "hex": "57752F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 86,
+     "variantName": "King ST BS-IV",
+     "variantSlug": "king-st-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1298 cc",
+     "mileage": "11.96 kmpl",
+     "variantPrice": "6.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/86.json"
+    },
+    {
+     "id": 87,
+     "variantName": "King HT BS-IV",
+     "variantSlug": "king-ht-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1298 cc",
+     "mileage": "11.96 kmpl",
+     "variantPrice": "6.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/87.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 10,
+   "modelName": "Ignis",
+   "modelSlug": "ignis",
+   "exShowroomPrice": "5.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ignis/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/ignis/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 56,
+     "colorName": "Nexa Blue",
+     "hex": "284C73"
+    },
+    {
+     "id": 57,
+     "colorName": "Glistening Grey",
+     "hex": "ADB3BA"
+    },
+    {
+     "id": 58,
+     "colorName": "Silky Silver",
+     "hex": "B4B6BA"
+    },
+    {
+     "id": 59,
+     "colorName": "Pearl Arctic White",
+     "hex": "F1F3F7"
+    },
+    {
+     "id": 60,
+     "colorName": "Tinsel Blue",
+     "hex": "0080A6"
+    },
+    {
+     "id": 61,
+     "colorName": "Uptown Red",
+     "hex": "DF152A"
+    },
+    {
+     "id": 62,
+     "colorName": "Tinsel Blue/Pearl Arctic White",
+     "hex": "006A90/F6F9FC"
+    },
+    {
+     "id": 63,
+     "colorName": "Tinsel Blue/Midnight Black",
+     "hex": "006A90/222324"
+    },
+    {
+     "id": 64,
+     "colorName": "Uptown Red  With Midnight Black",
+     "hex": "E12E1F/222324"
+    }
+   ],
+   "variants": [
+    {
+     "id": 88,
+     "variantName": "Sigma 1.2 MT",
+     "variantSlug": "sigma-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "4.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/88.json"
+    },
+    {
+     "id": 89,
+     "variantName": "Delta 1.2 MT",
+     "variantSlug": "delta-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "5.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/89.json"
+    },
+    {
+     "id": 90,
+     "variantName": "Zeta 1.2 MT",
+     "variantSlug": "zeta-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "5.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/90.json"
+    },
+    {
+     "id": 91,
+     "variantName": "Delta 1.2 AMT",
+     "variantSlug": "delta-12-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "5.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/91.json"
+    },
+    {
+     "id": 92,
+     "variantName": "Zeta 1.2 AMT",
+     "variantSlug": "zeta-12-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "6.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/92.json"
+    },
+    {
+     "id": 93,
+     "variantName": "Alpha 1.2 MT",
+     "variantSlug": "alpha-12-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "6.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/93.json"
+    },
+    {
+     "id": 94,
+     "variantName": "Alpha 1.2 AMT",
+     "variantSlug": "alpha-12-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "20.89 kmpl",
+     "variantPrice": "7.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/94.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 372,
+   "modelName": "Invicto",
+   "modelSlug": "invicto",
+   "exShowroomPrice": "25.05L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/invicto/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/invicto/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/invicto/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2828,
+     "colorName": "Nexa Blue",
+     "hex": "303e67"
+    },
+    {
+     "id": 2829,
+     "colorName": "Stellar Bronze",
+     "hex": "56584d"
+    },
+    {
+     "id": 2830,
+     "colorName": "Majestic Silver",
+     "hex": "565f64"
+    },
+    {
+     "id": 2831,
+     "colorName": "Mystic White",
+     "hex": "f1f1f1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1841,
+     "variantName": "Zeta Plus 7 STR",
+     "variantSlug": "zeta-plus-7-str",
+     "transmissionType": "Automatic (EV/Hybrid)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1987 cc",
+     "mileage": "23.24 kmpl",
+     "variantPrice": "24.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1841.json"
+    },
+    {
+     "id": 1842,
+     "variantName": "Zeta Plus 8 STR",
+     "variantSlug": "zeta-plus-8-str",
+     "transmissionType": "Automatic (EV/Hybrid)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1987 cc",
+     "mileage": "23.24 kmpl",
+     "variantPrice": "24.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1842.json"
+    },
+    {
+     "id": 1843,
+     "variantName": "Alpha Plus 7 STR",
+     "variantSlug": "alpha-plus-7-str",
+     "transmissionType": "Automatic (EV/Hybrid)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "1987 cc",
+     "mileage": "23.24 kmpl",
+     "variantPrice": "28.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1843.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 374,
+   "modelName": "Jimny",
+   "modelSlug": "jimny",
+   "exShowroomPrice": "12.74L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/jimny/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/jimny/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/jimny/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2835,
+     "colorName": " Bluish Black",
+     "hex": "060622"
+    },
+    {
+     "id": 2836,
+     "colorName": "Kinetic Yellow with Bluish Black Roof",
+     "hex": "c2ca49/12121d"
+    },
+    {
+     "id": 2837,
+     "colorName": " Sizzling Red with Bluish Black Roof",
+     "hex": "AE361F/12121d"
+    },
+    {
+     "id": 2838,
+     "colorName": "Nexa Blue",
+     "hex": "2F4371"
+    },
+    {
+     "id": 2839,
+     "colorName": "Sizzling Red",
+     "hex": "AE361F"
+    },
+    {
+     "id": 2840,
+     "colorName": "Granite Gray",
+     "hex": "404040"
+    },
+    {
+     "id": 2841,
+     "colorName": " Pearl Artic White",
+     "hex": "A8A8A6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1845,
+     "variantName": "Zeta MT",
+     "variantSlug": "zeta-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "16.94 kmpl",
+     "variantPrice": "12.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1845.json"
+    },
+    {
+     "id": 1846,
+     "variantName": "Alpha MT",
+     "variantSlug": "alpha-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "16.94 kmpl",
+     "variantPrice": "13.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1846.json"
+    },
+    {
+     "id": 1847,
+     "variantName": "Alpha MT Dual Tone",
+     "variantSlug": "alpha-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "16.94 kmpl",
+     "variantPrice": "13.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1847.json"
+    },
+    {
+     "id": 1848,
+     "variantName": "Zeta AT",
+     "variantSlug": "zeta-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "16.39 kmpl",
+     "variantPrice": "13.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1848.json"
+    },
+    {
+     "id": 1849,
+     "variantName": "Alpha AT",
+     "variantSlug": "alpha-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "16.39 kmpl",
+     "variantPrice": "14.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1849.json"
+    },
+    {
+     "id": 1850,
+     "variantName": "Alpha AT Dual Tone",
+     "variantSlug": "alpha-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "16.39 kmpl",
+     "variantPrice": "15.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1850.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 15,
+   "modelName": "Omni",
+   "modelSlug": "omni",
+   "exShowroomPrice": "3.01L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/omni/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/omni/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/omni/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 88,
+     "colorName": "Pearl Blue Blaze Metallic",
+     "hex": "1F589D"
+    },
+    {
+     "id": 89,
+     "colorName": "Crystal Gold Metallic",
+     "hex": "DAD792"
+    },
+    {
+     "id": 90,
+     "colorName": "Icy Blue Metallic",
+     "hex": "6C8498"
+    },
+    {
+     "id": 91,
+     "colorName": "Bright Red",
+     "hex": "FF0000"
+    },
+    {
+     "id": 92,
+     "colorName": "Silky Silver Metallic",
+     "hex": "ABB1B6"
+    },
+    {
+     "id": 93,
+     "colorName": "Superior White",
+     "hex": "FDFCF8"
+    },
+    {
+     "id": 94,
+     "colorName": "Superior White",
+     "hex": "D9DBDD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 95,
+     "variantName": "5 STR BS-IV",
+     "variantSlug": "5-str-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "16.8 kmpl",
+     "variantPrice": "3.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/95.json"
+    },
+    {
+     "id": 96,
+     "variantName": "E 8 STR BS-IV",
+     "variantSlug": "e-8-str-bs-iv",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "796 cc",
+     "mileage": "16.8 kmpl",
+     "variantPrice": "3.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/96.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 9,
+   "modelName": "S-Cross",
+   "modelSlug": "s-cross",
+   "exShowroomPrice": "8.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/s-cross/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/s-cross/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/s-cross/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 51,
+     "colorName": "Nexa Blue",
+     "hex": "284C73"
+    },
+    {
+     "id": 52,
+     "colorName": "Premium Silver",
+     "hex": "8D8F8E"
+    },
+    {
+     "id": 53,
+     "colorName": "Granite Grey",
+     "hex": "626361"
+    },
+    {
+     "id": 54,
+     "colorName": "Pearl Arctic White",
+     "hex": "EBECED"
+    },
+    {
+     "id": 55,
+     "colorName": "Caffeine Brown",
+     "hex": "6C2E28"
+    }
+   ],
+   "variants": [
+    {
+     "id": 97,
+     "variantName": "Sigma 1.3",
+     "variantSlug": "sigma-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "8.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/97.json"
+    },
+    {
+     "id": 98,
+     "variantName": "Delta 1.3",
+     "variantSlug": "delta-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "9.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/98.json"
+    },
+    {
+     "id": 99,
+     "variantName": "Zeta 1.3",
+     "variantSlug": "zeta-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "10.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/99.json"
+    },
+    {
+     "id": 100,
+     "variantName": "Alpha 1.3",
+     "variantSlug": "alpha-13",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "11.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/100.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 245,
+   "modelName": "S-Presso",
+   "modelSlug": "s-presso",
+   "exShowroomPrice": "4.26L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/s-presso/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/s-presso/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/s-presso/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1923,
+     "colorName": "Sizzle Orange",
+     "hex": "F28407"
+    },
+    {
+     "id": 1924,
+     "colorName": "Pearl Starry Blue",
+     "hex": "007CBC"
+    },
+    {
+     "id": 1925,
+     "colorName": "Metallic Granite Grey",
+     "hex": "6C7079"
+    },
+    {
+     "id": 1926,
+     "colorName": "Solid Fire Red",
+     "hex": "C50035"
+    },
+    {
+     "id": 1927,
+     "colorName": "Metallic Silky Silver",
+     "hex": "9DA1A4"
+    },
+    {
+     "id": 1928,
+     "colorName": "Solid Superior White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1238,
+     "variantName": "Std",
+     "variantSlug": "std",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "3.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1238.json"
+    },
+    {
+     "id": 1239,
+     "variantName": "Std (O)",
+     "variantSlug": "std-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "3.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1239.json"
+    },
+    {
+     "id": 1240,
+     "variantName": "Lxi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "4.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1240.json"
+    },
+    {
+     "id": 1241,
+     "variantName": "LXi (O)",
+     "variantSlug": "lxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "4.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1241.json"
+    },
+    {
+     "id": 1242,
+     "variantName": "Vxi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "4.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1242.json"
+    },
+    {
+     "id": 1243,
+     "variantName": "Vxi (O)",
+     "variantSlug": "vxi-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "4.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1243.json"
+    },
+    {
+     "id": 1244,
+     "variantName": "Vxi Plus",
+     "variantSlug": "vxi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Manual",
+     "variantPrice": "4.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1244.json"
+    },
+    {
+     "id": 1245,
+     "variantName": "Vxi AMT",
+     "variantSlug": "vxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "AMT",
+     "variantPrice": "4.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1245.json"
+    },
+    {
+     "id": 1246,
+     "variantName": "Vxi (O) AMT",
+     "variantSlug": "vxi-o-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "AMT",
+     "variantPrice": "4.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1246.json"
+    },
+    {
+     "id": 1247,
+     "variantName": "Vxi Plus AMT",
+     "variantSlug": "vxi-plus-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "AMT",
+     "variantPrice": "4.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1247.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 3,
+   "modelName": "Swift",
+   "modelSlug": "swift",
+   "exShowroomPrice": "6.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/swift/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/swift/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/swift/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 16,
+     "colorName": "Solid Fire Red",
+     "hex": "B01415"
+    },
+    {
+     "id": 17,
+     "colorName": "Pearl Arctic White",
+     "hex": "F1F2F3"
+    },
+    {
+     "id": 18,
+     "colorName": "Metallic Silky Silver",
+     "hex": "868585"
+    },
+    {
+     "id": 19,
+     "colorName": "Metallic Magma Grey",
+     "hex": "4B4846"
+    },
+    {
+     "id": 20,
+     "colorName": "Pearl Metallic Midnight Blue",
+     "hex": "172C59"
+    },
+    {
+     "id": 21,
+     "colorName": "Pearl Metallic Lucent Orange",
+     "hex": "E9473A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 101,
+     "variantName": "LXi",
+     "variantSlug": "lxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/101.json"
+    },
+    {
+     "id": 102,
+     "variantName": "LXi Special Edition",
+     "variantSlug": "lxi-special-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/102.json"
+    },
+    {
+     "id": 103,
+     "variantName": "VXi",
+     "variantSlug": "vxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "5.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/103.json"
+    },
+    {
+     "id": 104,
+     "variantName": "LDi",
+     "variantSlug": "ldi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "5.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/104.json"
+    },
+    {
+     "id": 105,
+     "variantName": "LDi Special Edition",
+     "variantSlug": "ldi-special-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "5.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/105.json"
+    },
+    {
+     "id": 106,
+     "variantName": "VXi AMT",
+     "variantSlug": "vxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "6.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/106.json"
+    },
+    {
+     "id": 107,
+     "variantName": "ZXi",
+     "variantSlug": "zxi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "6.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/107.json"
+    },
+    {
+     "id": 108,
+     "variantName": "VDi",
+     "variantSlug": "vdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "6.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/108.json"
+    },
+    {
+     "id": 109,
+     "variantName": "ZXi AMT",
+     "variantSlug": "zxi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "7.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/109.json"
+    },
+    {
+     "id": 110,
+     "variantName": "ZXi Plus",
+     "variantSlug": "zxi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "7.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/110.json"
+    },
+    {
+     "id": 111,
+     "variantName": "VDi AMT",
+     "variantSlug": "vdi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "7.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/111.json"
+    },
+    {
+     "id": 112,
+     "variantName": "ZDi",
+     "variantSlug": "zdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "7.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/112.json"
+    },
+    {
+     "id": 113,
+     "variantName": "ZXi Plus AMT",
+     "variantSlug": "zxi-plus-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "22 kmpl",
+     "variantPrice": "7.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/113.json"
+    },
+    {
+     "id": 114,
+     "variantName": "ZDi AMT",
+     "variantSlug": "zdi-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "8.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/114.json"
+    },
+    {
+     "id": 115,
+     "variantName": "ZDi Plus",
+     "variantSlug": "zdi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "8.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/115.json"
+    },
+    {
+     "id": 116,
+     "variantName": "ZDi Plus AMT",
+     "variantSlug": "zdi-plus-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "28.4 kmpl",
+     "variantPrice": "8.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/116.json"
+    }
+   ],
+   "variantCount": 16,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 2,
+   "modelName": "Vitara Brezza",
+   "modelSlug": "vitara-brezza",
+   "exShowroomPrice": "7.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/vitara-brezza/03.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/vitara-brezza/03.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/vitara-brezza/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/vitara-brezza/03.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 7,
+     "colorName": "Premium Silver",
+     "hex": "D1CCC8"
+    },
+    {
+     "id": 8,
+     "colorName": "Granite Grey",
+     "hex": "4F4A47"
+    },
+    {
+     "id": 9,
+     "colorName": "Blazing Red",
+     "hex": "E5190A"
+    },
+    {
+     "id": 10,
+     "colorName": "Fiery Yellow",
+     "hex": "E5B42B"
+    },
+    {
+     "id": 11,
+     "colorName": "Blazing Red/Midnight Black Roof",
+     "hex": "E5190A/000000"
+    },
+    {
+     "id": 12,
+     "colorName": "Fiery Yellow/Pearl Arctic White Roof",
+     "hex": "E5B42B/EEF6F2"
+    },
+    {
+     "id": 13,
+     "colorName": "Autumn Orange",
+     "hex": "bf5227"
+    },
+    {
+     "id": 14,
+     "colorName": "Autumn Orange/Pearl Arctic White Roof",
+     "hex": "bf5227/EEF6F2"
+    },
+    {
+     "id": 15,
+     "colorName": "Pearl Arctic White",
+     "hex": "E7E7E7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 117,
+     "variantName": "LDi",
+     "variantSlug": "ldi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "7.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/117.json"
+    },
+    {
+     "id": 118,
+     "variantName": "VDi",
+     "variantSlug": "vdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "8.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/118.json"
+    },
+    {
+     "id": 119,
+     "variantName": "VDi AGS",
+     "variantSlug": "vdi-ags",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "9.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/119.json"
+    },
+    {
+     "id": 120,
+     "variantName": "ZDi",
+     "variantSlug": "zdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "9.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/120.json"
+    },
+    {
+     "id": 121,
+     "variantName": "ZDi AGS",
+     "variantSlug": "zdi-ags",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "9.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/121.json"
+    },
+    {
+     "id": 122,
+     "variantName": "ZDi Plus",
+     "variantSlug": "zdi-plus",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "10.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/122.json"
+    },
+    {
+     "id": 123,
+     "variantName": "ZDI+ Dual Tone",
+     "variantSlug": "zdi-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "10.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/123.json"
+    },
+    {
+     "id": 124,
+     "variantName": "ZDi Plus AGS",
+     "variantSlug": "zdi-plus-ags",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "10.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/124.json"
+    },
+    {
+     "id": 125,
+     "variantName": "ZDi Plus Dual Tone AGS",
+     "variantSlug": "zdi-plus-dual-tone-ags",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1248 cc",
+     "mileage": "24.29 kmpl",
+     "variantPrice": "10.77L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/125.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 5,
+   "modelName": "Wagon R",
+   "modelSlug": "wagon-r",
+   "exShowroomPrice": "5.54L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 27,
+     "colorName": "Superior White",
+     "hex": "FDFDFD"
+    },
+    {
+     "id": 28,
+     "colorName": "Silky Silver",
+     "hex": "E4E5E2"
+    },
+    {
+     "id": 29,
+     "colorName": "Magma Grey",
+     "hex": "AAAAAA"
+    },
+    {
+     "id": 30,
+     "colorName": "Autumn Orange",
+     "hex": "e5652d"
+    },
+    {
+     "id": 31,
+     "colorName": "Nutmeg Brown",
+     "hex": "6C2E28"
+    },
+    {
+     "id": 32,
+     "colorName": "Poolside Blue",
+     "hex": "284C73"
+    }
+   ],
+   "variants": [
+    {
+     "id": 126,
+     "variantName": "LXi 1.0",
+     "variantSlug": "lxi-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "4.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/126.json"
+    },
+    {
+     "id": 127,
+     "variantName": "LXi (O) 1.0",
+     "variantSlug": "lxi-o-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "4.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/127.json"
+    },
+    {
+     "id": 128,
+     "variantName": "VXi 1.0",
+     "variantSlug": "vxi-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "4.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/128.json"
+    },
+    {
+     "id": 129,
+     "variantName": "VXi (O) 1.0",
+     "variantSlug": "vxi-o-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "4.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/129.json"
+    },
+    {
+     "id": 130,
+     "variantName": "LXi 1.0 CNG",
+     "variantSlug": "lxi-10-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "4.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/130.json"
+    },
+    {
+     "id": 131,
+     "variantName": "VXi 1.2",
+     "variantSlug": "vxi-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/131.json"
+    },
+    {
+     "id": 132,
+     "variantName": "LXi (O) 1.0 CNG",
+     "variantSlug": "lxi-o-10-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "4.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/132.json"
+    },
+    {
+     "id": 133,
+     "variantName": "VXi (O) 1.2",
+     "variantSlug": "vxi-o-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "5.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/133.json"
+    },
+    {
+     "id": 134,
+     "variantName": "VXi 1.0 AMT",
+     "variantSlug": "vxi-10-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "5.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/134.json"
+    },
+    {
+     "id": 135,
+     "variantName": "ZXi 1.2",
+     "variantSlug": "zxi-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "5.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/135.json"
+    },
+    {
+     "id": 136,
+     "variantName": "VXi (O) 1.0 AMT",
+     "variantSlug": "vxi-o-10-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "5.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/136.json"
+    },
+    {
+     "id": 137,
+     "variantName": "VXi 1.2 AMT",
+     "variantSlug": "vxi-12-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "5.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/137.json"
+    },
+    {
+     "id": 138,
+     "variantName": "VXi (O) 1.2 AMT",
+     "variantSlug": "vxi-o-12-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "5.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/138.json"
+    },
+    {
+     "id": 139,
+     "variantName": "ZXi 1.2 AMT",
+     "variantSlug": "zxi-12-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "21.5 kmpl",
+     "variantPrice": "5.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/139.json"
+    }
+   ],
+   "variantCount": 14,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 325,
+   "modelName": "Wagon R 2022",
+   "modelSlug": "wagon-r-2022",
+   "exShowroomPrice": "5.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r-2022/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r-2022/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/wagon-r-2022/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2509,
+     "colorName": "Solid White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 2510,
+     "colorName": "Poolside Blue",
+     "hex": "67AEE4"
+    },
+    {
+     "id": 2511,
+     "colorName": "Magma Grey",
+     "hex": "565656"
+    },
+    {
+     "id": 2512,
+     "colorName": "Met Magma Grey/Black",
+     "hex": "565656/0b0e1b"
+    },
+    {
+     "id": 2513,
+     "colorName": "Silky Silver",
+     "hex": "DADADA"
+    },
+    {
+     "id": 2514,
+     "colorName": "Nutmeg Brown",
+     "hex": "584332"
+    },
+    {
+     "id": 2515,
+     "colorName": "Prime Gallant Red",
+     "hex": "ba2e32"
+    },
+    {
+     "id": 2516,
+     "colorName": "Prime Gallant Red/Black",
+     "hex": "ba2e32/0b0e1b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1642,
+     "variantName": "LXI 1.0",
+     "variantSlug": "lxi-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.35 kmpl",
+     "variantPrice": "5.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1642.json"
+    },
+    {
+     "id": 1643,
+     "variantName": "VXI 1.0",
+     "variantSlug": "vxi-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "24.35 kmpl",
+     "variantPrice": "5.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1643.json"
+    },
+    {
+     "id": 1644,
+     "variantName": "ZXI 1.2",
+     "variantSlug": "zxi-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "23.56 kmpl",
+     "variantPrice": "6.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1644.json"
+    },
+    {
+     "id": 1645,
+     "variantName": "LXI 1.0 CNG",
+     "variantSlug": "lxi-10-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "34.05 km/kg",
+     "variantPrice": "6.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1645.json"
+    },
+    {
+     "id": 1646,
+     "variantName": "VXI 1.0 AGS",
+     "variantSlug": "vxi-10-ags",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "998 cc",
+     "mileage": "25.19 kmpl",
+     "variantPrice": "6.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1646.json"
+    },
+    {
+     "id": 1647,
+     "variantName": "ZXI Plus 1.2",
+     "variantSlug": "zxi-plus-12",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "23.56 kmpl",
+     "variantPrice": "6.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1647.json"
+    },
+    {
+     "id": 1648,
+     "variantName": "ZXI 1.2 AGS",
+     "variantSlug": "zxi-12-ags",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "24.43 kmpl",
+     "variantPrice": "6.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1648.json"
+    },
+    {
+     "id": 1649,
+     "variantName": "ZXI Plus 1.2 Dual Tone",
+     "variantSlug": "zxi-plus-12-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "23.56 kmpl",
+     "variantPrice": "6.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1649.json"
+    },
+    {
+     "id": 1650,
+     "variantName": "VXI 1.0 CNG",
+     "variantSlug": "vxi-10-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "998 cc",
+     "mileage": "34.05 km/kg",
+     "variantPrice": "6.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1650.json"
+    },
+    {
+     "id": 1651,
+     "variantName": "ZXI Plus 1.2 AGS",
+     "variantSlug": "zxi-plus-12-ags",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "24.35 kmpl",
+     "variantPrice": "6.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1651.json"
+    },
+    {
+     "id": 1652,
+     "variantName": "ZXI Plus 1.2 AGS Dual Tone",
+     "variantSlug": "zxi-plus-12-ags-dual-tone",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "24.35 kmpl",
+     "variantPrice": "7.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1652.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 242,
+   "modelName": "XL6",
+   "modelSlug": "xl6",
+   "exShowroomPrice": "11.61L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/xl6/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/xl6/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maruti-suzuki/xl6/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1910,
+     "colorName": "Metallic Premium Silver",
+     "hex": "B8BAB7"
+    },
+    {
+     "id": 1911,
+     "colorName": "Metallic Magma Gray",
+     "hex": "49423A"
+    },
+    {
+     "id": 1912,
+     "colorName": "Prime Auburn Red",
+     "hex": "60000B"
+    },
+    {
+     "id": 1913,
+     "colorName": "Pearl Brave Khaki",
+     "hex": "60480C"
+    },
+    {
+     "id": 1914,
+     "colorName": "Pearl Arctic White",
+     "hex": "F2F3EE"
+    },
+    {
+     "id": 1915,
+     "colorName": "Nexa Blue",
+     "hex": "18285C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1227,
+     "variantName": "Zeta MT Petrol",
+     "variantSlug": "zeta-mt-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.01 kmpl",
+     "variantPrice": "9.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1227.json"
+    },
+    {
+     "id": 1228,
+     "variantName": "Alpha MT Petrol",
+     "variantSlug": "alpha-mt-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "19.01 kmpl",
+     "variantPrice": "10.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1228.json"
+    },
+    {
+     "id": 1229,
+     "variantName": "Zeta AT Petrol",
+     "variantSlug": "zeta-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "17.99 kmpl",
+     "variantPrice": "10.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1229.json"
+    },
+    {
+     "id": 1230,
+     "variantName": "Alpha AT Petrol",
+     "variantSlug": "alpha-at-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "17.99 kmpl",
+     "variantPrice": "11.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1230.json"
+    },
+    {
+     "id": 1871,
+     "variantName": "Zeta MT CNG",
+     "variantSlug": "zeta-mt-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1462 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1871.json"
+    },
+    {
+     "id": 1872,
+     "variantName": "Alpha Plus MT Petrol",
+     "variantSlug": "alpha-plus-mt-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1872.json"
+    },
+    {
+     "id": 1873,
+     "variantName": "Alpha Plus MT Petrol Dual Tone",
+     "variantSlug": "alpha-plus-mt-petrol-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1873.json"
+    },
+    {
+     "id": 1874,
+     "variantName": "Alpha Plus AT Petrol",
+     "variantSlug": "alpha-plus-at-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1874.json"
+    },
+    {
+     "id": 1875,
+     "variantName": "Alpha Plus AT Petrol Dual Tone",
+     "variantSlug": "alpha-plus-at-petrol-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1462 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1875.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

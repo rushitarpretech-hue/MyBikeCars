@@ -1,0 +1,242 @@
+{
+ "id": 10,
+ "brandName": "Jawa",
+ "brandSlug": "jawa",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/jawa.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 403,
+   "modelName": "Jawa 42",
+   "modelSlug": "jawa-42",
+   "exShowroomPrice": "1.56L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-42/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-42/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-42/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1300,
+     "colorName": "Nebula Blue",
+     "hex": "053C6C"
+    },
+    {
+     "id": 1301,
+     "colorName": "Comet Red",
+     "hex": "AF1F1F"
+    },
+    {
+     "id": 1302,
+     "colorName": "Starlight Blue",
+     "hex": "0C71A7"
+    },
+    {
+     "id": 1303,
+     "colorName": "Lumos Lime",
+     "hex": "ECF0A0"
+    },
+    {
+     "id": 1304,
+     "colorName": "Halley's Teal",
+     "hex": "BCF7F6"
+    },
+    {
+     "id": 1305,
+     "colorName": "Galactic Green",
+     "hex": "3E4304"
+    }
+   ],
+   "variants": [
+    {
+     "id": 696,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "293 cc",
+     "mileage": "37.5 kmpl",
+     "variantPrice": "1.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/696.json"
+    },
+    {
+     "id": 697,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "293 cc",
+     "mileage": "37.5 kmpl",
+     "variantPrice": "1.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/697.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 163,
+   "modelName": "Jawa Forty Two",
+   "modelSlug": "jawa-forty-two",
+   "exShowroomPrice": "1.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-forty-two/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-forty-two/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-forty-two/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 701,
+     "colorName": "Nebula Blue",
+     "hex": "053C6C"
+    },
+    {
+     "id": 702,
+     "colorName": "Comet Red",
+     "hex": "AF1F1F"
+    },
+    {
+     "id": 703,
+     "colorName": "Starlight Blue",
+     "hex": "0C71A7"
+    },
+    {
+     "id": 704,
+     "colorName": "Lumos Lime",
+     "hex": "ECF0A0"
+    },
+    {
+     "id": 705,
+     "colorName": "Halley's Teal",
+     "hex": "BCF7F6"
+    },
+    {
+     "id": 706,
+     "colorName": "Galactic Green",
+     "hex": "3E4304"
+    }
+   ],
+   "variants": [
+    {
+     "id": 270,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "293 cc",
+     "mileage": "37.5 kmpl",
+     "variantPrice": "1.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/270.json"
+    },
+    {
+     "id": 271,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "293 cc",
+     "mileage": "37.5 kmpl",
+     "variantPrice": "1.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/271.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 404,
+   "modelName": "Jawa Perak",
+   "modelSlug": "jawa-perak",
+   "exShowroomPrice": "1.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-perak/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-perak/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-perak/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1306,
+     "colorName": "Black",
+     "hex": "141416"
+    }
+   ],
+   "variants": [
+    {
+     "id": 698,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "1.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/698.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 164,
+   "modelName": "Jawa Standard",
+   "modelSlug": "jawa-standard",
+   "exShowroomPrice": "1.64L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-standard/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-standard/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/jawa/jawa-standard/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 707,
+     "colorName": "Grey",
+     "hex": "D8D8D8"
+    },
+    {
+     "id": 708,
+     "colorName": "Maroon",
+     "hex": "5D2028"
+    },
+    {
+     "id": 709,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 272,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "293 cc",
+     "mileage": "37.5 kmpl",
+     "variantPrice": "1.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/272.json"
+    },
+    {
+     "id": 273,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "293 cc",
+     "mileage": "37.5 kmpl",
+     "variantPrice": "1.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/273.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

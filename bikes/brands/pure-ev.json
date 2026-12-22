@@ -1,0 +1,194 @@
+{
+ "id": 42,
+ "brandName": "PURE EV",
+ "brandSlug": "pure-ev",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/pure-ev.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 452,
+   "modelName": "PURE EV EPluto",
+   "modelSlug": "pure-ev-epluto",
+   "exShowroomPrice": "72.39K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-epluto/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-epluto/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-epluto/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1475,
+     "colorName": "Red",
+     "hex": "CC0224"
+    }
+   ],
+   "variants": [
+    {
+     "id": 769,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "72.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/769.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 449,
+   "modelName": "PURE EV EPluto 7G",
+   "modelSlug": "pure-ev-epluto-7g",
+   "exShowroomPrice": "80.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-epluto-7g/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-epluto-7g/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-epluto-7g/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1463,
+     "colorName": "Ruby Red",
+     "hex": "F30601"
+    },
+    {
+     "id": 1464,
+     "colorName": "Shadow Black",
+     "hex": "1B1B1B"
+    },
+    {
+     "id": 1465,
+     "colorName": "Electron Blue",
+     "hex": "4115D2"
+    },
+    {
+     "id": 1466,
+     "colorName": "Active Grey",
+     "hex": "7A7A7A"
+    },
+    {
+     "id": 1467,
+     "colorName": "Pearly White",
+     "hex": "E9E9E9"
+    },
+    {
+     "id": 1468,
+     "colorName": "Stripling Yellow",
+     "hex": "F2BE00"
+    }
+   ],
+   "variants": [
+    {
+     "id": 770,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "80.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/770.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 451,
+   "modelName": "PURE EV ETrance",
+   "modelSlug": "pure-ev-etrance",
+   "exShowroomPrice": "50.17K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-etrance/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-etrance/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-etrance/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1470,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1471,
+     "colorName": "Blue",
+     "hex": "0F2DA5"
+    },
+    {
+     "id": 1472,
+     "colorName": "Dark Pink",
+     "hex": "9D1C6D"
+    },
+    {
+     "id": 1473,
+     "colorName": "White",
+     "hex": "E7E7E7"
+    },
+    {
+     "id": 1474,
+     "colorName": "Yellow",
+     "hex": "D3B223"
+    }
+   ],
+   "variants": [
+    {
+     "id": 771,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "50.17K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/771.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 450,
+   "modelName": "PURE EV ETrance+",
+   "modelSlug": "pure-ev-etrance-plus",
+   "exShowroomPrice": "58.82K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-etrance-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-etrance-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/pure-ev/pure-ev-etrance-plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1469,
+     "colorName": "White",
+     "hex": "C7CAD3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 772,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "58.82K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/772.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

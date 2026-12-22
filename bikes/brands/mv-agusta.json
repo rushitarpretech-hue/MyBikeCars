@@ -1,0 +1,440 @@
+{
+ "id": 26,
+ "brandName": "MV Agusta",
+ "brandSlug": "mv-agusta",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/mv-agusta.jpg",
+ "modelCount": 10,
+ "models": [
+  {
+   "id": 213,
+   "modelName": "MV Agusta Brutale 1090",
+   "modelSlug": "mv-agusta-brutale-1090",
+   "exShowroomPrice": "19.54L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-1090/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-1090/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-1090/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 861,
+     "colorName": "Matt Black",
+     "hex": "1F1E23"
+    },
+    {
+     "id": 862,
+     "colorName": "Matt White",
+     "hex": "E3E6EB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 332,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,078 cc",
+     "mileage": "",
+     "variantPrice": "19.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/332.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 212,
+   "modelName": "MV Agusta Brutale 1090 RR",
+   "modelSlug": "mv-agusta-brutale-1090-rr",
+   "exShowroomPrice": "24.09L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-1090-rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-1090-rr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-1090-rr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 859,
+     "colorName": "Black Metallic/Avio Grey Metallic",
+     "hex": "000000/3C3D42"
+    },
+    {
+     "id": 860,
+     "colorName": "Graphite Metallic/Pearl Ice White",
+     "hex": "28292E/EFF2F7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 333,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,078 cc",
+     "mileage": "",
+     "variantPrice": "24.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/333.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 207,
+   "modelName": "MV Agusta Brutale 800",
+   "modelSlug": "mv-agusta-brutale-800",
+   "exShowroomPrice": "15.59L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-800/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-800/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-800/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 850,
+     "colorName": "Pearl Ice White / Matt Graphite",
+     "hex": "AEB5C5/121317"
+    },
+    {
+     "id": 851,
+     "colorName": "Red and Matt Silver",
+     "hex": "A40001/B2BECA"
+    },
+    {
+     "id": 852,
+     "colorName": "Matt Black / Matt Silver",
+     "hex": "0B0B0D/BBC4CD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 334,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "15.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/334.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 211,
+   "modelName": "MV Agusta Brutale 800 RR",
+   "modelSlug": "mv-agusta-brutale-800-rr",
+   "exShowroomPrice": "18.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-800-rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-brutale-800-rr/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 858,
+     "colorName": "Red and Grey",
+     "hex": "CE0A0B/383A3D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 335,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "18.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/335.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 413,
+   "modelName": "MV Agusta Dragster 800 RR",
+   "modelSlug": "mv-agusta-dragster-800-rr",
+   "exShowroomPrice": "18.73L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-dragster-800-rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-dragster-800-rr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-dragster-800-rr/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1331,
+     "colorName": "Ice Pearl White and Dark Matt Grey",
+     "hex": "FFFFFD/020200"
+    },
+    {
+     "id": 1332,
+     "colorName": "America Blue/White and Ago Red/Intense Black",
+     "hex": "CD0404/2804CD"
+    },
+    {
+     "id": 1333,
+     "colorName": "Matt Black and Pirelli Yellow",
+     "hex": "020200/FFDF01"
+    }
+   ],
+   "variants": [
+    {
+     "id": 711,
+     "variantName": "America",
+     "variantSlug": "america",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "18.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/711.json"
+    },
+    {
+     "id": 712,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "18.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/712.json"
+    },
+    {
+     "id": 713,
+     "variantName": "Pirelli",
+     "variantSlug": "pirelli",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "21.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/713.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 206,
+   "modelName": "MV Agusta F3 800",
+   "modelSlug": "mv-agusta-f3-800",
+   "exShowroomPrice": "16.31L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f3-800/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f3-800/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f3-800/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 847,
+     "colorName": "Black",
+     "hex": "050206"
+    },
+    {
+     "id": 848,
+     "colorName": "White",
+     "hex": "E7ECFD"
+    },
+    {
+     "id": 849,
+     "colorName": "Red",
+     "hex": "4B0102"
+    }
+   ],
+   "variants": [
+    {
+     "id": 336,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "16.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/336.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 209,
+   "modelName": "MV Agusta F4",
+   "modelSlug": "mv-agusta-f4",
+   "exShowroomPrice": "26.12L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 854,
+     "colorName": "White",
+     "hex": "F4F5F7"
+    },
+    {
+     "id": 855,
+     "colorName": "Red",
+     "hex": "D00000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 337,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "26.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/337.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 208,
+   "modelName": "MV Agusta F4 RC",
+   "modelSlug": "mv-agusta-f4-rc",
+   "exShowroomPrice": "48.94L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4-rc/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4-rc/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4-rc/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 853,
+     "colorName": "White-Red",
+     "hex": "7D080A/D7D8DC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 338,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "48.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/338.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 210,
+   "modelName": "MV Agusta F4 RR",
+   "modelSlug": "mv-agusta-f4-rr",
+   "exShowroomPrice": "34.72L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4-rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4-rr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-f4-rr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 856,
+     "colorName": "White Ice Pearl/Metal Black Carbon",
+     "hex": "E0E5EB/000000"
+    },
+    {
+     "id": 857,
+     "colorName": "Avio Grey/Black Carbon",
+     "hex": "0F0F11/303038"
+    }
+   ],
+   "variants": [
+    {
+     "id": 339,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "34.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/339.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 414,
+   "modelName": "MV Agusta Turismo Veloce 800",
+   "modelSlug": "mv-agusta-turismo-veloce-800",
+   "exShowroomPrice": "18.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-turismo-veloce-800/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-turismo-veloce-800/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/mv-agusta/mv-agusta-turismo-veloce-800/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1334,
+     "colorName": "Grey and Dark Grey",
+     "hex": "797979/424242"
+    },
+    {
+     "id": 1335,
+     "colorName": "Mica Blue and Dark Grey",
+     "hex": "002BB6/424242"
+    },
+    {
+     "id": 1336,
+     "colorName": "Red and Dark Grey",
+     "hex": "B41010/3E3F43"
+    }
+   ],
+   "variants": [
+    {
+     "id": 714,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "798 cc",
+     "mileage": "",
+     "variantPrice": "18.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/714.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

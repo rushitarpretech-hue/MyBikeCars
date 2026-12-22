@@ -1,0 +1,1386 @@
+{
+ "id": 5,
+ "brandName": "Royal Enfield",
+ "brandSlug": "royal-enfield",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/royal-enfield.jpg",
+ "modelCount": 22,
+ "models": [
+  {
+   "id": 128,
+   "modelName": "Royal Enfield Bullet 350",
+   "modelSlug": "royal-enfield-bullet-350",
+   "exShowroomPrice": "1.18L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-350/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-350/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-350/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 573,
+     "colorName": "Black",
+     "hex": "18181B"
+    },
+    {
+     "id": 574,
+     "colorName": "Silver",
+     "hex": "DEDFE0"
+    },
+    {
+     "id": 575,
+     "colorName": "Maroon",
+     "hex": "840504"
+    },
+    {
+     "id": 576,
+     "colorName": "Black ( KS )",
+     "hex": "19191B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 219,
+     "variantName": "Twinspark",
+     "variantSlug": "twinspark",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "37 kmpl",
+     "variantPrice": "1.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/219.json"
+    },
+    {
+     "id": 220,
+     "variantName": "KS - ABS",
+     "variantSlug": "ks-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/220.json"
+    },
+    {
+     "id": 221,
+     "variantName": "Twinspark Double Disc",
+     "variantSlug": "twinspark-double-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/221.json"
+    },
+    {
+     "id": 222,
+     "variantName": "Electra Twinspark",
+     "variantSlug": "electra-twinspark",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "37 kmpl",
+     "variantPrice": "1.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/222.json"
+    },
+    {
+     "id": 223,
+     "variantName": "Electra Twinspark Double Disc",
+     "variantSlug": "electra-twinspark-double-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/223.json"
+    },
+    {
+     "id": 224,
+     "variantName": "ES - ABS",
+     "variantSlug": "es-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/224.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 140,
+   "modelName": "Royal Enfield Bullet 500",
+   "modelSlug": "royal-enfield-bullet-500",
+   "exShowroomPrice": "1.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-500/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-500/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-500/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 605,
+     "colorName": "Forest Green",
+     "hex": "243932"
+    },
+    {
+     "id": 606,
+     "colorName": "Black",
+     "hex": "0B0A0B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 225,
+     "variantName": "Rear Drum",
+     "variantSlug": "rear-drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "30 kmpl",
+     "variantPrice": "1.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/225.json"
+    },
+    {
+     "id": 226,
+     "variantName": "Rear Disc",
+     "variantSlug": "rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "30 kmpl",
+     "variantPrice": "1.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/226.json"
+    },
+    {
+     "id": 227,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "30 kmpl",
+     "variantPrice": "1.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/227.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 134,
+   "modelName": "Royal Enfield Bullet Trials 350",
+   "modelSlug": "royal-enfield-bullet-trials-350",
+   "exShowroomPrice": "1.62L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-trials-350/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-trials-350/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-trials-350/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 590,
+     "colorName": "Red",
+     "hex": "B72F1F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 228,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/228.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 141,
+   "modelName": "Royal Enfield Bullet Trials 500",
+   "modelSlug": "royal-enfield-bullet-trials-500",
+   "exShowroomPrice": "2.07L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-trials-500/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-trials-500/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-bullet-trials-500/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 607,
+     "colorName": "Green",
+     "hex": "2D492E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 229,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/229.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 126,
+   "modelName": "Royal Enfield Classic 350",
+   "modelSlug": "royal-enfield-classic-350",
+   "exShowroomPrice": "1.47L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-350/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-350/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-350/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 563,
+     "colorName": "Lagoon",
+     "hex": "063A66"
+    },
+    {
+     "id": 564,
+     "colorName": "Ash",
+     "hex": "E4E5DF"
+    },
+    {
+     "id": 565,
+     "colorName": "Silver",
+     "hex": "CECCD2"
+    },
+    {
+     "id": 566,
+     "colorName": "Redditch Red",
+     "hex": "B22E40"
+    },
+    {
+     "id": 567,
+     "colorName": "Redditch Green",
+     "hex": "256449"
+    },
+    {
+     "id": 568,
+     "colorName": "Redditch Blue",
+     "hex": "659FBE"
+    },
+    {
+     "id": 569,
+     "colorName": "Classic Black",
+     "hex": "101012"
+    },
+    {
+     "id": 570,
+     "colorName": "Classic Chestnut",
+     "hex": "350709"
+    }
+   ],
+   "variants": [
+    {
+     "id": 230,
+     "variantName": "Redditch Edition - Dual Disc",
+     "variantSlug": "redditch-edition-dual-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "37 kmpl",
+     "variantPrice": "1.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/230.json"
+    },
+    {
+     "id": 231,
+     "variantName": "ABS - Redditch Edition DD",
+     "variantSlug": "abs-redditch-edition-dd",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "37 kmpl",
+     "variantPrice": "1.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/231.json"
+    },
+    {
+     "id": 232,
+     "variantName": "Standard - ABS",
+     "variantSlug": "standard-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "37 kmpl",
+     "variantPrice": "1.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/232.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 127,
+   "modelName": "Royal Enfield Classic 350 Signals",
+   "modelSlug": "royal-enfield-classic-350-signals",
+   "exShowroomPrice": "1.63L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-350-signals/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-350-signals/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-350-signals/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 571,
+     "colorName": "Airborne Blue",
+     "hex": "356579"
+    },
+    {
+     "id": 572,
+     "colorName": "Stormrider Sand",
+     "hex": "D0B48A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 233,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/233.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 138,
+   "modelName": "Royal Enfield Classic 500",
+   "modelSlug": "royal-enfield-classic-500",
+   "exShowroomPrice": "1.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-500/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-500/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-500/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 601,
+     "colorName": "Classic Tan",
+     "hex": "E9DAC6"
+    },
+    {
+     "id": 602,
+     "colorName": "Classic Black",
+     "hex": "0B0B0D"
+    },
+    {
+     "id": 603,
+     "colorName": "Classic Silver",
+     "hex": "ACB0BD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 234,
+     "variantName": "Dual Disc",
+     "variantSlug": "dual-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/234.json"
+    },
+    {
+     "id": 235,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/235.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 142,
+   "modelName": "Royal Enfield Classic Chrome",
+   "modelSlug": "royal-enfield-classic-chrome",
+   "exShowroomPrice": "1.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-chrome/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-chrome/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-chrome/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 608,
+     "colorName": "Classic Black",
+     "hex": "0A080C"
+    },
+    {
+     "id": 609,
+     "colorName": "Chrome Graphite",
+     "hex": "F1EFF4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 236,
+     "variantName": "Dual Disc",
+     "variantSlug": "dual-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/236.json"
+    },
+    {
+     "id": 237,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/237.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 139,
+   "modelName": "Royal Enfield Classic Desert Storm",
+   "modelSlug": "royal-enfield-classic-desert-storm",
+   "exShowroomPrice": "1.88L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-desert-storm/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-desert-storm/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-desert-storm/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 604,
+     "colorName": "Desert Storm",
+     "hex": "94786B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 238,
+     "variantName": "Dual Disc",
+     "variantSlug": "dual-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/238.json"
+    },
+    {
+     "id": 239,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/239.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 130,
+   "modelName": "Royal Enfield Classic Gunmetal Grey",
+   "modelSlug": "royal-enfield-classic-gunmetal-grey",
+   "exShowroomPrice": "1.48L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-gunmetal-grey/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-gunmetal-grey/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-gunmetal-grey/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 579,
+     "colorName": "Gunmetal Grey",
+     "hex": "B4B4B6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 240,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/240.json"
+    },
+    {
+     "id": 241,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/241.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 143,
+   "modelName": "Royal Enfield Classic Squadron Blue",
+   "modelSlug": "royal-enfield-classic-squadron-blue",
+   "exShowroomPrice": "1.88L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-squadron-blue/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-squadron-blue/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-squadron-blue/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 610,
+     "colorName": "Squadron Blue",
+     "hex": "36556B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 242,
+     "variantName": "Dual Disc",
+     "variantSlug": "dual-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/242.json"
+    },
+    {
+     "id": 243,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/243.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 131,
+   "modelName": "Royal Enfield Classic Stealth Black",
+   "modelSlug": "royal-enfield-classic-stealth-black",
+   "exShowroomPrice": "1.88L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-stealth-black/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-stealth-black/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-classic-stealth-black/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 580,
+     "colorName": "Stealth Black",
+     "hex": "222224"
+    }
+   ],
+   "variants": [
+    {
+     "id": 244,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/244.json"
+    },
+    {
+     "id": 245,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/245.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 137,
+   "modelName": "Royal Enfield Continental GT 650",
+   "modelSlug": "royal-enfield-continental-gt-650",
+   "exShowroomPrice": "2.65L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-continental-gt-650/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-continental-gt-650/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-continental-gt-650/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 596,
+     "colorName": "Black Magic",
+     "hex": "272828"
+    },
+    {
+     "id": 597,
+     "colorName": "Ventura Blue",
+     "hex": "00BAE2"
+    },
+    {
+     "id": 598,
+     "colorName": "Mister Clean",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 599,
+     "colorName": "Dr. Mayhem",
+     "hex": "7C7E84/090909"
+    },
+    {
+     "id": 600,
+     "colorName": "Ice Queen",
+     "hex": "DEDFE1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 246,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648 cc",
+     "mileage": "",
+     "variantPrice": "2.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/246.json"
+    },
+    {
+     "id": 247,
+     "variantName": "Custom",
+     "variantSlug": "custom",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648 cc",
+     "mileage": "",
+     "variantPrice": "2.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/247.json"
+    },
+    {
+     "id": 248,
+     "variantName": "Chrome",
+     "variantSlug": "chrome",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648 cc",
+     "mileage": "",
+     "variantPrice": "2.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/248.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 132,
+   "modelName": "Royal Enfield Himalayan",
+   "modelSlug": "royal-enfield-himalayan",
+   "exShowroomPrice": "1.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-himalayan/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-himalayan/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-himalayan/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 581,
+     "colorName": "Snow",
+     "hex": "F7F6FB"
+    },
+    {
+     "id": 582,
+     "colorName": "Granite",
+     "hex": "131313"
+    },
+    {
+     "id": 583,
+     "colorName": "Limited Edition",
+     "hex": "BBBCC0/88898D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 249,
+     "variantName": "Fi",
+     "variantSlug": "fi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "",
+     "variantPrice": "1.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/249.json"
+    },
+    {
+     "id": 250,
+     "variantName": "Sleet",
+     "variantSlug": "sleet",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "",
+     "variantPrice": "1.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/250.json"
+    },
+    {
+     "id": 251,
+     "variantName": "Fi ABS",
+     "variantSlug": "fi-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "",
+     "variantPrice": "1.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/251.json"
+    },
+    {
+     "id": 252,
+     "variantName": "Sleet ABS",
+     "variantSlug": "sleet-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "",
+     "variantPrice": "1.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/252.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 488,
+   "modelName": "Royal Enfield Hunter 350",
+   "modelSlug": "royal-enfield-hunter-350",
+   "exShowroomPrice": "1.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-hunter-350/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-hunter-350/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-hunter-350/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1596,
+     "colorName": "Rebel Blue",
+     "hex": "4488E6"
+    },
+    {
+     "id": 1597,
+     "colorName": "Rebel Red",
+     "hex": "DC5865"
+    },
+    {
+     "id": 1598,
+     "colorName": "Rebel Black",
+     "hex": "435164"
+    },
+    {
+     "id": 1599,
+     "colorName": "Dapper Grey",
+     "hex": "4A5A77"
+    },
+    {
+     "id": 1600,
+     "colorName": "Dapper Ash",
+     "hex": "B9C8F7"
+    },
+    {
+     "id": 1601,
+     "colorName": "Dapper White",
+     "hex": "CCE0FD"
+    },
+    {
+     "id": 1602,
+     "colorName": "Factory Black",
+     "hex": "1F1F1F"
+    },
+    {
+     "id": 1603,
+     "colorName": "Factory Silver",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 826,
+     "variantName": "Retro Factory",
+     "variantSlug": "retro-factory",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "349 cc",
+     "mileage": "36 kmpl",
+     "variantPrice": "1.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/826.json"
+    },
+    {
+     "id": 827,
+     "variantName": "Metro Dapper",
+     "variantSlug": "metro-dapper",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "349 cc",
+     "mileage": "36 kmpl",
+     "variantPrice": "1.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/827.json"
+    },
+    {
+     "id": 828,
+     "variantName": "Metro Rebel",
+     "variantSlug": "metro-rebel",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "349 cc",
+     "mileage": "36 kmpl",
+     "variantPrice": "1.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/828.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 133,
+   "modelName": "Royal Enfield Interceptor 650",
+   "modelSlug": "royal-enfield-interceptor-650",
+   "exShowroomPrice": "2.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-interceptor-650/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-interceptor-650/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-interceptor-650/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 584,
+     "colorName": "Mark Three",
+     "hex": "1D1D1F"
+    },
+    {
+     "id": 585,
+     "colorName": "Glitter & Dust",
+     "hex": "B3BAC7"
+    },
+    {
+     "id": 586,
+     "colorName": "Orange Crush",
+     "hex": "DF622A"
+    },
+    {
+     "id": 587,
+     "colorName": "Ravishing Red",
+     "hex": "050506/D70E08"
+    },
+    {
+     "id": 588,
+     "colorName": "Silver Spectre",
+     "hex": "A7A9B2"
+    },
+    {
+     "id": 589,
+     "colorName": "Baker Express",
+     "hex": "E1E8F3/D10A0C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 253,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648 cc",
+     "mileage": "",
+     "variantPrice": "2.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/253.json"
+    },
+    {
+     "id": 254,
+     "variantName": "Custom",
+     "variantSlug": "custom",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648 cc",
+     "mileage": "",
+     "variantPrice": "2.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/254.json"
+    },
+    {
+     "id": 255,
+     "variantName": "Chrome",
+     "variantSlug": "chrome",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "648 cc",
+     "mileage": "",
+     "variantPrice": "2.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/255.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 448,
+   "modelName": "Royal Enfield Meteor 350",
+   "modelSlug": "royal-enfield-meteor-350",
+   "exShowroomPrice": "1.76L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-meteor-350/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-meteor-350/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-meteor-350/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1456,
+     "colorName": "Fireball Yellow",
+     "hex": "FFD927"
+    },
+    {
+     "id": 1457,
+     "colorName": "Fireball Red",
+     "hex": "9C1314"
+    },
+    {
+     "id": 1458,
+     "colorName": "Blue Metallic",
+     "hex": "3E5D79"
+    },
+    {
+     "id": 1459,
+     "colorName": "Black Matte",
+     "hex": "3F3F3F"
+    },
+    {
+     "id": 1460,
+     "colorName": "Red Metallic",
+     "hex": "702E2D"
+    },
+    {
+     "id": 1461,
+     "colorName": "Brown",
+     "hex": "715343"
+    },
+    {
+     "id": 1462,
+     "colorName": "Blue Dual-Tone",
+     "hex": "3199B3/4F4D4C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 766,
+     "variantName": "Fireball",
+     "variantSlug": "fireball",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "349 cc",
+     "mileage": "",
+     "variantPrice": "1.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/766.json"
+    },
+    {
+     "id": 767,
+     "variantName": "Stellar",
+     "variantSlug": "stellar",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "349 cc",
+     "mileage": "",
+     "variantPrice": "1.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/767.json"
+    },
+    {
+     "id": 768,
+     "variantName": "Supernova",
+     "variantSlug": "supernova",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "349 cc",
+     "mileage": "",
+     "variantPrice": "1.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/768.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 489,
+   "modelName": "Royal Enfield Scram 411",
+   "modelSlug": "royal-enfield-scram-411",
+   "exShowroomPrice": "2.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-scram-411/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-scram-411/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-scram-411/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1604,
+     "colorName": "Graphite Blue",
+     "hex": "908D8B/00C5FA"
+    },
+    {
+     "id": 1605,
+     "colorName": "Graphite Red",
+     "hex": "737272/DB3C46"
+    },
+    {
+     "id": 1606,
+     "colorName": "Graphite Yellow",
+     "hex": "484848/FFC34C"
+    },
+    {
+     "id": 1607,
+     "colorName": "Blazing Black",
+     "hex": "666666/FF4542"
+    },
+    {
+     "id": 1608,
+     "colorName": "Skyline Blue",
+     "hex": "406989/ADAAA9"
+    },
+    {
+     "id": 1609,
+     "colorName": "White Flame",
+     "hex": "EE333C/FEFEFE"
+    },
+    {
+     "id": 1610,
+     "colorName": "Silver Spirit",
+     "hex": "4E4E4E/FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 829,
+     "variantName": "Graphite Blue - Graphite Red - Graphite Yellow",
+     "variantSlug": "graphite-blue-graphite-red-graphite-yellow",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "32 kmpl",
+     "variantPrice": "2.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/829.json"
+    },
+    {
+     "id": 830,
+     "variantName": "Blazing Black and Skyline Blue",
+     "variantSlug": "blazing-black-and-skyline-blue",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "32 kmpl",
+     "variantPrice": "2.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/830.json"
+    },
+    {
+     "id": 831,
+     "variantName": "White Flame and Silver Spirit",
+     "variantSlug": "white-flame-and-silver-spirit",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "411 cc",
+     "mileage": "32 kmpl",
+     "variantPrice": "2.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/831.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 135,
+   "modelName": "Royal Enfield Thunderbird 350",
+   "modelSlug": "royal-enfield-thunderbird-350",
+   "exShowroomPrice": "1.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-350/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-350/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-350/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 591,
+     "colorName": "Marine",
+     "hex": "016AA2"
+    },
+    {
+     "id": 592,
+     "colorName": "Stone",
+     "hex": "383838"
+    },
+    {
+     "id": 593,
+     "colorName": "Flicker",
+     "hex": "030303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 256,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "30 kmpl",
+     "variantPrice": "1.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/256.json"
+    },
+    {
+     "id": 257,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/257.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 129,
+   "modelName": "Royal Enfield Thunderbird 350X",
+   "modelSlug": "royal-enfield-thunderbird-350x",
+   "exShowroomPrice": "1.57L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-350x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-350x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-350x/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 577,
+     "colorName": "Roving Red",
+     "hex": "FF6A6A"
+    },
+    {
+     "id": 578,
+     "colorName": "Whimsical White",
+     "hex": "F8F8FF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 258,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/258.json"
+    },
+    {
+     "id": 259,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "346 cc",
+     "mileage": "",
+     "variantPrice": "1.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/259.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 144,
+   "modelName": "Royal Enfield Thunderbird 500",
+   "modelSlug": "royal-enfield-thunderbird-500",
+   "exShowroomPrice": "1.91L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-500/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-500/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-500/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 611,
+     "colorName": "Marine",
+     "hex": "02518C"
+    },
+    {
+     "id": 612,
+     "colorName": "Flicker",
+     "hex": "020202"
+    },
+    {
+     "id": 613,
+     "colorName": "Stone",
+     "hex": "434343"
+    }
+   ],
+   "variants": [
+    {
+     "id": 260,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/260.json"
+    },
+    {
+     "id": 261,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/261.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 136,
+   "modelName": "Royal Enfield Thunderbird 500X",
+   "modelSlug": "royal-enfield-thunderbird-500x",
+   "exShowroomPrice": "1.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-500x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-500x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/royal-enfield/royal-enfield-thunderbird-500x/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 594,
+     "colorName": "Getaway Orange",
+     "hex": "FF7F00"
+    },
+    {
+     "id": 595,
+     "colorName": "Drifter Blue",
+     "hex": "00B2EE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 262,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "1.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/262.json"
+    },
+    {
+     "id": 263,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "499 cc",
+     "mileage": "",
+     "variantPrice": "2.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/263.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

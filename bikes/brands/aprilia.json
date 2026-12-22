@@ -1,0 +1,878 @@
+{
+ "id": 15,
+ "brandName": "Aprilia",
+ "brandSlug": "aprilia",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/aprilia.jpg",
+ "modelCount": 18,
+ "models": [
+  {
+   "id": 237,
+   "modelName": "Aprilia Dorsoduro 1200 ABS",
+   "modelSlug": "aprilia-dorsoduro-1200-abs",
+   "exShowroomPrice": "17.38L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-dorsoduro-1200-abs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-dorsoduro-1200-abs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-dorsoduro-1200-abs/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 916,
+     "colorName": "Fluo Red",
+     "hex": "FF0100"
+    },
+    {
+     "id": 917,
+     "colorName": "Glam White",
+     "hex": "EEEEEE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 356,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,197 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "17.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/356.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 235,
+   "modelName": "Aprilia Dorsoduro 900",
+   "modelSlug": "aprilia-dorsoduro-900",
+   "exShowroomPrice": "13.46L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-dorsoduro-900/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-dorsoduro-900/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-dorsoduro-900/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 912,
+     "colorName": "Silver Red",
+     "hex": "494846/E3E3E1/F60A10"
+    }
+   ],
+   "variants": [
+    {
+     "id": 357,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "896.1 cc",
+     "mileage": "",
+     "variantPrice": "13.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/357.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 232,
+   "modelName": "Aprilia RSV4 RF",
+   "modelSlug": "aprilia-rsv4-rf",
+   "exShowroomPrice": "22.81L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-rsv4-rf/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-rsv4-rf/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-rsv4-rf/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 908,
+     "colorName": "Red",
+     "hex": "C72322"
+    }
+   ],
+   "variants": [
+    {
+     "id": 358,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "22.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/358.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 233,
+   "modelName": "Aprilia RSV4 RR",
+   "modelSlug": "aprilia-rsv4-rr",
+   "exShowroomPrice": "20.72L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-rsv4-rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-rsv4-rr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-rsv4-rr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 909,
+     "colorName": "Grey",
+     "hex": "AEAEAC"
+    },
+    {
+     "id": 910,
+     "colorName": "Black",
+     "hex": "272727"
+    }
+   ],
+   "variants": [
+    {
+     "id": 359,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "12 kmpl",
+     "variantPrice": "20.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/359.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 234,
+   "modelName": "Aprilia Shiver 900",
+   "modelSlug": "aprilia-shiver-900",
+   "exShowroomPrice": "12.96L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-shiver-900/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-shiver-900/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-shiver-900/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 911,
+     "colorName": "Red Silver",
+     "hex": "404040/FF1819/ACAEAB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 360,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "896.1 cc",
+     "mileage": "",
+     "variantPrice": "12.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/360.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 230,
+   "modelName": "Aprilia SR 150 [2018]",
+   "modelSlug": "aprilia-sr-150-2018",
+   "exShowroomPrice": "73.84K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr-150-2018/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr-150-2018/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 902,
+     "colorName": "Red and Green",
+     "hex": "F3313C/636A68/009F29"
+    },
+    {
+     "id": 903,
+     "colorName": "Black",
+     "hex": "0D0111"
+    },
+    {
+     "id": 904,
+     "colorName": "Red and White",
+     "hex": "FF243C/E9E6F9"
+    },
+    {
+     "id": 905,
+     "colorName": "Blue",
+     "hex": "0258B0"
+    },
+    {
+     "id": 906,
+     "colorName": "Matt Black",
+     "hex": "150E16"
+    }
+   ],
+   "variants": [
+    {
+     "id": 361,
+     "variantName": "Carbon",
+     "variantSlug": "carbon",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "73.84K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/361.json"
+    },
+    {
+     "id": 362,
+     "variantName": "Facelift",
+     "variantSlug": "facelift",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "76.97K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/362.json"
+    },
+    {
+     "id": 363,
+     "variantName": "Race",
+     "variantSlug": "race",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "80.55K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/363.json"
+    },
+    {
+     "id": 364,
+     "variantName": "Carbon-ABS",
+     "variantSlug": "carbon-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "82.55K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/364.json"
+    },
+    {
+     "id": 365,
+     "variantName": "Facelift-ABS",
+     "variantSlug": "facelift-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "84.79K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/365.json"
+    },
+    {
+     "id": 366,
+     "variantName": "Race-ABS",
+     "variantSlug": "race-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "93.75K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/366.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 421,
+   "modelName": "Aprilia SR 160",
+   "modelSlug": "aprilia-sr-160",
+   "exShowroomPrice": "1.04L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr-160/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr-160/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1348,
+     "colorName": "Red and White",
+     "hex": "E9E6F8/E1353A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 727,
+     "variantName": "Facelift - BS VI",
+     "variantSlug": "facelift-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "1.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/727.json"
+    },
+    {
+     "id": 728,
+     "variantName": "Carbon - BS VI",
+     "variantSlug": "carbon-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "1.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/728.json"
+    },
+    {
+     "id": 729,
+     "variantName": "Race - BS VI",
+     "variantSlug": "race-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "1.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/729.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 231,
+   "modelName": "Aprilia SR125",
+   "modelSlug": "aprilia-sr125",
+   "exShowroomPrice": "70.89K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 907,
+     "colorName": "Blue",
+     "hex": "003363"
+    }
+   ],
+   "variants": [
+    {
+     "id": 367,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "38 kmpl",
+     "variantPrice": "70.89K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/367.json"
+    },
+    {
+     "id": 368,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "38 kmpl",
+     "variantPrice": "73.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/368.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 229,
+   "modelName": "Aprilia SR150",
+   "modelSlug": "aprilia-sr150",
+   "exShowroomPrice": "71.15K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-sr150/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 899,
+     "colorName": "Red and White",
+     "hex": "FB233A/E9E6FA"
+    },
+    {
+     "id": 900,
+     "colorName": "Red and Black",
+     "hex": "FF1A00/0C0112"
+    },
+    {
+     "id": 901,
+     "colorName": "Red and Green",
+     "hex": "EB303A/646A68/0E9E01"
+    }
+   ],
+   "variants": [
+    {
+     "id": 369,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "71.15K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/369.json"
+    },
+    {
+     "id": 370,
+     "variantName": "Race",
+     "variantSlug": "race",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.8 cc",
+     "mileage": "",
+     "variantPrice": "78.06K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/370.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 351,
+   "modelName": "Aprilia Storm 125",
+   "modelSlug": "aprilia-storm-125",
+   "exShowroomPrice": "65.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-storm-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-storm-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-storm-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1164,
+     "colorName": "Red",
+     "hex": "F16361"
+    },
+    {
+     "id": 1165,
+     "colorName": "Yellow",
+     "hex": "EEBF44"
+    }
+   ],
+   "variants": [
+    {
+     "id": 610,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "65.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/610.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 236,
+   "modelName": "Aprilia Tuono V4 1100",
+   "modelSlug": "aprilia-tuono-v4-1100",
+   "exShowroomPrice": "18.21L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-tuono-v4-1100/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-tuono-v4-1100/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/aprilia-tuono-v4-1100/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 913,
+     "colorName": "Blue",
+     "hex": "2951A3"
+    },
+    {
+     "id": 914,
+     "colorName": "Grey",
+     "hex": "959595"
+    },
+    {
+     "id": 915,
+     "colorName": "Red and Black",
+     "hex": "FB2B28/323232"
+    }
+   ],
+   "variants": [
+    {
+     "id": 371,
+     "variantName": "RR",
+     "variantSlug": "rr",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,077 cc",
+     "mileage": "14 kmpl",
+     "variantPrice": "18.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/371.json"
+    },
+    {
+     "id": 372,
+     "variantName": "Factory",
+     "variantSlug": "factory",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,077 cc",
+     "mileage": "14 kmpl",
+     "variantPrice": "19.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/372.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 566,
+   "modelName": "RS 457",
+   "modelSlug": "rs-457",
+   "exShowroomPrice": "4.16L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rs-457/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rs-457/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rs-457/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1945,
+     "colorName": "Racing Stripes",
+     "hex": "F61E13/00000"
+    },
+    {
+     "id": 1946,
+     "colorName": "Prismatic Dark",
+     "hex": "5A615A"
+    },
+    {
+     "id": 1947,
+     "colorName": "Opalescent Light",
+     "hex": "E1E1E1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 922,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "457 cc",
+     "mileage": "",
+     "variantPrice": "4.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/922.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 572,
+   "modelName": "RS 660",
+   "modelSlug": "rs-660",
+   "exShowroomPrice": "17.74L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rs-660/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rs-660/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rs-660/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1962,
+     "colorName": "Racing Black",
+     "hex": "FF040F"
+    },
+    {
+     "id": 1963,
+     "colorName": "Acid Gold",
+     "hex": "CACD72"
+    },
+    {
+     "id": 1964,
+     "colorName": "Tribute",
+     "hex": "6F5BB8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 923,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "659 cc",
+     "mileage": "",
+     "variantPrice": "17.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/923.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 571,
+   "modelName": "RSV4 1100 Factory",
+   "modelSlug": "rsv4-1100-factory",
+   "exShowroomPrice": "31.26L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rsv4-1100-factory/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rsv4-1100-factory/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/rsv4-1100-factory/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1961,
+     "colorName": "Ultra Gold",
+     "hex": "AB8241"
+    }
+   ],
+   "variants": [
+    {
+     "id": 924,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1099 cc",
+     "mileage": "",
+     "variantPrice": "31.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/924.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 567,
+   "modelName": "SXR 125",
+   "modelSlug": "sxr-125",
+   "exShowroomPrice": "1.35L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/sxr-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/sxr-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/sxr-125/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1948,
+     "colorName": "Black",
+     "hex": "1D2025"
+    },
+    {
+     "id": 1949,
+     "colorName": "Blue",
+     "hex": "2D73B9"
+    },
+    {
+     "id": 1950,
+     "colorName": "Red",
+     "hex": "CF2C27"
+    },
+    {
+     "id": 1951,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 925,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.45 cc",
+     "mileage": "",
+     "variantPrice": "1.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/925.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 568,
+   "modelName": "SXR 160",
+   "modelSlug": "sxr-160",
+   "exShowroomPrice": "1.46L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/sxr-160/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/sxr-160/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/sxr-160/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1952,
+     "colorName": "Black",
+     "hex": "34393D"
+    },
+    {
+     "id": 1953,
+     "colorName": "Blue",
+     "hex": "006DC5"
+    },
+    {
+     "id": 1954,
+     "colorName": "Red",
+     "hex": "FF302E"
+    },
+    {
+     "id": 1955,
+     "colorName": "White",
+     "hex": "EDECEA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 926,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160.03 cc",
+     "mileage": "",
+     "variantPrice": "1.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/926.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 570,
+   "modelName": "Tuareg 660",
+   "modelSlug": "tuareg-660",
+   "exShowroomPrice": "18.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/tuareg-660/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/tuareg-660/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/tuareg-660/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1958,
+     "colorName": "Atreides Black",
+     "hex": "181818"
+    },
+    {
+     "id": 1959,
+     "colorName": "Canyon Sand",
+     "hex": "CCCB94"
+    },
+    {
+     "id": 1960,
+     "colorName": "Dakar Podium",
+     "hex": "005CBD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 927,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "659 cc",
+     "mileage": "",
+     "variantPrice": "18.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/927.json"
+    },
+    {
+     "id": 928,
+     "variantName": "Evocative Dakar Podium",
+     "variantSlug": "evocative-dakar-podium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "659 cc",
+     "mileage": "",
+     "variantPrice": "19.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/928.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 569,
+   "modelName": "Tuono 660",
+   "modelSlug": "tuono-660",
+   "exShowroomPrice": "17.44L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/tuono-660/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/tuono-660/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/aprilia/tuono-660/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1956,
+     "colorName": "Torque Red",
+     "hex": "AF1416"
+    },
+    {
+     "id": 1957,
+     "colorName": "Rush Grey",
+     "hex": "6E6E6E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 929,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "659 cc",
+     "mileage": "",
+     "variantPrice": "17.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/929.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

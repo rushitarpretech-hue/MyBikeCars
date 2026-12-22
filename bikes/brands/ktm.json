@@ -1,0 +1,482 @@
+{
+ "id": 8,
+ "brandName": "KTM",
+ "brandSlug": "ktm",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ktm.jpg",
+ "modelCount": 11,
+ "models": [
+  {
+   "id": 311,
+   "modelName": "KTM 125 Duke",
+   "modelSlug": "ktm-125-duke",
+   "exShowroomPrice": "1.24L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-125-duke/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-125-duke/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-125-duke/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1091,
+     "colorName": "Orange",
+     "hex": "C25229"
+    },
+    {
+     "id": 1092,
+     "colorName": "Black",
+     "hex": "292829"
+    },
+    {
+     "id": 1093,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 315,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "",
+     "variantPrice": "1.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/315.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 310,
+   "modelName": "KTM 200 Duke",
+   "modelSlug": "ktm-200-duke",
+   "exShowroomPrice": "1.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-200-duke/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-200-duke/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-200-duke/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1088,
+     "colorName": "Orange",
+     "hex": "C25229"
+    },
+    {
+     "id": 1089,
+     "colorName": "Black",
+     "hex": "292829"
+    },
+    {
+     "id": 1090,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 316,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "35 kmpl",
+     "variantPrice": "1.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/316.json"
+    },
+    {
+     "id": 317,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "35 kmpl",
+     "variantPrice": "1.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/317.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 447,
+   "modelName": "KTM 250 Adventure",
+   "modelSlug": "ktm-250-adventure",
+   "exShowroomPrice": "2.48L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-250-adventure/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-250-adventure/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-250-adventure/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1454,
+     "colorName": "Orange",
+     "hex": "F87701"
+    },
+    {
+     "id": 1455,
+     "colorName": "Black",
+     "hex": "2B4C52"
+    }
+   ],
+   "variants": [
+    {
+     "id": 765,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "248.76 cc",
+     "mileage": "",
+     "variantPrice": "2.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/765.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 313,
+   "modelName": "KTM 250 Duke",
+   "modelSlug": "ktm-250-duke",
+   "exShowroomPrice": "1.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-250-duke/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-250-duke/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-250-duke/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1096,
+     "colorName": "Orange",
+     "hex": "FD4500"
+    },
+    {
+     "id": 1097,
+     "colorName": "White",
+     "hex": "E6E6E7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 318,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "248.76 cc",
+     "mileage": "",
+     "variantPrice": "1.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/318.json"
+    },
+    {
+     "id": 319,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "248.76 cc",
+     "mileage": "",
+     "variantPrice": "1.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/319.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 402,
+   "modelName": "KTM 390 Adventure",
+   "modelSlug": "ktm-390-adventure",
+   "exShowroomPrice": "2.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-adventure/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-adventure/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-adventure/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1298,
+     "colorName": "Orange",
+     "hex": "E4803F"
+    },
+    {
+     "id": 1299,
+     "colorName": "White",
+     "hex": "CAC8C9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 695,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373.2 cc",
+     "mileage": "",
+     "variantPrice": "2.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/695.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 523,
+   "modelName": "KTM 390 Adventure X",
+   "modelSlug": "ktm-390-adventure-x",
+   "exShowroomPrice": "2.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-adventure-x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-adventure-x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-adventure-x/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1745,
+     "colorName": "Galactic Blue",
+     "hex": "2B5576"
+    },
+    {
+     "id": 1746,
+     "colorName": "Dark Galvano Black",
+     "hex": "0C0C0C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 884,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373.27 cc",
+     "mileage": "28 kmpl",
+     "variantPrice": "2.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/884.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 314,
+   "modelName": "KTM 390 Duke",
+   "modelSlug": "ktm-390-duke",
+   "exShowroomPrice": "2.44L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-duke/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-duke/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-390-duke/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1098,
+     "colorName": "Orange",
+     "hex": "FF4B17"
+    },
+    {
+     "id": 1099,
+     "colorName": "White",
+     "hex": "E6E6E8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 320,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373.2 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "2.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/320.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 401,
+   "modelName": "KTM 790 Duke",
+   "modelSlug": "ktm-790-duke",
+   "exShowroomPrice": "8.64L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-790-duke/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-790-duke/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-790-duke/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1296,
+     "colorName": "Orange",
+     "hex": "FF4B00"
+    },
+    {
+     "id": 1297,
+     "colorName": "Black",
+     "hex": "040404"
+    }
+   ],
+   "variants": [
+    {
+     "id": 694,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "799 cc",
+     "mileage": "",
+     "variantPrice": "8.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/694.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 354,
+   "modelName": "KTM RC 125",
+   "modelSlug": "ktm-rc-125",
+   "exShowroomPrice": "1.47L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1170,
+     "colorName": "Orange and Black",
+     "hex": "FF6A27/050505"
+    }
+   ],
+   "variants": [
+    {
+     "id": 614,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.7 cc",
+     "mileage": "",
+     "variantPrice": "1.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/614.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 312,
+   "modelName": "KTM RC200",
+   "modelSlug": "ktm-rc200",
+   "exShowroomPrice": "1.78L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc200/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1094,
+     "colorName": "Black",
+     "hex": "1C2023"
+    },
+    {
+     "id": 1095,
+     "colorName": "White",
+     "hex": "E4F7FD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 321,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "1.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/321.json"
+    },
+    {
+     "id": 322,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "1.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/322.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 315,
+   "modelName": "KTM RC390",
+   "modelSlug": "ktm-rc390",
+   "exShowroomPrice": "2.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc390/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc390/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ktm/ktm-rc390/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1100,
+     "colorName": "Black with Orange",
+     "hex": "0C0D0F/FC8D45"
+    }
+   ],
+   "variants": [
+    {
+     "id": 323,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373.2 cc",
+     "mileage": "",
+     "variantPrice": "2.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/323.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

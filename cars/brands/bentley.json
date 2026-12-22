@@ -1,0 +1,597 @@
+{
+ "id": 24,
+ "brandName": "Bentley",
+ "brandSlug": "bentley",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/bentley.png",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 190,
+   "modelName": "Bentayga",
+   "modelSlug": "bentayga",
+   "exShowroomPrice": "3.78Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/bentayga/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/bentayga/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/bentayga/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1333,
+     "colorName": "Molten Bronze",
+     "hex": "644e40"
+    },
+    {
+     "id": 1334,
+     "colorName": "Stonecutter",
+     "hex": "424240"
+    },
+    {
+     "id": 1335,
+     "colorName": "Blue Ice",
+     "hex": "d2d7da"
+    },
+    {
+     "id": 1336,
+     "colorName": "Heatwave",
+     "hex": "b6704e"
+    },
+    {
+     "id": 1337,
+     "colorName": "Red Mist",
+     "hex": "5e1617"
+    },
+    {
+     "id": 1338,
+     "colorName": "Big Skies",
+     "hex": "1d2e4a"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1047,
+     "variantName": "V8 Petrol",
+     "variantSlug": "v8-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "24.8 kmpl",
+     "variantPrice": "3.78Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1047.json"
+    },
+    {
+     "id": 1048,
+     "variantName": "W12",
+     "variantSlug": "w12",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5950 cc",
+     "mileage": "",
+     "variantPrice": "4.40Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1048.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 192,
+   "modelName": "Continental Flying Spur",
+   "modelSlug": "continental-flying-spur",
+   "exShowroomPrice": "3.42Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-flying-spur/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-flying-spur/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-flying-spur/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1359,
+     "colorName": "White",
+     "hex": "f8f3db"
+    },
+    {
+     "id": 1360,
+     "colorName": "Porcelain White",
+     "hex": "b1a78e"
+    },
+    {
+     "id": 1361,
+     "colorName": "Breeze",
+     "hex": "c1ccbe"
+    },
+    {
+     "id": 1362,
+     "colorName": "Citric",
+     "hex": "f2f195"
+    },
+    {
+     "id": 1363,
+     "colorName": "Silver",
+     "hex": "aaaead"
+    },
+    {
+     "id": 1364,
+     "colorName": "Burnt Oak",
+     "hex": "2a2120"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1049,
+     "variantName": "V8",
+     "variantSlug": "v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "6.38 kmpl",
+     "variantPrice": "3.42Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1049.json"
+    },
+    {
+     "id": 1050,
+     "variantName": "W12",
+     "variantSlug": "w12",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5998 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "3.94Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1050.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 189,
+   "modelName": "Continental GT",
+   "modelSlug": "continental-gt",
+   "exShowroomPrice": "3.12Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-gt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-gt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-gt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1313,
+     "colorName": "Amber",
+     "hex": "916250"
+    },
+    {
+     "id": 1314,
+     "colorName": "Burnt Oak",
+     "hex": "251716"
+    },
+    {
+     "id": 1315,
+     "colorName": "Azure Purple",
+     "hex": "362075"
+    },
+    {
+     "id": 1316,
+     "colorName": "Light Grey Satin",
+     "hex": "777674"
+    },
+    {
+     "id": 1317,
+     "colorName": "Citric",
+     "hex": "D3C994"
+    },
+    {
+     "id": 1318,
+     "colorName": "Apple Green",
+     "hex": "175A0D"
+    },
+    {
+     "id": 1319,
+     "colorName": "Granite",
+     "hex": "454440"
+    },
+    {
+     "id": 1320,
+     "colorName": "Aurora",
+     "hex": "617367"
+    },
+    {
+     "id": 1321,
+     "colorName": "Light Onyx",
+     "hex": "212C32"
+    },
+    {
+     "id": 1322,
+     "colorName": "Aquamarine",
+     "hex": "47615E"
+    },
+    {
+     "id": 1323,
+     "colorName": "Black Velvet",
+     "hex": "2C1720"
+    },
+    {
+     "id": 1324,
+     "colorName": "Aegean Blue",
+     "hex": "284646"
+    },
+    {
+     "id": 1325,
+     "colorName": "Ice White",
+     "hex": "E5E5E7"
+    },
+    {
+     "id": 1326,
+     "colorName": "Arabica",
+     "hex": "4D4640"
+    },
+    {
+     "id": 1327,
+     "colorName": "Burgundy Royal",
+     "hex": "441A1C"
+    },
+    {
+     "id": 1328,
+     "colorName": "Black Crystal",
+     "hex": "030207"
+    },
+    {
+     "id": 1329,
+     "colorName": "Continental Yellow",
+     "hex": "DC9C38"
+    },
+    {
+     "id": 1330,
+     "colorName": "Barnato",
+     "hex": "04291F"
+    },
+    {
+     "id": 1331,
+     "colorName": "Claret",
+     "hex": "341922"
+    },
+    {
+     "id": 1332,
+     "colorName": "Arctica",
+     "hex": "FAF7FB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1051,
+     "variantName": "V8",
+     "variantSlug": "v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "8.5 kmpl",
+     "variantPrice": "3.12Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1051.json"
+    },
+    {
+     "id": 1052,
+     "variantName": "V8S",
+     "variantSlug": "v8s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "8.5 kmpl",
+     "variantPrice": "3.37Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1052.json"
+    },
+    {
+     "id": 1053,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5998 cc",
+     "mileage": "6.38 kmpl",
+     "variantPrice": "3.39Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1053.json"
+    },
+    {
+     "id": 1054,
+     "variantName": "Speed",
+     "variantSlug": "speed",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5998 cc",
+     "mileage": "6.38 kmpl",
+     "variantPrice": "3.84Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1054.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 193,
+   "modelName": "Continental GTC",
+   "modelSlug": "continental-gtc",
+   "exShowroomPrice": "3.45Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-gtc/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-gtc/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/continental-gtc/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1365,
+     "colorName": "Moonbeam",
+     "hex": "A6A5A2"
+    },
+    {
+     "id": 1366,
+     "colorName": "Granite",
+     "hex": "333331"
+    },
+    {
+     "id": 1367,
+     "colorName": "Aquamarine",
+     "hex": "3E5955"
+    },
+    {
+     "id": 1368,
+     "colorName": "Hallmark",
+     "hex": "4D4E4F"
+    },
+    {
+     "id": 1369,
+     "colorName": "Midnight Emerald",
+     "hex": "101710"
+    },
+    {
+     "id": 1370,
+     "colorName": "Windsor Blue",
+     "hex": "0A1D2A"
+    },
+    {
+     "id": 1371,
+     "colorName": "St. James' Red (Solid)",
+     "hex": "761112"
+    },
+    {
+     "id": 1372,
+     "colorName": "Camel",
+     "hex": "493624"
+    },
+    {
+     "id": 1373,
+     "colorName": "Blue Crystal",
+     "hex": "101927"
+    },
+    {
+     "id": 1374,
+     "colorName": "Dark Sapphire",
+     "hex": "09162D"
+    },
+    {
+     "id": 1375,
+     "colorName": "Thunder",
+     "hex": "292D35"
+    },
+    {
+     "id": 1376,
+     "colorName": "Onyx",
+     "hex": "0C0C0C"
+    },
+    {
+     "id": 1377,
+     "colorName": "Anthracite",
+     "hex": "303030"
+    },
+    {
+     "id": 1378,
+     "colorName": "White Sand",
+     "hex": "78685B"
+    },
+    {
+     "id": 1379,
+     "colorName": "Beluga",
+     "hex": "070807"
+    },
+    {
+     "id": 1380,
+     "colorName": "Glacier White",
+     "hex": "B2ADA3"
+    },
+    {
+     "id": 1381,
+     "colorName": "Silverlake",
+     "hex": "445A6D"
+    },
+    {
+     "id": 1382,
+     "colorName": "Breeze",
+     "hex": "758785"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1055,
+     "variantName": "V8",
+     "variantSlug": "v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "8.5 kmpl",
+     "variantPrice": "3.45Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1055.json"
+    },
+    {
+     "id": 1056,
+     "variantName": "Convertible",
+     "variantSlug": "convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5998 cc",
+     "mileage": "6.38 kmpl",
+     "variantPrice": "3.71Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1056.json"
+    },
+    {
+     "id": 1057,
+     "variantName": "V8S",
+     "variantSlug": "v8s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3993 cc",
+     "mileage": "8.5 kmpl",
+     "variantPrice": "3.72Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1057.json"
+    },
+    {
+     "id": 1058,
+     "variantName": "Speed",
+     "variantSlug": "speed",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5998 cc",
+     "mileage": "6.38 kmpl",
+     "variantPrice": "4.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1058.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 191,
+   "modelName": "Mulsanne",
+   "modelSlug": "mulsanne",
+   "exShowroomPrice": "3.91Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/mulsanne/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/mulsanne/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bentley/mulsanne/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1339,
+     "colorName": "Amber",
+     "hex": "916250"
+    },
+    {
+     "id": 1340,
+     "colorName": "Burnt Oak",
+     "hex": "251716"
+    },
+    {
+     "id": 1341,
+     "colorName": "Azure Purple",
+     "hex": "362075"
+    },
+    {
+     "id": 1342,
+     "colorName": "Light Grey Satin",
+     "hex": "777674"
+    },
+    {
+     "id": 1343,
+     "colorName": "Citric",
+     "hex": "D3C994"
+    },
+    {
+     "id": 1344,
+     "colorName": "Apple Green",
+     "hex": "175A0D"
+    },
+    {
+     "id": 1345,
+     "colorName": "Granite",
+     "hex": "454440"
+    },
+    {
+     "id": 1346,
+     "colorName": "Aurora",
+     "hex": "617367"
+    },
+    {
+     "id": 1347,
+     "colorName": "Light Onyx",
+     "hex": "212C32"
+    },
+    {
+     "id": 1348,
+     "colorName": "Aquamarine",
+     "hex": "47615E"
+    },
+    {
+     "id": 1349,
+     "colorName": "Black Velvet",
+     "hex": "2C1720"
+    },
+    {
+     "id": 1350,
+     "colorName": "Aegean Blue",
+     "hex": "284646"
+    },
+    {
+     "id": 1351,
+     "colorName": "Ice White",
+     "hex": "E5E5E7"
+    },
+    {
+     "id": 1352,
+     "colorName": "Arabica",
+     "hex": "4D4640"
+    },
+    {
+     "id": 1353,
+     "colorName": "Burgundy Royal",
+     "hex": "441A1C"
+    },
+    {
+     "id": 1354,
+     "colorName": "Black Crystal",
+     "hex": "030207"
+    },
+    {
+     "id": 1355,
+     "colorName": "Continental Yellow",
+     "hex": "DC9C38"
+    },
+    {
+     "id": 1356,
+     "colorName": "Barnato",
+     "hex": "04291F"
+    },
+    {
+     "id": 1357,
+     "colorName": "Claret",
+     "hex": "341922"
+    },
+    {
+     "id": 1358,
+     "colorName": "Arctica",
+     "hex": "FAF7FB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1059,
+     "variantName": "V8",
+     "variantSlug": "v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6752 cc",
+     "mileage": "5.91 kmpl",
+     "variantPrice": "3.91Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1059.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "id": 28,
+ "brandName": "Okinawa",
+ "brandSlug": "okinawa",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/okinawa.jpg",
+ "modelCount": 9,
+ "models": [
+  {
+   "id": 511,
+   "modelName": "Okinawa Dual 100",
+   "modelSlug": "okinawa-dual-100",
+   "exShowroomPrice": "79.81K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-dual-100/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-dual-100/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-dual-100/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1707,
+     "colorName": "Fire Red",
+     "hex": "992524"
+    },
+    {
+     "id": 1708,
+     "colorName": "Sunrise Yellow",
+     "hex": "F0D73D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 863,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "79.81K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/863.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 202,
+   "modelName": "Okinawa i-Praise",
+   "modelSlug": "okinawa-i-praise",
+   "exShowroomPrice": "1.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-i-praise/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-i-praise/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-i-praise/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 836,
+     "colorName": "Glossy Red Black",
+     "hex": "8E0012/0C1214"
+    },
+    {
+     "id": 837,
+     "colorName": "Glossy Silver Black",
+     "hex": "D4D1D2/0C1214"
+    },
+    {
+     "id": 838,
+     "colorName": "Glossy Golden Black",
+     "hex": "CECE4A/030303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 288,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "35 km/full charge",
+     "variantPrice": "1.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/288.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 409,
+   "modelName": "Okinawa Lite",
+   "modelSlug": "okinawa-lite",
+   "exShowroomPrice": "59.99K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-lite/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-lite/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-lite/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1320,
+     "colorName": "Sparkle White",
+     "hex": "DFDFDF"
+    },
+    {
+     "id": 1321,
+     "colorName": "Sparkle Blue",
+     "hex": "0A287E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 707,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "59.99K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/707.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 512,
+   "modelName": "Okinawa OKHI-90",
+   "modelSlug": "okinawa-okhi-90",
+   "exShowroomPrice": "1.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-okhi-90/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-okhi-90/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-okhi-90/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1709,
+     "colorName": "Glossy Ash Grey",
+     "hex": "636872"
+    },
+    {
+     "id": 1710,
+     "colorName": "Glossy Wine Red",
+     "hex": "9C1228"
+    },
+    {
+     "id": 1711,
+     "colorName": "Glossy Pearl White",
+     "hex": "E5E5E7"
+    },
+    {
+     "id": 1712,
+     "colorName": "Glossy Jewellery Blue",
+     "hex": "252F41"
+    }
+   ],
+   "variants": [
+    {
+     "id": 864,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/864.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 199,
+   "modelName": "Okinawa Praise",
+   "modelSlug": "okinawa-praise",
+   "exShowroomPrice": "59.89K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-praise/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-praise/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-praise/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 827,
+     "colorName": "Glossy Purple and Black",
+     "hex": "3F3043/111216"
+    },
+    {
+     "id": 828,
+     "colorName": "Matte Blue and Black",
+     "hex": "273E6F/232327"
+    },
+    {
+     "id": 829,
+     "colorName": "Matte Gold and Black",
+     "hex": "E7C35D/302F30"
+    }
+   ],
+   "variants": [
+    {
+     "id": 289,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "35 km/full charge",
+     "variantPrice": "59.89K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/289.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 443,
+   "modelName": "Okinawa R30",
+   "modelSlug": "okinawa-r30",
+   "exShowroomPrice": "58.99K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-r30/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-r30/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-r30/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1441,
+     "colorName": "Pearl White",
+     "hex": "FCFEFF"
+    },
+    {
+     "id": 1442,
+     "colorName": "Glossy Red",
+     "hex": "BF2538"
+    },
+    {
+     "id": 1443,
+     "colorName": "Metallic Orange",
+     "hex": "D86B50"
+    },
+    {
+     "id": 1444,
+     "colorName": "Sea Green",
+     "hex": "59AEAA"
+    },
+    {
+     "id": 1445,
+     "colorName": "Sunrise Yellow",
+     "hex": "F8E43F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 760,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "58.99K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/760.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 200,
+   "modelName": "Okinawa Ridge",
+   "modelSlug": "okinawa-ridge",
+   "exShowroomPrice": "42.40K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 830,
+     "colorName": "White",
+     "hex": "EBEAEA"
+    },
+    {
+     "id": 831,
+     "colorName": "Red",
+     "hex": "AC131E"
+    },
+    {
+     "id": 832,
+     "colorName": "Green",
+     "hex": "655E3E/FF623B"
+    },
+    {
+     "id": 833,
+     "colorName": "Red White",
+     "hex": "D3D3D2/6F261F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 290,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "90 km/full charge",
+     "variantPrice": "42.40K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/290.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 513,
+   "modelName": "Okinawa Ridge 100",
+   "modelSlug": "okinawa-ridge-100",
+   "exShowroomPrice": "74.74K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge-100/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge-100/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge-100/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1713,
+     "colorName": "Ash Grey",
+     "hex": "A5A7A9"
+    },
+    {
+     "id": 1714,
+     "colorName": "Cloud Silver",
+     "hex": "D0C7CB"
+    },
+    {
+     "id": 1715,
+     "colorName": "Mid Night Blue",
+     "hex": "396497"
+    }
+   ],
+   "variants": [
+    {
+     "id": 865,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "74.74K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/865.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 201,
+   "modelName": "Okinawa Ridge Plus",
+   "modelSlug": "okinawa-ridge-plus",
+   "exShowroomPrice": "65.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/okinawa/okinawa-ridge-plus/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 834,
+     "colorName": "Mid Night Blue",
+     "hex": "435072"
+    },
+    {
+     "id": 835,
+     "colorName": "Lucent Orange / Magna Grey",
+     "hex": "89240F/655F5B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 291,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "65.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/291.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "id": 32,
+ "brandName": "Isuzu",
+ "brandSlug": "isuzu",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/isuzu.png",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 342,
+   "modelName": "D-Max",
+   "modelSlug": "d-max",
+   "exShowroomPrice": "19.48L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/d-max/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/d-max/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/d-max/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2622,
+     "colorName": "Nautilus Blue",
+     "hex": "0d1829"
+    },
+    {
+     "id": 2623,
+     "colorName": "Red Spinal Mica",
+     "hex": "650a10"
+    },
+    {
+     "id": 2624,
+     "colorName": "Silky White Pearl",
+     "hex": "dad8ce"
+    },
+    {
+     "id": 2625,
+     "colorName": "Sapphire Blue Mica",
+     "hex": "1a1b50"
+    },
+    {
+     "id": 2626,
+     "colorName": "Galena Grey",
+     "hex": "3d4043"
+    },
+    {
+     "id": 2627,
+     "colorName": "Silver Metallic",
+     "hex": "c4c9cd"
+    },
+    {
+     "id": 2628,
+     "colorName": "Black Mica",
+     "hex": "131216"
+    },
+    {
+     "id": 2629,
+     "colorName": "White Solid",
+     "hex": "ffffff"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1719,
+     "variantName": "Hi-Lander",
+     "variantSlug": "hi-lander",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "19.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1719.json"
+    },
+    {
+     "id": 1720,
+     "variantName": "V-Cross Z 4x2 AT",
+     "variantSlug": "v-cross-z-4x2-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "22.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1720.json"
+    },
+    {
+     "id": 1721,
+     "variantName": "V-Cross Z 4x4 MT",
+     "variantSlug": "v-cross-z-4x4-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "23.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1721.json"
+    },
+    {
+     "id": 1722,
+     "variantName": "V-Cross Z Prestige 4x4 AT",
+     "variantSlug": "v-cross-z-prestige-4x4-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "26.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1722.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 216,
+   "modelName": "D-MAX V-Cross",
+   "modelSlug": "d-max-v-cross",
+   "exShowroomPrice": "15.26L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/d-max-v-cross/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/d-max-v-cross/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1665,
+     "colorName": "Splash White",
+     "hex": "e8e6e5"
+    },
+    {
+     "id": 1666,
+     "colorName": "Cosmic Black",
+     "hex": "030608"
+    },
+    {
+     "id": 1667,
+     "colorName": "Obsidian Grey",
+     "hex": "6a6d70"
+    },
+    {
+     "id": 1668,
+     "colorName": "Titanium Silver",
+     "hex": "b4b9bb"
+    },
+    {
+     "id": 1669,
+     "colorName": "Orchid Brown",
+     "hex": "60423b"
+    },
+    {
+     "id": 1670,
+     "colorName": "Ruby Red",
+     "hex": "58201F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1123,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2499 cc",
+     "mileage": "",
+     "variantPrice": "15.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1123.json"
+    },
+    {
+     "id": 1124,
+     "variantName": "High",
+     "variantSlug": "high",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2499 cc",
+     "mileage": "",
+     "variantPrice": "16.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1124.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 217,
+   "modelName": "MU-X",
+   "modelSlug": "mu-x",
+   "exShowroomPrice": "35.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/mu-x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/mu-x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/mu-x/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1671,
+     "colorName": "Cosmic Black Mica",
+     "hex": "040A08"
+    },
+    {
+     "id": 1672,
+     "colorName": "Titanium Silver Metallic",
+     "hex": "A3A8AE"
+    },
+    {
+     "id": 1673,
+     "colorName": "Orchid Brown Mica",
+     "hex": "4C3E3D"
+    },
+    {
+     "id": 1674,
+     "colorName": "Silky White Pearl",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1675,
+     "colorName": "Obsidian Gray Mica",
+     "hex": "64676E"
+    },
+    {
+     "id": 1676,
+     "colorName": "Ruby Red Mica",
+     "hex": "801922"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1125,
+     "variantName": "4x2",
+     "variantSlug": "4x2",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2999 cc",
+     "mileage": "13.8 kmpl",
+     "variantPrice": "27.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1125.json"
+    },
+    {
+     "id": 1126,
+     "variantName": "4x4",
+     "variantSlug": "4x4",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2999 cc",
+     "mileage": "13.8 kmpl",
+     "variantPrice": "29.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1126.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 393,
+   "modelName": "V-Cross",
+   "modelSlug": "v-cross",
+   "exShowroomPrice": "21.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/v-cross/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/v-cross/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/isuzu/v-cross/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2986,
+     "colorName": "Silky White Pearl",
+     "hex": "dad8ce"
+    },
+    {
+     "id": 2987,
+     "colorName": "Black Mica",
+     "hex": "131216"
+    },
+    {
+     "id": 2988,
+     "colorName": "Red Spinel Mica",
+     "hex": "650a10"
+    },
+    {
+     "id": 2989,
+     "colorName": "Nautilus Blue",
+     "hex": "0d1829"
+    },
+    {
+     "id": 2990,
+     "colorName": "Galena Grey",
+     "hex": "3d4043"
+    },
+    {
+     "id": 2991,
+     "colorName": "Silver Metallic",
+     "hex": "c4c9cd"
+    },
+    {
+     "id": 2992,
+     "colorName": "Splash White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 2993,
+     "colorName": "Valencia Orange",
+     "hex": "c45029"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2048,
+     "variantName": "Hi-Lander",
+     "variantSlug": "hi-lander",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "21.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2048.json"
+    },
+    {
+     "id": 2049,
+     "variantName": "Z 4x4 MT",
+     "variantSlug": "z-4x4-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "25.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2049.json"
+    },
+    {
+     "id": 2050,
+     "variantName": "Z 4x2 AT",
+     "variantSlug": "z-4x2-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "25.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2050.json"
+    },
+    {
+     "id": 2051,
+     "variantName": "Z Prestige 4x4 MT",
+     "variantSlug": "z-prestige-4x4-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "26.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2051.json"
+    },
+    {
+     "id": 2052,
+     "variantName": "Z Prestige 4x4 AT",
+     "variantSlug": "z-prestige-4x4-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1898 cc",
+     "mileage": "kmpl",
+     "variantPrice": "30.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2052.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

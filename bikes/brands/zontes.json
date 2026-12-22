@@ -1,0 +1,205 @@
+{
+ "id": 55,
+ "brandName": "Zontes",
+ "brandSlug": "zontes",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/zontes.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 500,
+   "modelName": "Zontes 350R",
+   "modelSlug": "zontes-350r",
+   "exShowroomPrice": "3.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350r/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350r/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350r/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1650,
+     "colorName": "Black",
+     "hex": "434448"
+    },
+    {
+     "id": 1651,
+     "colorName": "Silver",
+     "hex": "E1E5E8"
+    },
+    {
+     "id": 1652,
+     "colorName": "Blue",
+     "hex": "ADFEFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 846,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "348 cc",
+     "mileage": "",
+     "variantPrice": "3.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/846.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 499,
+   "modelName": "Zontes 350T",
+   "modelSlug": "zontes-350t",
+   "exShowroomPrice": "3.47L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350t/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350t/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350t/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1646,
+     "colorName": "Champagne",
+     "hex": "050608"
+    },
+    {
+     "id": 1647,
+     "colorName": "Orange",
+     "hex": "F23108"
+    },
+    {
+     "id": 1648,
+     "colorName": "Black (Adv)",
+     "hex": "0B0D08"
+    },
+    {
+     "id": 1649,
+     "colorName": "Orange (Adv)",
+     "hex": "FF5017"
+    }
+   ],
+   "variants": [
+    {
+     "id": 847,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "348 cc",
+     "mileage": "",
+     "variantPrice": "3.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/847.json"
+    },
+    {
+     "id": 848,
+     "variantName": "Adv",
+     "variantSlug": "adv",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "348 cc",
+     "mileage": "",
+     "variantPrice": "3.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/848.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 502,
+   "modelName": "Zontes 350X",
+   "modelSlug": "zontes-350x",
+   "exShowroomPrice": "3.45L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350x/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350x/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-350x/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1656,
+     "colorName": "Black gold",
+     "hex": "F6EEDF/1D1F1C"
+    },
+    {
+     "id": 1657,
+     "colorName": "Black Green",
+     "hex": "2CB35C/3A3C3B"
+    },
+    {
+     "id": 1658,
+     "colorName": "Silver Orange",
+     "hex": "F86B23/FBFBF9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 849,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "348 cc",
+     "mileage": "",
+     "variantPrice": "3.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/849.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 501,
+   "modelName": "Zontes GK350",
+   "modelSlug": "zontes-gk350",
+   "exShowroomPrice": "3.47L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-gk350/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-gk350/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/zontes/zontes-gk350/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1653,
+     "colorName": "Black Blue",
+     "hex": "012187/383934"
+    },
+    {
+     "id": 1654,
+     "colorName": "Black Gold",
+     "hex": "7C6A52/1E1F23"
+    },
+    {
+     "id": 1655,
+     "colorName": "Silver orange",
+     "hex": "E81E03/9AA6A4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 850,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "348 cc",
+     "mileage": "",
+     "variantPrice": "3.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/850.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

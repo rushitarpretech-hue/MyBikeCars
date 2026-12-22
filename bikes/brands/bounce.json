@@ -1,0 +1,75 @@
+{
+ "id": 49,
+ "brandName": "Bounce",
+ "brandSlug": "bounce",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bounce.jpg",
+ "modelCount": 1,
+ "models": [
+  {
+   "id": 470,
+   "modelName": "Bounce Infinity E1",
+   "modelSlug": "bounce-infinity-e1",
+   "exShowroomPrice": "52.94K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bounce/bounce-infinity-e1/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bounce/bounce-infinity-e1/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bounce/bounce-infinity-e1/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1525,
+     "colorName": "Sparkle Black",
+     "hex": "000007"
+    },
+    {
+     "id": 1526,
+     "colorName": "Comet Gray",
+     "hex": "808080"
+    },
+    {
+     "id": 1527,
+     "colorName": "Sporty Red",
+     "hex": "CB232A"
+    },
+    {
+     "id": 1528,
+     "colorName": "Pearl White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1529,
+     "colorName": "Desat Silver",
+     "hex": "C0C0C0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 793,
+     "variantName": "Without Battery Pack",
+     "variantSlug": "without-battery-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "52.94K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/793.json"
+    },
+    {
+     "id": 794,
+     "variantName": "With Battery Pack",
+     "variantSlug": "with-battery-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "76.32K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/794.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

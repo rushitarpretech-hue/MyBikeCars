@@ -1,0 +1,364 @@
+{
+ "id": 16,
+ "brandName": "Ather",
+ "brandSlug": "ather",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ather.jpg",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 576,
+   "modelName": "450 Apex",
+   "modelSlug": "450-apex",
+   "exShowroomPrice": "1.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450-apex/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450-apex/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450-apex/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1982,
+     "colorName": "Edium Blue",
+     "hex": "0131A3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 930,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/930.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 575,
+   "modelName": "450S",
+   "modelSlug": "450s",
+   "exShowroomPrice": "1.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450s/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450s/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450s/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1978,
+     "colorName": "Salt Green",
+     "hex": "99BEA3"
+    },
+    {
+     "id": 1979,
+     "colorName": "Space Grey",
+     "hex": "6A6F82"
+    },
+    {
+     "id": 1980,
+     "colorName": "Cosmic Black",
+     "hex": "2D2E32"
+    },
+    {
+     "id": 1981,
+     "colorName": "Still White",
+     "hex": "FEFEFE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 931,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/931.json"
+    },
+    {
+     "id": 932,
+     "variantName": "Pro Pack",
+     "variantSlug": "pro-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/932.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 573,
+   "modelName": "450X",
+   "modelSlug": "450x",
+   "exShowroomPrice": "1.41L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450x/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450x/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/450x/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1965,
+     "colorName": "Cosmic Black",
+     "hex": "171717"
+    },
+    {
+     "id": 1966,
+     "colorName": "Salt Green",
+     "hex": "CCEDD3"
+    },
+    {
+     "id": 1967,
+     "colorName": "True Red",
+     "hex": "D60819"
+    },
+    {
+     "id": 1968,
+     "colorName": "Lunar Grey",
+     "hex": "B6C1C7"
+    },
+    {
+     "id": 1969,
+     "colorName": "White",
+     "hex": "FEFEFE"
+    },
+    {
+     "id": 1970,
+     "colorName": "Grey",
+     "hex": "737276"
+    }
+   ],
+   "variants": [
+    {
+     "id": 933,
+     "variantName": "2.9 kWh",
+     "variantSlug": "29-kwh",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/933.json"
+    },
+    {
+     "id": 934,
+     "variantName": "3.7 kWh",
+     "variantSlug": "37-kwh",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/934.json"
+    },
+    {
+     "id": 935,
+     "variantName": "2.9 kWh - Pro Pack",
+     "variantSlug": "29-kwh-pro-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/935.json"
+    },
+    {
+     "id": 936,
+     "variantName": "3.7 kWh - Pro Pack",
+     "variantSlug": "37-kwh-pro-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/936.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 239,
+   "modelName": "Ather 340",
+   "modelSlug": "ather-340",
+   "exShowroomPrice": "1.09L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/ather-340/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/ather-340/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 919,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 282,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/282.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 238,
+   "modelName": "Ather 450",
+   "modelSlug": "ather-450",
+   "exShowroomPrice": "1.09L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/ather-450/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/ather-450/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1253,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 283,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/283.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 574,
+   "modelName": "Rizta",
+   "modelSlug": "rizta",
+   "exShowroomPrice": "1.11L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/rizta/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/rizta/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ather/rizta/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1971,
+     "colorName": "Pangong Blue",
+     "hex": "5F6781"
+    },
+    {
+     "id": 1972,
+     "colorName": "Siachen White",
+     "hex": "F3F3F3"
+    },
+    {
+     "id": 1973,
+     "colorName": "Deccan Grey",
+     "hex": "C0C0C1"
+    },
+    {
+     "id": 1974,
+     "colorName": "Pangong Blue",
+     "hex": "3F4A6A/F1F1F0"
+    },
+    {
+     "id": 1975,
+     "colorName": "Cardomom Green",
+     "hex": "96B19E/F0F0EF"
+    },
+    {
+     "id": 1976,
+     "colorName": "Alphonso Yellow",
+     "hex": "E5BE58/EEEEEE"
+    },
+    {
+     "id": 1977,
+     "colorName": "Deccan Grey",
+     "hex": "353536/EFEFEE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 940,
+     "variantName": "S - 2.9 kwh - Pro Pack",
+     "variantSlug": "s-29-kwh-pro-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/940.json"
+    },
+    {
+     "id": 941,
+     "variantName": "Z - 2.9 kwh",
+     "variantSlug": "z-29-kwh",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/941.json"
+    },
+    {
+     "id": 942,
+     "variantName": "Z - 2.9 kwh - Pro Pack",
+     "variantSlug": "z-29-kwh-pro-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/942.json"
+    },
+    {
+     "id": 943,
+     "variantName": "Z - 3.7 kwh - Pro Pack",
+     "variantSlug": "z-37-kwh-pro-pack",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/943.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

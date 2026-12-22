@@ -1,0 +1,1120 @@
+{
+ "id": 13,
+ "brandName": "Harley-Davidson",
+ "brandSlug": "harley-davidson",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/harley-davidson.jpg",
+ "modelCount": 21,
+ "models": [
+  {
+   "id": 153,
+   "modelName": "Harley-Davidson 1200 Custom",
+   "modelSlug": "harley-davidson-1200-custom",
+   "exShowroomPrice": "10.83L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-1200-custom/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-1200-custom/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-1200-custom/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 650,
+     "colorName": "Black Tempest",
+     "hex": "100E0A"
+    },
+    {
+     "id": 651,
+     "colorName": "Sumatra Brown",
+     "hex": "282015"
+    },
+    {
+     "id": 652,
+     "colorName": "Twisted Cherry",
+     "hex": "3E0F0D"
+    },
+    {
+     "id": 653,
+     "colorName": "Bonneville Salt Pearl Deluxe",
+     "hex": "D1C7A9"
+    },
+    {
+     "id": 654,
+     "colorName": "Industrial Gray Denim / Black Denim",
+     "hex": "353231"
+    },
+    {
+     "id": 655,
+     "colorName": "Silver Fortune / Black Tempest",
+     "hex": "110E08/C0AC95"
+    }
+   ],
+   "variants": [
+    {
+     "id": 523,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,202 cc",
+     "mileage": "18 kmpl",
+     "variantPrice": "10.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/523.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 150,
+   "modelName": "Harley-Davidson CVO Limited",
+   "modelSlug": "harley-davidson-cvo-limited",
+   "exShowroomPrice": "50.53L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-cvo-limited/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-cvo-limited/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-cvo-limited/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 640,
+     "colorName": "Burgundy Cherry Sunglo Fade",
+     "hex": "7B1D19"
+    },
+    {
+     "id": 641,
+     "colorName": "Black Earth Fade",
+     "hex": "5C574F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 524,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,868 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "50.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/524.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 160,
+   "modelName": "Harley-Davidson Deluxe",
+   "modelSlug": "harley-davidson-deluxe",
+   "exShowroomPrice": "18.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-deluxe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-deluxe/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 687,
+     "colorName": "Vivid Black",
+     "hex": "171214"
+    },
+    {
+     "id": 688,
+     "colorName": "Twisted Cherry",
+     "hex": "52201D"
+    },
+    {
+     "id": 689,
+     "colorName": "Electric Blue",
+     "hex": "0086EB"
+    },
+    {
+     "id": 690,
+     "colorName": "Silver Fortune / Sumatra Brown",
+     "hex": "908478"
+    },
+    {
+     "id": 691,
+     "colorName": "Wicked Red / Twisted Cherry",
+     "hex": "8B2424"
+    }
+   ],
+   "variants": [
+    {
+     "id": 525,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "18.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/525.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 148,
+   "modelName": "Harley-Davidson Fat Bob",
+   "modelSlug": "harley-davidson-fat-bob",
+   "exShowroomPrice": "14.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-bob/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-bob/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-bob/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 631,
+     "colorName": "Vivid Black",
+     "hex": "1B1715"
+    },
+    {
+     "id": 632,
+     "colorName": "Black Denim",
+     "hex": "282522"
+    },
+    {
+     "id": 633,
+     "colorName": "Red Iron Denim",
+     "hex": "5F3632"
+    },
+    {
+     "id": 634,
+     "colorName": "Bonneville Salt Denim",
+     "hex": "E0DCC9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 526,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "14.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/526.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 154,
+   "modelName": "Harley-Davidson Fat Boy",
+   "modelSlug": "harley-davidson-fat-boy",
+   "exShowroomPrice": "18.35L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 656,
+     "colorName": "Vivid Black",
+     "hex": "181312"
+    },
+    {
+     "id": 657,
+     "colorName": "Black Tempest",
+     "hex": "272727"
+    },
+    {
+     "id": 658,
+     "colorName": "Industrial Gray",
+     "hex": "5D594C"
+    },
+    {
+     "id": 659,
+     "colorName": "Bonneville Salt Pearl",
+     "hex": "E1D9C4"
+    },
+    {
+     "id": 660,
+     "colorName": "Wicked Red / Twisted Cherry",
+     "hex": "B32A29/4E201F"
+    },
+    {
+     "id": 661,
+     "colorName": "Legend Blue / Vivid Black",
+     "hex": "1E74B0/2B2622"
+    },
+    {
+     "id": 662,
+     "colorName": "Legend Blue Denim",
+     "hex": "003456"
+    }
+   ],
+   "variants": [
+    {
+     "id": 527,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "18.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/527.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 158,
+   "modelName": "Harley-Davidson Fat Boy 114",
+   "modelSlug": "harley-davidson-fat-boy-114",
+   "exShowroomPrice": "19.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy-114/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy-114/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 679,
+     "colorName": "Legend Blue / Vivid Black",
+     "hex": "292A24/007BB8"
+    },
+    {
+     "id": 680,
+     "colorName": "Legend Blue Denim",
+     "hex": "003358"
+    }
+   ],
+   "variants": [
+    {
+     "id": 528,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,868 cc",
+     "mileage": "",
+     "variantPrice": "19.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/528.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 423,
+   "modelName": "Harley-Davidson Fat Boy Special",
+   "modelSlug": "harley-davidson-fat-boy-special",
+   "exShowroomPrice": "20.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy-special/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy-special/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-fat-boy-special/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1351,
+     "colorName": "Vivid Black",
+     "hex": "1C1C1C"
+    },
+    {
+     "id": 1352,
+     "colorName": "River Rock Gray / Vivid Black",
+     "hex": "4E443B/1C1C1C"
+    },
+    {
+     "id": 1353,
+     "colorName": "Barracuda Silver Denim / Black Denim",
+     "hex": "9E9E9E/2A2C2B"
+    },
+    {
+     "id": 1354,
+     "colorName": "Stiletto Red",
+     "hex": "7C101D"
+    },
+    {
+     "id": 1355,
+     "colorName": "Zephyr Blue / Black Sunglo",
+     "hex": "0F1436/1B1A22"
+    }
+   ],
+   "variants": [
+    {
+     "id": 731,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,868 cc",
+     "mileage": "",
+     "variantPrice": "20.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/731.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 149,
+   "modelName": "Harley-Davidson Forty Eight",
+   "modelSlug": "harley-davidson-forty-eight",
+   "exShowroomPrice": "10.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 635,
+     "colorName": "Vivid Black",
+     "hex": "080808"
+    },
+    {
+     "id": 636,
+     "colorName": "Red Iron Denim",
+     "hex": "652423"
+    },
+    {
+     "id": 637,
+     "colorName": "Twisted Cherry",
+     "hex": "440A0F"
+    },
+    {
+     "id": 638,
+     "colorName": "Hard Candy Shattered Flake",
+     "hex": "867F7A"
+    },
+    {
+     "id": 639,
+     "colorName": "Legend Blue Denim",
+     "hex": "004C8D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 529,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,202 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "10.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/529.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 424,
+   "modelName": "Harley-Davidson Forty Eight Special",
+   "modelSlug": "harley-davidson-forty-eight-special",
+   "exShowroomPrice": "10.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight-special/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight-special/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight-special/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1356,
+     "colorName": "Vivid Black",
+     "hex": "1C1C1C"
+    },
+    {
+     "id": 1357,
+     "colorName": "Billiard Red",
+     "hex": "6E0310"
+    },
+    {
+     "id": 1358,
+     "colorName": "Stone Washed White Pearl",
+     "hex": "ECECEC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 732,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,202 cc",
+     "mileage": "",
+     "variantPrice": "10.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/732.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 152,
+   "modelName": "Harley-Davidson Forty Eight Special [2019]",
+   "modelSlug": "harley-davidson-forty-eight-special-2019",
+   "exShowroomPrice": "10.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight-special-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-forty-eight-special-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 647,
+     "colorName": "Vivid Black",
+     "hex": "1A1A1A"
+    },
+    {
+     "id": 648,
+     "colorName": "Wicked Red",
+     "hex": "851620"
+    },
+    {
+     "id": 649,
+     "colorName": "Billiard White",
+     "hex": "BDBDB9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 530,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,202 cc",
+     "mileage": "",
+     "variantPrice": "10.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/530.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 162,
+   "modelName": "Harley-Davidson Heritage Classic",
+   "modelSlug": "harley-davidson-heritage-classic",
+   "exShowroomPrice": "19.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-heritage-classic/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-heritage-classic/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-heritage-classic/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 696,
+     "colorName": "Vivid Black",
+     "hex": "050505"
+    },
+    {
+     "id": 697,
+     "colorName": "Twisted Cherry",
+     "hex": "532321"
+    },
+    {
+     "id": 698,
+     "colorName": "Silver Fortune",
+     "hex": "D3C3B1"
+    },
+    {
+     "id": 699,
+     "colorName": "Olive Gold / Black Tempest",
+     "hex": "A29563/322D29"
+    },
+    {
+     "id": 700,
+     "colorName": "Industrial Gray Denim / Black Denim",
+     "hex": "5E5952/2D2A28"
+    }
+   ],
+   "variants": [
+    {
+     "id": 531,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "16 kmpl",
+     "variantPrice": "19.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/531.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 146,
+   "modelName": "Harley-Davidson Iron 883",
+   "modelSlug": "harley-davidson-iron-883",
+   "exShowroomPrice": "9.33L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-iron-883/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-iron-883/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-iron-883/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 621,
+     "colorName": "Black Denim",
+     "hex": "191919"
+    },
+    {
+     "id": 622,
+     "colorName": "Industrial Gray Denim",
+     "hex": "707070"
+    },
+    {
+     "id": 623,
+     "colorName": "Wicked Red",
+     "hex": "FF253A"
+    },
+    {
+     "id": 624,
+     "colorName": "Bonneville Salt Denim",
+     "hex": "F3E5CC"
+    },
+    {
+     "id": 625,
+     "colorName": "Hard Candy Chameleon Flake",
+     "hex": "002E25"
+    }
+   ],
+   "variants": [
+    {
+     "id": 532,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "883 cc",
+     "mileage": "20 kmpl",
+     "variantPrice": "9.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/532.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 157,
+   "modelName": "Harley-Davidson Low Rider",
+   "modelSlug": "harley-davidson-low-rider",
+   "exShowroomPrice": "13.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-low-rider/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-low-rider/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-low-rider/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 675,
+     "colorName": "Vivid Black",
+     "hex": "191711"
+    },
+    {
+     "id": 676,
+     "colorName": "Wicked Red",
+     "hex": "8A252B"
+    },
+    {
+     "id": 677,
+     "colorName": "Electric Blue",
+     "hex": "005196"
+    },
+    {
+     "id": 678,
+     "colorName": "Bonneville Salt Pearl",
+     "hex": "D8D4C7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 533,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "13.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/533.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 425,
+   "modelName": "Harley-Davidson Low Rider S",
+   "modelSlug": "harley-davidson-low-rider-s",
+   "exShowroomPrice": "14.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-low-rider-s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-low-rider-s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-low-rider-s/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1359,
+     "colorName": "Vivid Black",
+     "hex": "282828"
+    },
+    {
+     "id": 1360,
+     "colorName": "Barracuda Silver",
+     "hex": "9B9B9B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 733,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,868 cc",
+     "mileage": "",
+     "variantPrice": "14.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/733.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 161,
+   "modelName": "Harley-Davidson Road Glide Special",
+   "modelSlug": "harley-davidson-road-glide-special",
+   "exShowroomPrice": "33.76L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-road-glide-special/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-road-glide-special/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-road-glide-special/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 692,
+     "colorName": "Vivid Black",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 693,
+     "colorName": "Wicked Red",
+     "hex": "8E1320"
+    },
+    {
+     "id": 694,
+     "colorName": "Bonneville Salt Pearl",
+     "hex": "B8B0A8"
+    },
+    {
+     "id": 695,
+     "colorName": "Hard Candy Hot Rod Red Flake",
+     "hex": "510F0F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 534,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "33.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/534.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 159,
+   "modelName": "Harley-Davidson Road King",
+   "modelSlug": "harley-davidson-road-king",
+   "exShowroomPrice": "25.76L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-road-king/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-road-king/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-road-king/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 681,
+     "colorName": "Vivid Black",
+     "hex": "090909"
+    },
+    {
+     "id": 682,
+     "colorName": "Twisted Cherry",
+     "hex": "582526"
+    },
+    {
+     "id": 683,
+     "colorName": "Electric Blue / Silver Fortune",
+     "hex": "002454/AEACAA"
+    },
+    {
+     "id": 684,
+     "colorName": "Silver Fortune / Sumatra Brown",
+     "hex": "555961/433F41"
+    },
+    {
+     "id": 685,
+     "colorName": "Olive Gold / Black Tempest",
+     "hex": "645F40/182F40"
+    },
+    {
+     "id": 686,
+     "colorName": "Hard Candy Shattered Flake",
+     "hex": "666972"
+    }
+   ],
+   "variants": [
+    {
+     "id": 535,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "25.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/535.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 151,
+   "modelName": "Harley-Davidson Roadster",
+   "modelSlug": "harley-davidson-roadster",
+   "exShowroomPrice": "11.18L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-roadster/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-roadster/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-roadster/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 642,
+     "colorName": "Vivid Black",
+     "hex": "050505"
+    },
+    {
+     "id": 643,
+     "colorName": "Corona Yellow Pearl",
+     "hex": "FFBF41"
+    },
+    {
+     "id": 644,
+     "colorName": "Sumatra Brown",
+     "hex": "32251E"
+    },
+    {
+     "id": 645,
+     "colorName": "Electric Blue / Silver Fortune",
+     "hex": "0056B6"
+    },
+    {
+     "id": 646,
+     "colorName": "Industrial Gray Denim / Black Denim",
+     "hex": "5B5B5B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 536,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,202 cc",
+     "mileage": "",
+     "variantPrice": "11.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/536.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 145,
+   "modelName": "Harley-Davidson Street 750",
+   "modelSlug": "harley-davidson-street-750",
+   "exShowroomPrice": "5.43L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-750/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-750/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-750/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 614,
+     "colorName": "Vivid Black",
+     "hex": "101010"
+    },
+    {
+     "id": 615,
+     "colorName": "Vivid Black Deluxe",
+     "hex": "1A1A19/555453"
+    },
+    {
+     "id": 616,
+     "colorName": "Black Denim",
+     "hex": "171214"
+    },
+    {
+     "id": 617,
+     "colorName": "Wicked Red",
+     "hex": "FF2B3D"
+    },
+    {
+     "id": 618,
+     "colorName": "Bonneville Salt Pearl",
+     "hex": "CEB9A6"
+    },
+    {
+     "id": 619,
+     "colorName": "Wicked Red Deluxe",
+     "hex": "5C0308/130A0D"
+    },
+    {
+     "id": 620,
+     "colorName": "Bonneville Salt Pearl Deluxe",
+     "hex": "B7A795/5E585F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 537,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "749 cc",
+     "mileage": "",
+     "variantPrice": "5.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/537.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 156,
+   "modelName": "Harley-Davidson Street Bob",
+   "modelSlug": "harley-davidson-street-bob",
+   "exShowroomPrice": "12.78L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-bob/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-bob/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-bob/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 670,
+     "colorName": "Vivid Black",
+     "hex": "1C1816"
+    },
+    {
+     "id": 671,
+     "colorName": "Olive Gold",
+     "hex": "665C3D"
+    },
+    {
+     "id": 672,
+     "colorName": "Red Iron Denim",
+     "hex": "633532"
+    },
+    {
+     "id": 673,
+     "colorName": "Industrial Gray Denim / Black Denim",
+     "hex": "4D4E48/272020"
+    },
+    {
+     "id": 674,
+     "colorName": "Wicked Red / Twisted Cherry",
+     "hex": "CA4445/311C1A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 538,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "12.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/538.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 155,
+   "modelName": "Harley-Davidson Street Glide Special [2019]",
+   "modelSlug": "harley-davidson-street-glide-special-2019",
+   "exShowroomPrice": "30.76L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-glide-special-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-glide-special-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 663,
+     "colorName": "Vivid Black",
+     "hex": "1D1D1D"
+    },
+    {
+     "id": 664,
+     "colorName": "Industrial Grey Denim",
+     "hex": "393B31"
+    },
+    {
+     "id": 665,
+     "colorName": "Wicked Red Denim",
+     "hex": "871D25"
+    },
+    {
+     "id": 666,
+     "colorName": "Barracuda Silver",
+     "hex": "94939A"
+    },
+    {
+     "id": 667,
+     "colorName": "Billiard Blue",
+     "hex": "192638"
+    },
+    {
+     "id": 668,
+     "colorName": "Scorched Orange / Black Denim",
+     "hex": "922913"
+    },
+    {
+     "id": 669,
+     "colorName": "Silver Flux / Black Fuse",
+     "hex": "2B2520"
+    }
+   ],
+   "variants": [
+    {
+     "id": 539,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,745 cc",
+     "mileage": "",
+     "variantPrice": "30.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/539.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 147,
+   "modelName": "Harley-Davidson Street Rod",
+   "modelSlug": "harley-davidson-street-rod",
+   "exShowroomPrice": "6.63L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-rod/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-rod/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/harley-davidson/harley-davidson-street-rod/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 626,
+     "colorName": "Olive Gold",
+     "hex": "908448"
+    },
+    {
+     "id": 627,
+     "colorName": "Vivid Black",
+     "hex": "101010"
+    },
+    {
+     "id": 628,
+     "colorName": "Red Iron Denim",
+     "hex": "75332E"
+    },
+    {
+     "id": 629,
+     "colorName": "Electric Blue",
+     "hex": "0099F1"
+    },
+    {
+     "id": 630,
+     "colorName": "Bonneville Salt Denim",
+     "hex": "F5DEC1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 540,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "749 cc",
+     "mileage": "",
+     "variantPrice": "6.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/540.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

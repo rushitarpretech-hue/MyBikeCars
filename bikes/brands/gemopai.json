@@ -1,0 +1,119 @@
+{
+ "id": 45,
+ "brandName": "Gemopai",
+ "brandSlug": "gemopai",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/gemopai.jpg",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 462,
+   "modelName": "Gemopai Astrid Lite",
+   "modelSlug": "gemopai-astrid-lite",
+   "exShowroomPrice": "79.99K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/gemopai/gemopai-astrid-lite/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/gemopai/gemopai-astrid-lite/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/gemopai/gemopai-astrid-lite/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1496,
+     "colorName": "Electric Neon",
+     "hex": "D4EF00"
+    },
+    {
+     "id": 1497,
+     "colorName": "Fireball Orange",
+     "hex": "D25600"
+    },
+    {
+     "id": 1498,
+     "colorName": "Fiery Red",
+     "hex": "901316"
+    },
+    {
+     "id": 1499,
+     "colorName": "Deep Indigo",
+     "hex": "0A36CB"
+    },
+    {
+     "id": 1500,
+     "colorName": "Burnt Charcoal",
+     "hex": "494949"
+    }
+   ],
+   "variants": [
+    {
+     "id": 782,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "79.99K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/782.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 463,
+   "modelName": "Gemopai Ryder",
+   "modelSlug": "gemopai-ryder",
+   "exShowroomPrice": "60.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/gemopai/gemopai-ryder/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/gemopai/gemopai-ryder/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/gemopai/gemopai-ryder/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1501,
+     "colorName": "Imperial Red",
+     "hex": "7F0A0B"
+    },
+    {
+     "id": 1502,
+     "colorName": "Sapphire Blue",
+     "hex": "3F6886"
+    },
+    {
+     "id": 1503,
+     "colorName": "Charcoal Grey",
+     "hex": "2B3738"
+    },
+    {
+     "id": 1504,
+     "colorName": "Ivory Gold",
+     "hex": "B5ACA5"
+    },
+    {
+     "id": 1505,
+     "colorName": "Glossy White",
+     "hex": "F0F1F2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 783,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "60.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/783.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

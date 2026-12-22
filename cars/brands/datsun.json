@@ -1,0 +1,426 @@
+{
+ "id": 31,
+ "brandName": "Datsun",
+ "brandSlug": "datsun",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/datsun.png",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 250,
+   "modelName": "GO",
+   "modelSlug": "go",
+   "exShowroomPrice": "3.75L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/go/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/go/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/go/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1982,
+     "colorName": "Ruby Red",
+     "hex": "990002"
+    },
+    {
+     "id": 1983,
+     "colorName": "Opal White",
+     "hex": "F2F5FA"
+    },
+    {
+     "id": 1984,
+     "colorName": "Crystal Silver",
+     "hex": "A0A5A8"
+    },
+    {
+     "id": 1985,
+     "colorName": "Bronze Grey",
+     "hex": "5F5A56"
+    },
+    {
+     "id": 1986,
+     "colorName": "Amber Orange",
+     "hex": "E95900"
+    },
+    {
+     "id": 1987,
+     "colorName": "Vivid Blue",
+     "hex": "006090"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1274,
+     "variantName": "D",
+     "variantSlug": "d",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "3.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1274.json"
+    },
+    {
+     "id": 1275,
+     "variantName": "A",
+     "variantSlug": "a",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "4.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1275.json"
+    },
+    {
+     "id": 1276,
+     "variantName": "A(O)",
+     "variantSlug": "ao",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "5.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1276.json"
+    },
+    {
+     "id": 1277,
+     "variantName": "T W/VDC",
+     "variantSlug": "t-wvdc",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "5.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1277.json"
+    },
+    {
+     "id": 1278,
+     "variantName": "T (O) W/VDC",
+     "variantSlug": "t-o-wvdc",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "5.53L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1278.json"
+    },
+    {
+     "id": 1279,
+     "variantName": "T CVT",
+     "variantSlug": "t-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "20.07 kmpl",
+     "variantPrice": "5.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1279.json"
+    },
+    {
+     "id": 1280,
+     "variantName": "T(O) CVT",
+     "variantSlug": "to-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "20.07 kmpl",
+     "variantPrice": "6.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1280.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 249,
+   "modelName": "GO+",
+   "modelSlug": "go_plus",
+   "exShowroomPrice": "4.12L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/go_plus/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/go_plus/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/go_plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1976,
+     "colorName": "Ruby Red",
+     "hex": "990002"
+    },
+    {
+     "id": 1977,
+     "colorName": "Opal White",
+     "hex": "F2F5FA"
+    },
+    {
+     "id": 1978,
+     "colorName": "Crystal Silver",
+     "hex": "A0A5A8"
+    },
+    {
+     "id": 1979,
+     "colorName": "Bronze Grey",
+     "hex": "5F5A56"
+    },
+    {
+     "id": 1980,
+     "colorName": "Sunstone Brown",
+     "hex": "764728"
+    },
+    {
+     "id": 1981,
+     "colorName": "Vivid Blue",
+     "hex": "006090"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1267,
+     "variantName": "D",
+     "variantSlug": "d",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "4.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1267.json"
+    },
+    {
+     "id": 1268,
+     "variantName": "A",
+     "variantSlug": "a",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "5.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1268.json"
+    },
+    {
+     "id": 1269,
+     "variantName": "A(O)",
+     "variantSlug": "ao",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "5.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1269.json"
+    },
+    {
+     "id": 1270,
+     "variantName": "T W/VDC",
+     "variantSlug": "t-wvdc",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "5.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1270.json"
+    },
+    {
+     "id": 1271,
+     "variantName": "T (O) W/VDC",
+     "variantSlug": "t-o-wvdc",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.83 kmpl",
+     "variantPrice": "6.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1271.json"
+    },
+    {
+     "id": 1272,
+     "variantName": "T CVT",
+     "variantSlug": "t-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.41 kmpl",
+     "variantPrice": "6.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1272.json"
+    },
+    {
+     "id": 1273,
+     "variantName": "T(O) CVT",
+     "variantSlug": "to-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.41 kmpl",
+     "variantPrice": "6.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1273.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 214,
+   "modelName": "Redi-GO",
+   "modelSlug": "redi-go",
+   "exShowroomPrice": "2.67L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/redi-go/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/redi-go/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/datsun/redi-go/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1655,
+     "colorName": "Lime Green",
+     "hex": "576e05"
+    },
+    {
+     "id": 1656,
+     "colorName": "Opal White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1657,
+     "colorName": "Ruby Red",
+     "hex": "c0232c"
+    },
+    {
+     "id": 1658,
+     "colorName": "Crystal Silver",
+     "hex": "dedede"
+    },
+    {
+     "id": 1659,
+     "colorName": "Bronze Grey",
+     "hex": "7A6C65"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1112,
+     "variantName": "D",
+     "variantSlug": "d",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "22.7 kmpl",
+     "variantPrice": "2.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1112.json"
+    },
+    {
+     "id": 1113,
+     "variantName": "A",
+     "variantSlug": "a",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "22.7 kmpl",
+     "variantPrice": "3.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1113.json"
+    },
+    {
+     "id": 1114,
+     "variantName": "T",
+     "variantSlug": "t",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "22.7 kmpl",
+     "variantPrice": "3.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1114.json"
+    },
+    {
+     "id": 1115,
+     "variantName": "T(O) 0.8L Limited Edition",
+     "variantSlug": "to-08l-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "22.7 kmpl",
+     "variantPrice": "3.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1115.json"
+    },
+    {
+     "id": 1116,
+     "variantName": "T (O)",
+     "variantSlug": "t-o",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "22.7 kmpl",
+     "variantPrice": "3.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1116.json"
+    },
+    {
+     "id": 1117,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "799 cc",
+     "mileage": "22.7 kmpl",
+     "variantPrice": "3.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1117.json"
+    },
+    {
+     "id": 1118,
+     "variantName": "T(O) 1.0L Limited Edition",
+     "variantSlug": "to-10l-limited-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "3.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1118.json"
+    },
+    {
+     "id": 1119,
+     "variantName": "T(O) 1.0",
+     "variantSlug": "to-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "3.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1119.json"
+    },
+    {
+     "id": 1120,
+     "variantName": "S 1.0",
+     "variantSlug": "s-10",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "22.5 kmpl",
+     "variantPrice": "3.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1120.json"
+    },
+    {
+     "id": 1121,
+     "variantName": "T(O) 1.0 AMT",
+     "variantSlug": "to-10-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "4.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1121.json"
+    },
+    {
+     "id": 1122,
+     "variantName": "S 1.0 AMT",
+     "variantSlug": "s-10-amt",
+     "transmissionType": "AMT",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "4.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1122.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

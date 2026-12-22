@@ -1,0 +1,2695 @@
+{
+ "id": 10,
+ "brandName": "BMW",
+ "brandSlug": "bmw",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/bmw.png",
+ "modelCount": 35,
+ "models": [
+  {
+   "id": 398,
+   "modelName": "2 Series Gran Coupe",
+   "modelSlug": "2-series-gran-coupe",
+   "exShowroomPrice": "43.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/2-series-gran-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/2-series-gran-coupe/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/2-series-gran-coupe/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3031,
+     "colorName": "Apine White Non Metallic",
+     "hex": "f1f1ea"
+    },
+    {
+     "id": 3032,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "0a0b0c"
+    },
+    {
+     "id": 3033,
+     "colorName": "Melbourne Red Metallic",
+     "hex": "ba1f1e"
+    },
+    {
+     "id": 3034,
+     "colorName": "Misano Blue Metallic",
+     "hex": "105893"
+    },
+    {
+     "id": 3035,
+     "colorName": "Snapper Rocks Blue Metallic",
+     "hex": "0092a8"
+    },
+    {
+     "id": 3036,
+     "colorName": "Storm Bay",
+     "hex": "545e67"
+    },
+    {
+     "id": 3037,
+     "colorName": "Skyscraper Grey",
+     "hex": "6D7673"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2119,
+     "variantName": "220i M Sport",
+     "variantSlug": "220i-m-sport",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.82 kmpl",
+     "variantPrice": "43.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2119.json"
+    },
+    {
+     "id": 2120,
+     "variantName": "220i M Sport Pro",
+     "variantSlug": "220i-m-sport-pro",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.82 kmpl",
+     "variantPrice": "45.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2120.json"
+    },
+    {
+     "id": 2121,
+     "variantName": "M Performance Edition",
+     "variantSlug": "m-performance-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.82 kmpl",
+     "variantPrice": "46.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2121.json"
+    },
+    {
+     "id": 2122,
+     "variantName": "220d M Sport",
+     "variantSlug": "220d-m-sport",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "18.64 kmpl",
+     "variantPrice": "46.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2122.json"
+    },
+    {
+     "id": 2123,
+     "variantName": "220i M Sport Shadow Edition",
+     "variantSlug": "220i-m-sport-shadow-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.82 kmpl",
+     "variantPrice": "46.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2123.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 85,
+   "modelName": "3 Series",
+   "modelSlug": "3-series",
+   "exShowroomPrice": "39.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 524,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 525,
+     "colorName": "Black Sapphire",
+     "hex": "101410"
+    },
+    {
+     "id": 526,
+     "colorName": "Platinum Silver",
+     "hex": "8E8F90"
+    },
+    {
+     "id": 527,
+     "colorName": "Estoril Blue",
+     "hex": "005C9A"
+    },
+    {
+     "id": 528,
+     "colorName": "Mediterranean Blue",
+     "hex": "005D8A"
+    },
+    {
+     "id": 529,
+     "colorName": "Sunset Orange",
+     "hex": "d54a26"
+    }
+   ],
+   "variants": [
+    {
+     "id": 624,
+     "variantName": "320d Prestige",
+     "variantSlug": "320d-prestige",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "22.69 kmpl",
+     "variantPrice": "39.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/624.json"
+    },
+    {
+     "id": 625,
+     "variantName": "320d Luxury Line",
+     "variantSlug": "320d-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "22.69 kmpl",
+     "variantPrice": "45.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/625.json"
+    },
+    {
+     "id": 626,
+     "variantName": "330i M Sport Shadow Edition",
+     "variantSlug": "330i-m-sport-shadow-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "16.05 kmpl",
+     "variantPrice": "47.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/626.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 289,
+   "modelName": "3 Series Gran Limousine",
+   "modelSlug": "3-series-gran-limousine",
+   "exShowroomPrice": "60.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series-gran-limousine/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series-gran-limousine/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series-gran-limousine/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2241,
+     "colorName": "Mineral White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 2242,
+     "colorName": "Melbourne Red",
+     "hex": "a03637"
+    },
+    {
+     "id": 2243,
+     "colorName": "Cashmere Silver",
+     "hex": "B3B8BC"
+    },
+    {
+     "id": 2244,
+     "colorName": "Carbon Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1453,
+     "variantName": "3 Series Gran Limousine 330Li Luxury Line",
+     "variantSlug": "3-series-gran-limousine-330li-luxury-line",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "15.3 kmpl",
+     "variantPrice": "51.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1453.json"
+    },
+    {
+     "id": 1454,
+     "variantName": "3 Series Gran Limousine 320Ld Luxury Line",
+     "variantSlug": "3-series-gran-limousine-320ld-luxury-line",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "19.62 kmpl",
+     "variantPrice": "52.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1454.json"
+    },
+    {
+     "id": 1455,
+     "variantName": "3 Series Gran Limousine 330Li M Sport First Edition",
+     "variantSlug": "3-series-gran-limousine-330li-m-sport-first-edition",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "15.3 kmpl",
+     "variantPrice": "53.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1455.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 89,
+   "modelName": "3 Series GT",
+   "modelSlug": "3-series-gt",
+   "exShowroomPrice": "47.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series-gt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series-gt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/3-series-gt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 561,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 562,
+     "colorName": "Imperial Blue Brilliant Effect",
+     "hex": "080c10"
+    },
+    {
+     "id": 563,
+     "colorName": "Black Sapphire",
+     "hex": "101410"
+    },
+    {
+     "id": 564,
+     "colorName": "Jatoba",
+     "hex": "1E1517"
+    },
+    {
+     "id": 565,
+     "colorName": "Arctic Grey Brilliant Effect",
+     "hex": "384B56"
+    },
+    {
+     "id": 566,
+     "colorName": "Estoril Blue Metallic",
+     "hex": "223E6E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 627,
+     "variantName": "320d Sport",
+     "variantSlug": "320d-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "21.76 kmpl",
+     "variantPrice": "47.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/627.json"
+    },
+    {
+     "id": 628,
+     "variantName": "320d Luxury Line",
+     "variantSlug": "320d-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "21.76 kmpl",
+     "variantPrice": "50.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/628.json"
+    },
+    {
+     "id": 629,
+     "variantName": "330i M Sport",
+     "variantSlug": "330i-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "15.34 kmpl",
+     "variantPrice": "51.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/629.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 84,
+   "modelName": "5 Series",
+   "modelSlug": "5-series",
+   "exShowroomPrice": "53.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/5-series/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/5-series/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/5-series/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 517,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 518,
+     "colorName": "Black Sapphire",
+     "hex": "101410"
+    },
+    {
+     "id": 519,
+     "colorName": "Cashmere Silver",
+     "hex": "B3B8BC"
+    },
+    {
+     "id": 520,
+     "colorName": "Imperial Blue",
+     "hex": "113060"
+    },
+    {
+     "id": 521,
+     "colorName": "Mediterranean Blue",
+     "hex": "005D8A"
+    },
+    {
+     "id": 522,
+     "colorName": "Bluestone Metallic",
+     "hex": "67767D"
+    },
+    {
+     "id": 523,
+     "colorName": "Carbon Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 630,
+     "variantName": "530i Sport Line",
+     "variantSlug": "530i-sport-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "15.56 kmpl",
+     "variantPrice": "53.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/630.json"
+    },
+    {
+     "id": 631,
+     "variantName": "520d Luxury Line",
+     "variantSlug": "520d-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "22.48 kmpl",
+     "variantPrice": "58.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/631.json"
+    },
+    {
+     "id": 1499,
+     "variantName": "530i M Sport",
+     "variantSlug": "530i-m-sport",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.82 kmpl",
+     "variantPrice": "63.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1499.json"
+    },
+    {
+     "id": 632,
+     "variantName": "530d M Sport",
+     "variantSlug": "530d-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "18.59 kmpl",
+     "variantPrice": "66.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/632.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 91,
+   "modelName": "6 Series GT",
+   "modelSlug": "6-series-gt",
+   "exShowroomPrice": "73.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/6-series-gt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/6-series-gt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/6-series-gt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 573,
+     "colorName": "Mineral White",
+     "hex": "E1E3E2"
+    },
+    {
+     "id": 574,
+     "colorName": "Glacier Silver",
+     "hex": "dee0df"
+    },
+    {
+     "id": 575,
+     "colorName": "Mediterranean Blue",
+     "hex": "00254C"
+    },
+    {
+     "id": 576,
+     "colorName": "Royal Burgundy Red brilliant effect",
+     "hex": "421724"
+    },
+    {
+     "id": 577,
+     "colorName": "Carbon Black",
+     "hex": "02081B"
+    },
+    {
+     "id": 578,
+     "colorName": "Bluestone",
+     "hex": "7F9097"
+    }
+   ],
+   "variants": [
+    {
+     "id": 633,
+     "variantName": "630i Luxury Line",
+     "variantSlug": "630i-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "15.63 kmpl",
+     "variantPrice": "63.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/633.json"
+    },
+    {
+     "id": 634,
+     "variantName": "630d Luxury Line",
+     "variantSlug": "630d-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "68.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/634.json"
+    },
+    {
+     "id": 635,
+     "variantName": "630d M Sport",
+     "variantSlug": "630d-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "73.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/635.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 88,
+   "modelName": "7 Series",
+   "modelSlug": "7-series",
+   "exShowroomPrice": "1.82Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/7-series/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/7-series/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/7-series/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 538,
+     "colorName": "Alpine White",
+     "hex": "c9c9c9"
+    },
+    {
+     "id": 539,
+     "colorName": "Arctic Grey Brilliant Effect",
+     "hex": "3C3C3C"
+    },
+    {
+     "id": 540,
+     "colorName": "Black Sapphire",
+     "hex": "4C4D60"
+    },
+    {
+     "id": 541,
+     "colorName": "Carbon Black",
+     "hex": "4C4D55"
+    },
+    {
+     "id": 542,
+     "colorName": "Cashmere Silver",
+     "hex": "B3B8BC"
+    },
+    {
+     "id": 543,
+     "colorName": "Glacier Silver",
+     "hex": "DEDFE1"
+    },
+    {
+     "id": 544,
+     "colorName": "Imperial Blue Brilliant Effect",
+     "hex": "113060"
+    },
+    {
+     "id": 545,
+     "colorName": "Jatoba",
+     "hex": "3c3431"
+    },
+    {
+     "id": 546,
+     "colorName": "Magellan Grey",
+     "hex": "8C979D"
+    },
+    {
+     "id": 547,
+     "colorName": "Mineral White",
+     "hex": "f6f3ee"
+    },
+    {
+     "id": 548,
+     "colorName": "Singapore Grey",
+     "hex": "505153"
+    },
+    {
+     "id": 549,
+     "colorName": "Sophisto Grey Brilliant Effect",
+     "hex": "3C3C4C"
+    },
+    {
+     "id": 550,
+     "colorName": "Black",
+     "hex": "151919"
+    },
+    {
+     "id": 551,
+     "colorName": "Moonstone metallic",
+     "hex": "E0DFD9"
+    },
+    {
+     "id": 552,
+     "colorName": "Almandine Brown metallic",
+     "hex": "38241F"
+    },
+    {
+     "id": 553,
+     "colorName": "Ruby Black metallic",
+     "hex": "190E0C"
+    },
+    {
+     "id": 554,
+     "colorName": "Azurite Black metallic",
+     "hex": "06142A"
+    },
+    {
+     "id": 555,
+     "colorName": "Brilliant White metallic",
+     "hex": "D7DAD3"
+    },
+    {
+     "id": 556,
+     "colorName": "Pure metal Silver",
+     "hex": "A4A9B0"
+    },
+    {
+     "id": 557,
+     "colorName": "Aventurine Red metallic",
+     "hex": "971B1F"
+    },
+    {
+     "id": 558,
+     "colorName": "Frozen Dark Brown metallic",
+     "hex": "35322F"
+    },
+    {
+     "id": 559,
+     "colorName": "Frozen Arctic Grey metallic",
+     "hex": "494E56"
+    },
+    {
+     "id": 560,
+     "colorName": "Estoril Blue",
+     "hex": "3f6298"
+    }
+   ],
+   "variants": [
+    {
+     "id": 636,
+     "variantName": "730LD Design Pure Excellence",
+     "variantSlug": "730ld-design-pure-excellence",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "11.1 kmpl",
+     "variantPrice": "1.22Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/636.json"
+    },
+    {
+     "id": 637,
+     "variantName": "730Ld DPE Signature",
+     "variantSlug": "730ld-dpe-signature",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "16.77 kmpl",
+     "variantPrice": "1.32Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/637.json"
+    },
+    {
+     "id": 638,
+     "variantName": "740Li DPE Signature",
+     "variantSlug": "740li-dpe-signature",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "12.8 kmpl",
+     "variantPrice": "1.35Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/638.json"
+    },
+    {
+     "id": 639,
+     "variantName": "730Ld M Sport",
+     "variantSlug": "730ld-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "11.1 kmpl",
+     "variantPrice": "1.35Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/639.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 282,
+   "modelName": "BMW 2 Series Gran Coupe",
+   "modelSlug": "bmw-2-series-gran-coupe",
+   "exShowroomPrice": "39.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-2-series-gran-coupe/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-2-series-gran-coupe/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2166,
+     "colorName": "Apine White Non Metallic",
+     "hex": "f1f1ea"
+    },
+    {
+     "id": 2167,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "0a0b0c"
+    },
+    {
+     "id": 2168,
+     "colorName": "Melbourne Red Metallic",
+     "hex": "ba1f1e"
+    },
+    {
+     "id": 2169,
+     "colorName": "Seaside Blue Metallic",
+     "hex": "467fb1"
+    },
+    {
+     "id": 2170,
+     "colorName": "Misano Blue Metallic",
+     "hex": "105893"
+    },
+    {
+     "id": 2171,
+     "colorName": "Snapper Rocks Blue Metallic",
+     "hex": "1b9db2"
+    },
+    {
+     "id": 2172,
+     "colorName": "Storm Bay Metallic",
+     "hex": "4c5160"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1410,
+     "variantName": "2 Series Gran Coupe 220d Sportline",
+     "variantSlug": "2-series-gran-coupe-220d-sportline",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "18.64 kmpl",
+     "variantPrice": "39.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1410.json"
+    },
+    {
+     "id": 1411,
+     "variantName": "2 Series Gran Coupe 220d M Sport",
+     "variantSlug": "2-series-gran-coupe-220d-m-sport",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "18.64 kmpl",
+     "variantPrice": "41.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1411.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 285,
+   "modelName": "BMW 8 Series",
+   "modelSlug": "bmw-8-series",
+   "exShowroomPrice": "1.31Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-8-series/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-8-series/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2195,
+     "colorName": "Alpine White",
+     "hex": "e5e6e0"
+    },
+    {
+     "id": 2196,
+     "colorName": "Mineral White metallic",
+     "hex": "e1e3e0"
+    },
+    {
+     "id": 2197,
+     "colorName": "Sonic Speed Blue metallic",
+     "hex": "005e91"
+    },
+    {
+     "id": 2198,
+     "colorName": "Sunset Orange metallic",
+     "hex": "c2400b"
+    },
+    {
+     "id": 2199,
+     "colorName": "Black Sapphire metallic",
+     "hex": "070400"
+    },
+    {
+     "id": 2200,
+     "colorName": "Dravit Grey Metallic",
+     "hex": "353439"
+    },
+    {
+     "id": 2201,
+     "colorName": "Barcelona Blue metallic",
+     "hex": "556572"
+    },
+    {
+     "id": 2202,
+     "colorName": "Tanzanite Blue Metallic",
+     "hex": "152c4b"
+    },
+    {
+     "id": 2203,
+     "colorName": "Almandine Brown Metallic",
+     "hex": "201116"
+    },
+    {
+     "id": 2204,
+     "colorName": "Aventurine Red Metallic",
+     "hex": "4e1217"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1412,
+     "variantName": "8 Series 840i Gran Coupe",
+     "variantSlug": "8-series-840i-gran-coupe",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "11.3 kmpl",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1412.json"
+    },
+    {
+     "id": 1413,
+     "variantName": "8 Series 840i M Sport Edition",
+     "variantSlug": "8-series-840i-m-sport-edition",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "11.3 kmpl",
+     "variantPrice": "1.56Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1413.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 284,
+   "modelName": "BMW M8",
+   "modelSlug": "bmw-m8",
+   "exShowroomPrice": "2.16Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-m8/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-m8/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2178,
+     "colorName": "Brands Hatch Grey",
+     "hex": "474342"
+    },
+    {
+     "id": 2179,
+     "colorName": "Donington Grey",
+     "hex": "69665f"
+    },
+    {
+     "id": 2180,
+     "colorName": "Barcelona Blue Metallic ",
+     "hex": "44505e"
+    },
+    {
+     "id": 2181,
+     "colorName": "Sonic Speed Blue metallic",
+     "hex": "003c64"
+    },
+    {
+     "id": 2182,
+     "colorName": "Marina Bay Blue Metallic",
+     "hex": "054084"
+    },
+    {
+     "id": 2183,
+     "colorName": "Motegi Red Metallic",
+     "hex": "a8260c"
+    },
+    {
+     "id": 2184,
+     "colorName": "Dravit Grey Metallic",
+     "hex": "2b2a2f"
+    },
+    {
+     "id": 2185,
+     "colorName": "Almandine Brown Metallic",
+     "hex": "180c10"
+    },
+    {
+     "id": 2186,
+     "colorName": "Aventurine Red Metallic",
+     "hex": "420d12"
+    },
+    {
+     "id": 2187,
+     "colorName": "Frozen Marina Bay Blue Metallic",
+     "hex": "353b59"
+    },
+    {
+     "id": 2188,
+     "colorName": "Frozen Cashmere Silver Metallic",
+     "hex": "797268"
+    },
+    {
+     "id": 2189,
+     "colorName": "Frozen Dark Silver",
+     "hex": "6f7376"
+    },
+    {
+     "id": 2190,
+     "colorName": "Frozen Dark Brown Metallic",
+     "hex": "2b2623"
+    },
+    {
+     "id": 2191,
+     "colorName": "Frozen Arctic Grey Metallic",
+     "hex": "26272b"
+    },
+    {
+     "id": 2192,
+     "colorName": "Brilliant White Metallic",
+     "hex": "f2f3ed"
+    },
+    {
+     "id": 2193,
+     "colorName": "Frozen Brilliant white Metallic",
+     "hex": "dcdbd6"
+    },
+    {
+     "id": 2194,
+     "colorName": "Frozen Bluestone Metallic",
+     "hex": "5e6367"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1414,
+     "variantName": "M8 Coupe",
+     "variantSlug": "m8-coupe",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4395 cc",
+     "mileage": "6.59 kmpl",
+     "variantPrice": "2.16Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1414.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 286,
+   "modelName": "BMW X3 M",
+   "modelSlug": "bmw-x3-m",
+   "exShowroomPrice": "99.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-x3-m/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-x3-m/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2211,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 2212,
+     "colorName": "Donongton Grey Metallic",
+     "hex": "585953"
+    },
+    {
+     "id": 2213,
+     "colorName": "Toronto Red Metallic",
+     "hex": "a8260c"
+    },
+    {
+     "id": 2214,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "101410"
+    },
+    {
+     "id": 2215,
+     "colorName": "Phytonic Blue Metallic",
+     "hex": "1B2E4C"
+    },
+    {
+     "id": 2216,
+     "colorName": "Sophisto Grey Metallic",
+     "hex": "A3ACAE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1415,
+     "variantName": "X3 M Petrol",
+     "variantSlug": "x3-m-petrol",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2993 cc",
+     "mileage": "13.17 kmpl",
+     "variantPrice": "99.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1415.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 283,
+   "modelName": "BMW Z4",
+   "modelSlug": "bmw-z4",
+   "exShowroomPrice": "66.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-z4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/bmw-z4/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2173,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 2174,
+     "colorName": "Glacier Silver Metallic",
+     "hex": "B3B8BC"
+    },
+    {
+     "id": 2175,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "040200"
+    },
+    {
+     "id": 2176,
+     "colorName": "San Francisco Red Metallic",
+     "hex": "7A0C00"
+    },
+    {
+     "id": 2177,
+     "colorName": "Misano Blue Metallic",
+     "hex": "01538B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1416,
+     "variantName": "Z4 sDrive 20i",
+     "variantSlug": "z4-sdrive-20i",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "14.37 kmpl",
+     "variantPrice": "66.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1416.json"
+    },
+    {
+     "id": 1417,
+     "variantName": "Z4 M 40i",
+     "variantSlug": "z4-m-40i",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "11.29 kmpl",
+     "variantPrice": "80.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1417.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 346,
+   "modelName": "i4",
+   "modelSlug": "i4",
+   "exShowroomPrice": "72.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i4/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i4/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i4/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2645,
+     "colorName": "Black Sapphire",
+     "hex": "191919"
+    },
+    {
+     "id": 2646,
+     "colorName": "Skyscraper Grey",
+     "hex": "5D6160"
+    },
+    {
+     "id": 2647,
+     "colorName": "Mineral White",
+     "hex": "c7c6c4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1733,
+     "variantName": "eDrive40",
+     "variantSlug": "edrive40",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "69.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1733.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 404,
+   "modelName": "i5",
+   "modelSlug": "i5",
+   "exShowroomPrice": "1.20Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i5/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i5/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i5/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3065,
+     "colorName": "Alpine White Solid",
+     "hex": "F7F7F7"
+    },
+    {
+     "id": 3066,
+     "colorName": "M Carbon Black Metallic",
+     "hex": "494F56"
+    },
+    {
+     "id": 3067,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "494949"
+    },
+    {
+     "id": 3068,
+     "colorName": "Sophisto Grey brilliant effect metallic",
+     "hex": "4F504D"
+    },
+    {
+     "id": 3069,
+     "colorName": "Mineral White metallic",
+     "hex": "DBDBDB"
+    },
+    {
+     "id": 3070,
+     "colorName": "Phytonic Blue metallic",
+     "hex": "4C6F93"
+    },
+    {
+     "id": 3071,
+     "colorName": "Oxide Grey metallic",
+     "hex": "A6A4A2"
+    },
+    {
+     "id": 3072,
+     "colorName": "M Brooklyn Grey metallic",
+     "hex": "AEB2B3"
+    },
+    {
+     "id": 3073,
+     "colorName": "Cape York Green metallic",
+     "hex": "819599"
+    },
+    {
+     "id": 3074,
+     "colorName": "Fire Red metallic",
+     "hex": "A94B4F"
+    },
+    {
+     "id": 3075,
+     "colorName": "Tanzanite Blue",
+     "hex": "4D5569"
+    },
+    {
+     "id": 3076,
+     "colorName": "BMW Individual Frozen Deep Grey metallic",
+     "hex": "898989"
+    },
+    {
+     "id": 3077,
+     "colorName": "BMW Individual Frozen Pure Grey metallic",
+     "hex": "8F9698"
+    },
+    {
+     "id": 3078,
+     "colorName": "BMW Individual Frozen Portimao Blue metallic",
+     "hex": "546488"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2124,
+     "variantName": "M60 xDrive",
+     "variantSlug": "m60-xdrive",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2124.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 401,
+   "modelName": "i7",
+   "modelSlug": "i7",
+   "exShowroomPrice": "2.03Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i7/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i7/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i7/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3053,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "191919"
+    },
+    {
+     "id": 3054,
+     "colorName": "Individual Dravit Grey Metallic",
+     "hex": "656872"
+    },
+    {
+     "id": 3055,
+     "colorName": "Individual Tanzanite Blue Metallic",
+     "hex": "172a47"
+    },
+    {
+     "id": 3056,
+     "colorName": "Brooklyn Grey Metallic",
+     "hex": "A0A9A8"
+    },
+    {
+     "id": 3057,
+     "colorName": "Carbon Black Metallic",
+     "hex": "0B0E17"
+    },
+    {
+     "id": 3058,
+     "colorName": "Mineral White Metallic",
+     "hex": "DBDAD8"
+    },
+    {
+     "id": 3059,
+     "colorName": "Oxide Grey Metallic",
+     "hex": "A5A49F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2125,
+     "variantName": "eDrive50 M Sport",
+     "variantSlug": "edrive50-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "2.03Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2125.json"
+    },
+    {
+     "id": 2126,
+     "variantName": "xDrive60 M Sport",
+     "variantSlug": "xdrive60-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "2.13Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2126.json"
+    },
+    {
+     "id": 2127,
+     "variantName": "M70 xDrive",
+     "variantSlug": "m70-xdrive",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "2.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2127.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 86,
+   "modelName": "i8",
+   "modelSlug": "i8",
+   "exShowroomPrice": "2.62Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i8/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i8/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/i8/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 530,
+     "colorName": "Ionic Silver",
+     "hex": "84828c"
+    },
+    {
+     "id": 531,
+     "colorName": "Protonic Blue",
+     "hex": "003C61"
+    },
+    {
+     "id": 532,
+     "colorName": "Sophisto Grey",
+     "hex": "A3ACAE"
+    },
+    {
+     "id": 533,
+     "colorName": "Crystal White",
+     "hex": "F4F5F7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 640,
+     "variantName": "1.5 Hybrid",
+     "variantSlug": "15-hybrid",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1499 cc",
+     "mileage": "47.45 kmpl",
+     "variantPrice": "2.62Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/640.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 330,
+   "modelName": "iX",
+   "modelSlug": "ix",
+   "exShowroomPrice": "1.21Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/ix/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/ix/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/ix/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2559,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "191919"
+    },
+    {
+     "id": 2560,
+     "colorName": "Sophisto Grey Brilliant effect Metallic",
+     "hex": "2c2d2f"
+    },
+    {
+     "id": 2561,
+     "colorName": "Mineral White Metallic",
+     "hex": "c7c6c4"
+    },
+    {
+     "id": 2562,
+     "colorName": "Phytonic Blue Metallic",
+     "hex": "263e58"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1662,
+     "variantName": "xDrive 40",
+     "variantSlug": "xdrive-40",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.16Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1662.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 402,
+   "modelName": "iX1",
+   "modelSlug": "ix1",
+   "exShowroomPrice": "66.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/ix1/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/ix1/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/ix1/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3060,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "191919"
+    },
+    {
+     "id": 3061,
+     "colorName": "Storm Bay Metallic",
+     "hex": "535d66"
+    },
+    {
+     "id": 3062,
+     "colorName": "Space Silver Metallic",
+     "hex": "80827b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2128,
+     "variantName": "xDrive30 M Sport",
+     "variantSlug": "xdrive30-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "66.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2128.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 96,
+   "modelName": "M2",
+   "modelSlug": "m2",
+   "exShowroomPrice": "99.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m2/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m2/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m2/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 610,
+     "colorName": "Alpine White",
+     "hex": "E5E6DF"
+    },
+    {
+     "id": 611,
+     "colorName": "Black Sapphire",
+     "hex": "070702"
+    },
+    {
+     "id": 612,
+     "colorName": "Long Beach Blue",
+     "hex": "00384F"
+    },
+    {
+     "id": 613,
+     "colorName": "Sunset Orange",
+     "hex": "711D01"
+    },
+    {
+     "id": 614,
+     "colorName": "Hockenheim Silver",
+     "hex": "B3B7B1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 641,
+     "variantName": "Competition",
+     "variantSlug": "competition",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2979 cc",
+     "mileage": "9.4 kmpl",
+     "variantPrice": "81.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/641.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 97,
+   "modelName": "M3",
+   "modelSlug": "m3",
+   "exShowroomPrice": "1.30Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 615,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 616,
+     "colorName": "Austin Yellow Metallic",
+     "hex": "ece382"
+    },
+    {
+     "id": 617,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "101410"
+    },
+    {
+     "id": 618,
+     "colorName": "Mineral White Metallic",
+     "hex": "ababab"
+    },
+    {
+     "id": 619,
+     "colorName": "Mineral Grey Metallic",
+     "hex": "313439"
+    },
+    {
+     "id": 620,
+     "colorName": "Sakhir Orange Metallic",
+     "hex": "AF3A19"
+    },
+    {
+     "id": 621,
+     "colorName": "Yas Marina Blue Metallic",
+     "hex": "276295"
+    },
+    {
+     "id": 622,
+     "colorName": "San Marino Blue Metallic",
+     "hex": "0D1E63"
+    }
+   ],
+   "variants": [
+    {
+     "id": 642,
+     "variantName": "Sedan",
+     "variantSlug": "sedan",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2979 cc",
+     "mileage": "",
+     "variantPrice": "1.30Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/642.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 347,
+   "modelName": "M340i",
+   "modelSlug": "m340i",
+   "exShowroomPrice": "72.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m340i/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m340i/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m340i/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2648,
+     "colorName": "Dravit Grey Metallic",
+     "hex": "444849"
+    },
+    {
+     "id": 2649,
+     "colorName": "Tanzanite Blue Metallic",
+     "hex": "144468"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1734,
+     "variantName": "50 Jahre M Edition",
+     "variantSlug": "50-jahre-m-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "11.86 kmpl",
+     "variantPrice": "68.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1734.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 94,
+   "modelName": "M4",
+   "modelSlug": "m4",
+   "exShowroomPrice": "1.36Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m4/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m4/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 598,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 599,
+     "colorName": "Austin Yellow Metallic",
+     "hex": "ece382"
+    },
+    {
+     "id": 600,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "101410"
+    },
+    {
+     "id": 601,
+     "colorName": "Mineral White Metallic",
+     "hex": "ababab"
+    },
+    {
+     "id": 602,
+     "colorName": "Mineral Grey Metallic",
+     "hex": "313439"
+    },
+    {
+     "id": 603,
+     "colorName": "Sakhir Orange Metallic",
+     "hex": "AF3A19"
+    },
+    {
+     "id": 604,
+     "colorName": "Yas Marina Blue Metallic",
+     "hex": "276295"
+    },
+    {
+     "id": 605,
+     "colorName": "San Marino Blue Metallic",
+     "hex": "0D1E63"
+    }
+   ],
+   "variants": [
+    {
+     "id": 643,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2979 cc",
+     "mileage": "",
+     "variantPrice": "1.36Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/643.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 329,
+   "modelName": "M4 Competition",
+   "modelSlug": "m4-competition",
+   "exShowroomPrice": "1.53Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m4-competition/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m4-competition/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m4-competition/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2553,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 2554,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "101410"
+    },
+    {
+     "id": 2555,
+     "colorName": "Toranto Red Metallic",
+     "hex": "a8260c"
+    },
+    {
+     "id": 2556,
+     "colorName": "Skyscraper Grey Metallic",
+     "hex": "7C8083"
+    },
+    {
+     "id": 2557,
+     "colorName": "Portimao Blue Metallic",
+     "hex": "009379"
+    },
+    {
+     "id": 2558,
+     "colorName": "Sao Paulo Yellow Metallic",
+     "hex": "D6D729"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1663,
+     "variantName": "M xDrive Coupe",
+     "variantSlug": "m-xdrive-coupe",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2993 cc",
+     "mileage": "9.76 kmpl",
+     "variantPrice": "1.44Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1663.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 95,
+   "modelName": "M5",
+   "modelSlug": "m5",
+   "exShowroomPrice": "1.44Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m5/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m5/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m5/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 606,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 607,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "101410"
+    },
+    {
+     "id": 608,
+     "colorName": "Singapore Grey Metallic",
+     "hex": "505153"
+    },
+    {
+     "id": 609,
+     "colorName": "Bluestone Metallic",
+     "hex": "67767D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 644,
+     "variantName": "4.4",
+     "variantSlug": "44",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4395 cc",
+     "mileage": "",
+     "variantPrice": "1.44Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/644.json"
+    },
+    {
+     "id": 1500,
+     "variantName": "Competition",
+     "variantSlug": "competition",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4395 cc",
+     "mileage": "9.12 kmpl",
+     "variantPrice": "1.69Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1500.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 399,
+   "modelName": "M8",
+   "modelSlug": "m8",
+   "exShowroomPrice": "2.44Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m8/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m8/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/m8/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3038,
+     "colorName": "Black Sapphire metallic",
+     "hex": "303030"
+    },
+    {
+     "id": 3039,
+     "colorName": "Marina Bay Blue metallic",
+     "hex": "305EA5"
+    },
+    {
+     "id": 3040,
+     "colorName": "Isle of Man Green metallic",
+     "hex": "236352"
+    },
+    {
+     "id": 3041,
+     "colorName": "Brooklyn Grey metallic",
+     "hex": "B5BCBC"
+    },
+    {
+     "id": 3042,
+     "colorName": "Skyscraper Grey metallic",
+     "hex": "868B8B"
+    },
+    {
+     "id": 3043,
+     "colorName": "Aventurine Red metallic",
+     "hex": "750C1A"
+    },
+    {
+     "id": 3044,
+     "colorName": "Tanzanite Blue metallic",
+     "hex": "2A3A7D"
+    },
+    {
+     "id": 3045,
+     "colorName": "Daytona Beach Blue",
+     "hex": "3FAAD8"
+    },
+    {
+     "id": 3046,
+     "colorName": "Dravit Grey metallic",
+     "hex": "3F4346"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2129,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4395 cc",
+     "mileage": "8.77 kmpl",
+     "variantPrice": "2.44Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2129.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 83,
+   "modelName": "X1",
+   "modelSlug": "x1",
+   "exShowroomPrice": "49.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x1/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x1/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x1/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 511,
+     "colorName": "Alpine White",
+     "hex": "c9c9c9"
+    },
+    {
+     "id": 512,
+     "colorName": "Black Sapphire",
+     "hex": "4C4D52"
+    },
+    {
+     "id": 513,
+     "colorName": "Mineral White",
+     "hex": "CECDCB"
+    },
+    {
+     "id": 514,
+     "colorName": "Sparkling Brown",
+     "hex": "312821"
+    },
+    {
+     "id": 515,
+     "colorName": "Mediterranean Blue",
+     "hex": "0D4880"
+    },
+    {
+     "id": 516,
+     "colorName": "Estoril Blue",
+     "hex": "113060"
+    }
+   ],
+   "variants": [
+    {
+     "id": 645,
+     "variantName": "sDrive20d Expedition",
+     "variantSlug": "sdrive20d-expedition",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "20.68 kmpl",
+     "variantPrice": "35.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/645.json"
+    },
+    {
+     "id": 646,
+     "variantName": "sDrive20i xLine",
+     "variantSlug": "sdrive20i-xline",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "20.68 kmpl",
+     "variantPrice": "38.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/646.json"
+    },
+    {
+     "id": 647,
+     "variantName": "sDrive20d xLine",
+     "variantSlug": "sdrive20d-xline",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "20.68 kmpl",
+     "variantPrice": "39.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/647.json"
+    },
+    {
+     "id": 648,
+     "variantName": "sDrive20d M Sport",
+     "variantSlug": "sdrive20d-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "20.68 kmpl",
+     "variantPrice": "42.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/648.json"
+    },
+    {
+     "id": 649,
+     "variantName": "xDrive20d M Sport",
+     "variantSlug": "xdrive20d-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "20.68 kmpl",
+     "variantPrice": "45.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/649.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 87,
+   "modelName": "X3",
+   "modelSlug": "x3",
+   "exShowroomPrice": "68.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 534,
+     "colorName": "Mineral White",
+     "hex": "CECDCB"
+    },
+    {
+     "id": 535,
+     "colorName": "Sophisto Grey",
+     "hex": "A3ACAE"
+    },
+    {
+     "id": 536,
+     "colorName": "Black Sapphire",
+     "hex": "0B0D0A"
+    },
+    {
+     "id": 537,
+     "colorName": "Phytonic Blue",
+     "hex": "1B2E4C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 650,
+     "variantName": "xDrive 20d xLine",
+     "variantSlug": "xdrive-20d-xline",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "16.4 kmpl",
+     "variantPrice": "55.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/650.json"
+    },
+    {
+     "id": 651,
+     "variantName": "xDrive 30i Luxury Line",
+     "variantSlug": "xdrive-30i-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "13.32 kmpl",
+     "variantPrice": "58.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/651.json"
+    },
+    {
+     "id": 652,
+     "variantName": "xDrive 20d Luxury Line",
+     "variantSlug": "xdrive-20d-luxury-line",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "16.4 kmpl",
+     "variantPrice": "58.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/652.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 403,
+   "modelName": "X3 M40i",
+   "modelSlug": "x3-m40i",
+   "exShowroomPrice": "87.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x3-m40i/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x3-m40i/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x3-m40i/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3063,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "101410"
+    },
+    {
+     "id": 3064,
+     "colorName": "Brooklyn Grey Metallic",
+     "hex": "A0A9A8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2130,
+     "variantName": "xDrive",
+     "variantSlug": "xdrive",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "10.49 kmpl",
+     "variantPrice": "87.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2130.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 93,
+   "modelName": "X4",
+   "modelSlug": "x4",
+   "exShowroomPrice": "96.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x4/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x4/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x4/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 594,
+     "colorName": "Alpine White",
+     "hex": "E3E1E4"
+    },
+    {
+     "id": 595,
+     "colorName": "Flamenco Red Brilliant Effect Metallic",
+     "hex": "7D130C"
+    },
+    {
+     "id": 596,
+     "colorName": "Carbon Black Metallic",
+     "hex": "02081B"
+    },
+    {
+     "id": 597,
+     "colorName": "Phytonic Blue Metallic",
+     "hex": "173372"
+    }
+   ],
+   "variants": [
+    {
+     "id": 653,
+     "variantName": "xDrive20d M Sport X",
+     "variantSlug": "xdrive20d-m-sport-x",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1995 cc",
+     "mileage": "16.4 kmpl",
+     "variantPrice": "60.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/653.json"
+    },
+    {
+     "id": 654,
+     "variantName": "xDrive30i M Sport X",
+     "variantSlug": "xdrive30i-m-sport-x",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "13.32 kmpl",
+     "variantPrice": "63.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/654.json"
+    },
+    {
+     "id": 655,
+     "variantName": "xDrive30d M Sport X",
+     "variantSlug": "xdrive30d-m-sport-x",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "",
+     "variantPrice": "65.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/655.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 90,
+   "modelName": "X5",
+   "modelSlug": "x5",
+   "exShowroomPrice": "97.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x5/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x5/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x5/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 567,
+     "colorName": "Alpine White",
+     "hex": "CECDCB"
+    },
+    {
+     "id": 568,
+     "colorName": "Black Sapphire",
+     "hex": "101410"
+    },
+    {
+     "id": 569,
+     "colorName": "Impherial Blue Brilliant Effect",
+     "hex": "142030"
+    },
+    {
+     "id": 570,
+     "colorName": "Sparkling Brown",
+     "hex": "312821"
+    },
+    {
+     "id": 571,
+     "colorName": "Space Grey",
+     "hex": "A3ACAE"
+    },
+    {
+     "id": 572,
+     "colorName": "Carbon Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 656,
+     "variantName": "xDrive 30d Edition X",
+     "variantSlug": "xdrive-30d-edition-x",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "15.97 kmpl",
+     "variantPrice": "69.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/656.json"
+    },
+    {
+     "id": 657,
+     "variantName": "xDrive30d Pure Experience (5 Seater)",
+     "variantSlug": "xdrive30d-pure-experience-5-seater",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "15.97 kmpl",
+     "variantPrice": "77.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/657.json"
+    },
+    {
+     "id": 658,
+     "variantName": "xDrive 30d M Sport",
+     "variantSlug": "xdrive-30d-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "15.97 kmpl",
+     "variantPrice": "82.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/658.json"
+    },
+    {
+     "id": 659,
+     "variantName": "M",
+     "variantSlug": "m",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4395 cc",
+     "mileage": "15.97 kmpl",
+     "variantPrice": "1.77Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/659.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 290,
+   "modelName": "X5 M",
+   "modelSlug": "x5-m",
+   "exShowroomPrice": "1.95Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x5-m/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x5-m/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x5-m/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2245,
+     "colorName": "Alpine White",
+     "hex": "f0f0f0"
+    },
+    {
+     "id": 2246,
+     "colorName": "Carbon Black Metallic",
+     "hex": "141821"
+    },
+    {
+     "id": 2247,
+     "colorName": "Black Sapphire Metallic",
+     "hex": "181818"
+    },
+    {
+     "id": 2248,
+     "colorName": "Mineral White Metallic",
+     "hex": "e6e5e3"
+    },
+    {
+     "id": 2249,
+     "colorName": "Marina Bay Blue Metallic",
+     "hex": "1b2d6f"
+    },
+    {
+     "id": 2250,
+     "colorName": "Donington Grey Metallic",
+     "hex": "7f7c75"
+    },
+    {
+     "id": 2251,
+     "colorName": "Manhattan Metallic",
+     "hex": "514e3f"
+    },
+    {
+     "id": 2252,
+     "colorName": "Toronto Red Metallic",
+     "hex": "ab1105"
+    },
+    {
+     "id": 2253,
+     "colorName": "Tanzanite Blue Metallic",
+     "hex": "102135"
+    },
+    {
+     "id": 2254,
+     "colorName": "Ametrine Metallic",
+     "hex": "311a1c"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1456,
+     "variantName": "X5 M Competition",
+     "variantSlug": "x5-m-competition",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4395 cc",
+     "mileage": "8.29 kmpl",
+     "variantPrice": "1.95Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1456.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 92,
+   "modelName": "X6",
+   "modelSlug": "x6",
+   "exShowroomPrice": "92.21L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x6/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x6/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x6/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 579,
+     "colorName": "Alpine White",
+     "hex": "CBCAC8"
+    },
+    {
+     "id": 580,
+     "colorName": "Carbon Black",
+     "hex": "101410"
+    },
+    {
+     "id": 581,
+     "colorName": "Mineral White",
+     "hex": "ababab"
+    },
+    {
+     "id": 582,
+     "colorName": "Flamenco Red Brillant Effect",
+     "hex": "650b07"
+    },
+    {
+     "id": 583,
+     "colorName": "Space Grey",
+     "hex": "A3ACAE"
+    },
+    {
+     "id": 584,
+     "colorName": "Black",
+     "hex": "0A0808"
+    },
+    {
+     "id": 585,
+     "colorName": "Black Sapphire",
+     "hex": "0B0D0A"
+    },
+    {
+     "id": 586,
+     "colorName": "Glacier Silver",
+     "hex": "A8ACB2"
+    },
+    {
+     "id": 587,
+     "colorName": "Sparkling Storm Brilliant Effect",
+     "hex": "2F2718"
+    },
+    {
+     "id": 588,
+     "colorName": "Atlas Ceder",
+     "hex": "756F62"
+    },
+    {
+     "id": 589,
+     "colorName": "Sophisto Grey Brilliant Effect",
+     "hex": "31353B"
+    },
+    {
+     "id": 590,
+     "colorName": "Pearl Silver metallic",
+     "hex": "A5ADB1"
+    },
+    {
+     "id": 591,
+     "colorName": "Pyrite Brown metallic",
+     "hex": "44301B"
+    },
+    {
+     "id": 592,
+     "colorName": "Ruby Black metallic",
+     "hex": "2A1D1A"
+    },
+    {
+     "id": 593,
+     "colorName": "Azurite Black metallic",
+     "hex": "07233C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 660,
+     "variantName": "35i M Sport",
+     "variantSlug": "35i-m-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2979 cc",
+     "mileage": "10.88 kmpl",
+     "variantPrice": "92.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/660.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 239,
+   "modelName": "X7",
+   "modelSlug": "x7",
+   "exShowroomPrice": "1.30Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x7/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x7/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/x7/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1874,
+     "colorName": "Alpine White",
+     "hex": "ECECEC"
+    },
+    {
+     "id": 1875,
+     "colorName": "Black Sapphire",
+     "hex": "191919"
+    },
+    {
+     "id": 1876,
+     "colorName": "Mineral White",
+     "hex": "E1E0DE"
+    },
+    {
+     "id": 1877,
+     "colorName": "Vermont Bronze",
+     "hex": "3C2A1E"
+    },
+    {
+     "id": 1878,
+     "colorName": "Arctic Grey Brilliant Effect",
+     "hex": "2E3236"
+    },
+    {
+     "id": 1879,
+     "colorName": "Phytonic Blue",
+     "hex": "253D57"
+    },
+    {
+     "id": 1880,
+     "colorName": "Sophisto Grey Brilliant effect",
+     "hex": "2F3034"
+    },
+    {
+     "id": 1881,
+     "colorName": "Manhattan metallic",
+     "hex": "494637"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1199,
+     "variantName": "xDrive 40i",
+     "variantSlug": "xdrive-40i",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "",
+     "variantPrice": "98.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1199.json"
+    },
+    {
+     "id": 1200,
+     "variantName": "xDrive30d DPE Signature",
+     "variantSlug": "xdrive30d-dpe-signature",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2993 cc",
+     "mileage": "13.38 kmpl",
+     "variantPrice": "98.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1200.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 350,
+   "modelName": "XM",
+   "modelSlug": "xm",
+   "exShowroomPrice": "2.60Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/xm/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/xm/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/xm/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2658,
+     "colorName": " Black Sapphire metallic ",
+     "hex": "0B0B0B"
+    },
+    {
+     "id": 2659,
+     "colorName": "Mineral White metallic",
+     "hex": "E4E3E1"
+    },
+    {
+     "id": 2660,
+     "colorName": "Cape York Green metallic",
+     "hex": "314039"
+    },
+    {
+     "id": 2661,
+     "colorName": "Dravit Grey metallic ",
+     "hex": "3B3A3F"
+    },
+    {
+     "id": 2662,
+     "colorName": "M Carbon Black metallic",
+     "hex": "0B0C11"
+    },
+    {
+     "id": 2663,
+     "colorName": " M Marina Bay Blue metallic",
+     "hex": "182A6C"
+    },
+    {
+     "id": 2664,
+     "colorName": "M Toronto Red metallic",
+     "hex": "AD1307"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1739,
+     "variantName": "Plug-in Hybrid",
+     "variantSlug": "plug-in-hybrid",
+     "transmissionType": "Automatic",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "4395 cc",
+     "mileage": "61.9 kmpl",
+     "variantPrice": "2.60Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1739.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 400,
+   "modelName": "Z4",
+   "modelSlug": "z4",
+   "exShowroomPrice": "90.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/z4/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/z4/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/bmw/z4/02.png"
+   ],
+   "colors": [
+    {
+     "id": 3047,
+     "colorName": "Alpine White",
+     "hex": "e4e4e4"
+    },
+    {
+     "id": 3048,
+     "colorName": "Black Sapphire metallic",
+     "hex": "222222"
+    },
+    {
+     "id": 3049,
+     "colorName": "M Portimao Blau metallic ",
+     "hex": "526aa8"
+    },
+    {
+     "id": 3050,
+     "colorName": "San francisco red metallic",
+     "hex": "9b2a27"
+    },
+    {
+     "id": 3051,
+     "colorName": "Skyscraper grey metallic",
+     "hex": "9ea2a1"
+    },
+    {
+     "id": 3052,
+     "colorName": "Thundernight metallic",
+     "hex": "623e73"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2131,
+     "variantName": "M 40i",
+     "variantSlug": "m-40i",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2998 cc",
+     "mileage": "12.09 kmpl",
+     "variantPrice": "90.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2131.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

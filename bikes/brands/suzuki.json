@@ -1,0 +1,1133 @@
+{
+ "id": 6,
+ "brandName": "Suzuki",
+ "brandSlug": "suzuki",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/suzuki.jpg",
+ "modelCount": 23,
+ "models": [
+  {
+   "id": 66,
+   "modelName": "Suzuki Access 125",
+   "modelSlug": "suzuki-access-125",
+   "exShowroomPrice": "58.34K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-access-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-access-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-access-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 290,
+     "colorName": "Glass Sparkle Black",
+     "hex": "151515"
+    },
+    {
+     "id": 291,
+     "colorName": "Candy Sonoma Red",
+     "hex": "6A1C18"
+    },
+    {
+     "id": 292,
+     "colorName": "Pearl Suzuki Deep Blue No.2",
+     "hex": "1C266E"
+    },
+    {
+     "id": 293,
+     "colorName": "Pearl Mirage White",
+     "hex": "F1F0F0"
+    },
+    {
+     "id": 294,
+     "colorName": "Metallic Fibroin Grey",
+     "hex": "909193"
+    },
+    {
+     "id": 295,
+     "colorName": "White",
+     "hex": "DEE0DF"
+    },
+    {
+     "id": 296,
+     "colorName": "Metallic Sonic Silver",
+     "hex": "D4D6D6"
+    },
+    {
+     "id": 297,
+     "colorName": "Matte Black",
+     "hex": "1B1912"
+    }
+   ],
+   "variants": [
+    {
+     "id": 541,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "53 kmpl",
+     "variantPrice": "58.31K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/541.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 69,
+   "modelName": "Suzuki Burgman Street 125",
+   "modelSlug": "suzuki-burgman-street-125",
+   "exShowroomPrice": "70.88K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-burgman-street-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-burgman-street-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-burgman-street-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 310,
+     "colorName": "Pearl Mirage White",
+     "hex": "CECFCA"
+    },
+    {
+     "id": 311,
+     "colorName": "Matte Fibroin Grey",
+     "hex": "4E4E4C"
+    },
+    {
+     "id": 312,
+     "colorName": "Glass Sparkle Black",
+     "hex": "1C1B1B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 542,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124 cc",
+     "mileage": "",
+     "variantPrice": "70.88K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/542.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 77,
+   "modelName": "Suzuki DR-Z50",
+   "modelSlug": "suzuki-dr-z50",
+   "exShowroomPrice": "2.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-dr-z50/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-dr-z50/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-dr-z50/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 334,
+     "colorName": "Championship Yellow No.2",
+     "hex": "FEED01"
+    }
+   ],
+   "variants": [
+    {
+     "id": 543,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "49 cc",
+     "mileage": "",
+     "variantPrice": "2.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/543.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 67,
+   "modelName": "Suzuki Gixxer",
+   "modelSlug": "suzuki-gixxer",
+   "exShowroomPrice": "82.61K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 298,
+     "colorName": "Glass Sparkle Black",
+     "hex": "000000"
+    },
+    {
+     "id": 299,
+     "colorName": "Metallic Triton Blue",
+     "hex": "0087C1"
+    },
+    {
+     "id": 300,
+     "colorName": "Pearl Mira Red/Glass Sparkel Black",
+     "hex": "E21F26"
+    },
+    {
+     "id": 301,
+     "colorName": "Orange Black",
+     "hex": "C90511/0B0B0B"
+    },
+    {
+     "id": 302,
+     "colorName": "Candy Sonoma Red Metallic and Sonic Silver",
+     "hex": "7B0F1E/DDDDDD"
+    },
+    {
+     "id": 303,
+     "colorName": "Black and Golden",
+     "hex": "454547/D09840"
+    }
+   ],
+   "variants": [
+    {
+     "id": 544,
+     "variantName": "SP Rear Disc",
+     "variantSlug": "sp-rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "54 kmpl",
+     "variantPrice": "82.61K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/544.json"
+    },
+    {
+     "id": 545,
+     "variantName": "Dual Tone Rear Disc",
+     "variantSlug": "dual-tone-rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "54 kmpl",
+     "variantPrice": "82.81K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/545.json"
+    },
+    {
+     "id": 546,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "54 kmpl",
+     "variantPrice": "90.61K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/546.json"
+    },
+    {
+     "id": 547,
+     "variantName": "SP ABS",
+     "variantSlug": "sp-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "54 kmpl",
+     "variantPrice": "90.61K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/547.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 358,
+   "modelName": "Suzuki Gixxer [2019]",
+   "modelSlug": "suzuki-gixxer-2019",
+   "exShowroomPrice": "1.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1178,
+     "colorName": "Sparkle Black",
+     "hex": "080808"
+    },
+    {
+     "id": 1179,
+     "colorName": "Metallic Sonic Silver",
+     "hex": "D4D4D4"
+    },
+    {
+     "id": 1180,
+     "colorName": "Metallic Triton Blue",
+     "hex": "002D7B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 621,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "",
+     "variantPrice": "1.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/621.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 416,
+   "modelName": "Suzuki Gixxer 250",
+   "modelSlug": "suzuki-gixxer-250",
+   "exShowroomPrice": "1.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-250/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1340,
+     "colorName": "Metallic Matte Silver / Metallic Matte Black",
+     "hex": "ACACAC/535353"
+    },
+    {
+     "id": 1341,
+     "colorName": "Metallic Matte Black",
+     "hex": "313131"
+    }
+   ],
+   "variants": [
+    {
+     "id": 717,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/717.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 68,
+   "modelName": "Suzuki Gixxer SF",
+   "modelSlug": "suzuki-gixxer-sf",
+   "exShowroomPrice": "91.92K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 304,
+     "colorName": "Metallic Triton Blue",
+     "hex": "005CA2"
+    },
+    {
+     "id": 305,
+     "colorName": "Matt Fibroin Grey / Glass Sparkle Black",
+     "hex": "656567/020202"
+    },
+    {
+     "id": 306,
+     "colorName": "Pearl Mirage Red",
+     "hex": "A5122A"
+    },
+    {
+     "id": 307,
+     "colorName": "Glass Sparkle Black/Metallic Mat Black",
+     "hex": "000000"
+    },
+    {
+     "id": 308,
+     "colorName": "Candy Sonoma Red Metallic and Sonic Silver",
+     "hex": "AB2029/E0E0E0"
+    },
+    {
+     "id": 309,
+     "colorName": "Black and Golden",
+     "hex": "181818/D09840"
+    }
+   ],
+   "variants": [
+    {
+     "id": 548,
+     "variantName": "Rear Disc",
+     "variantSlug": "rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "91.92K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/548.json"
+    },
+    {
+     "id": 549,
+     "variantName": "SP Rear Disc",
+     "variantSlug": "sp-rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "91.92K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/549.json"
+    },
+    {
+     "id": 550,
+     "variantName": "Special MOTOGP Edition Rear Disc",
+     "variantSlug": "special-motogp-edition-rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "91.92K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/550.json"
+    },
+    {
+     "id": 551,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "99.34K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/551.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 344,
+   "modelName": "Suzuki Gixxer SF [2019]",
+   "modelSlug": "suzuki-gixxer-sf-2019",
+   "exShowroomPrice": "1.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1139,
+     "colorName": "Glass Sparkle Black",
+     "hex": "0B0B0C"
+    },
+    {
+     "id": 1140,
+     "colorName": "Metallic Sonic Silver",
+     "hex": "BDBDBD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 601,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "",
+     "variantPrice": "1.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/601.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 345,
+   "modelName": "Suzuki Gixxer SF 250",
+   "modelSlug": "suzuki-gixxer-sf-250",
+   "exShowroomPrice": "1.71L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-250/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1141,
+     "colorName": "Metallic Matte Platinum Silver",
+     "hex": "C1C1C1"
+    },
+    {
+     "id": 1142,
+     "colorName": "Metallic Matte Black",
+     "hex": "2D2D2D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 600,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "38.5 kmpl",
+     "variantPrice": "1.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/600.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 72,
+   "modelName": "Suzuki Gixxer SF Fi",
+   "modelSlug": "suzuki-gixxer-sf-fi",
+   "exShowroomPrice": "1.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-fi/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-fi/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gixxer-sf-fi/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 318,
+     "colorName": "Metallic Triton Blue",
+     "hex": "005CA2"
+    },
+    {
+     "id": 319,
+     "colorName": "Glass Sparkle Black/Metallic Mat Black",
+     "hex": "000000"
+    },
+    {
+     "id": 320,
+     "colorName": "Orange Black",
+     "hex": "DF091F/141415"
+    },
+    {
+     "id": 321,
+     "colorName": "Black and Golden",
+     "hex": "181818/CF9549"
+    }
+   ],
+   "variants": [
+    {
+     "id": 552,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/552.json"
+    },
+    {
+     "id": 553,
+     "variantName": "SP ABS",
+     "variantSlug": "sp-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "48 kmpl",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/553.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 78,
+   "modelName": "Suzuki GSX-R1000",
+   "modelSlug": "suzuki-gsx-r1000",
+   "exShowroomPrice": "19.86L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-r1000/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-r1000/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-r1000/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 335,
+     "colorName": "Metallic Triton Blue",
+     "hex": "0880CE"
+    },
+    {
+     "id": 336,
+     "colorName": "Metallic Mat Black",
+     "hex": "13171A"
+    },
+    {
+     "id": 337,
+     "colorName": "Glass Sparkle Black",
+     "hex": "010303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 554,
+     "variantName": "R",
+     "variantSlug": "r",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999.8 cc",
+     "mileage": "",
+     "variantPrice": "19.86L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/554.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 81,
+   "modelName": "Suzuki GSX-S1000",
+   "modelSlug": "suzuki-gsx-s1000",
+   "exShowroomPrice": "12.34L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s1000/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s1000/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s1000/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 342,
+     "colorName": "Metallic Triton Blue",
+     "hex": "297DC5"
+    },
+    {
+     "id": 343,
+     "colorName": "Glass Sparkle Black / Candy Daring Red",
+     "hex": "101E1E/7D1A1F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 555,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "14 kmpl",
+     "variantPrice": "12.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/555.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 80,
+   "modelName": "Suzuki GSX-S1000F",
+   "modelSlug": "suzuki-gsx-s1000f",
+   "exShowroomPrice": "12.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s1000f/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s1000f/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s1000f/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 340,
+     "colorName": "Metallic Triton Blue",
+     "hex": "297DC5"
+    },
+    {
+     "id": 341,
+     "colorName": "Glass Sparkle Black / Candy Daring Red",
+     "hex": "151D1F/831820"
+    }
+   ],
+   "variants": [
+    {
+     "id": 556,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "18 kmpl",
+     "variantPrice": "12.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/556.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 75,
+   "modelName": "Suzuki GSX-S750",
+   "modelSlug": "suzuki-gsx-s750",
+   "exShowroomPrice": "7.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s750/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s750/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-gsx-s750/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 329,
+     "colorName": "Blue",
+     "hex": "0162AD"
+    },
+    {
+     "id": 330,
+     "colorName": "Red",
+     "hex": "C21315"
+    }
+   ],
+   "variants": [
+    {
+     "id": 557,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "749 cc",
+     "mileage": "",
+     "variantPrice": "7.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/557.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 70,
+   "modelName": "Suzuki Hayabusa [2019]",
+   "modelSlug": "suzuki-hayabusa-2019",
+   "exShowroomPrice": "13.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-hayabusa-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-hayabusa-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-hayabusa-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 313,
+     "colorName": "Glass Sparkle Black",
+     "hex": "000000"
+    },
+    {
+     "id": 314,
+     "colorName": "Metallic Oort Gray",
+     "hex": "B9B5B2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 558,
+     "variantName": "2019 Edition",
+     "variantSlug": "2019-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,340 cc",
+     "mileage": "11 kmpl",
+     "variantPrice": "13.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/558.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 76,
+   "modelName": "Suzuki Hayate EP",
+   "modelSlug": "suzuki-hayate-ep",
+   "exShowroomPrice": "54.60K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-hayate-ep/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-hayate-ep/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-hayate-ep/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 331,
+     "colorName": "Pearl Mira Red",
+     "hex": "D80F15"
+    },
+    {
+     "id": 332,
+     "colorName": "Metallic Oort Grey",
+     "hex": "E4E4E4"
+    },
+    {
+     "id": 333,
+     "colorName": "Glass Sparkle Black",
+     "hex": "090303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 559,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "60 kmpl",
+     "variantPrice": "54.60K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/559.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 71,
+   "modelName": "Suzuki Intruder 150",
+   "modelSlug": "suzuki-intruder-150",
+   "exShowroomPrice": "1.03L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-intruder-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-intruder-150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-intruder-150/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 315,
+     "colorName": "Black",
+     "hex": "222222"
+    },
+    {
+     "id": 316,
+     "colorName": "Grey",
+     "hex": "898989"
+    },
+    {
+     "id": 317,
+     "colorName": "Grey and Red",
+     "hex": "777777/3F1213"
+    }
+   ],
+   "variants": [
+    {
+     "id": 560,
+     "variantName": "SP",
+     "variantSlug": "sp",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "44 kmpl",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/560.json"
+    },
+    {
+     "id": 561,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "44 kmpl",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/561.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 74,
+   "modelName": "Suzuki Intruder 150 Fi",
+   "modelSlug": "suzuki-intruder-150-fi",
+   "exShowroomPrice": "1.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-intruder-150-fi/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-intruder-150-fi/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-intruder-150-fi/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 325,
+     "colorName": "Metallic Gray / Metallic Matte Black",
+     "hex": "A8A9AD"
+    },
+    {
+     "id": 326,
+     "colorName": "Glass Sparkle Black/Metallic Matte Titanium Silver",
+     "hex": "232323"
+    },
+    {
+     "id": 327,
+     "colorName": "Grey and Red",
+     "hex": "777777/880F16"
+    },
+    {
+     "id": 328,
+     "colorName": "Metallic Matte Titanium Silver",
+     "hex": "5F514A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 562,
+     "variantName": "SP",
+     "variantSlug": "sp",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "",
+     "variantPrice": "1.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/562.json"
+    },
+    {
+     "id": 563,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "154.9 cc",
+     "mileage": "",
+     "variantPrice": "1.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/563.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 73,
+   "modelName": "Suzuki Let's",
+   "modelSlug": "suzuki-lets",
+   "exShowroomPrice": "50.91K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-lets/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-lets/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-lets/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 322,
+     "colorName": "Orange / Matte Black",
+     "hex": "D0021B/3D4142"
+    },
+    {
+     "id": 323,
+     "colorName": "Glass Sparkle Black",
+     "hex": "7D7C81/3D4142"
+    },
+    {
+     "id": 324,
+     "colorName": "Royal Blue / Matte Black",
+     "hex": "00367C/3D4142"
+    }
+   ],
+   "variants": [
+    {
+     "id": 564,
+     "variantName": "Dual Tone",
+     "variantSlug": "dual-tone",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "112 cc",
+     "mileage": "63 kmpl",
+     "variantPrice": "50.91K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/564.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 84,
+   "modelName": "Suzuki RM-Z250",
+   "modelSlug": "suzuki-rm-z250",
+   "exShowroomPrice": "7.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-rm-z250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-rm-z250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-rm-z250/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 347,
+     "colorName": "Yellow",
+     "hex": "EACD20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 565,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "7.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/565.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 82,
+   "modelName": "Suzuki RM-Z450",
+   "modelSlug": "suzuki-rm-z450",
+   "exShowroomPrice": "8.37L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-rm-z450/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-rm-z450/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-rm-z450/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 344,
+     "colorName": "Yellow",
+     "hex": "FDE62E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 566,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "449 cc",
+     "mileage": "",
+     "variantPrice": "8.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/566.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 83,
+   "modelName": "Suzuki V-Strom 1000",
+   "modelSlug": "suzuki-v-strom-1000",
+   "exShowroomPrice": "13.54L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-v-strom-1000/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-v-strom-1000/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-v-strom-1000/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 345,
+     "colorName": "Candy Daring Red",
+     "hex": "951E20"
+    },
+    {
+     "id": 346,
+     "colorName": "Metallic Matte Fibroin Grey",
+     "hex": "74746F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 567,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,037 cc",
+     "mileage": "15 kmpl",
+     "variantPrice": "13.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/567.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 79,
+   "modelName": "Suzuki V-Strom 650 XT [2019]",
+   "modelSlug": "suzuki-v-strom-650-xt-2019",
+   "exShowroomPrice": "7.52L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-v-strom-650-xt-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-v-strom-650-xt-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/suzuki/suzuki-v-strom-650-xt-2019/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 338,
+     "colorName": "Champion Yellow",
+     "hex": "EDD93D"
+    },
+    {
+     "id": 339,
+     "colorName": "Pearl White Glacier",
+     "hex": "D6DAE2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 568,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "645 cc",
+     "mileage": "",
+     "variantPrice": "7.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/568.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

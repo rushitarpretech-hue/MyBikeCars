@@ -1,0 +1,79 @@
+{
+ "id": 41,
+ "brandName": "Husqvarna",
+ "brandSlug": "husqvarna",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/husqvarna.jpg",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 419,
+   "modelName": "Husqvarna Svartpilen 250",
+   "modelSlug": "husqvarna-svartpilen-250",
+   "exShowroomPrice": "1.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/husqvarna/husqvarna-svartpilen-250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/husqvarna/husqvarna-svartpilen-250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/husqvarna/husqvarna-svartpilen-250/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1344,
+     "colorName": "Grey",
+     "hex": "838383"
+    }
+   ],
+   "variants": [
+    {
+     "id": 719,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "248.76 cc",
+     "mileage": "",
+     "variantPrice": "1.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/719.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 418,
+   "modelName": "Husqvarna Vitpilen 250",
+   "modelSlug": "husqvarna-vitpilen-250",
+   "exShowroomPrice": "1.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/husqvarna/husqvarna-vitpilen-250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/husqvarna/husqvarna-vitpilen-250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/husqvarna/husqvarna-vitpilen-250/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1343,
+     "colorName": "White",
+     "hex": "E1E1E1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 720,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "248.76 cc",
+     "mileage": "",
+     "variantPrice": "1.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/720.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

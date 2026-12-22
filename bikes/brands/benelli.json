@@ -1,0 +1,374 @@
+{
+ "id": 19,
+ "brandName": "Benelli",
+ "brandSlug": "benelli",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/benelli.jpg",
+ "modelCount": 8,
+ "models": [
+  {
+   "id": 249,
+   "modelName": "Benelli 302R",
+   "modelSlug": "benelli-302r",
+   "exShowroomPrice": "3.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-302r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-302r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-302r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 941,
+     "colorName": "Red Nero",
+     "hex": "202024/DA3138"
+    },
+    {
+     "id": 942,
+     "colorName": "Silver Verde",
+     "hex": "DEDEDE/3CBB69"
+    },
+    {
+     "id": 943,
+     "colorName": "White Rosso",
+     "hex": "D4D5D0/DF3A40"
+    }
+   ],
+   "variants": [
+    {
+     "id": 300,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "300 cc",
+     "mileage": "25 kmpl",
+     "variantPrice": "3.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/300.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 410,
+   "modelName": "Benelli Imperiale 400",
+   "modelSlug": "benelli-imperiale-400",
+   "exShowroomPrice": "1.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-imperiale-400/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-imperiale-400/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-imperiale-400/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1322,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1323,
+     "colorName": "Red",
+     "hex": "641F22"
+    },
+    {
+     "id": 1324,
+     "colorName": "Silver",
+     "hex": "DADDE5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 708,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "374 cc",
+     "mileage": "",
+     "variantPrice": "1.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/708.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 412,
+   "modelName": "Benelli Leoncino",
+   "modelSlug": "benelli-leoncino",
+   "exShowroomPrice": "4.79L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-leoncino/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-leoncino/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-leoncino/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1329,
+     "colorName": "Leoncino Red",
+     "hex": "A11D2A"
+    },
+    {
+     "id": 1330,
+     "colorName": "Steel Gray",
+     "hex": "A0A0A0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 709,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "500 cc",
+     "mileage": "",
+     "variantPrice": "4.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/709.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 411,
+   "modelName": "Benelli Leoncino 250",
+   "modelSlug": "benelli-leoncino-250",
+   "exShowroomPrice": "2.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-leoncino-250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-leoncino-250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-leoncino-250/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1325,
+     "colorName": "Red",
+     "hex": "B1373E"
+    },
+    {
+     "id": 1326,
+     "colorName": "White",
+     "hex": "C9C9C7"
+    },
+    {
+     "id": 1327,
+     "colorName": "Gray",
+     "hex": "9E9DA3"
+    },
+    {
+     "id": 1328,
+     "colorName": "Brown",
+     "hex": "5E5653"
+    }
+   ],
+   "variants": [
+    {
+     "id": 710,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "2.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/710.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 248,
+   "modelName": "Benelli TNT 300",
+   "modelSlug": "benelli-tnt-300",
+   "exShowroomPrice": "3.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-tnt-300/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-tnt-300/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-tnt-300/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 937,
+     "colorName": "Rosso",
+     "hex": "EB3A42"
+    },
+    {
+     "id": 938,
+     "colorName": "Verde",
+     "hex": "18AB53"
+    },
+    {
+     "id": 939,
+     "colorName": "Nero",
+     "hex": "373538"
+    },
+    {
+     "id": 940,
+     "colorName": "Bianco",
+     "hex": "FFFEFD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 301,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "300 cc",
+     "mileage": "25 kmpl",
+     "variantPrice": "3.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/301.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 247,
+   "modelName": "Benelli TNT600i",
+   "modelSlug": "benelli-tnt600i",
+   "exShowroomPrice": "6.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-tnt600i/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-tnt600i/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-tnt600i/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 934,
+     "colorName": "Rosso",
+     "hex": "EB3A42"
+    },
+    {
+     "id": 935,
+     "colorName": "Bianco",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 936,
+     "colorName": "Nero",
+     "hex": "363435"
+    }
+   ],
+   "variants": [
+    {
+     "id": 302,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "600 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "6.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/302.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 250,
+   "modelName": "Benelli TRK 502",
+   "modelSlug": "benelli-trk-502",
+   "exShowroomPrice": "5.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-trk-502/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-trk-502/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-trk-502/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 944,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 945,
+     "colorName": "Red",
+     "hex": "8A0F14"
+    },
+    {
+     "id": 946,
+     "colorName": "Grey",
+     "hex": "615D5A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 303,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "500 cc",
+     "mileage": "",
+     "variantPrice": "5.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/303.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 251,
+   "modelName": "Benelli TRK 502X",
+   "modelSlug": "benelli-trk-502x",
+   "exShowroomPrice": "5.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-trk-502x/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-trk-502x/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benelli/benelli-trk-502x/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 947,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 948,
+     "colorName": "Red",
+     "hex": "8A0F14"
+    },
+    {
+     "id": 949,
+     "colorName": "Grey",
+     "hex": "615D5A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 304,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "500 cc",
+     "mileage": "",
+     "variantPrice": "5.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/304.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

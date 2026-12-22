@@ -1,0 +1,951 @@
+{
+ "id": 29,
+ "brandName": "Aston Martin",
+ "brandSlug": "aston-martin",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/aston-martin.png",
+ "modelCount": 8,
+ "models": [
+  {
+   "id": 210,
+   "modelName": "DB11",
+   "modelSlug": "db11",
+   "exShowroomPrice": "3.29Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/db11/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/db11/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/db11/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1592,
+     "colorName": "Magnetic Silver",
+     "hex": "626968"
+    },
+    {
+     "id": 1593,
+     "colorName": "Frosted Glass Blue",
+     "hex": "98BFD8"
+    },
+    {
+     "id": 1594,
+     "colorName": "Ultramarine Blue",
+     "hex": "2B3D54"
+    },
+    {
+     "id": 1595,
+     "colorName": "Lightning Silver",
+     "hex": "AAB6B5"
+    },
+    {
+     "id": 1596,
+     "colorName": "Cinnabar Orange",
+     "hex": "D3652D"
+    },
+    {
+     "id": 1597,
+     "colorName": "Arden Green",
+     "hex": "656755"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1101,
+     "variantName": "Evolution",
+     "variantSlug": "evolution",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5198 cc",
+     "mileage": "",
+     "variantPrice": "4.05Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1101.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 405,
+   "modelName": "DB12",
+   "modelSlug": "db12",
+   "exShowroomPrice": "4.59Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/db12/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/db12/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/db12/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3079,
+     "colorName": "Jet Black",
+     "hex": "2b2b2b"
+    },
+    {
+     "id": 3080,
+     "colorName": "China Grey",
+     "hex": "5d5b5c"
+    },
+    {
+     "id": 3081,
+     "colorName": "Onyx Black Metallic",
+     "hex": "5e5e5e"
+    },
+    {
+     "id": 3082,
+     "colorName": "Xenon Grey Metallic",
+     "hex": "65696a"
+    },
+    {
+     "id": 3083,
+     "colorName": "Magnetic Silver Metallic",
+     "hex": "9a9c9b"
+    },
+    {
+     "id": 3084,
+     "colorName": "Titanium Grey Metallic",
+     "hex": "59574a"
+    },
+    {
+     "id": 3085,
+     "colorName": "Ultramarine Black Metallic",
+     "hex": "17232f"
+    },
+    {
+     "id": 3086,
+     "colorName": "Plasma Blue",
+     "hex": "3e6081"
+    },
+    {
+     "id": 3087,
+     "colorName": "Quasar Blue Metallic",
+     "hex": "004e74"
+    },
+    {
+     "id": 3088,
+     "colorName": "Concours Blue",
+     "hex": "768393"
+    },
+    {
+     "id": 3089,
+     "colorName": "Storm Purple",
+     "hex": "663e61"
+    },
+    {
+     "id": 3090,
+     "colorName": "Minotaur Green Metallic",
+     "hex": "3c4032"
+    },
+    {
+     "id": 3091,
+     "colorName": "Volcano Red Metallic",
+     "hex": "92494d"
+    },
+    {
+     "id": 3092,
+     "colorName": "Liquid Crimson",
+     "hex": "4e2e2f"
+    },
+    {
+     "id": 3093,
+     "colorName": "Magneto Bronze",
+     "hex": "594940"
+    },
+    {
+     "id": 3094,
+     "colorName": "Magnetic Silver",
+     "hex": "5b5d5c"
+    },
+    {
+     "id": 3095,
+     "colorName": "Lightning Silver",
+     "hex": "9d9ea0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2132,
+     "variantName": "4.0-litre",
+     "variantSlug": "40-litre",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5198 cc",
+     "mileage": "kmpl",
+     "variantPrice": "4.59Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2132.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 357,
+   "modelName": "DBX",
+   "modelSlug": "dbx",
+   "exShowroomPrice": "3.82Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/dbx/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/dbx/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/dbx/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2709,
+     "colorName": "Jet Black",
+     "hex": "161618"
+    },
+    {
+     "id": 2710,
+     "colorName": "China Grey",
+     "hex": "A0A1B5"
+    },
+    {
+     "id": 2711,
+     "colorName": "Royal indigo",
+     "hex": "2E2F41"
+    },
+    {
+     "id": 2712,
+     "colorName": "Ion Blue",
+     "hex": "253A68"
+    },
+    {
+     "id": 2713,
+     "colorName": "Minotaur Green",
+     "hex": "494834"
+    },
+    {
+     "id": 2714,
+     "colorName": "Divine Red",
+     "hex": "6D3F3C"
+    },
+    {
+     "id": 2715,
+     "colorName": "Cumberland Grey",
+     "hex": "6B6356"
+    },
+    {
+     "id": 2716,
+     "colorName": "Magnetic Silver",
+     "hex": "7C8081"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1752,
+     "variantName": "Twin Turbo",
+     "variantSlug": "twin-turbo",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "10.1 kmpl",
+     "variantPrice": "3.82Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1752.json"
+    },
+    {
+     "id": 1753,
+     "variantName": "707",
+     "variantSlug": "707",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "10.1 kmpl",
+     "variantPrice": "4.63Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1753.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 211,
+   "modelName": "Rapide",
+   "modelSlug": "rapide",
+   "exShowroomPrice": "3.88Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/rapide/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/rapide/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/rapide/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1598,
+     "colorName": "Jet Black",
+     "hex": "241F1C"
+    },
+    {
+     "id": 1599,
+     "colorName": "Midnight Blue",
+     "hex": "4A638B"
+    },
+    {
+     "id": 1600,
+     "colorName": "Silver Fox",
+     "hex": "F3F4EF"
+    },
+    {
+     "id": 1601,
+     "colorName": "Meteorite Silver",
+     "hex": "96918E"
+    },
+    {
+     "id": 1602,
+     "colorName": "China Grey",
+     "hex": "A09B98"
+    },
+    {
+     "id": 1603,
+     "colorName": "Stratus White",
+     "hex": "F8F9F4"
+    },
+    {
+     "id": 1604,
+     "colorName": "Silver Blonde",
+     "hex": "E6E8DD"
+    },
+    {
+     "id": 1605,
+     "colorName": "Mariana Blue",
+     "hex": "2E3062"
+    },
+    {
+     "id": 1606,
+     "colorName": "Appletree Green",
+     "hex": "218543"
+    },
+    {
+     "id": 1607,
+     "colorName": "Selene Bronze",
+     "hex": "5E4831"
+    },
+    {
+     "id": 1608,
+     "colorName": "Onyx Black",
+     "hex": "241F1C"
+    },
+    {
+     "id": 1609,
+     "colorName": "Tungsten Silver",
+     "hex": "99958C"
+    },
+    {
+     "id": 1610,
+     "colorName": "Marron Black",
+     "hex": "1D1A13"
+    },
+    {
+     "id": 1611,
+     "colorName": "Madagascar Orange",
+     "hex": "E8600C"
+    },
+    {
+     "id": 1612,
+     "colorName": "Mako Blue",
+     "hex": "7AA0AD"
+    },
+    {
+     "id": 1613,
+     "colorName": "Cinnabar Orange",
+     "hex": "5E1B13"
+    },
+    {
+     "id": 1614,
+     "colorName": "Volcano Red",
+     "hex": "A81A15"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1102,
+     "variantName": "S V12",
+     "variantSlug": "s-v12",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5935 cc",
+     "mileage": "",
+     "variantPrice": "3.88Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1102.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 212,
+   "modelName": "V12 Vantage",
+   "modelSlug": "v12-vantage",
+   "exShowroomPrice": "3.60Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/v12-vantage/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/v12-vantage/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/v12-vantage/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1615,
+     "colorName": "Jet Black",
+     "hex": "241F1C"
+    },
+    {
+     "id": 1616,
+     "colorName": "Midnight Blue",
+     "hex": "4A638B"
+    },
+    {
+     "id": 1617,
+     "colorName": "Silver Fox",
+     "hex": "F3F4EF"
+    },
+    {
+     "id": 1618,
+     "colorName": "Meteorite Silver",
+     "hex": "96918E"
+    },
+    {
+     "id": 1619,
+     "colorName": "China Grey",
+     "hex": "A09B98"
+    },
+    {
+     "id": 1620,
+     "colorName": "Stratus White",
+     "hex": "F8F9F4"
+    },
+    {
+     "id": 1621,
+     "colorName": "Silver Blonde",
+     "hex": "E6E8DD"
+    },
+    {
+     "id": 1622,
+     "colorName": "Mariana Blue",
+     "hex": "2E3062"
+    },
+    {
+     "id": 1623,
+     "colorName": "Appletree Green",
+     "hex": "218543"
+    },
+    {
+     "id": 1624,
+     "colorName": "Selene Bronze",
+     "hex": "5E4831"
+    },
+    {
+     "id": 1625,
+     "colorName": "Onyx Black",
+     "hex": "241F1C"
+    },
+    {
+     "id": 1626,
+     "colorName": "Tungsten Silver",
+     "hex": "99958C"
+    },
+    {
+     "id": 1627,
+     "colorName": "Marron Black",
+     "hex": "1D1A13"
+    },
+    {
+     "id": 1628,
+     "colorName": "Madagascar Orange",
+     "hex": "E8600C"
+    },
+    {
+     "id": 1629,
+     "colorName": "Mako Blue",
+     "hex": "7AA0AD"
+    },
+    {
+     "id": 1630,
+     "colorName": "Cinnabar Orange",
+     "hex": "5E1B13"
+    },
+    {
+     "id": 1631,
+     "colorName": "Volcano Red",
+     "hex": "A81A15"
+    },
+    {
+     "id": 1632,
+     "colorName": "Viridian Green",
+     "hex": "00755C"
+    },
+    {
+     "id": 1633,
+     "colorName": "Grey Bull",
+     "hex": "4F4740"
+    },
+    {
+     "id": 1634,
+     "colorName": "Hardly Green",
+     "hex": "A6B7A9"
+    },
+    {
+     "id": 1635,
+     "colorName": "Hammerhead Silver",
+     "hex": "686963"
+    },
+    {
+     "id": 1636,
+     "colorName": "Cobalt Blue",
+     "hex": "002679"
+    },
+    {
+     "id": 1637,
+     "colorName": "Arizona Bronze",
+     "hex": "867665"
+    },
+    {
+     "id": 1638,
+     "colorName": "Sea Storm",
+     "hex": "48686E"
+    },
+    {
+     "id": 1639,
+     "colorName": "Concours Blue",
+     "hex": "2D4660"
+    },
+    {
+     "id": 1640,
+     "colorName": "Lightning Silver",
+     "hex": "BDC6C6"
+    },
+    {
+     "id": 1641,
+     "colorName": "Quantum Silve",
+     "hex": "3D3D3D"
+    },
+    {
+     "id": 1642,
+     "colorName": "Ocellus Teal",
+     "hex": "004764"
+    },
+    {
+     "id": 1643,
+     "colorName": "Divine Red",
+     "hex": "3A211D"
+    },
+    {
+     "id": 1644,
+     "colorName": "Sunburst Yellow",
+     "hex": "F1D333"
+    },
+    {
+     "id": 1645,
+     "colorName": "Skyfall Silver",
+     "hex": "9EA7A6"
+    },
+    {
+     "id": 1646,
+     "colorName": "Storm Black",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 1647,
+     "colorName": "Diavolo Red",
+     "hex": "701514"
+    },
+    {
+     "id": 1648,
+     "colorName": "Kopi Bronze",
+     "hex": "1F1814"
+    },
+    {
+     "id": 1649,
+     "colorName": "Morning Frost White",
+     "hex": "D2D8D0"
+    },
+    {
+     "id": 1650,
+     "colorName": "Yellow Tang",
+     "hex": "F0A901"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1103,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5935 cc",
+     "mileage": "",
+     "variantPrice": "3.60Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1103.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 209,
+   "modelName": "V8 Vantage",
+   "modelSlug": "v8-vantage",
+   "exShowroomPrice": "2.95Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/v8-vantage/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/v8-vantage/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/v8-vantage/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1586,
+     "colorName": "Adrenaline",
+     "hex": "909B3F"
+    },
+    {
+     "id": 1587,
+     "colorName": "Molten",
+     "hex": "7A0E11"
+    },
+    {
+     "id": 1588,
+     "colorName": "True Hunter",
+     "hex": "595956"
+    },
+    {
+     "id": 1589,
+     "colorName": "Lunar Eclipse",
+     "hex": "0D1626"
+    },
+    {
+     "id": 1590,
+     "colorName": "Dynamic Pulse",
+     "hex": "D0D7D8"
+    },
+    {
+     "id": 1591,
+     "colorName": "Tactical",
+     "hex": "6B6862"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1104,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "",
+     "variantPrice": "2.95Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1104.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 208,
+   "modelName": "Vanquish",
+   "modelSlug": "vanquish",
+   "exShowroomPrice": "5.21Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/vanquish/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/vanquish/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/vanquish/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1550,
+     "colorName": "Jet Black",
+     "hex": "241F1C"
+    },
+    {
+     "id": 1551,
+     "colorName": "Midnight Blue",
+     "hex": "4A638B"
+    },
+    {
+     "id": 1552,
+     "colorName": "Silver Fox",
+     "hex": "F3F4EF"
+    },
+    {
+     "id": 1553,
+     "colorName": "Meteorite Silver",
+     "hex": "96918E"
+    },
+    {
+     "id": 1554,
+     "colorName": "China Grey",
+     "hex": "A09B98"
+    },
+    {
+     "id": 1555,
+     "colorName": "Stratus White",
+     "hex": "F8F9F4"
+    },
+    {
+     "id": 1556,
+     "colorName": "Silver Blonde",
+     "hex": "E6E8DD"
+    },
+    {
+     "id": 1557,
+     "colorName": "Mariana Blue",
+     "hex": "2E3062"
+    },
+    {
+     "id": 1558,
+     "colorName": "Appletree Green",
+     "hex": "218543"
+    },
+    {
+     "id": 1559,
+     "colorName": "Selene Bronze",
+     "hex": "5E4831"
+    },
+    {
+     "id": 1560,
+     "colorName": "Onyx Black",
+     "hex": "241F1C"
+    },
+    {
+     "id": 1561,
+     "colorName": "Tungsten Silver",
+     "hex": "99958C"
+    },
+    {
+     "id": 1562,
+     "colorName": "Marron Black",
+     "hex": "1D1A13"
+    },
+    {
+     "id": 1563,
+     "colorName": "Madagascar Orange",
+     "hex": "E8600C"
+    },
+    {
+     "id": 1564,
+     "colorName": "Mako Blue",
+     "hex": "7AA0AD"
+    },
+    {
+     "id": 1565,
+     "colorName": "Cinnabar Orange",
+     "hex": "5E1B13"
+    },
+    {
+     "id": 1566,
+     "colorName": "Volcano Red",
+     "hex": "A81A15"
+    },
+    {
+     "id": 1567,
+     "colorName": "Viridian Green",
+     "hex": "00755C"
+    },
+    {
+     "id": 1568,
+     "colorName": "Grey Bull",
+     "hex": "4F4740"
+    },
+    {
+     "id": 1569,
+     "colorName": "Hardly Green",
+     "hex": "A6B7A9"
+    },
+    {
+     "id": 1570,
+     "colorName": "Hammerhead Silver",
+     "hex": "686963"
+    },
+    {
+     "id": 1571,
+     "colorName": "Cobalt Blue",
+     "hex": "002679"
+    },
+    {
+     "id": 1572,
+     "colorName": "Arizona Bronze",
+     "hex": "867665"
+    },
+    {
+     "id": 1573,
+     "colorName": "Sea Storm",
+     "hex": "48686E"
+    },
+    {
+     "id": 1574,
+     "colorName": "Concours Blue",
+     "hex": "2D4660"
+    },
+    {
+     "id": 1575,
+     "colorName": "Lightning Silver",
+     "hex": "BDC6C6"
+    },
+    {
+     "id": 1576,
+     "colorName": "Quantum Silver",
+     "hex": "3D3D3D"
+    },
+    {
+     "id": 1577,
+     "colorName": "Ocellus Teal",
+     "hex": "004764"
+    },
+    {
+     "id": 1578,
+     "colorName": "Divine Red",
+     "hex": "3A211D"
+    },
+    {
+     "id": 1579,
+     "colorName": "Sunburst Yellow",
+     "hex": "F1D333"
+    },
+    {
+     "id": 1580,
+     "colorName": "Skyfall Silver",
+     "hex": "9EA7A6"
+    },
+    {
+     "id": 1581,
+     "colorName": "Storm Black",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 1582,
+     "colorName": "Diavolo Red",
+     "hex": "701514"
+    },
+    {
+     "id": 1583,
+     "colorName": "Kopi Bronze",
+     "hex": "1F1814"
+    },
+    {
+     "id": 1584,
+     "colorName": "Morning Frost White",
+     "hex": "D2D8D0"
+    },
+    {
+     "id": 1585,
+     "colorName": "Yellow Tang",
+     "hex": "F0A901"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1105,
+     "variantName": "V12",
+     "variantSlug": "v12",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5935 cc",
+     "mileage": "",
+     "variantPrice": "5.21Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1105.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 358,
+   "modelName": "Vantage",
+   "modelSlug": "vantage",
+   "exShowroomPrice": "3.99Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/vantage/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/vantage/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/aston-martin/vantage/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2717,
+     "colorName": "Divine Red",
+     "hex": "80282E"
+    },
+    {
+     "id": 2718,
+     "colorName": "Lime Essence",
+     "hex": "ADD836"
+    },
+    {
+     "id": 2719,
+     "colorName": "Lunar White",
+     "hex": "F9F9F9"
+    },
+    {
+     "id": 2720,
+     "colorName": "Magnetic Silver",
+     "hex": "626968"
+    },
+    {
+     "id": 2721,
+     "colorName": "Hammerhead Silver",
+     "hex": "464643"
+    },
+    {
+     "id": 2722,
+     "colorName": "Cinnabar Orange",
+     "hex": "D3652D"
+    },
+    {
+     "id": 2723,
+     "colorName": "Arden Green",
+     "hex": "656755"
+    },
+    {
+     "id": 2724,
+     "colorName": "Midnight Blue",
+     "hex": "1F374B"
+    },
+    {
+     "id": 2725,
+     "colorName": "Kopi Bronze",
+     "hex": "332B20"
+    },
+    {
+     "id": 2726,
+     "colorName": "Intense Blue",
+     "hex": "2A5768"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1754,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3982 cc",
+     "mileage": "8.6 kmpl",
+     "variantPrice": "2.95Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1754.json"
+    },
+    {
+     "id": 2729,
+     "variantName": "V8",
+     "variantSlug": "v8",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "3982 cc",
+     "mileage": "kmpl",
+     "variantPrice": "3.99Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2729.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

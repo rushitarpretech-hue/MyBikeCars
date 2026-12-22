@@ -1,0 +1,466 @@
+[
+ {
+  "id": 1,
+  "brandName": "Bajaj",
+  "brandSlug": "bajaj",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bajaj.jpg",
+  "modelCount": 34,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/bajaj.json"
+ },
+ {
+  "id": 2,
+  "brandName": "Honda",
+  "brandSlug": "honda",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/honda.jpg",
+  "modelCount": 31,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/honda.json"
+ },
+ {
+  "id": 3,
+  "brandName": "TVS",
+  "brandSlug": "tvs",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/tvs.jpg",
+  "modelCount": 22,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/tvs.json"
+ },
+ {
+  "id": 4,
+  "brandName": "Hero",
+  "brandSlug": "hero",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hero.jpg",
+  "modelCount": 28,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/hero.json"
+ },
+ {
+  "id": 5,
+  "brandName": "Royal Enfield",
+  "brandSlug": "royal-enfield",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/royal-enfield.jpg",
+  "modelCount": 22,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/royal-enfield.json"
+ },
+ {
+  "id": 6,
+  "brandName": "Suzuki",
+  "brandSlug": "suzuki",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/suzuki.jpg",
+  "modelCount": 23,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/suzuki.json"
+ },
+ {
+  "id": 7,
+  "brandName": "Yamaha",
+  "brandSlug": "yamaha",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/yamaha.jpg",
+  "modelCount": 24,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/yamaha.json"
+ },
+ {
+  "id": 8,
+  "brandName": "KTM",
+  "brandSlug": "ktm",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ktm.jpg",
+  "modelCount": 11,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/ktm.json"
+ },
+ {
+  "id": 9,
+  "brandName": "Kawasaki",
+  "brandSlug": "kawasaki",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/kawasaki.jpg",
+  "modelCount": 32,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/kawasaki.json"
+ },
+ {
+  "id": 10,
+  "brandName": "Jawa",
+  "brandSlug": "jawa",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/jawa.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/jawa.json"
+ },
+ {
+  "id": 11,
+  "brandName": "BMW",
+  "brandSlug": "bmw",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bmw.jpg",
+  "modelCount": 24,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/bmw.json"
+ },
+ {
+  "id": 12,
+  "brandName": "Ducati",
+  "brandSlug": "ducati",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ducati.jpg",
+  "modelCount": 37,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/ducati.json"
+ },
+ {
+  "id": 13,
+  "brandName": "Harley-Davidson",
+  "brandSlug": "harley-davidson",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/harley-davidson.jpg",
+  "modelCount": 21,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/harley-davidson.json"
+ },
+ {
+  "id": 14,
+  "brandName": "Hero Electric",
+  "brandSlug": "hero-electric",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hero-electric.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/hero-electric.json"
+ },
+ {
+  "id": 15,
+  "brandName": "Aprilia",
+  "brandSlug": "aprilia",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/aprilia.jpg",
+  "modelCount": 18,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/aprilia.json"
+ },
+ {
+  "id": 16,
+  "brandName": "Ather",
+  "brandSlug": "ather",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ather.jpg",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/ather.json"
+ },
+ {
+  "id": 17,
+  "brandName": "Avan Motors",
+  "brandSlug": "avan-motors",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/avan-motors.png",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/avan-motors.json"
+ },
+ {
+  "id": 18,
+  "brandName": "Avanturaa Choppers",
+  "brandSlug": "avanturaa-choppers",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/avanturaa-choppers.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/avanturaa-choppers.json"
+ },
+ {
+  "id": 19,
+  "brandName": "Benelli",
+  "brandSlug": "benelli",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/benelli.jpg",
+  "modelCount": 8,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/benelli.json"
+ },
+ {
+  "id": 20,
+  "brandName": "Cleveland CycleWerks",
+  "brandSlug": "cleveland-cyclewerks",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/cleveland-cyclewerks.png",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/cleveland-cyclewerks.json"
+ },
+ {
+  "id": 21,
+  "brandName": "FB Mondial",
+  "brandSlug": "fb-mondial",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/fb-mondial.jpg",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/fb-mondial.json"
+ },
+ {
+  "id": 22,
+  "brandName": "Hyosung",
+  "brandSlug": "hyosung",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hyosung.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/hyosung.json"
+ },
+ {
+  "id": 23,
+  "brandName": "Indian Motorcycle",
+  "brandSlug": "indian-motorcycle",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/indian-motorcycle.jpg",
+  "modelCount": 13,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/indian-motorcycle.json"
+ },
+ {
+  "id": 24,
+  "brandName": "Mahindra",
+  "brandSlug": "mahindra",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/mahindra.jpg",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/mahindra.json"
+ },
+ {
+  "id": 25,
+  "brandName": "Moto Guzzi",
+  "brandSlug": "moto-guzzi",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/moto-guzzi.jpg",
+  "modelCount": 8,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/moto-guzzi.json"
+ },
+ {
+  "id": 26,
+  "brandName": "MV Agusta",
+  "brandSlug": "mv-agusta",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/mv-agusta.jpg",
+  "modelCount": 10,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/mv-agusta.json"
+ },
+ {
+  "id": 27,
+  "brandName": "Norton",
+  "brandSlug": "norton",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/norton.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/norton.json"
+ },
+ {
+  "id": 28,
+  "brandName": "Okinawa",
+  "brandSlug": "okinawa",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/okinawa.jpg",
+  "modelCount": 9,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/okinawa.json"
+ },
+ {
+  "id": 29,
+  "brandName": "SWM",
+  "brandSlug": "swm",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/swm.jpg",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/swm.json"
+ },
+ {
+  "id": 30,
+  "brandName": "Tork",
+  "brandSlug": "tork",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/tork.png",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/tork.json"
+ },
+ {
+  "id": 31,
+  "brandName": "UM",
+  "brandSlug": "um",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/um.png",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/um.json"
+ },
+ {
+  "id": 32,
+  "brandName": "Vespa",
+  "brandSlug": "vespa",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/vespa.jpg",
+  "modelCount": 10,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/vespa.json"
+ },
+ {
+  "id": 33,
+  "brandName": "Yo Bykes",
+  "brandSlug": "yo-bykes",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/yo-bykes.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/yo-bykes.json"
+ },
+ {
+  "id": 34,
+  "brandName": "Triumph",
+  "brandSlug": "triumph",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/triumph.jpg",
+  "modelCount": 20,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/triumph.json"
+ },
+ {
+  "id": 35,
+  "brandName": "CFMoto",
+  "brandSlug": "cfmoto",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/cfmoto.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/cfmoto.json"
+ },
+ {
+  "id": 36,
+  "brandName": "Techo Electra",
+  "brandSlug": "techoelectra",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/techoelectra.png",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/techoelectra.json"
+ },
+ {
+  "id": 37,
+  "brandName": "Revolt",
+  "brandSlug": "revolt",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/revolt.png",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/revolt.json"
+ },
+ {
+  "id": 38,
+  "brandName": "Lectro",
+  "brandSlug": "lectro",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/lectro.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/lectro.json"
+ },
+ {
+  "id": 39,
+  "brandName": "Evolet",
+  "brandSlug": "evolet",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/evolet.png",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/evolet.json"
+ },
+ {
+  "id": 40,
+  "brandName": "Ampere",
+  "brandSlug": "ampere",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ampere.png",
+  "modelCount": 9,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/ampere.json"
+ },
+ {
+  "id": 41,
+  "brandName": "Husqvarna",
+  "brandSlug": "husqvarna",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/husqvarna.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/husqvarna.json"
+ },
+ {
+  "id": 42,
+  "brandName": "PURE EV",
+  "brandSlug": "pure-ev",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/pure-ev.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/pure-ev.json"
+ },
+ {
+  "id": 43,
+  "brandName": "Joy e-bike",
+  "brandSlug": "joyebike",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/joyebike.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/joyebike.json"
+ },
+ {
+  "id": 44,
+  "brandName": "EeVe",
+  "brandSlug": "eeve",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/eeve.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/eeve.json"
+ },
+ {
+  "id": 45,
+  "brandName": "Gemopai",
+  "brandSlug": "gemopai",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/gemopai.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/gemopai.json"
+ },
+ {
+  "id": 46,
+  "brandName": "Benling",
+  "brandSlug": "benling",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/benling.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/benling.json"
+ },
+ {
+  "id": 47,
+  "brandName": "BGauss",
+  "brandSlug": "bgauss",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bgauss.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/bgauss.json"
+ },
+ {
+  "id": 48,
+  "brandName": "Yezdi",
+  "brandSlug": "yezdi",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/yezdi.jpg",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/yezdi.json"
+ },
+ {
+  "id": 49,
+  "brandName": "Bounce",
+  "brandSlug": "bounce",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bounce.jpg",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/bounce.json"
+ },
+ {
+  "id": 50,
+  "brandName": "Odysse",
+  "brandSlug": "odysse",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/odysse.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/odysse.json"
+ },
+ {
+  "id": 51,
+  "brandName": "OLA",
+  "brandSlug": "ola",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ola.jpg",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/ola.json"
+ },
+ {
+  "id": 52,
+  "brandName": "Keeway",
+  "brandSlug": "keeway",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/keeway.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/keeway.json"
+ },
+ {
+  "id": 53,
+  "brandName": "iVOOMi",
+  "brandSlug": "ivoomi",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ivoomi.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/ivoomi.json"
+ },
+ {
+  "id": 54,
+  "brandName": "Vida",
+  "brandSlug": "hero-vida",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hero-vida.jpg",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/hero-vida.json"
+ },
+ {
+  "id": 55,
+  "brandName": "Zontes",
+  "brandSlug": "zontes",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/zontes.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/zontes.json"
+ },
+ {
+  "id": 56,
+  "brandName": "Okaya",
+  "brandSlug": "okaya",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/okaya.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/okaya.json"
+ },
+ {
+  "id": 57,
+  "brandName": "Moto Morini",
+  "brandSlug": "moto-morini",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/moto-morini.jpg",
+  "modelCount": 2,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/moto-morini.json"
+ },
+ {
+  "id": 58,
+  "brandName": "QJ Motor",
+  "brandSlug": "qj-motor",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/qj-motor.jpg",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/brands/qj-motor.json"
+ }
+]

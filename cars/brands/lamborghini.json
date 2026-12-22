@@ -1,0 +1,1376 @@
+{
+ "id": 33,
+ "brandName": "Lamborghini",
+ "brandSlug": "lamborghini",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/lamborghini.png",
+ "modelCount": 13,
+ "models": [
+  {
+   "id": 220,
+   "modelName": "Aventador",
+   "modelSlug": "aventador",
+   "exShowroomPrice": "4.76Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/aventador/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/aventador/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/aventador/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1694,
+     "colorName": "Arancio Argos (Orange)",
+     "hex": "f05423"
+    },
+    {
+     "id": 1695,
+     "colorName": "White",
+     "hex": "e8e8e8"
+    },
+    {
+     "id": 1696,
+     "colorName": "Nero Noctis",
+     "hex": "000000"
+    },
+    {
+     "id": 1697,
+     "colorName": "Blu Achelous",
+     "hex": "292E3B"
+    },
+    {
+     "id": 1698,
+     "colorName": "Grigio Titans",
+     "hex": "808081"
+    },
+    {
+     "id": 1699,
+     "colorName": "Giallo Midas",
+     "hex": "C1A84B"
+    },
+    {
+     "id": 1700,
+     "colorName": "Giallo Horus",
+     "hex": "C1A236"
+    },
+    {
+     "id": 1701,
+     "colorName": "Bianco Canopus",
+     "hex": "F0EEF9"
+    },
+    {
+     "id": 1702,
+     "colorName": "Grigio Lynx",
+     "hex": "2F2F31"
+    },
+    {
+     "id": 1703,
+     "colorName": "Bianco Monocerus",
+     "hex": "EEEEEE"
+    },
+    {
+     "id": 1704,
+     "colorName": "Blu Caelum",
+     "hex": "030A31"
+    },
+    {
+     "id": 1705,
+     "colorName": "Rosso Mars",
+     "hex": "AA2D2C"
+    },
+    {
+     "id": 1706,
+     "colorName": "Verde Mantis",
+     "hex": "8ECE30"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1127,
+     "variantName": "S",
+     "variantSlug": "s",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6498 cc",
+     "mileage": "",
+     "variantPrice": "4.76Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1127.json"
+    },
+    {
+     "id": 1128,
+     "variantName": "LP 700-4",
+     "variantSlug": "lp-700-4",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6498 cc",
+     "mileage": "",
+     "variantPrice": "5.03Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1128.json"
+    },
+    {
+     "id": 1129,
+     "variantName": "LP 700-4 Roadster",
+     "variantSlug": "lp-700-4-roadster",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6498 cc",
+     "mileage": "",
+     "variantPrice": "5.62Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1129.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 218,
+   "modelName": "Huracan",
+   "modelSlug": "huracan",
+   "exShowroomPrice": "2.91Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1677,
+     "colorName": "Bianco Canopus",
+     "hex": "F0EEF9"
+    },
+    {
+     "id": 1678,
+     "colorName": "Grigio Lynx",
+     "hex": "2F2F31"
+    },
+    {
+     "id": 1679,
+     "colorName": "Bianco Monocerus",
+     "hex": "EEEEEE"
+    },
+    {
+     "id": 1680,
+     "colorName": "Blu Caelum",
+     "hex": "030A31"
+    },
+    {
+     "id": 1681,
+     "colorName": "Rosso Mars",
+     "hex": "AA2D2C"
+    },
+    {
+     "id": 1682,
+     "colorName": "Bianco Icarus",
+     "hex": "C5C6C7"
+    },
+    {
+     "id": 1683,
+     "colorName": "Arancio Borealis",
+     "hex": "FA911C"
+    },
+    {
+     "id": 1684,
+     "colorName": "Marrone Apus",
+     "hex": "201D09"
+    },
+    {
+     "id": 1685,
+     "colorName": "Verde Mantis",
+     "hex": "8ECE30"
+    },
+    {
+     "id": 1686,
+     "colorName": "Grigio Nimbus",
+     "hex": "BDBDBE"
+    },
+    {
+     "id": 1687,
+     "colorName": "Nero Nemesis",
+     "hex": "1B1B1B"
+    },
+    {
+     "id": 1688,
+     "colorName": "Nero Serapis",
+     "hex": "181813"
+    },
+    {
+     "id": 1689,
+     "colorName": "Giallo Horus",
+     "hex": "C1A236"
+    },
+    {
+     "id": 1690,
+     "colorName": "Giallo Midas",
+     "hex": "C1A84B"
+    },
+    {
+     "id": 1691,
+     "colorName": "Grigio Titans",
+     "hex": "808081"
+    },
+    {
+     "id": 1692,
+     "colorName": "Blu Achelous",
+     "hex": "292E3B"
+    },
+    {
+     "id": 1693,
+     "colorName": "Nero Noctis",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1130,
+     "variantName": "LP 580-2",
+     "variantSlug": "lp-580-2",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "2.91Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1130.json"
+    },
+    {
+     "id": 1131,
+     "variantName": "LP 580-2 Spyder",
+     "variantSlug": "lp-580-2-spyder",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "3.42Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1131.json"
+    },
+    {
+     "id": 1132,
+     "variantName": "LP 610-4 Avio",
+     "variantSlug": "lp-610-4-avio",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "3.52Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1132.json"
+    },
+    {
+     "id": 1133,
+     "variantName": "LP 610-4",
+     "variantSlug": "lp-610-4",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "3.63Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1133.json"
+    },
+    {
+     "id": 1134,
+     "variantName": "Evo",
+     "variantSlug": "evo",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "3.73Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1134.json"
+    },
+    {
+     "id": 1135,
+     "variantName": "Performante",
+     "variantSlug": "performante",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "3.77Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1135.json"
+    },
+    {
+     "id": 1136,
+     "variantName": "LP 610-4 Spyder",
+     "variantSlug": "lp-610-4-spyder",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "",
+     "variantPrice": "3.89Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1136.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 306,
+   "modelName": "Huracan Evo",
+   "modelSlug": "huracan-evo",
+   "exShowroomPrice": "3.22Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-evo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-evo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-evo/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2362,
+     "colorName": "Bianco Canopus",
+     "hex": "F0EEF9"
+    },
+    {
+     "id": 2363,
+     "colorName": "Grigio Lynx",
+     "hex": "2F2F31"
+    },
+    {
+     "id": 2364,
+     "colorName": "Bianco Monocerus",
+     "hex": "EEEEEE"
+    },
+    {
+     "id": 2365,
+     "colorName": "Rosso Mars",
+     "hex": "AA2D2C"
+    },
+    {
+     "id": 2366,
+     "colorName": "Bianco Icarus",
+     "hex": "C5C6C7"
+    },
+    {
+     "id": 2367,
+     "colorName": "Arancio Borealis",
+     "hex": "FA911C"
+    },
+    {
+     "id": 2368,
+     "colorName": "Verde Mantis",
+     "hex": "8ECE30"
+    },
+    {
+     "id": 2369,
+     "colorName": "Grigio Nimbus",
+     "hex": "BDBDBE"
+    },
+    {
+     "id": 2370,
+     "colorName": "Nero Nemesis",
+     "hex": "1B1B1B"
+    },
+    {
+     "id": 2371,
+     "colorName": "Grigio Titans",
+     "hex": "808081"
+    },
+    {
+     "id": 2372,
+     "colorName": "Blu Sideris",
+     "hex": "05092C"
+    },
+    {
+     "id": 2373,
+     "colorName": "Verde Selvans",
+     "hex": "087400"
+    },
+    {
+     "id": 2374,
+     "colorName": "Giallo Inti",
+     "hex": "836D00"
+    },
+    {
+     "id": 2375,
+     "colorName": "Nero Granatus",
+     "hex": "030303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1556,
+     "variantName": "RWD",
+     "variantSlug": "rwd",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.25 kmpl",
+     "variantPrice": "3.22Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1556.json"
+    },
+    {
+     "id": 1557,
+     "variantName": "AWD",
+     "variantSlug": "awd",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.3 kmpl",
+     "variantPrice": "3.73Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1557.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 308,
+   "modelName": "Huracan Evo Spyder",
+   "modelSlug": "huracan-evo-spyder",
+   "exShowroomPrice": "3.54Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-evo-spyder/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-evo-spyder/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2382,
+     "colorName": "Giallo Tenerife",
+     "hex": "c59902"
+    },
+    {
+     "id": 2383,
+     "colorName": "Nero Granatus",
+     "hex": "151006"
+    },
+    {
+     "id": 2384,
+     "colorName": "Bianco Icarus",
+     "hex": "b5b8b7"
+    },
+    {
+     "id": 2385,
+     "colorName": "Blue Glavco",
+     "hex": "002d9a"
+    },
+    {
+     "id": 2386,
+     "colorName": "Verde Selvans",
+     "hex": "4a156d"
+    },
+    {
+     "id": 2387,
+     "colorName": "Blu Galvco",
+     "hex": "00827e"
+    },
+    {
+     "id": 2388,
+     "colorName": "Verde Selvans",
+     "hex": "3b7d00"
+    },
+    {
+     "id": 2389,
+     "colorName": "Blu Sideris",
+     "hex": "010b35"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1554,
+     "variantName": "RWD",
+     "variantSlug": "rwd",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.19 kmpl",
+     "variantPrice": "3.54Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1554.json"
+    },
+    {
+     "id": 1555,
+     "variantName": "AWD",
+     "variantSlug": "awd",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.04 kmpl",
+     "variantPrice": "4.10Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1555.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 388,
+   "modelName": "Huracan Sterrato",
+   "modelSlug": "huracan-sterrato",
+   "exShowroomPrice": "4.61Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-sterrato/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-sterrato/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-sterrato/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2948,
+     "colorName": "Bianco Monocerus",
+     "hex": "efefef"
+    },
+    {
+     "id": 2949,
+     "colorName": "Rosso Mars",
+     "hex": "850207"
+    },
+    {
+     "id": 2950,
+     "colorName": "Grigio Nimbus",
+     "hex": "858688"
+    },
+    {
+     "id": 2951,
+     "colorName": "Verde Mantis",
+     "hex": "477812"
+    },
+    {
+     "id": 2952,
+     "colorName": "Rosso Anteros",
+     "hex": "CC1402"
+    },
+    {
+     "id": 2953,
+     "colorName": "Arancio Borealis",
+     "hex": "ec7000"
+    },
+    {
+     "id": 2954,
+     "colorName": "Blu Astraeus",
+     "hex": "00205c"
+    },
+    {
+     "id": 2955,
+     "colorName": "Grigio Lynx",
+     "hex": "60605f"
+    },
+    {
+     "id": 2956,
+     "colorName": "Blu Eleos",
+     "hex": "3862b2"
+    },
+    {
+     "id": 2957,
+     "colorName": "Nero Noctis",
+     "hex": "000000"
+    },
+    {
+     "id": 2958,
+     "colorName": "Giallo Inti",
+     "hex": "f0c134"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2041,
+     "variantName": "4WD",
+     "variantSlug": "4wd",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.3 kmpl",
+     "variantPrice": "4.61Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2041.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 307,
+   "modelName": "Huracan STO",
+   "modelSlug": "huracan-sto",
+   "exShowroomPrice": "4.99Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-sto/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-sto/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-sto/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2376,
+     "colorName": "Blu Laufey arancio Vanto",
+     "hex": "00839e"
+    },
+    {
+     "id": 2377,
+     "colorName": "Blu Laufey arancio Xanto Contrast",
+     "hex": "008fab"
+    },
+    {
+     "id": 2378,
+     "colorName": "Grigio Titans Matt Giallo Belenus  ",
+     "hex": "666465"
+    },
+    {
+     "id": 2379,
+     "colorName": "Grigio Titans Matt Giallo Belenus Contrast ",
+     "hex": "616161"
+    },
+    {
+     "id": 2380,
+     "colorName": "Bianco Asopo Blu Le Means",
+     "hex": "b0b1aa"
+    },
+    {
+     "id": 2381,
+     "colorName": "Bianco Asopo Blu Le Mans Contrast",
+     "hex": "c6c6c6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1553,
+     "variantName": "Special Edition",
+     "variantSlug": "special-edition",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.19 kmpl",
+     "variantPrice": "4.99Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1553.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 354,
+   "modelName": "Huracan Tecnica",
+   "modelSlug": "huracan-tecnica",
+   "exShowroomPrice": "4.04Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-tecnica/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/huracan-tecnica/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2691,
+     "colorName": "Bianco Phanes",
+     "hex": "BFBFBF"
+    },
+    {
+     "id": 2692,
+     "colorName": "Grigio Acheso",
+     "hex": "838489"
+    },
+    {
+     "id": 2693,
+     "colorName": "Arancio Anthaeus",
+     "hex": "E6570F"
+    },
+    {
+     "id": 2694,
+     "colorName": "Verde Turbine",
+     "hex": "534D3E"
+    },
+    {
+     "id": 2695,
+     "colorName": "Blu Mehit",
+     "hex": "034254"
+    },
+    {
+     "id": 2696,
+     "colorName": "Blu Grifo",
+     "hex": "526895"
+    },
+    {
+     "id": 2697,
+     "colorName": "Nero Nemesis",
+     "hex": "5A5B5D"
+    },
+    {
+     "id": 2698,
+     "colorName": "Giallo Telemaco",
+     "hex": "C39818"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1744,
+     "variantName": "V10",
+     "variantSlug": "v10",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5204 cc",
+     "mileage": "7.1 kmpl",
+     "variantPrice": "4.04Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1744.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 387,
+   "modelName": "Revuelto",
+   "modelSlug": "revuelto",
+   "exShowroomPrice": "8.89Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/revuelto/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/revuelto/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/revuelto/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2932,
+     "colorName": "Arancio Borealis",
+     "hex": "df6900"
+    },
+    {
+     "id": 2933,
+     "colorName": "Bianco Icarus",
+     "hex": "b9babb"
+    },
+    {
+     "id": 2934,
+     "colorName": "Bianco Monocerus",
+     "hex": "b8b8b8"
+    },
+    {
+     "id": 2935,
+     "colorName": "Blu Astraeus",
+     "hex": "001c56"
+    },
+    {
+     "id": 2936,
+     "colorName": "Blu Eleos",
+     "hex": "0c285e"
+    },
+    {
+     "id": 2937,
+     "colorName": "Giallo Auge",
+     "hex": "e49d00"
+    },
+    {
+     "id": 2938,
+     "colorName": "Giallo Inti",
+     "hex": "daac1a"
+    },
+    {
+     "id": 2939,
+     "colorName": "Grigio Keres",
+     "hex": "585959"
+    },
+    {
+     "id": 2940,
+     "colorName": "Grigio Nimbus",
+     "hex": "8e8f92"
+    },
+    {
+     "id": 2941,
+     "colorName": "Marrone Alcestis",
+     "hex": "160d04"
+    },
+    {
+     "id": 2942,
+     "colorName": "Nero Helene",
+     "hex": "070707"
+    },
+    {
+     "id": 2943,
+     "colorName": "Nero Noctis",
+     "hex": "000000"
+    },
+    {
+     "id": 2944,
+     "colorName": "Rosso Anteros",
+     "hex": "d72314"
+    },
+    {
+     "id": 2945,
+     "colorName": "Rosso Mars",
+     "hex": "980f15"
+    },
+    {
+     "id": 2946,
+     "colorName": "Verde Lares",
+     "hex": "424d49"
+    },
+    {
+     "id": 2947,
+     "colorName": "Verde Mantis",
+     "hex": "578a20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2042,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "6498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "8.89Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2042.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 419,
+   "modelName": "Temerario",
+   "modelSlug": "temerario",
+   "exShowroomPrice": "6.00Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/temerario/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/temerario/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/temerario/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3203,
+     "colorName": "Verde Mantis",
+     "hex": "568821"
+    },
+    {
+     "id": 3204,
+     "colorName": "Blu Astraeus",
+     "hex": "2856A5"
+    },
+    {
+     "id": 3205,
+     "colorName": "Viola Pasifae",
+     "hex": "561779"
+    },
+    {
+     "id": 3206,
+     "colorName": "Rosso Mars",
+     "hex": "830106"
+    },
+    {
+     "id": 3207,
+     "colorName": "Arancio Borealis",
+     "hex": "DD6800"
+    },
+    {
+     "id": 3208,
+     "colorName": "Giallo Auge",
+     "hex": "CEA218"
+    },
+    {
+     "id": 3209,
+     "colorName": "Bianco Monocerus",
+     "hex": "BCBCBC"
+    },
+    {
+     "id": 3210,
+     "colorName": "Bianco Icarus",
+     "hex": "B6B8B8"
+    },
+    {
+     "id": 3211,
+     "colorName": "Giallo Inti",
+     "hex": "CDA118"
+    },
+    {
+     "id": 3212,
+     "colorName": "Rosso Anteros",
+     "hex": "C91302"
+    },
+    {
+     "id": 3213,
+     "colorName": "Blu Eleos",
+     "hex": "395FAD"
+    },
+    {
+     "id": 3214,
+     "colorName": "Verde Lares",
+     "hex": "3F4946"
+    },
+    {
+     "id": 3215,
+     "colorName": "Grigio Nimbus",
+     "hex": "8B8C8E"
+    },
+    {
+     "id": 3216,
+     "colorName": "Grigio Keres",
+     "hex": "595A5A"
+    },
+    {
+     "id": 3217,
+     "colorName": "Marrone Alcestis",
+     "hex": "342D25"
+    },
+    {
+     "id": 3218,
+     "colorName": "Nero Helene",
+     "hex": "656565"
+    },
+    {
+     "id": 3219,
+     "colorName": "Nero Noctis",
+     "hex": "636363"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2251,
+     "variantName": "V8",
+     "variantSlug": "v8",
+     "transmissionType": "Automatic (AMT)",
+     "fuelType": "",
+     "engineDisplacement": "3995 cc",
+     "mileage": "kmpl",
+     "variantPrice": "6.00Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2251.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 219,
+   "modelName": "Urus",
+   "modelSlug": "urus",
+   "exShowroomPrice": "3.00Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus/02.jpg"
+   ],
+   "colors": [],
+   "variants": [
+    {
+     "id": 1137,
+     "variantName": "Twin-Turbo V8",
+     "variantSlug": "twin-turbo-v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "",
+     "variantPrice": "3.00Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1137.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 353,
+   "modelName": "Urus Performante",
+   "modelSlug": "urus-performante",
+   "exShowroomPrice": "4.22Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-performante/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-performante/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-performante/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2675,
+     "colorName": "Arancio Borealis",
+     "hex": "DD6800"
+    },
+    {
+     "id": 2676,
+     "colorName": "Bianco Icarus",
+     "hex": "AFB1B1"
+    },
+    {
+     "id": 2677,
+     "colorName": "Bianco Monocerus",
+     "hex": "C2C2C2"
+    },
+    {
+     "id": 2678,
+     "colorName": "Blu Astraeus",
+     "hex": "000A2E"
+    },
+    {
+     "id": 2679,
+     "colorName": "Blu Eleos",
+     "hex": "11448F"
+    },
+    {
+     "id": 2680,
+     "colorName": "Giallo Auge",
+     "hex": "E19B00"
+    },
+    {
+     "id": 2681,
+     "colorName": "Grigio Keres",
+     "hex": "363838"
+    },
+    {
+     "id": 2682,
+     "colorName": "Grigio Nimbus",
+     "hex": "777779"
+    },
+    {
+     "id": 2683,
+     "colorName": "Marrone Alcestis",
+     "hex": "1C1308"
+    },
+    {
+     "id": 2684,
+     "colorName": "Nero Helene",
+     "hex": "020202"
+    },
+    {
+     "id": 2685,
+     "colorName": "Nero Noctis",
+     "hex": "000000"
+    },
+    {
+     "id": 2686,
+     "colorName": "Rosso Anteros",
+     "hex": "CC1402"
+    },
+    {
+     "id": 2687,
+     "colorName": "Rosso Mars ",
+     "hex": "860207"
+    },
+    {
+     "id": 2688,
+     "colorName": "Verde Lares",
+     "hex": "202D29"
+    },
+    {
+     "id": 2689,
+     "colorName": "Verde Mantis",
+     "hex": "437312"
+    },
+    {
+     "id": 2690,
+     "colorName": "Giallo Inti",
+     "hex": "F3D856"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1745,
+     "variantName": "Twin-Turbo V8",
+     "variantSlug": "twin-turbo-v8",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3996 cc",
+     "mileage": "7.8 kmpl",
+     "variantPrice": "4.22Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1745.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 364,
+   "modelName": "Urus S",
+   "modelSlug": "urus-s",
+   "exShowroomPrice": "4.18Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-s/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-s/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-s/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2764,
+     "colorName": "Arancio Borealis",
+     "hex": "ed8c45"
+    },
+    {
+     "id": 2765,
+     "colorName": "Bianco Icarus",
+     "hex": "f1f0ee"
+    },
+    {
+     "id": 2766,
+     "colorName": "Bianco Monocerus",
+     "hex": "bababa"
+    },
+    {
+     "id": 2767,
+     "colorName": "Blu Astraeus",
+     "hex": "000e36"
+    },
+    {
+     "id": 2768,
+     "colorName": "Blu Eleos",
+     "hex": "134ea2"
+    },
+    {
+     "id": 2769,
+     "colorName": "Giallo Auge",
+     "hex": "f9ae00"
+    },
+    {
+     "id": 2770,
+     "colorName": "Giallo Inti",
+     "hex": "ca9e18"
+    },
+    {
+     "id": 2771,
+     "colorName": "Grigio Keres",
+     "hex": "212222"
+    },
+    {
+     "id": 2772,
+     "colorName": "Grigio Nimbus",
+     "hex": "9f9fa2"
+    },
+    {
+     "id": 2773,
+     "colorName": "Marrone Alcestis",
+     "hex": "181006"
+    },
+    {
+     "id": 2774,
+     "colorName": "Nero Helene",
+     "hex": "1a1b20"
+    },
+    {
+     "id": 2775,
+     "colorName": "Nero Noctis",
+     "hex": "000000"
+    },
+    {
+     "id": 2776,
+     "colorName": "Rosso Anteros",
+     "hex": "ce1402"
+    },
+    {
+     "id": 2777,
+     "colorName": "Rosso Mars",
+     "hex": "980710"
+    },
+    {
+     "id": 2778,
+     "colorName": "Verde Lares",
+     "hex": "434e4a"
+    },
+    {
+     "id": 2779,
+     "colorName": "Verde Mantis",
+     "hex": "437211"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1803,
+     "variantName": "Twin turbo",
+     "variantSlug": "twin-turbo",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3999 cc",
+     "mileage": "kmpl",
+     "variantPrice": "4.18Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1803.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 420,
+   "modelName": "Urus SE",
+   "modelSlug": "urus-se",
+   "exShowroomPrice": "4.57Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-se/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-se/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lamborghini/urus-se/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3220,
+     "colorName": "Bianco Icarus",
+     "hex": "B7B8B8"
+    },
+    {
+     "id": 3221,
+     "colorName": "Bianco Monocerus",
+     "hex": "C2C2C2"
+    },
+    {
+     "id": 3222,
+     "colorName": "Bianco Asopo",
+     "hex": "A5A5A4"
+    },
+    {
+     "id": 3223,
+     "colorName": "Ballon White",
+     "hex": "B7B4B1"
+    },
+    {
+     "id": 3224,
+     "colorName": "Giallo Auge",
+     "hex": "EFA500"
+    },
+    {
+     "id": 3225,
+     "colorName": "Giallo Inti",
+     "hex": "C39818"
+    },
+    {
+     "id": 3226,
+     "colorName": "Oro Elios",
+     "hex": "A18660"
+    },
+    {
+     "id": 3227,
+     "colorName": "Giallo",
+     "hex": "FFB515"
+    },
+    {
+     "id": 3228,
+     "colorName": "Arancio",
+     "hex": "B74610"
+    },
+    {
+     "id": 3229,
+     "colorName": "Arancio Apodis",
+     "hex": "FF6345"
+    },
+    {
+     "id": 3230,
+     "colorName": "Arancio Argos",
+     "hex": "FF5938"
+    },
+    {
+     "id": 3231,
+     "colorName": "Arancio Eclipse",
+     "hex": "A05A36"
+    },
+    {
+     "id": 3232,
+     "colorName": "Arancio Egon",
+     "hex": "F4553C"
+    },
+    {
+     "id": 3233,
+     "colorName": "Rosso Efesto",
+     "hex": "A62732"
+    },
+    {
+     "id": 3234,
+     "colorName": "Rosso Arancio",
+     "hex": "CF391B"
+    },
+    {
+     "id": 3235,
+     "colorName": "Viola Pasifae",
+     "hex": "611B84"
+    },
+    {
+     "id": 3236,
+     "colorName": "Viola Mithras",
+     "hex": "5D518B"
+    },
+    {
+     "id": 3237,
+     "colorName": "Blu Astraeus",
+     "hex": "056591"
+    },
+    {
+     "id": 3238,
+     "colorName": "Blu Aegir",
+     "hex": "57C0D8"
+    },
+    {
+     "id": 3239,
+     "colorName": "Verde Lares",
+     "hex": "3D4743"
+    },
+    {
+     "id": 3240,
+     "colorName": "Verde Mantis",
+     "hex": "598E1F"
+    },
+    {
+     "id": 3241,
+     "colorName": "Verde Selvans",
+     "hex": "9AC14D"
+    },
+    {
+     "id": 3242,
+     "colorName": "Verde Gea Lucido",
+     "hex": "695E44"
+    },
+    {
+     "id": 3243,
+     "colorName": "Verde Citrea",
+     "hex": "A5AF34"
+    },
+    {
+     "id": 3244,
+     "colorName": "Verde Metallic",
+     "hex": "26682A"
+    },
+    {
+     "id": 3245,
+     "colorName": "Verde Scandal",
+     "hex": "B3C648"
+    },
+    {
+     "id": 3246,
+     "colorName": "Marrone Alcestis",
+     "hex": "595551"
+    },
+    {
+     "id": 3247,
+     "colorName": "Bronze Zante",
+     "hex": "8C6B4F"
+    },
+    {
+     "id": 3248,
+     "colorName": "Bronzo Hypnos",
+     "hex": "A38F78"
+    },
+    {
+     "id": 3249,
+     "colorName": "Nero Helene",
+     "hex": "020202"
+    },
+    {
+     "id": 3250,
+     "colorName": "Nero Noctis",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 3251,
+     "colorName": "Nero Granatus",
+     "hex": "261C1D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2252,
+     "variantName": "4WD",
+     "variantSlug": "4wd",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "",
+     "engineDisplacement": "3996 cc",
+     "mileage": "kmpl",
+     "variantPrice": "4.57Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2252.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

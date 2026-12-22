@@ -1,0 +1,1633 @@
+{
+ "id": 7,
+ "brandName": "Yamaha",
+ "brandSlug": "yamaha",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/yamaha.jpg",
+ "modelCount": 24,
+ "models": [
+  {
+   "id": 125,
+   "modelName": "Yamaha Alpha",
+   "modelSlug": "yamaha-alpha",
+   "exShowroomPrice": "53.82K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-alpha/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-alpha/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-alpha/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 552,
+     "colorName": "Magical Magenta",
+     "hex": "69233F"
+    },
+    {
+     "id": 553,
+     "colorName": "Fiery Red",
+     "hex": "DA1B20"
+    },
+    {
+     "id": 554,
+     "colorName": "Radiant White",
+     "hex": "EBEBEB"
+    },
+    {
+     "id": 555,
+     "colorName": "Rocking Red",
+     "hex": "B71520/58616A"
+    },
+    {
+     "id": 556,
+     "colorName": "Beaming Blue",
+     "hex": "333E9A/DBD2C9"
+    },
+    {
+     "id": 557,
+     "colorName": "Gleaming Gold",
+     "hex": "CFBDAF/DDDDDD"
+    },
+    {
+     "id": 558,
+     "colorName": "Radiant Cyan",
+     "hex": "0095BF"
+    },
+    {
+     "id": 559,
+     "colorName": "Marvel Black",
+     "hex": "484848"
+    },
+    {
+     "id": 560,
+     "colorName": "Cocktail White",
+     "hex": "EAEAEA/118AB5"
+    },
+    {
+     "id": 561,
+     "colorName": "Blooming Red",
+     "hex": "EC4A48/090A05"
+    },
+    {
+     "id": 562,
+     "colorName": "Blazing Blue",
+     "hex": "1C4B89"
+    }
+   ],
+   "variants": [
+    {
+     "id": 401,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "53.82K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/401.json"
+    },
+    {
+     "id": 402,
+     "variantName": "Drum - UBS",
+     "variantSlug": "drum-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "53.92K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/402.json"
+    },
+    {
+     "id": 403,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "57.28K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/403.json"
+    },
+    {
+     "id": 404,
+     "variantName": "Disc - UBS",
+     "variantSlug": "disc-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "57.28K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/404.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 121,
+   "modelName": "Yamaha Cygnus Ray ZR",
+   "modelSlug": "yamaha-cygnus-ray-zr",
+   "exShowroomPrice": "55.15K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-cygnus-ray-zr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-cygnus-ray-zr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-cygnus-ray-zr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 536,
+     "colorName": "Matte Green",
+     "hex": "777F58"
+    },
+    {
+     "id": 537,
+     "colorName": "Maverick Blue",
+     "hex": "006CA1"
+    },
+    {
+     "id": 538,
+     "colorName": "Rooster Red",
+     "hex": "AA2832"
+    },
+    {
+     "id": 539,
+     "colorName": "Dark night",
+     "hex": "949494"
+    },
+    {
+     "id": 540,
+     "colorName": "Armada Blue",
+     "hex": "243756"
+    },
+    {
+     "id": 541,
+     "colorName": "Racing Blue",
+     "hex": "493CCF"
+    },
+    {
+     "id": 542,
+     "colorName": "Rally Red",
+     "hex": "8F1826"
+    }
+   ],
+   "variants": [
+    {
+     "id": 405,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "55.15K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/405.json"
+    },
+    {
+     "id": 406,
+     "variantName": "Drum - UBS",
+     "variantSlug": "drum-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "55.58K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/406.json"
+    },
+    {
+     "id": 407,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "57.80K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/407.json"
+    },
+    {
+     "id": 408,
+     "variantName": "DarkNight",
+     "variantSlug": "darknight",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "58.20K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/408.json"
+    },
+    {
+     "id": 409,
+     "variantName": "Disc - UBS",
+     "variantSlug": "disc-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "58.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/409.json"
+    },
+    {
+     "id": 410,
+     "variantName": "DarkNight - UBS",
+     "variantSlug": "darknight-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "59.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/410.json"
+    },
+    {
+     "id": 411,
+     "variantName": "Street Rally",
+     "variantSlug": "street-rally",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "59.80K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/411.json"
+    },
+    {
+     "id": 412,
+     "variantName": "Street Rally - UBS",
+     "variantSlug": "street-rally-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "60.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/412.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 111,
+   "modelName": "Yamaha Fascino",
+   "modelSlug": "yamaha-fascino",
+   "exShowroomPrice": "56.68K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fascino/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fascino/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fascino/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 498,
+     "colorName": "Glamorous Gold",
+     "hex": "A3915E"
+    },
+    {
+     "id": 499,
+     "colorName": "Dapper Blue",
+     "hex": "257ABF"
+    },
+    {
+     "id": 500,
+     "colorName": "Beaming Blue",
+     "hex": "1E3768"
+    },
+    {
+     "id": 501,
+     "colorName": "Dazzling Grey",
+     "hex": "686868"
+    },
+    {
+     "id": 502,
+     "colorName": "Sassy Cyan",
+     "hex": "008DAC"
+    },
+    {
+     "id": 503,
+     "colorName": "Season Green",
+     "hex": "44513C"
+    },
+    {
+     "id": 504,
+     "colorName": "Darknight",
+     "hex": "151515"
+    }
+   ],
+   "variants": [
+    {
+     "id": 413,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "66 kmpl",
+     "variantPrice": "56.68K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/413.json"
+    },
+    {
+     "id": 414,
+     "variantName": "UBS",
+     "variantSlug": "ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "66 kmpl",
+     "variantPrice": "57.11K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/414.json"
+    },
+    {
+     "id": 415,
+     "variantName": "Darknight - UBS",
+     "variantSlug": "darknight-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "66 kmpl",
+     "variantPrice": "58.61K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/415.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 383,
+   "modelName": "Yamaha Fascino 125",
+   "modelSlug": "yamaha-fascino-125",
+   "exShowroomPrice": "66.43K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fascino-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fascino-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fascino-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1237,
+     "colorName": "Vivid Red",
+     "hex": "991F33"
+    },
+    {
+     "id": 1238,
+     "colorName": "Metallic Black",
+     "hex": "1D1D1D"
+    },
+    {
+     "id": 1239,
+     "colorName": "Yellow Cocktail",
+     "hex": "E7C676"
+    },
+    {
+     "id": 1240,
+     "colorName": "Matte Blue",
+     "hex": "285A8B"
+    },
+    {
+     "id": 1241,
+     "colorName": "Dark Matte Blue",
+     "hex": "14273B"
+    },
+    {
+     "id": 1242,
+     "colorName": "Suave Copper",
+     "hex": "AB8478"
+    },
+    {
+     "id": 1243,
+     "colorName": "Cyan Blue",
+     "hex": "2F839E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 654,
+     "variantName": "Standard - Drum Brake",
+     "variantSlug": "standard-drum-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "58 kmpl",
+     "variantPrice": "66.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/654.json"
+    },
+    {
+     "id": 655,
+     "variantName": "Dlx - Drum Brake",
+     "variantSlug": "dlx-drum-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "58 kmpl",
+     "variantPrice": "67.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/655.json"
+    },
+    {
+     "id": 656,
+     "variantName": "Standard - Disc Brake",
+     "variantSlug": "standard-disc-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "58 kmpl",
+     "variantPrice": "68.93K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/656.json"
+    },
+    {
+     "id": 657,
+     "variantName": "Dlx - Disc Brake",
+     "variantSlug": "dlx-disc-brake",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "58 kmpl",
+     "variantPrice": "69.93K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/657.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 123,
+   "modelName": "Yamaha Fazer 25",
+   "modelSlug": "yamaha-fazer-25",
+   "exShowroomPrice": "1.42L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fazer-25/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fazer-25/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fazer-25/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 546,
+     "colorName": "Soulful Cyan",
+     "hex": "0E97C3"
+    },
+    {
+     "id": 547,
+     "colorName": "Rhythmic Red",
+     "hex": "AB1C23"
+    },
+    {
+     "id": 548,
+     "colorName": "Dark Matt Blue",
+     "hex": "01245E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 416,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/416.json"
+    },
+    {
+     "id": 417,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/417.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 122,
+   "modelName": "Yamaha Fazer FI V 2.0",
+   "modelSlug": "yamaha-fazer-fi-v-20",
+   "exShowroomPrice": "89.64K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fazer-fi-v-20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fazer-fi-v-20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fazer-fi-v-20/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 543,
+     "colorName": "Ravine Black",
+     "hex": "242424"
+    },
+    {
+     "id": 544,
+     "colorName": "Volcano Red",
+     "hex": "A00201"
+    },
+    {
+     "id": 545,
+     "colorName": "Snowstorm White",
+     "hex": "DDDDDD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 418,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "89.64K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/418.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 110,
+   "modelName": "Yamaha FZ S V 2.0",
+   "modelSlug": "yamaha-fz-s-v-20",
+   "exShowroomPrice": "84.04K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v-20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v-20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v-20/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 491,
+     "colorName": "Hurricane Grey",
+     "hex": "8B8B8B"
+    },
+    {
+     "id": 492,
+     "colorName": "Knight Red",
+     "hex": "9F363B"
+    },
+    {
+     "id": 493,
+     "colorName": "Lightning Cyan",
+     "hex": "0180A9"
+    },
+    {
+     "id": 494,
+     "colorName": "Opal White",
+     "hex": "CECECE"
+    },
+    {
+     "id": 495,
+     "colorName": "Matt Green",
+     "hex": "6C7C62"
+    },
+    {
+     "id": 496,
+     "colorName": "Dark night",
+     "hex": "444444"
+    },
+    {
+     "id": 497,
+     "colorName": "Armada Blue",
+     "hex": "1F2D4B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 419,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "84.04K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/419.json"
+    },
+    {
+     "id": 420,
+     "variantName": "DarkNight-Rear Drum",
+     "variantSlug": "darknight-rear-drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "84.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/420.json"
+    },
+    {
+     "id": 421,
+     "variantName": "Ltd Edition-Rear Drum",
+     "variantSlug": "ltd-edition-rear-drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "84.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/421.json"
+    },
+    {
+     "id": 422,
+     "variantName": "Rear Disc",
+     "variantSlug": "rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "87.04K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/422.json"
+    },
+    {
+     "id": 423,
+     "variantName": "DarkNight-Rear Disc",
+     "variantSlug": "darknight-rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "87.51K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/423.json"
+    },
+    {
+     "id": 424,
+     "variantName": "Ltd Edition-Rear Disc",
+     "variantSlug": "ltd-edition-rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "87.51K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/424.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 108,
+   "modelName": "Yamaha FZ S V 3.0",
+   "modelSlug": "yamaha-fz-s-v-30",
+   "exShowroomPrice": "97.68K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v-30/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v-30/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v-30/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 484,
+     "colorName": "Matt Black",
+     "hex": "000000"
+    },
+    {
+     "id": 485,
+     "colorName": "Dark Matt Blue",
+     "hex": "000D28"
+    },
+    {
+     "id": 486,
+     "colorName": "Gray & Cyan Blue",
+     "hex": "493F3F/014B51"
+    }
+   ],
+   "variants": [
+    {
+     "id": 425,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "",
+     "variantPrice": "97.68K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/425.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 381,
+   "modelName": "Yamaha FZ S V3",
+   "modelSlug": "yamaha-fz-s-v3",
+   "exShowroomPrice": "1.01L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-s-v3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1230,
+     "colorName": "Matt Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1231,
+     "colorName": "Dark Matt Blue",
+     "hex": "000D28"
+    },
+    {
+     "id": 1232,
+     "colorName": "Gray & Cyan Blue",
+     "hex": "493F3F/014B51"
+    },
+    {
+     "id": 1233,
+     "colorName": "Metallic Red",
+     "hex": "8A0B20"
+    },
+    {
+     "id": 1234,
+     "colorName": "Dark Knight",
+     "hex": "3C3C3C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 652,
+     "variantName": "Single Channel ABS - BS VI",
+     "variantSlug": "single-channel-abs-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "",
+     "variantPrice": "1.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/652.json"
+    },
+    {
+     "id": 653,
+     "variantName": "Single Channel ABS-Dark- BS VI",
+     "variantSlug": "single-channel-abs-dark-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/653.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 112,
+   "modelName": "Yamaha FZ V 2.0",
+   "modelSlug": "yamaha-fz-v-20",
+   "exShowroomPrice": "81.51K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v-20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v-20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v-20/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 505,
+     "colorName": "Scorching Red",
+     "hex": "A82223"
+    },
+    {
+     "id": 506,
+     "colorName": "Panther Black",
+     "hex": "030303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 426,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "58 kmpl",
+     "variantPrice": "81.51K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/426.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 114,
+   "modelName": "Yamaha FZ V 3.0",
+   "modelSlug": "yamaha-fz-v-30",
+   "exShowroomPrice": "95.68K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v-30/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v-30/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v-30/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 510,
+     "colorName": "Metric Black",
+     "hex": "000000"
+    },
+    {
+     "id": 511,
+     "colorName": "Racing Blue",
+     "hex": "0A28C9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 427,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "58 kmpl",
+     "variantPrice": "95.68K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/427.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 382,
+   "modelName": "Yamaha FZ V3",
+   "modelSlug": "yamaha-fz-v3",
+   "exShowroomPrice": "99.20K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz-v3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1235,
+     "colorName": "Metric Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1236,
+     "colorName": "Racing Blue",
+     "hex": "0A28C9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 651,
+     "variantName": "Single Channel ABS - BS VI",
+     "variantSlug": "single-channel-abs-bs-vi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "",
+     "variantPrice": "99.20K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/651.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 109,
+   "modelName": "Yamaha FZ25",
+   "modelSlug": "yamaha-fz25",
+   "exShowroomPrice": "1.19L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz25/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz25/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-fz25/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 487,
+     "colorName": "Knight Black",
+     "hex": "0F1214"
+    },
+    {
+     "id": 488,
+     "colorName": "Ballistic Blue",
+     "hex": "09566A"
+    },
+    {
+     "id": 489,
+     "colorName": "Warrior White",
+     "hex": "BCBCA6"
+    },
+    {
+     "id": 490,
+     "colorName": "Dark Matt Blue",
+     "hex": "01245E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 428,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "39 kmpl",
+     "variantPrice": "1.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/428.json"
+    },
+    {
+     "id": 429,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "39 kmpl",
+     "variantPrice": "1.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/429.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 124,
+   "modelName": "Yamaha MT-09 [2019]",
+   "modelSlug": "yamaha-mt-09-2019",
+   "exShowroomPrice": "10.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-mt-09-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-mt-09-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-mt-09-2019/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 549,
+     "colorName": "Yamaha Blu",
+     "hex": "00196F"
+    },
+    {
+     "id": 550,
+     "colorName": "Night Fluo",
+     "hex": "C7C8CB"
+    },
+    {
+     "id": 551,
+     "colorName": "Tech Black",
+     "hex": "202021"
+    }
+   ],
+   "variants": [
+    {
+     "id": 430,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "847 cc",
+     "mileage": "",
+     "variantPrice": "10.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/430.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 107,
+   "modelName": "Yamaha MT-15",
+   "modelSlug": "yamaha-mt-15",
+   "exShowroomPrice": "1.36L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-mt-15/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-mt-15/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-mt-15/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 482,
+     "colorName": "Metallic Black",
+     "hex": "151515"
+    },
+    {
+     "id": 483,
+     "colorName": "Dark Matt Blue",
+     "hex": "2E3485"
+    }
+   ],
+   "variants": [
+    {
+     "id": 431,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "",
+     "variantPrice": "1.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/431.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 406,
+   "modelName": "Yamaha Ray ZR 125",
+   "modelSlug": "yamaha-ray-zr-125",
+   "exShowroomPrice": "67.35K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-ray-zr-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-ray-zr-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-ray-zr-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1308,
+     "colorName": "Metallic Black",
+     "hex": "090909"
+    },
+    {
+     "id": 1309,
+     "colorName": "Cyan Blue",
+     "hex": "00719C"
+    },
+    {
+     "id": 1310,
+     "colorName": "Purplish Blue Metallic",
+     "hex": "1F3486"
+    },
+    {
+     "id": 1311,
+     "colorName": "Sparkle Green",
+     "hex": "485235"
+    },
+    {
+     "id": 1312,
+     "colorName": "Dark Matt Blue",
+     "hex": "164370"
+    },
+    {
+     "id": 1313,
+     "colorName": "Reddish Yellow Cocktail",
+     "hex": "F5BA4D"
+    },
+    {
+     "id": 1314,
+     "colorName": "Matt Red Metallic",
+     "hex": "BD4545"
+    }
+   ],
+   "variants": [
+    {
+     "id": 700,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "67.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/700.json"
+    },
+    {
+     "id": 701,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "70.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/701.json"
+    },
+    {
+     "id": 702,
+     "variantName": "Street Rally",
+     "variantSlug": "street-rally",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "71.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/702.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 119,
+   "modelName": "Yamaha Ray-Z",
+   "modelSlug": "yamaha-ray-z",
+   "exShowroomPrice": "52.52K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-ray-z/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-ray-z/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-ray-z/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 530,
+     "colorName": "Regal Red",
+     "hex": "B72025"
+    },
+    {
+     "id": 531,
+     "colorName": "Astral Blue",
+     "hex": "0378AE"
+    },
+    {
+     "id": 532,
+     "colorName": "Moon Walk White",
+     "hex": "DFEAE4"
+    },
+    {
+     "id": 533,
+     "colorName": "True Blue",
+     "hex": "312D77"
+    }
+   ],
+   "variants": [
+    {
+     "id": 432,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "52.52K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/432.json"
+    },
+    {
+     "id": 433,
+     "variantName": "UBS",
+     "variantSlug": "ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "113 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "52.52K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/433.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 117,
+   "modelName": "Yamaha Saluto",
+   "modelSlug": "yamaha-saluto",
+   "exShowroomPrice": "60.80K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-saluto/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-saluto/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-saluto/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 518,
+     "colorName": "Victory Red",
+     "hex": "95050E"
+    },
+    {
+     "id": 519,
+     "colorName": "Brave Black",
+     "hex": "050505"
+    },
+    {
+     "id": 520,
+     "colorName": "Glory Green",
+     "hex": "3D6E12"
+    },
+    {
+     "id": 521,
+     "colorName": "Bold Blue",
+     "hex": "0A2655"
+    },
+    {
+     "id": 522,
+     "colorName": "Dashing White",
+     "hex": "DEDFE3"
+    },
+    {
+     "id": 523,
+     "colorName": "Majestic Red",
+     "hex": "510005"
+    },
+    {
+     "id": 524,
+     "colorName": "Matt Green",
+     "hex": "50623C/605F64"
+    }
+   ],
+   "variants": [
+    {
+     "id": 434,
+     "variantName": "Drum - UBS",
+     "variantSlug": "drum-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "78 kmpl",
+     "variantPrice": "60.80K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/434.json"
+    },
+    {
+     "id": 435,
+     "variantName": "Drum Special Edition - UBS",
+     "variantSlug": "drum-special-edition-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "78 kmpl",
+     "variantPrice": "61.80K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/435.json"
+    },
+    {
+     "id": 436,
+     "variantName": "Disc - UBS",
+     "variantSlug": "disc-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "78 kmpl",
+     "variantPrice": "62.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/436.json"
+    },
+    {
+     "id": 437,
+     "variantName": "Disc Special Edition - UBS",
+     "variantSlug": "disc-special-edition-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "78 kmpl",
+     "variantPrice": "63.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/437.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 118,
+   "modelName": "Yamaha Saluto RX",
+   "modelSlug": "yamaha-saluto-rx",
+   "exShowroomPrice": "52.30K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-saluto-rx/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-saluto-rx/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-saluto-rx/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 525,
+     "colorName": "Matte Black",
+     "hex": "19181E"
+    },
+    {
+     "id": 526,
+     "colorName": "Breezy Blue",
+     "hex": "2475B7"
+    },
+    {
+     "id": 527,
+     "colorName": "Gleaming Black",
+     "hex": "58575C"
+    },
+    {
+     "id": 528,
+     "colorName": "Inspiring Red",
+     "hex": "A72833"
+    },
+    {
+     "id": 529,
+     "colorName": "Dark night",
+     "hex": "4C4C4C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 438,
+     "variantName": "Standard - UBS",
+     "variantSlug": "standard-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "82 kmpl",
+     "variantPrice": "52.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/438.json"
+    },
+    {
+     "id": 439,
+     "variantName": "DarkNight - UBS",
+     "variantSlug": "darknight-ubs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "82 kmpl",
+     "variantPrice": "53.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/439.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 115,
+   "modelName": "Yamaha SZ RR V 2.0",
+   "modelSlug": "yamaha-sz-rr-v-20",
+   "exShowroomPrice": "69.30K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-sz-rr-v-20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-sz-rr-v-20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-sz-rr-v-20/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 512,
+     "colorName": "Ivory White",
+     "hex": "F3ECF4"
+    },
+    {
+     "id": 513,
+     "colorName": "Red Dash",
+     "hex": "B4091B"
+    },
+    {
+     "id": 514,
+     "colorName": "Green Arrow",
+     "hex": "97B94B"
+    },
+    {
+     "id": 515,
+     "colorName": "Matt Green",
+     "hex": "606A48"
+    }
+   ],
+   "variants": [
+    {
+     "id": 440,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "69.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/440.json"
+    },
+    {
+     "id": 441,
+     "variantName": "Ltd Edition",
+     "variantSlug": "ltd-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "70.30K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/441.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 120,
+   "modelName": "Yamaha YZF R1",
+   "modelSlug": "yamaha-yzf-r1",
+   "exShowroomPrice": "20.73L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r1/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r1/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r1/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 534,
+     "colorName": "Yamaha Blue",
+     "hex": "001155"
+    },
+    {
+     "id": 535,
+     "colorName": "Tech Black",
+     "hex": "0D0D0F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 442,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "998 cc",
+     "mileage": "",
+     "variantPrice": "20.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/442.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 106,
+   "modelName": "Yamaha YZF R15 V3",
+   "modelSlug": "yamaha-yzf-r15-v3",
+   "exShowroomPrice": "1.27L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r15-v3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r15-v3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r15-v3/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 478,
+     "colorName": "Thunder Grey",
+     "hex": "939793"
+    },
+    {
+     "id": 479,
+     "colorName": "Racing Blue",
+     "hex": "22196F"
+    },
+    {
+     "id": 480,
+     "colorName": "Motogp Blue",
+     "hex": "170E3B"
+    },
+    {
+     "id": 481,
+     "colorName": "Darknight",
+     "hex": "010005"
+    }
+   ],
+   "variants": [
+    {
+     "id": 443,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "",
+     "variantPrice": "1.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/443.json"
+    },
+    {
+     "id": 444,
+     "variantName": "Motogp Edition",
+     "variantSlug": "motogp-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "",
+     "variantPrice": "1.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/444.json"
+    },
+    {
+     "id": 445,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "",
+     "variantPrice": "1.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/445.json"
+    },
+    {
+     "id": 446,
+     "variantName": "DarkNight - ABS",
+     "variantSlug": "darknight-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "155 cc",
+     "mileage": "",
+     "variantPrice": "1.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/446.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 116,
+   "modelName": "Yamaha YZF R3",
+   "modelSlug": "yamaha-yzf-r3",
+   "exShowroomPrice": "3.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 516,
+     "colorName": "Racing Blue",
+     "hex": "110C8D"
+    },
+    {
+     "id": 517,
+     "colorName": "Magma Black",
+     "hex": "090907"
+    }
+   ],
+   "variants": [
+    {
+     "id": 447,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "321 cc",
+     "mileage": "",
+     "variantPrice": "3.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/447.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 113,
+   "modelName": "Yamaha YZF-R15 S",
+   "modelSlug": "yamaha-yzf-r15-s",
+   "exShowroomPrice": "1.18L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r15-s/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r15-s/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yamaha/yamaha-yzf-r15-s/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 507,
+     "colorName": "Track White",
+     "hex": "D5D9E4"
+    },
+    {
+     "id": 508,
+     "colorName": "Adrenalin Red",
+     "hex": "990817"
+    },
+    {
+     "id": 509,
+     "colorName": "Spark Green",
+     "hex": "658615"
+    }
+   ],
+   "variants": [
+    {
+     "id": 448,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "42 kmpl",
+     "variantPrice": "1.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/448.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

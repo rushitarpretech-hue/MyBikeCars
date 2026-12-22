@@ -1,0 +1,811 @@
+{
+ "id": 40,
+ "brandName": "MG",
+ "brandSlug": "mg",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mg.png",
+ "modelCount": 7,
+ "models": [
+  {
+   "id": 324,
+   "modelName": "Astor",
+   "modelSlug": "astor",
+   "exShowroomPrice": "9.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/astor/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/astor/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/astor/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2504,
+     "colorName": "Spiced Orange",
+     "hex": "ef6c43"
+    },
+    {
+     "id": 2505,
+     "colorName": "Aurora Silver",
+     "hex": "c2c2c2"
+    },
+    {
+     "id": 2506,
+     "colorName": "Glaze Red",
+     "hex": "a00b31"
+    },
+    {
+     "id": 2507,
+     "colorName": "Candy White",
+     "hex": "ececec"
+    },
+    {
+     "id": 2508,
+     "colorName": "Starry Black",
+     "hex": "1d1d1d"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1630,
+     "variantName": "Style 1.5 MT",
+     "variantSlug": "style-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "9.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1630.json"
+    },
+    {
+     "id": 1631,
+     "variantName": "Super 1.5 MT",
+     "variantSlug": "super-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "11.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1631.json"
+    },
+    {
+     "id": 1632,
+     "variantName": "Super 1.5 CVT",
+     "variantSlug": "super-15-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "12.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1632.json"
+    },
+    {
+     "id": 1633,
+     "variantName": "Smart 1.5 MT",
+     "variantSlug": "smart-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "13.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1633.json"
+    },
+    {
+     "id": 1634,
+     "variantName": "Sharp 1.5 MT",
+     "variantSlug": "sharp-15-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1634.json"
+    },
+    {
+     "id": 1635,
+     "variantName": "Smart 1.5 CVT",
+     "variantSlug": "smart-15-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "14.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1635.json"
+    },
+    {
+     "id": 1636,
+     "variantName": "Sharp 1.5 CVT",
+     "variantSlug": "sharp-15-cvt",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "15.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1636.json"
+    },
+    {
+     "id": 1637,
+     "variantName": "Sharp (O) 1.5 CVT Ivory",
+     "variantSlug": "sharp-o-15-cvt-ivory",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1637.json"
+    },
+    {
+     "id": 1638,
+     "variantName": "Smart 1.3 Turbo AT",
+     "variantSlug": "smart-13-turbo-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1349 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1638.json"
+    },
+    {
+     "id": 1639,
+     "variantName": "Sharp (O) 1.5 CVT Sangria",
+     "variantSlug": "sharp-o-15-cvt-sangria",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1639.json"
+    },
+    {
+     "id": 1640,
+     "variantName": "Sharp 1.3 Turbo AT",
+     "variantSlug": "sharp-13-turbo-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1349 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1640.json"
+    },
+    {
+     "id": 1641,
+     "variantName": "Sharp (O) 1.3 Turbo AT",
+     "variantSlug": "sharp-o-13-turbo-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1349 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1641.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 362,
+   "modelName": "Comet EV",
+   "modelSlug": "comet-ev",
+   "exShowroomPrice": "7.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/comet-ev/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/comet-ev/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/comet-ev/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2750,
+     "colorName": "Apple Green and Starry Black",
+     "hex": "92c73d/1e1f1f"
+    },
+    {
+     "id": 2751,
+     "colorName": "Candy White and Starry Black",
+     "hex": "e3e3e7/1e1f1f"
+    },
+    {
+     "id": 2752,
+     "colorName": "Aurora Silver",
+     "hex": "a3a9b1"
+    },
+    {
+     "id": 2753,
+     "colorName": "Candy White",
+     "hex": "e3e3e7"
+    },
+    {
+     "id": 2754,
+     "colorName": "Starry Black",
+     "hex": "292a29"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1788,
+     "variantName": "Pace",
+     "variantSlug": "pace",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "7.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1788.json"
+    },
+    {
+     "id": 1789,
+     "variantName": "Play",
+     "variantSlug": "play",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "9.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1789.json"
+    },
+    {
+     "id": 1790,
+     "variantName": "Plush",
+     "variantSlug": "plush",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "9.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1790.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 237,
+   "modelName": "Hector",
+   "modelSlug": "hector",
+   "exShowroomPrice": "12.18L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/hector/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/hector/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/hector/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1864,
+     "colorName": "Glaze Red",
+     "hex": "990338"
+    },
+    {
+     "id": 1865,
+     "colorName": "Aurora Silver",
+     "hex": "ADAFB3"
+    },
+    {
+     "id": 1866,
+     "colorName": "Burgundy red",
+     "hex": "482C35"
+    },
+    {
+     "id": 1867,
+     "colorName": "Candy White",
+     "hex": "E8E8E8"
+    },
+    {
+     "id": 1868,
+     "colorName": "Starry black",
+     "hex": "222126"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1186,
+     "variantName": "Style 1.5 Petro...",
+     "variantSlug": "style-15-petro",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "14.16 kmpl",
+     "variantPrice": "12.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1186.json"
+    },
+    {
+     "id": 1187,
+     "variantName": "Super 1.5 Petro...",
+     "variantSlug": "super-15-petro",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "14.16 kmpl",
+     "variantPrice": "12.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1187.json"
+    },
+    {
+     "id": 1188,
+     "variantName": "Style 2.0 Diese...",
+     "variantSlug": "style-20-diese",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.41 kmpl",
+     "variantPrice": "13.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1188.json"
+    },
+    {
+     "id": 1189,
+     "variantName": "Super Hybrid 1....",
+     "variantSlug": "super-hybrid-1",
+     "transmissionType": "Manual",
+     "fuelType": "Hybrid",
+     "engineDisplacement": "1451 cc",
+     "mileage": "15.81 kmpl",
+     "variantPrice": "13.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1189.json"
+    },
+    {
+     "id": 1190,
+     "variantName": "Super 2.0 Diese...",
+     "variantSlug": "super-20-diese",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.41 kmpl",
+     "variantPrice": "14.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1190.json"
+    },
+    {
+     "id": 1191,
+     "variantName": "Smart Hybrid 1....",
+     "variantSlug": "smart-hybrid-1",
+     "transmissionType": "Manual",
+     "fuelType": "Hybrid",
+     "engineDisplacement": "1451 cc",
+     "mileage": "15.81 kmpl",
+     "variantPrice": "14.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1191.json"
+    },
+    {
+     "id": 1192,
+     "variantName": "Smart 1.5 DCT P...",
+     "variantSlug": "smart-15-dct-p",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "13.96 kmpl",
+     "variantPrice": "15.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1192.json"
+    },
+    {
+     "id": 1193,
+     "variantName": "Smart 2.0 Diese...",
+     "variantSlug": "smart-20-diese",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.41 kmpl",
+     "variantPrice": "15.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1193.json"
+    },
+    {
+     "id": 1194,
+     "variantName": "Sharp Hybrid 1....",
+     "variantSlug": "sharp-hybrid-1",
+     "transmissionType": "Manual",
+     "fuelType": "Hybrid",
+     "engineDisplacement": "1451 cc",
+     "mileage": "15.81 kmpl",
+     "variantPrice": "15.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1194.json"
+    },
+    {
+     "id": 1195,
+     "variantName": "Sharp 1.5 DCT P...",
+     "variantSlug": "sharp-15-dct-p",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "13.96 kmpl",
+     "variantPrice": "16.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1195.json"
+    },
+    {
+     "id": 1196,
+     "variantName": "Sharp 2.0 Diese...",
+     "variantSlug": "sharp-20-diese",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "17.41 kmpl",
+     "variantPrice": "16.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1196.json"
+    }
+   ],
+   "variantCount": 11,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 272,
+   "modelName": "Hector Plus",
+   "modelSlug": "hector-plus",
+   "exShowroomPrice": "13.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/hector-plus/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/hector-plus/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/hector-plus/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2117,
+     "colorName": "Starry Sky Blue",
+     "hex": "1f2b5d"
+    },
+    {
+     "id": 2118,
+     "colorName": "Glaze Red",
+     "hex": "86241d"
+    },
+    {
+     "id": 2119,
+     "colorName": "Burgundy Red",
+     "hex": "362022"
+    },
+    {
+     "id": 2120,
+     "colorName": "Starry Black",
+     "hex": "0f1513"
+    },
+    {
+     "id": 2121,
+     "colorName": "Candy White",
+     "hex": "f7f9f8"
+    },
+    {
+     "id": 2122,
+     "colorName": "Aurora Silver",
+     "hex": "566373"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1362,
+     "variantName": "Hector Plus Style 1.5 Petrol",
+     "variantSlug": "hector-plus-style-15-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "",
+     "variantPrice": "13.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1362.json"
+    },
+    {
+     "id": 1363,
+     "variantName": "Hector Plus Style 2.0 Diesel",
+     "variantSlug": "hector-plus-style-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "16.6 kmpl",
+     "variantPrice": "14.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1363.json"
+    },
+    {
+     "id": 1364,
+     "variantName": "Hector Plus Super 2.0 Diesel",
+     "variantSlug": "hector-plus-super-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "16.6 kmpl",
+     "variantPrice": "15.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1364.json"
+    },
+    {
+     "id": 1365,
+     "variantName": "Hector Plus Smart 1.5 DCT Petrol",
+     "variantSlug": "hector-plus-smart-15-dct-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "",
+     "variantPrice": "16.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1365.json"
+    },
+    {
+     "id": 1366,
+     "variantName": "Hector Plus Smart 2.0 Diesel",
+     "variantSlug": "hector-plus-smart-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "16.6 kmpl",
+     "variantPrice": "17.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1366.json"
+    },
+    {
+     "id": 1367,
+     "variantName": "Hector Plus Sharp Hybrid 1.5 Petrol",
+     "variantSlug": "hector-plus-sharp-hybrid-15-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "",
+     "variantPrice": "17.29L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1367.json"
+    },
+    {
+     "id": 1368,
+     "variantName": "Hector Plus Sharp 1.5 DCT Petrol",
+     "variantSlug": "hector-plus-sharp-15-dct-petrol",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1451 cc",
+     "mileage": "",
+     "variantPrice": "18.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1368.json"
+    },
+    {
+     "id": 1369,
+     "variantName": "Hector Plus Sharp 2.0 Diesel",
+     "variantSlug": "hector-plus-sharp-20-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1956 cc",
+     "mileage": "16.6 kmpl",
+     "variantPrice": "18.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1369.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 281,
+   "modelName": "MG Gloster",
+   "modelSlug": "mg-gloster",
+   "exShowroomPrice": "29.96L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/mg-gloster/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/mg-gloster/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2162,
+     "colorName": "Agate Red",
+     "hex": "402222"
+    },
+    {
+     "id": 2163,
+     "colorName": "Metal Black",
+     "hex": "141510"
+    },
+    {
+     "id": 2164,
+     "colorName": "Metal Ash",
+     "hex": "4b545b"
+    },
+    {
+     "id": 2165,
+     "colorName": "Warm White",
+     "hex": "cdd6d8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1405,
+     "variantName": "Gloster Super 7 STR 2.0 Turbo 2WD",
+     "variantSlug": "gloster-super-7-str-20-turbo-2wd",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1996 cc",
+     "mileage": "",
+     "variantPrice": "29.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1405.json"
+    },
+    {
+     "id": 1406,
+     "variantName": "Gloster Smart 6 STR 2.0 Turbo 2WD",
+     "variantSlug": "gloster-smart-6-str-20-turbo-2wd",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1996 cc",
+     "mileage": "",
+     "variantPrice": "31.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1406.json"
+    },
+    {
+     "id": 1407,
+     "variantName": "Gloster Sharp 7 STR 2.0 Twin Turbo 4WD",
+     "variantSlug": "gloster-sharp-7-str-20-twin-turbo-4wd",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1996 cc",
+     "mileage": "12.35 kmpl",
+     "variantPrice": "33.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1407.json"
+    },
+    {
+     "id": 1408,
+     "variantName": "Gloster Sharp 6 STR 2.0 Twin Turbo 4WD",
+     "variantSlug": "gloster-sharp-6-str-20-twin-turbo-4wd",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1996 cc",
+     "mileage": "12.35 kmpl",
+     "variantPrice": "34.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1408.json"
+    },
+    {
+     "id": 1409,
+     "variantName": "Gloster Savvy 6 STR 2.0 Twin Turbo 4WD",
+     "variantSlug": "gloster-savvy-6-str-20-twin-turbo-4wd",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1996 cc",
+     "mileage": "12.35 kmpl",
+     "variantPrice": "35.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1409.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 426,
+   "modelName": "Windsor EV",
+   "modelSlug": "windsor-ev",
+   "exShowroomPrice": "12.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/windsor-ev/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/windsor-ev/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/windsor-ev/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3280,
+     "colorName": "Clay Beige",
+     "hex": "c2c2c2"
+    },
+    {
+     "id": 3281,
+     "colorName": "Pearl White",
+     "hex": "ececec"
+    },
+    {
+     "id": 3282,
+     "colorName": "Starburst Black",
+     "hex": "1d1d1d"
+    },
+    {
+     "id": 3283,
+     "colorName": "Turquoise Green",
+     "hex": "567383"
+    },
+    {
+     "id": 3284,
+     "colorName": "Glaze Red",
+     "hex": "BD1D27"
+    },
+    {
+     "id": 3285,
+     "colorName": "Celadon Blue",
+     "hex": "465670"
+    },
+    {
+     "id": 3286,
+     "colorName": "Aurora Silver",
+     "hex": "747586"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2272,
+     "variantName": "Excite",
+     "variantSlug": "excite",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "12.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2272.json"
+    },
+    {
+     "id": 2273,
+     "variantName": "Exclusive",
+     "variantSlug": "exclusive",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "13.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2273.json"
+    },
+    {
+     "id": 2274,
+     "variantName": "Essence",
+     "variantSlug": "essence",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "14.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2274.json"
+    },
+    {
+     "id": 2275,
+     "variantName": "Essence Pro",
+     "variantSlug": "essence-pro",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "15.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2275.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 253,
+   "modelName": "ZS EV",
+   "modelSlug": "zs-ev",
+   "exShowroomPrice": "20.88L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/zs-ev/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/zs-ev/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mg/zs-ev/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2001,
+     "colorName": "Ferris White",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 2002,
+     "colorName": "Copenhagen Blue",
+     "hex": "92C4DD"
+    },
+    {
+     "id": 2003,
+     "colorName": "Currant Red",
+     "hex": "E73A52"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1302,
+     "variantName": "Excite",
+     "variantSlug": "excite",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "20.88L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1302.json"
+    },
+    {
+     "id": 1303,
+     "variantName": "Exclusive",
+     "variantSlug": "exclusive",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "Electric",
+     "mileage": "",
+     "variantPrice": "23.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1303.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

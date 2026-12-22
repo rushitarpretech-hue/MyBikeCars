@@ -1,0 +1,211 @@
+{
+ "id": 52,
+ "brandName": "Keeway",
+ "brandSlug": "keeway",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/keeway.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 482,
+   "modelName": "Keeway K-Light 250V",
+   "modelSlug": "keeway-k-light-250v",
+   "exShowroomPrice": "3.09L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-k-light-250v/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-k-light-250v/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-k-light-250v/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1587,
+     "colorName": "Matte Blue",
+     "hex": "3F5695"
+    },
+    {
+     "id": 1588,
+     "colorName": "Matte Dark Grey",
+     "hex": "666B71"
+    },
+    {
+     "id": 1589,
+     "colorName": "Matte Black",
+     "hex": "45464A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 818,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "3.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/818.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 484,
+   "modelName": "Keeway Sixties 300i",
+   "modelSlug": "keeway-sixties-300i",
+   "exShowroomPrice": "3.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-sixties-300i/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-sixties-300i/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-sixties-300i/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1593,
+     "colorName": "Mattee white",
+     "hex": "CCC6C6"
+    },
+    {
+     "id": 1594,
+     "colorName": "Matte Grey",
+     "hex": "3B3A3F"
+    },
+    {
+     "id": 1595,
+     "colorName": "Matte light Blue",
+     "hex": "6C7D97"
+    }
+   ],
+   "variants": [
+    {
+     "id": 819,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "278.2 cc",
+     "mileage": "",
+     "variantPrice": "3.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/819.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 481,
+   "modelName": "Keeway V302C",
+   "modelSlug": "keeway-v302c",
+   "exShowroomPrice": "3.89L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-v302c/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-v302c/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-v302c/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1584,
+     "colorName": "Glossy Grey",
+     "hex": "959595"
+    },
+    {
+     "id": 1585,
+     "colorName": "Glossy Black",
+     "hex": "171717"
+    },
+    {
+     "id": 1586,
+     "colorName": "Glossy Red",
+     "hex": "D90C23"
+    }
+   ],
+   "variants": [
+    {
+     "id": 820,
+     "variantName": "Glossy Grey",
+     "variantSlug": "glossy-grey",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "298 cc",
+     "mileage": "",
+     "variantPrice": "3.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/820.json"
+    },
+    {
+     "id": 821,
+     "variantName": "Glossy Black",
+     "variantSlug": "glossy-black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "298 cc",
+     "mileage": "",
+     "variantPrice": "3.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/821.json"
+    },
+    {
+     "id": 822,
+     "variantName": "Glossy Red",
+     "variantSlug": "glossy-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "298 cc",
+     "mileage": "",
+     "variantPrice": "4.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/822.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 483,
+   "modelName": "Keeway Vieste 300",
+   "modelSlug": "keeway-vieste-300",
+   "exShowroomPrice": "3.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-vieste-300/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-vieste-300/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/keeway/keeway-vieste-300/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1590,
+     "colorName": "Matte Blue",
+     "hex": "294577"
+    },
+    {
+     "id": 1591,
+     "colorName": "Matte Black",
+     "hex": "252527"
+    },
+    {
+     "id": 1592,
+     "colorName": "Matte white",
+     "hex": "D1CFD0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 823,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "278.2 cc",
+     "mileage": "",
+     "variantPrice": "3.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/823.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

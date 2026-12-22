@@ -1,0 +1,331 @@
+{
+ "id": 44,
+ "brandName": "BYD",
+ "brandSlug": "byd",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/byd.jpg",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 355,
+   "modelName": "Atto 3",
+   "modelSlug": "atto-3",
+   "exShowroomPrice": "33.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/atto-3/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/atto-3/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/atto-3/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2699,
+     "colorName": "Boulder Grey",
+     "hex": "ACACAC"
+    },
+    {
+     "id": 2700,
+     "colorName": "Parkour Red",
+     "hex": "871517"
+    },
+    {
+     "id": 2701,
+     "colorName": "Ski White",
+     "hex": "D1D4DB"
+    },
+    {
+     "id": 2702,
+     "colorName": "Surf Blue",
+     "hex": "015778"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1746,
+     "variantName": "Extended Range",
+     "variantSlug": "extended-range",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "33.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1746.json"
+    },
+    {
+     "id": 2208,
+     "variantName": "Special Edition",
+     "variantSlug": "special-edition",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "34.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2208.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 349,
+   "modelName": "e6",
+   "modelSlug": "e6",
+   "exShowroomPrice": "29.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/e6/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/e6/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/e6/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2655,
+     "colorName": "Doctor Black",
+     "hex": "231815"
+    },
+    {
+     "id": 2656,
+     "colorName": "Crystal White",
+     "hex": "F6F7F7"
+    },
+    {
+     "id": 2657,
+     "colorName": "Blue",
+     "hex": "3FA1CC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1738,
+     "variantName": "GL",
+     "variantSlug": "gl",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "29.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1738.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 429,
+   "modelName": "eMax 7",
+   "modelSlug": "emax-7",
+   "exShowroomPrice": "26.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/emax-7/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/emax-7/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/emax-7/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3295,
+     "colorName": "Crystal White",
+     "hex": "F6F7F7"
+    },
+    {
+     "id": 3296,
+     "colorName": "Quartz Blue ",
+     "hex": "3FA1CC"
+    },
+    {
+     "id": 3297,
+     "colorName": "Cosmos Black",
+     "hex": "212327"
+    },
+    {
+     "id": 3298,
+     "colorName": "Harbour Grey",
+     "hex": "ACACAC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2276,
+     "variantName": "Premium 6 STR",
+     "variantSlug": "premium-6-str",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "26.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2276.json"
+    },
+    {
+     "id": 2277,
+     "variantName": "Premium 7 STR",
+     "variantSlug": "premium-7-str",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "27.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2277.json"
+    },
+    {
+     "id": 2278,
+     "variantName": "Superior 6 STR",
+     "variantSlug": "superior-6-str",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "29.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2278.json"
+    },
+    {
+     "id": 2279,
+     "variantName": "Superior 7 STR",
+     "variantSlug": "superior-7-str",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "29.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2279.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 382,
+   "modelName": "Seal",
+   "modelSlug": "seal",
+   "exShowroomPrice": "41.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/seal/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/seal/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/seal/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2891,
+     "colorName": "Arctic Blue",
+     "hex": "506b90"
+    },
+    {
+     "id": 2892,
+     "colorName": "Aurora White",
+     "hex": "d5dfe1"
+    },
+    {
+     "id": 2893,
+     "colorName": "Cosmos Black",
+     "hex": "151719"
+    },
+    {
+     "id": 2894,
+     "colorName": "Atlantis Grey",
+     "hex": "182c45"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2033,
+     "variantName": "Dynamic",
+     "variantSlug": "dynamic",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "41.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2033.json"
+    },
+    {
+     "id": 2034,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "45.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2034.json"
+    },
+    {
+     "id": 2035,
+     "variantName": "Performance",
+     "variantSlug": "performance",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "53.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2035.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 428,
+   "modelName": "Sealion 7",
+   "modelSlug": "sealion-7",
+   "exShowroomPrice": "48.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/sealion-7/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/sealion-7/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/byd/sealion-7/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3291,
+     "colorName": "Cosmos Black",
+     "hex": "1F2736"
+    },
+    {
+     "id": 3292,
+     "colorName": "Aurora White",
+     "hex": "E0E3E7"
+    },
+    {
+     "id": 3293,
+     "colorName": "Atlantis Grey",
+     "hex": "7395BD"
+    },
+    {
+     "id": 3294,
+     "colorName": "Shark Grey",
+     "hex": "909CAC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2280,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "48.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2280.json"
+    },
+    {
+     "id": 2281,
+     "variantName": "Performance",
+     "variantSlug": "performance",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "54.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2281.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

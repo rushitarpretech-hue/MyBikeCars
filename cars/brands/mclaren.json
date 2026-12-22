@@ -1,0 +1,221 @@
+{
+ "id": 42,
+ "brandName": "McLaren",
+ "brandSlug": "mclaren",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mclaren.png",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 295,
+   "modelName": "720S",
+   "modelSlug": "720s",
+   "exShowroomPrice": "4.65Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/720s/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/720s/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/720s/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2287,
+     "colorName": "Aurora Blue",
+     "hex": "0d0150"
+    },
+    {
+     "id": 2288,
+     "colorName": "McLaren Orange",
+     "hex": "ff4200"
+    },
+    {
+     "id": 2289,
+     "colorName": "Onyx Black",
+     "hex": "010100"
+    },
+    {
+     "id": 2290,
+     "colorName": "Silica White",
+     "hex": "ffffff"
+    },
+    {
+     "id": 2291,
+     "colorName": "Storm Grey",
+     "hex": "27292d"
+    },
+    {
+     "id": 2292,
+     "colorName": "Vermillion Red",
+     "hex": "9c010c"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1468,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3994 cc",
+     "mileage": "kmpl",
+     "variantPrice": "4.65Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1468.json"
+    },
+    {
+     "id": 1469,
+     "variantName": "Spider",
+     "variantSlug": "spider",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3994 cc",
+     "mileage": "kmpl",
+     "variantPrice": "5.04Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1469.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 415,
+   "modelName": "750S",
+   "modelSlug": "750s",
+   "exShowroomPrice": "5.91Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/750s/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/750s/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/750s/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3172,
+     "colorName": "Indy Orange",
+     "hex": "d06b29"
+    },
+    {
+     "id": 3173,
+     "colorName": "Monaco White",
+     "hex": "dcd9d4"
+    },
+    {
+     "id": 3174,
+     "colorName": "Le Mans Grey",
+     "hex": "181916"
+    },
+    {
+     "id": 3175,
+     "colorName": " Anthracite",
+     "hex": "3e4441"
+    },
+    {
+     "id": 3176,
+     "colorName": "Aurora Blue",
+     "hex": "081739"
+    },
+    {
+     "id": 3177,
+     "colorName": "McLaren Orange",
+     "hex": "b64300"
+    },
+    {
+     "id": 3178,
+     "colorName": "Onyx Black",
+     "hex": "0b0b0a"
+    },
+    {
+     "id": 3179,
+     "colorName": "Silica White",
+     "hex": "b8bbc2"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2229,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3994 cc",
+     "mileage": "kmpl",
+     "variantPrice": "5.91Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2229.json"
+    },
+    {
+     "id": 2230,
+     "variantName": "Spider",
+     "variantSlug": "spider",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3994 cc",
+     "mileage": "kmpl",
+     "variantPrice": "5.91Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2230.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 296,
+   "modelName": "GT",
+   "modelSlug": "gt",
+   "exShowroomPrice": "3.72Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/gt/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/gt/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/mclaren/gt/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2293,
+     "colorName": "McLaren Orange",
+     "hex": "ff4200"
+    },
+    {
+     "id": 2294,
+     "colorName": "Silica White",
+     "hex": "e0dfdf"
+    },
+    {
+     "id": 2295,
+     "colorName": "Onyx Black",
+     "hex": "010100"
+    },
+    {
+     "id": 2296,
+     "colorName": "Aurora Blue",
+     "hex": "0d0150"
+    },
+    {
+     "id": 2297,
+     "colorName": "Storm Grey",
+     "hex": "27292d"
+    },
+    {
+     "id": 2298,
+     "colorName": "Vermillion Red",
+     "hex": "9c010c"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1470,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3994 cc",
+     "mileage": "7 kmpl",
+     "variantPrice": "3.72Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1470.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

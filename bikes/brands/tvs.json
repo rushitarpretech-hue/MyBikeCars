@@ -1,0 +1,1837 @@
+{
+ "id": 3,
+ "brandName": "TVS",
+ "brandSlug": "tvs",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/tvs.jpg",
+ "modelCount": 22,
+ "models": [
+  {
+   "id": 93,
+   "modelName": "TVS Apache RR310",
+   "modelSlug": "tvs-apache-rr310",
+   "exShowroomPrice": "2.13L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rr310/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rr310/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rr310/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 401,
+     "colorName": "Racing Red",
+     "hex": "DF0316"
+    },
+    {
+     "id": 402,
+     "colorName": "Racing Black",
+     "hex": "030303"
+    }
+   ],
+   "variants": [
+    {
+     "id": 97,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "312.2 cc",
+     "mileage": "",
+     "variantPrice": "2.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/97.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 86,
+   "modelName": "TVS Apache RTR 160",
+   "modelSlug": "tvs-apache-rtr-160",
+   "exShowroomPrice": "77.43K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-160/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-160/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-160/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 351,
+     "colorName": "Grey",
+     "hex": "F8F3F2"
+    },
+    {
+     "id": 352,
+     "colorName": "White",
+     "hex": "FBFCFC"
+    },
+    {
+     "id": 353,
+     "colorName": "Red",
+     "hex": "DC1F26"
+    },
+    {
+     "id": 354,
+     "colorName": "Matte Red",
+     "hex": "C5161D"
+    },
+    {
+     "id": 355,
+     "colorName": "Matte Blue",
+     "hex": "003FA5"
+    },
+    {
+     "id": 356,
+     "colorName": "White and Red",
+     "hex": "DEDFE2/E5202A"
+    },
+    {
+     "id": 357,
+     "colorName": "Black",
+     "hex": "010101"
+    }
+   ],
+   "variants": [
+    {
+     "id": 98,
+     "variantName": "Front Disc",
+     "variantSlug": "front-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "77.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/98.json"
+    },
+    {
+     "id": 99,
+     "variantName": "White Race Edition Drum",
+     "variantSlug": "white-race-edition-drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "78.43K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/99.json"
+    },
+    {
+     "id": 100,
+     "variantName": "Single Disc Matte Red",
+     "variantSlug": "single-disc-matte-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "78.67K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/100.json"
+    },
+    {
+     "id": 101,
+     "variantName": "Rear Disc",
+     "variantSlug": "rear-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "79.55K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/101.json"
+    },
+    {
+     "id": 102,
+     "variantName": "Rear Disc Matte Red",
+     "variantSlug": "rear-disc-matte-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "80.79K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/102.json"
+    },
+    {
+     "id": 103,
+     "variantName": "White Race Edition Disc",
+     "variantSlug": "white-race-edition-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "83.75K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/103.json"
+    },
+    {
+     "id": 104,
+     "variantName": "Front Disc - ABS",
+     "variantSlug": "front-disc-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "86.63K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/104.json"
+    },
+    {
+     "id": 105,
+     "variantName": "Rear Disc - ABS",
+     "variantSlug": "rear-disc-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "50 kmpl",
+     "variantPrice": "89.25K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/105.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 85,
+   "modelName": "TVS Apache RTR 160 4V",
+   "modelSlug": "tvs-apache-rtr-160-4v",
+   "exShowroomPrice": "85.34K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-160-4v/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-160-4v/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-160-4v/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 348,
+     "colorName": "Red",
+     "hex": "B71F2C"
+    },
+    {
+     "id": 349,
+     "colorName": "Black",
+     "hex": "030406"
+    },
+    {
+     "id": 350,
+     "colorName": "Blue",
+     "hex": "222866"
+    }
+   ],
+   "variants": [
+    {
+     "id": 106,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "159.7 cc",
+     "mileage": "",
+     "variantPrice": "85.34K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/106.json"
+    },
+    {
+     "id": 107,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "159.7 cc",
+     "mileage": "",
+     "variantPrice": "88.34K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/107.json"
+    },
+    {
+     "id": 108,
+     "variantName": "Drum - ABS",
+     "variantSlug": "drum-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "159.7 cc",
+     "mileage": "",
+     "variantPrice": "91.85K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/108.json"
+    },
+    {
+     "id": 109,
+     "variantName": "Disc - ABS",
+     "variantSlug": "disc-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "159.7 cc",
+     "mileage": "",
+     "variantPrice": "94.97K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/109.json"
+    },
+    {
+     "id": 110,
+     "variantName": "EFI",
+     "variantSlug": "efi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "159.7 cc",
+     "mileage": "",
+     "variantPrice": "95.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/110.json"
+    },
+    {
+     "id": 111,
+     "variantName": "EFI - ABS",
+     "variantSlug": "efi-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "159.7 cc",
+     "mileage": "",
+     "variantPrice": "1.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/111.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 103,
+   "modelName": "TVS Apache RTR 180",
+   "modelSlug": "tvs-apache-rtr-180",
+   "exShowroomPrice": "84.26K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 461,
+     "colorName": "White",
+     "hex": "F0F0F0"
+    },
+    {
+     "id": 462,
+     "colorName": "Black",
+     "hex": "020202"
+    },
+    {
+     "id": 463,
+     "colorName": "Matte Black",
+     "hex": "182128"
+    },
+    {
+     "id": 464,
+     "colorName": "Grey Matte",
+     "hex": "CABFBC"
+    },
+    {
+     "id": 465,
+     "colorName": "Matte Red",
+     "hex": "D5050A"
+    },
+    {
+     "id": 466,
+     "colorName": "Matte Blue",
+     "hex": "0047A8"
+    },
+    {
+     "id": 467,
+     "colorName": "Pearl White",
+     "hex": "D1D3D8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 112,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "177 cc",
+     "mileage": "46 kmpl",
+     "variantPrice": "84.26K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/112.json"
+    },
+    {
+     "id": 113,
+     "variantName": "Matte Red",
+     "variantSlug": "matte-red",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "177 cc",
+     "mileage": "46 kmpl",
+     "variantPrice": "84.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/113.json"
+    },
+    {
+     "id": 114,
+     "variantName": "STD R 2.0",
+     "variantSlug": "std-r-20",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "177 cc",
+     "mileage": "46 kmpl",
+     "variantPrice": "84.48K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/114.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 105,
+   "modelName": "TVS Apache RTR 180 [2019]",
+   "modelSlug": "tvs-apache-rtr-180-2019",
+   "exShowroomPrice": "84.58K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 473,
+     "colorName": "Pearl White",
+     "hex": "BFC2C6"
+    },
+    {
+     "id": 474,
+     "colorName": "Gloss Black",
+     "hex": "030202"
+    },
+    {
+     "id": 475,
+     "colorName": "Matte Blue",
+     "hex": "011A4B"
+    },
+    {
+     "id": 476,
+     "colorName": "Matte Black",
+     "hex": "020202"
+    },
+    {
+     "id": 477,
+     "colorName": "T Grey",
+     "hex": "2D2B2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 115,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "177 cc",
+     "mileage": "",
+     "variantPrice": "84.58K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/115.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 96,
+   "modelName": "TVS Apache RTR 180 ABS",
+   "modelSlug": "tvs-apache-rtr-180-abs",
+   "exShowroomPrice": "93.39K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-abs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-abs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-abs/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 416,
+     "colorName": "Black",
+     "hex": "010101"
+    },
+    {
+     "id": 417,
+     "colorName": "White",
+     "hex": "ECECE9"
+    },
+    {
+     "id": 418,
+     "colorName": "Matte Blue",
+     "hex": "0044A0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 116,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "177 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "93.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/116.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 98,
+   "modelName": "TVS Apache RTR 180 ABS [2019]",
+   "modelSlug": "tvs-apache-rtr-180-abs-2019",
+   "exShowroomPrice": "95.39K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-abs-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-180-abs-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 425,
+     "colorName": "White",
+     "hex": "CBCCC6"
+    },
+    {
+     "id": 426,
+     "colorName": "Black",
+     "hex": "010101"
+    },
+    {
+     "id": 427,
+     "colorName": "Matte Blue",
+     "hex": "013486"
+    }
+   ],
+   "variants": [
+    {
+     "id": 117,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "177 cc",
+     "mileage": "",
+     "variantPrice": "95.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/117.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 88,
+   "modelName": "TVS Apache RTR 200 4V",
+   "modelSlug": "tvs-apache-rtr-200-4v",
+   "exShowroomPrice": "96.64K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-200-4v/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-200-4v/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-apache-rtr-200-4v/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 368,
+     "colorName": "Matte Red",
+     "hex": "C80000"
+    },
+    {
+     "id": 369,
+     "colorName": "Matte Yellow",
+     "hex": "EDC421"
+    },
+    {
+     "id": 370,
+     "colorName": "White",
+     "hex": "FDFDFE"
+    },
+    {
+     "id": 371,
+     "colorName": "Matte White",
+     "hex": "E3E6EB"
+    },
+    {
+     "id": 372,
+     "colorName": "Matte Grey",
+     "hex": "9F9D9C"
+    },
+    {
+     "id": 373,
+     "colorName": "Matte Black",
+     "hex": "19191B"
+    },
+    {
+     "id": 374,
+     "colorName": "Black",
+     "hex": "080707"
+    },
+    {
+     "id": 375,
+     "colorName": "Black and Red",
+     "hex": "101010/B6020B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 118,
+     "variantName": "Carburetor",
+     "variantSlug": "carburetor",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "96.64K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/118.json"
+    },
+    {
+     "id": 119,
+     "variantName": "Carburetor R 2.0",
+     "variantSlug": "carburetor-r-20",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "99.84K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/119.json"
+    },
+    {
+     "id": 120,
+     "variantName": "Carburetor with Pirelli Tyres",
+     "variantSlug": "carburetor-with-pirelli-tyres",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "1.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/120.json"
+    },
+    {
+     "id": 121,
+     "variantName": "Carburetor with Pirelli Tyres R 2.0",
+     "variantSlug": "carburetor-with-pirelli-tyres-r-20",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "1.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/121.json"
+    },
+    {
+     "id": 122,
+     "variantName": "FI",
+     "variantSlug": "fi",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "1.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/122.json"
+    },
+    {
+     "id": 123,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "1.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/123.json"
+    },
+    {
+     "id": 124,
+     "variantName": "FI R 2.0",
+     "variantSlug": "fi-r-20",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "1.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/124.json"
+    },
+    {
+     "id": 125,
+     "variantName": "ABS R 2.0",
+     "variantSlug": "abs-r-20",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "197.75 cc",
+     "mileage": "41 kmpl",
+     "variantPrice": "1.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/125.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 405,
+   "modelName": "TVS iQube",
+   "modelSlug": "tvs-iqube",
+   "exShowroomPrice": "0.00 onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-iqube/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-iqube/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-iqube/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1307,
+     "colorName": "White",
+     "hex": "EDF0EF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 699,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/699.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 87,
+   "modelName": "TVS Jupiter",
+   "modelSlug": "tvs-jupiter",
+   "exShowroomPrice": "54.18K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-jupiter/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-jupiter/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-jupiter/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 358,
+     "colorName": "Titanium Grey",
+     "hex": "767677"
+    },
+    {
+     "id": 359,
+     "colorName": "Sparkling Silver",
+     "hex": "F8F8F8"
+    },
+    {
+     "id": 360,
+     "colorName": "Midnight Black",
+     "hex": "040608"
+    },
+    {
+     "id": 361,
+     "colorName": "Volcano Red",
+     "hex": "D00520"
+    },
+    {
+     "id": 362,
+     "colorName": "Pristine White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 363,
+     "colorName": "Matte Blue",
+     "hex": "0095D9"
+    },
+    {
+     "id": 364,
+     "colorName": "Stallion Brown",
+     "hex": "CB7452"
+    },
+    {
+     "id": 365,
+     "colorName": "Royal Wine",
+     "hex": "651B4F"
+    },
+    {
+     "id": 366,
+     "colorName": "Jade Green",
+     "hex": "264941"
+    },
+    {
+     "id": 367,
+     "colorName": "Mystic Gold",
+     "hex": "C0A893"
+    }
+   ],
+   "variants": [
+    {
+     "id": 126,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "56 kmpl",
+     "variantPrice": "54.18K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/126.json"
+    },
+    {
+     "id": 127,
+     "variantName": "ZX",
+     "variantSlug": "zx",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "56 kmpl",
+     "variantPrice": "57.20K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/127.json"
+    },
+    {
+     "id": 128,
+     "variantName": "MillionR",
+     "variantSlug": "millionr",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "56 kmpl",
+     "variantPrice": "59.29K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/128.json"
+    },
+    {
+     "id": 129,
+     "variantName": "Classic Edition",
+     "variantSlug": "classic-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "56 kmpl",
+     "variantPrice": "63.53K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/129.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 95,
+   "modelName": "TVS Jupiter Grande",
+   "modelSlug": "tvs-jupiter-grande",
+   "exShowroomPrice": "61.29K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-jupiter-grande/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-jupiter-grande/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 415,
+     "colorName": "Blue",
+     "hex": "164885"
+    }
+   ],
+   "variants": [
+    {
+     "id": 130,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "",
+     "variantPrice": "61.29K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/130.json"
+    },
+    {
+     "id": 131,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "",
+     "variantPrice": "65.27K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/131.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 90,
+   "modelName": "TVS Ntorq 125",
+   "modelSlug": "tvs-ntorq-125",
+   "exShowroomPrice": "67.60K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-ntorq-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-ntorq-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-ntorq-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 384,
+     "colorName": "Matte Yellow",
+     "hex": "FFD458"
+    },
+    {
+     "id": 385,
+     "colorName": "Matte White",
+     "hex": "EAE9E9"
+    },
+    {
+     "id": 386,
+     "colorName": "Matte Green",
+     "hex": "BFF144"
+    },
+    {
+     "id": 387,
+     "colorName": "Matte Red",
+     "hex": "FF4B52"
+    },
+    {
+     "id": 388,
+     "colorName": "Metallic Blue",
+     "hex": "003D8E"
+    },
+    {
+     "id": 389,
+     "colorName": "Metallic Grey",
+     "hex": "413D3B"
+    },
+    {
+     "id": 390,
+     "colorName": "Metallic Red",
+     "hex": "FF0407"
+    }
+   ],
+   "variants": [
+    {
+     "id": 132,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.79 cc",
+     "mileage": "47 kmpl",
+     "variantPrice": "67.60K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/132.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 92,
+   "modelName": "TVS Radeon",
+   "modelSlug": "tvs-radeon",
+   "exShowroomPrice": "52.24K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-radeon/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-radeon/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-radeon/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 397,
+     "colorName": "Metal Black",
+     "hex": "171717"
+    },
+    {
+     "id": 398,
+     "colorName": "Pearl White",
+     "hex": "E6E6E6"
+    },
+    {
+     "id": 399,
+     "colorName": "Golden Beige",
+     "hex": "B9A090"
+    },
+    {
+     "id": 400,
+     "colorName": "Royal Purple",
+     "hex": "2F0A17"
+    }
+   ],
+   "variants": [
+    {
+     "id": 133,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "69.3 kmpl",
+     "variantPrice": "52.24K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/133.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 91,
+   "modelName": "TVS Scooty Pep Plus",
+   "modelSlug": "tvs-scooty-pep-plus",
+   "exShowroomPrice": "41.41K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-scooty-pep-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-scooty-pep-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-scooty-pep-plus/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 391,
+     "colorName": "Frosted Black",
+     "hex": "343C42"
+    },
+    {
+     "id": 392,
+     "colorName": "Vivacious Purple",
+     "hex": "4D286E"
+    },
+    {
+     "id": 393,
+     "colorName": "Nero Brown",
+     "hex": "C6795C"
+    },
+    {
+     "id": 394,
+     "colorName": "Nero Blue",
+     "hex": "004587"
+    },
+    {
+     "id": 395,
+     "colorName": "Princess Pink",
+     "hex": "C41A4D"
+    },
+    {
+     "id": 396,
+     "colorName": "Nero Peach",
+     "hex": "E58D8A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 134,
+     "variantName": "SBT",
+     "variantSlug": "sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "88 cc",
+     "mileage": "68 kmpl",
+     "variantPrice": "41.41K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/134.json"
+    },
+    {
+     "id": 135,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "88 cc",
+     "mileage": "68 kmpl",
+     "variantPrice": "41.41K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/135.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 102,
+   "modelName": "TVS Scooty Zest 110",
+   "modelSlug": "tvs-scooty-zest-110",
+   "exShowroomPrice": "52.37K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-scooty-zest-110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-scooty-zest-110/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-scooty-zest-110/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 452,
+     "colorName": "Matte Blue",
+     "hex": "0043A9"
+    },
+    {
+     "id": 453,
+     "colorName": "Matte Black",
+     "hex": "202021"
+    },
+    {
+     "id": 454,
+     "colorName": "Matte Yellow",
+     "hex": "CBA71F"
+    },
+    {
+     "id": 455,
+     "colorName": "Matte Red",
+     "hex": "4F2221"
+    },
+    {
+     "id": 456,
+     "colorName": "Turquoise Blue",
+     "hex": "0077AD"
+    },
+    {
+     "id": 457,
+     "colorName": "Powerful Pink",
+     "hex": "CB6C93"
+    },
+    {
+     "id": 458,
+     "colorName": "Pearl Peach",
+     "hex": "D77D6E"
+    },
+    {
+     "id": 459,
+     "colorName": "Citrus Orange",
+     "hex": "F9A25A"
+    },
+    {
+     "id": 460,
+     "colorName": "Matte Purple",
+     "hex": "5E436E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 136,
+     "variantName": "Himalayan Highs",
+     "variantSlug": "himalayan-highs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "52.37K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/136.json"
+    },
+    {
+     "id": 137,
+     "variantName": "Himalayan Highs - SBT",
+     "variantSlug": "himalayan-highs-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "52.86K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/137.json"
+    },
+    {
+     "id": 138,
+     "variantName": "Matte",
+     "variantSlug": "matte",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "53.75K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/138.json"
+    },
+    {
+     "id": 139,
+     "variantName": "Matte - SBT",
+     "variantSlug": "matte-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "62 kmpl",
+     "variantPrice": "54.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/139.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 89,
+   "modelName": "TVS Sport",
+   "modelSlug": "tvs-sport",
+   "exShowroomPrice": "38.71K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-sport/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-sport/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-sport/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 376,
+     "colorName": "Indigo Streak",
+     "hex": "D8D7D7/162A61"
+    },
+    {
+     "id": 377,
+     "colorName": "Emerald Green",
+     "hex": "D9D9D9/668831"
+    },
+    {
+     "id": 378,
+     "colorName": "Team Blue",
+     "hex": "5099DF/D0D1D0"
+    },
+    {
+     "id": 379,
+     "colorName": "Mercury Grey",
+     "hex": "797D8B/CCCCCA"
+    },
+    {
+     "id": 380,
+     "colorName": "Blaze Red",
+     "hex": "292929/B12130"
+    },
+    {
+     "id": 381,
+     "colorName": "Volcano Red",
+     "hex": "9E171F/CACBCC"
+    },
+    {
+     "id": 382,
+     "colorName": "Dazzling White",
+     "hex": "F7F7F9/E8191F"
+    },
+    {
+     "id": 383,
+     "colorName": "Electric Green",
+     "hex": "1A232D/B1BF67"
+    }
+   ],
+   "variants": [
+    {
+     "id": 140,
+     "variantName": "Kick Start Spoke",
+     "variantSlug": "kick-start-spoke",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "100 cc",
+     "mileage": "95 kmpl",
+     "variantPrice": "38.71K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/140.json"
+    },
+    {
+     "id": 141,
+     "variantName": "Kick Start Alloy",
+     "variantSlug": "kick-start-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "100 cc",
+     "mileage": "95 kmpl",
+     "variantPrice": "41.08K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/141.json"
+    },
+    {
+     "id": 142,
+     "variantName": "Kick Start Spoke - SBT",
+     "variantSlug": "kick-start-spoke-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "100 cc",
+     "mileage": "95 kmpl",
+     "variantPrice": "41.96K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/142.json"
+    },
+    {
+     "id": 143,
+     "variantName": "Kick Start Alloy - SBT",
+     "variantSlug": "kick-start-alloy-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "100 cc",
+     "mileage": "95 kmpl",
+     "variantPrice": "43.16K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/143.json"
+    },
+    {
+     "id": 144,
+     "variantName": "Electric Start Alloy",
+     "variantSlug": "electric-start-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "100 cc",
+     "mileage": "95 kmpl",
+     "variantPrice": "48.76K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/144.json"
+    },
+    {
+     "id": 145,
+     "variantName": "Electric Start Alloy - SBT",
+     "variantSlug": "electric-start-alloy-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "100 cc",
+     "mileage": "95 kmpl",
+     "variantPrice": "50.70K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/145.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 94,
+   "modelName": "TVS Star City Plus",
+   "modelSlug": "tvs-star-city-plus",
+   "exShowroomPrice": "48.18K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-star-city-plus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-star-city-plus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-star-city-plus/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 403,
+     "colorName": "Chocolate Gold",
+     "hex": "756359/E0AC6C"
+    },
+    {
+     "id": 404,
+     "colorName": "White Gold",
+     "hex": "CCCCCC/B88D55"
+    },
+    {
+     "id": 405,
+     "colorName": "Black Gold",
+     "hex": "222222/DA9340"
+    },
+    {
+     "id": 406,
+     "colorName": "Black Silver",
+     "hex": "272727/A3A3A3"
+    },
+    {
+     "id": 407,
+     "colorName": "Black Blue",
+     "hex": "020202/0077D8"
+    },
+    {
+     "id": 408,
+     "colorName": "Matte Grey",
+     "hex": "707070"
+    },
+    {
+     "id": 409,
+     "colorName": "Titanium Grey",
+     "hex": "666666"
+    },
+    {
+     "id": 410,
+     "colorName": "Oscar Black",
+     "hex": "3B3C3E"
+    },
+    {
+     "id": 411,
+     "colorName": "Show-Stopper Blue",
+     "hex": "126FBB"
+    },
+    {
+     "id": 412,
+     "colorName": "Celebrity Scarlett",
+     "hex": "A80321"
+    },
+    {
+     "id": 413,
+     "colorName": "Black Red",
+     "hex": "030101/D31A23"
+    },
+    {
+     "id": 414,
+     "colorName": "Grey Black",
+     "hex": "4A4A4A/010101"
+    }
+   ],
+   "variants": [
+    {
+     "id": 146,
+     "variantName": "Electric Start MAG",
+     "variantSlug": "electric-start-mag",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "48.18K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/146.json"
+    },
+    {
+     "id": 147,
+     "variantName": "Dual Tone",
+     "variantSlug": "dual-tone",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "52.09K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/147.json"
+    },
+    {
+     "id": 148,
+     "variantName": "Electric Start MAG Gold",
+     "variantSlug": "electric-start-mag-gold",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "52.51K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/148.json"
+    },
+    {
+     "id": 149,
+     "variantName": "Electric Start MAG - SBT",
+     "variantSlug": "electric-start-mag-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "52.66K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/149.json"
+    },
+    {
+     "id": 150,
+     "variantName": "Electric Start MAG Gold - SBT",
+     "variantSlug": "electric-start-mag-gold-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "53.07K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/150.json"
+    },
+    {
+     "id": 151,
+     "variantName": "Dual Tone - SBT",
+     "variantSlug": "dual-tone-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "53.56K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/151.json"
+    },
+    {
+     "id": 152,
+     "variantName": "Kick Start MAG",
+     "variantSlug": "kick-start-mag",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109 cc",
+     "mileage": "86 kmpl",
+     "variantPrice": "54.41K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/152.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 99,
+   "modelName": "TVS Victor",
+   "modelSlug": "tvs-victor",
+   "exShowroomPrice": "54.72K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-victor/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-victor/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-victor/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 428,
+     "colorName": "Blissful Blue",
+     "hex": "004C9A"
+    },
+    {
+     "id": 429,
+     "colorName": "Generous Grey",
+     "hex": "4D4D4D"
+    },
+    {
+     "id": 430,
+     "colorName": "Beatific Black Silver",
+     "hex": "1C1C1C/464646"
+    },
+    {
+     "id": 431,
+     "colorName": "Serene Silver",
+     "hex": "B1B1B1"
+    },
+    {
+     "id": 432,
+     "colorName": "Restful Red",
+     "hex": "961E1F"
+    },
+    {
+     "id": 433,
+     "colorName": "Balanced Black Red",
+     "hex": "1C0606"
+    },
+    {
+     "id": 434,
+     "colorName": "Black and Yellow",
+     "hex": "131517/FFCC5B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 153,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "54.72K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/153.json"
+    },
+    {
+     "id": 154,
+     "variantName": "Drum - SBT",
+     "variantSlug": "drum-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "55.36K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/154.json"
+    },
+    {
+     "id": 155,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "57.19K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/155.json"
+    },
+    {
+     "id": 156,
+     "variantName": "Disc - SBT",
+     "variantSlug": "disc-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "57.83K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/156.json"
+    },
+    {
+     "id": 157,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "58.17K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/157.json"
+    },
+    {
+     "id": 158,
+     "variantName": "Premium - SBT",
+     "variantSlug": "premium-sbt",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "109.7 cc",
+     "mileage": "72 kmpl",
+     "variantPrice": "58.81K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/158.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 101,
+   "modelName": "TVS Wego",
+   "modelSlug": "tvs-wego",
+   "exShowroomPrice": "53.45K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-wego/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-wego/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-wego/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 443,
+     "colorName": "Dual Tone Blue",
+     "hex": "00A8DD/040004"
+    },
+    {
+     "id": 444,
+     "colorName": "Deep Sky Blue",
+     "hex": "00AEE8"
+    },
+    {
+     "id": 445,
+     "colorName": "Volcano Red",
+     "hex": "CE1417"
+    },
+    {
+     "id": 446,
+     "colorName": "Sporty White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 447,
+     "colorName": "Mercury Grey",
+     "hex": "848483"
+    },
+    {
+     "id": 448,
+     "colorName": "Midnight Black",
+     "hex": "1A100F"
+    },
+    {
+     "id": 449,
+     "colorName": "Metallic Orange",
+     "hex": "E98032"
+    },
+    {
+     "id": 450,
+     "colorName": "Orange Black",
+     "hex": "EE8B15/040004"
+    },
+    {
+     "id": 451,
+     "colorName": "Dual Tone Red",
+     "hex": "C71311/040004"
+    }
+   ],
+   "variants": [
+    {
+     "id": 159,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "70 kmpl",
+     "variantPrice": "53.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/159.json"
+    },
+    {
+     "id": 160,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "110 cc",
+     "mileage": "70 kmpl",
+     "variantPrice": "54.47K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/160.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 97,
+   "modelName": "TVS XL 100",
+   "modelSlug": "tvs-xl-100",
+   "exShowroomPrice": "30.94K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 419,
+     "colorName": "Red",
+     "hex": "FF110E"
+    },
+    {
+     "id": 420,
+     "colorName": "Blue",
+     "hex": "0064C2"
+    },
+    {
+     "id": 421,
+     "colorName": "Green",
+     "hex": "2B6252"
+    },
+    {
+     "id": 422,
+     "colorName": "Grey",
+     "hex": "7C7C7C"
+    },
+    {
+     "id": 423,
+     "colorName": "Black",
+     "hex": "303030"
+    },
+    {
+     "id": 424,
+     "colorName": "Copper Shine",
+     "hex": "B47049"
+    }
+   ],
+   "variants": [
+    {
+     "id": 161,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.7 cc",
+     "mileage": "67 kmpl",
+     "variantPrice": "30.94K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/161.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 104,
+   "modelName": "TVS XL 100 Comfort",
+   "modelSlug": "tvs-xl-100-comfort",
+   "exShowroomPrice": "29.99K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100-comfort/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100-comfort/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100-comfort/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 468,
+     "colorName": "Red",
+     "hex": "FF1B00"
+    },
+    {
+     "id": 469,
+     "colorName": "Black",
+     "hex": "1E1E1E"
+    },
+    {
+     "id": 470,
+     "colorName": "Grey",
+     "hex": "505050"
+    },
+    {
+     "id": 471,
+     "colorName": "Green",
+     "hex": "144034"
+    },
+    {
+     "id": 472,
+     "colorName": "Blue",
+     "hex": "004CD9"
+    }
+   ],
+   "variants": [
+    {
+     "id": 162,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.7 cc",
+     "mileage": "",
+     "variantPrice": "29.99K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/162.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 100,
+   "modelName": "TVS XL 100 Heavy Duty",
+   "modelSlug": "tvs-xl-100-heavy-duty",
+   "exShowroomPrice": "31.69K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100-heavy-duty/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/tvs/tvs-xl-100-heavy-duty/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 435,
+     "colorName": "Red",
+     "hex": "780115"
+    },
+    {
+     "id": 436,
+     "colorName": "Silver",
+     "hex": "B0A9B0"
+    },
+    {
+     "id": 437,
+     "colorName": "Blue",
+     "hex": "003C89"
+    },
+    {
+     "id": 438,
+     "colorName": "Black",
+     "hex": "0C0A0E"
+    },
+    {
+     "id": 439,
+     "colorName": "Green",
+     "hex": "02181A"
+    },
+    {
+     "id": 440,
+     "colorName": "Copper",
+     "hex": "793626"
+    },
+    {
+     "id": 441,
+     "colorName": "Mineral Purple",
+     "hex": "650F3C"
+    },
+    {
+     "id": 442,
+     "colorName": "Titanium Grey",
+     "hex": "938F93"
+    }
+   ],
+   "variants": [
+    {
+     "id": 163,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.7 cc",
+     "mileage": "",
+     "variantPrice": "31.69K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/163.json"
+    },
+    {
+     "id": 164,
+     "variantName": "i-Touch",
+     "variantSlug": "i-touch",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.7 cc",
+     "mileage": "",
+     "variantPrice": "40.49K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/164.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

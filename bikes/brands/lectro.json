@@ -1,0 +1,214 @@
+{
+ "id": 38,
+ "brandName": "Lectro",
+ "brandSlug": "lectro",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/lectro.jpg",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 372,
+   "modelName": "Lectro E Zephyr",
+   "modelSlug": "lectro-e-zephyr",
+   "exShowroomPrice": "25.35K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-e-zephyr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-e-zephyr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-e-zephyr/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1212,
+     "colorName": "Blue",
+     "hex": "0049F0"
+    },
+    {
+     "id": 1213,
+     "colorName": "Red",
+     "hex": "D01F25"
+    }
+   ],
+   "variants": [
+    {
+     "id": 633,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "25.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/633.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 370,
+   "modelName": "Lectro E Zephyr SS",
+   "modelSlug": "lectro-e-zephyr-ss",
+   "exShowroomPrice": "17.85K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-e-zephyr-ss/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-e-zephyr-ss/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-e-zephyr-ss/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1208,
+     "colorName": "Red",
+     "hex": "FA2E39"
+    },
+    {
+     "id": 1209,
+     "colorName": "White",
+     "hex": "FEFCFD"
+    }
+   ],
+   "variants": [
+    {
+     "id": 634,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "17.85K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/634.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 369,
+   "modelName": "Lectro EHX20",
+   "modelSlug": "lectro-ehx20",
+   "exShowroomPrice": "1.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-ehx20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-ehx20/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-ehx20/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1206,
+     "colorName": "Black",
+     "hex": "09090B"
+    },
+    {
+     "id": 1207,
+     "colorName": "Blue",
+     "hex": "98BDC8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 635,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/635.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 371,
+   "modelName": "Lectro Glide",
+   "modelSlug": "lectro-glide",
+   "exShowroomPrice": "25.35K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-glide/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-glide/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-glide/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1210,
+     "colorName": "Green",
+     "hex": "52E400"
+    },
+    {
+     "id": 1211,
+     "colorName": "Blue",
+     "hex": "7FDFDA"
+    }
+   ],
+   "variants": [
+    {
+     "id": 636,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "25.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/636.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 373,
+   "modelName": "Lectro Lady Glide",
+   "modelSlug": "lectro-lady-glide",
+   "exShowroomPrice": "25.35K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-lady-glide/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-lady-glide/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/lectro/lectro-lady-glide/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1214,
+     "colorName": "Purple",
+     "hex": "745983"
+    },
+    {
+     "id": 1215,
+     "colorName": "Black",
+     "hex": "262626"
+    },
+    {
+     "id": 1216,
+     "colorName": "Blue",
+     "hex": "0B1B5D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 637,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "25.35K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/637.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

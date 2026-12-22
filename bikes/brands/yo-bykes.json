@@ -1,0 +1,109 @@
+{
+ "id": 33,
+ "brandName": "Yo Bykes",
+ "brandSlug": "yo-bykes",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/yo-bykes.jpg",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 387,
+   "modelName": "Yo Electron",
+   "modelSlug": "yo-electron",
+   "exShowroomPrice": "36.94K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yo-bykes/yo-electron/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yo-bykes/yo-electron/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yo-bykes/yo-electron/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1254,
+     "colorName": "Black",
+     "hex": "211A19"
+    },
+    {
+     "id": 1255,
+     "colorName": "Blue",
+     "hex": "163159"
+    },
+    {
+     "id": 1256,
+     "colorName": "Red",
+     "hex": "5E151C"
+    },
+    {
+     "id": 1257,
+     "colorName": "White",
+     "hex": "E5E5E5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 678,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "36.94K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/678.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 197,
+   "modelName": "Yo Xplor",
+   "modelSlug": "yo-xplor",
+   "exShowroomPrice": "38.98K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yo-bykes/yo-xplor/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yo-bykes/yo-xplor/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yo-bykes/yo-xplor/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 822,
+     "colorName": "Blue",
+     "hex": "4F75B9"
+    },
+    {
+     "id": 823,
+     "colorName": "Red",
+     "hex": "B84A55"
+    },
+    {
+     "id": 824,
+     "colorName": "Black",
+     "hex": "5F5F5F"
+    },
+    {
+     "id": 825,
+     "colorName": "White",
+     "hex": "F0F0F0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 264,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "38.98K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/264.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

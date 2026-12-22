@@ -1,0 +1,65 @@
+{
+ "id": 54,
+ "brandName": "Vida",
+ "brandSlug": "hero-vida",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/hero-vida.jpg",
+ "modelCount": 1,
+ "models": [
+  {
+   "id": 498,
+   "modelName": "Vida V1",
+   "modelSlug": "vida-v1",
+   "exShowroomPrice": "1.45L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero-vida/vida-v1/02.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero-vida/vida-v1/02.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/hero-vida/vida-v1/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1643,
+     "colorName": "White",
+     "hex": "F9FBFF"
+    },
+    {
+     "id": 1644,
+     "colorName": "Orange",
+     "hex": "DF633B"
+    },
+    {
+     "id": 1645,
+     "colorName": "Red",
+     "hex": "95161F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 844,
+     "variantName": "Plus",
+     "variantSlug": "plus",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/844.json"
+    },
+    {
+     "id": 845,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/845.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

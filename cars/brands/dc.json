@@ -1,0 +1,54 @@
+{
+ "id": 39,
+ "brandName": "DC",
+ "brandSlug": "dc",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/dc.png",
+ "modelCount": 1,
+ "models": [
+  {
+   "id": 233,
+   "modelName": "Avanti",
+   "modelSlug": "avanti",
+   "exShowroomPrice": "34.17L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/dc/avanti/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/dc/avanti/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/dc/avanti/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1835,
+     "colorName": "Red",
+     "hex": "cc3026"
+    },
+    {
+     "id": 1836,
+     "colorName": "White",
+     "hex": "fbfbfb"
+    },
+    {
+     "id": 1837,
+     "colorName": "Silver",
+     "hex": "c7c4c0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1163,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1998 cc",
+     "mileage": "",
+     "variantPrice": "34.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1163.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

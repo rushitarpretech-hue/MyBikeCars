@@ -1,0 +1,189 @@
+{
+ "id": 46,
+ "brandName": "Benling",
+ "brandSlug": "benling",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/benling.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 464,
+   "modelName": "Benling Aura",
+   "modelSlug": "benling-aura",
+   "exShowroomPrice": "93.20K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-aura/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-aura/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-aura/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1506,
+     "colorName": "Glossy Blue",
+     "hex": "18355E"
+    },
+    {
+     "id": 1507,
+     "colorName": "Matt Black",
+     "hex": "090909"
+    },
+    {
+     "id": 1508,
+     "colorName": "Matt Plum Purple",
+     "hex": "3C373E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 784,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "93.20K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/784.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 465,
+   "modelName": "Benling Falcon",
+   "modelSlug": "benling-falcon",
+   "exShowroomPrice": "60.41K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-falcon/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-falcon/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-falcon/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1509,
+     "colorName": "Matt Black",
+     "hex": "0B0B09"
+    },
+    {
+     "id": 1510,
+     "colorName": "Pure White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1511,
+     "colorName": "Shiny Red",
+     "hex": "AD070E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 785,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "60.41K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/785.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 467,
+   "modelName": "Benling Icon",
+   "modelSlug": "benling-icon",
+   "exShowroomPrice": "63.21K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-icon/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-icon/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-icon/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1515,
+     "colorName": "Shiny Red",
+     "hex": "AD070E"
+    },
+    {
+     "id": 1516,
+     "colorName": "Pure White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1517,
+     "colorName": "Matt Black",
+     "hex": "0C0D09"
+    }
+   ],
+   "variants": [
+    {
+     "id": 786,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "63.21K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/786.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 466,
+   "modelName": "Benling Kriti",
+   "modelSlug": "benling-kriti",
+   "exShowroomPrice": "56.38K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-kriti/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-kriti/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/benling/benling-kriti/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1512,
+     "colorName": "Matt Black",
+     "hex": "0C0D09"
+    },
+    {
+     "id": 1513,
+     "colorName": "Pure White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1514,
+     "colorName": "Shiny Red",
+     "hex": "C81112"
+    }
+   ],
+   "variants": [
+    {
+     "id": 787,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "56.38K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/787.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

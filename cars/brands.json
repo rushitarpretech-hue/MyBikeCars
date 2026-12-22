@@ -1,0 +1,314 @@
+[
+ {
+  "id": 3,
+  "brandName": "Maruti Suzuki",
+  "brandSlug": "maruti-suzuki",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/maruti-suzuki.png",
+  "modelCount": 25,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/maruti-suzuki.json"
+ },
+ {
+  "id": 4,
+  "brandName": "Hyundai",
+  "brandSlug": "hyundai",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/hyundai.png",
+  "modelCount": 23,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/hyundai.json"
+ },
+ {
+  "id": 5,
+  "brandName": "Honda",
+  "brandSlug": "honda",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/honda.png",
+  "modelCount": 13,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/honda.json"
+ },
+ {
+  "id": 6,
+  "brandName": "Toyota",
+  "brandSlug": "toyota",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/toyota.png",
+  "modelCount": 20,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/toyota.json"
+ },
+ {
+  "id": 7,
+  "brandName": "Tata",
+  "brandSlug": "tata",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/tata.png",
+  "modelCount": 25,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/tata.json"
+ },
+ {
+  "id": 8,
+  "brandName": "Mahindra",
+  "brandSlug": "mahindra",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mahindra.png",
+  "modelCount": 28,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/mahindra.json"
+ },
+ {
+  "id": 9,
+  "brandName": "Ford",
+  "brandSlug": "ford",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/ford.png",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/ford.json"
+ },
+ {
+  "id": 10,
+  "brandName": "BMW",
+  "brandSlug": "bmw",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/bmw.png",
+  "modelCount": 35,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/bmw.json"
+ },
+ {
+  "id": 11,
+  "brandName": "Skoda",
+  "brandSlug": "skoda",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/skoda.png",
+  "modelCount": 10,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/skoda.json"
+ },
+ {
+  "id": 12,
+  "brandName": "Mercedes Benz",
+  "brandSlug": "mercedes-benz",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mercedes-benz.png",
+  "modelCount": 50,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/mercedes-benz.json"
+ },
+ {
+  "id": 13,
+  "brandName": "Volkswagen",
+  "brandSlug": "volkswagen",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/volkswagen.png",
+  "modelCount": 10,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/volkswagen.json"
+ },
+ {
+  "id": 14,
+  "brandName": "Audi",
+  "brandSlug": "audi",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/audi.png",
+  "modelCount": 27,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/audi.json"
+ },
+ {
+  "id": 15,
+  "brandName": "Fiat",
+  "brandSlug": "fiat",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/fiat.png",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/fiat.json"
+ },
+ {
+  "id": 16,
+  "brandName": "Mitsubishi",
+  "brandSlug": "mitsubishi",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mitsubishi.png",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/mitsubishi.json"
+ },
+ {
+  "id": 17,
+  "brandName": "Renault",
+  "brandSlug": "renault",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/renault.png",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/renault.json"
+ },
+ {
+  "id": 18,
+  "brandName": "Nissan",
+  "brandSlug": "nissan",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/nissan.png",
+  "modelCount": 8,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/nissan.json"
+ },
+ {
+  "id": 19,
+  "brandName": "Land Rover",
+  "brandSlug": "land-rover",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/land-rover.png",
+  "modelCount": 7,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/land-rover.json"
+ },
+ {
+  "id": 20,
+  "brandName": "Jaguar",
+  "brandSlug": "jaguar",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/jaguar.png",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/jaguar.json"
+ },
+ {
+  "id": 21,
+  "brandName": "Porsche",
+  "brandSlug": "porsche",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/porsche.png",
+  "modelCount": 9,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/porsche.json"
+ },
+ {
+  "id": 22,
+  "brandName": "Volvo",
+  "brandSlug": "volvo",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/volvo.png",
+  "modelCount": 11,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/volvo.json"
+ },
+ {
+  "id": 23,
+  "brandName": "Mini",
+  "brandSlug": "mini",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mini.png",
+  "modelCount": 6,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/mini.json"
+ },
+ {
+  "id": 24,
+  "brandName": "Bentley",
+  "brandSlug": "bentley",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/bentley.png",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/bentley.json"
+ },
+ {
+  "id": 25,
+  "brandName": "Lexus",
+  "brandSlug": "lexus",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/lexus.png",
+  "modelCount": 7,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/lexus.json"
+ },
+ {
+  "id": 26,
+  "brandName": "Force Motors",
+  "brandSlug": "force-motors",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/force-motors.png",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/force-motors.json"
+ },
+ {
+  "id": 27,
+  "brandName": "Ferrari",
+  "brandSlug": "ferrari",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/ferrari.png",
+  "modelCount": 10,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/ferrari.json"
+ },
+ {
+  "id": 28,
+  "brandName": "Jeep",
+  "brandSlug": "jeep",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/jeep.png",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/jeep.json"
+ },
+ {
+  "id": 29,
+  "brandName": "Aston Martin",
+  "brandSlug": "aston-martin",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/aston-martin.png",
+  "modelCount": 8,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/aston-martin.json"
+ },
+ {
+  "id": 30,
+  "brandName": "Bugatti",
+  "brandSlug": "bugatti",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/bugatti.png",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/bugatti.json"
+ },
+ {
+  "id": 31,
+  "brandName": "Datsun",
+  "brandSlug": "datsun",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/datsun.png",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/datsun.json"
+ },
+ {
+  "id": 32,
+  "brandName": "Isuzu",
+  "brandSlug": "isuzu",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/isuzu.png",
+  "modelCount": 4,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/isuzu.json"
+ },
+ {
+  "id": 33,
+  "brandName": "Lamborghini",
+  "brandSlug": "lamborghini",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/lamborghini.png",
+  "modelCount": 13,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/lamborghini.json"
+ },
+ {
+  "id": 34,
+  "brandName": "Maserati",
+  "brandSlug": "maserati",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/maserati.png",
+  "modelCount": 7,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/maserati.json"
+ },
+ {
+  "id": 35,
+  "brandName": "Rolls Royce",
+  "brandSlug": "rolls-royce",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/rolls-royce.png",
+  "modelCount": 9,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/rolls-royce.json"
+ },
+ {
+  "id": 39,
+  "brandName": "DC",
+  "brandSlug": "dc",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/dc.png",
+  "modelCount": 1,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/dc.json"
+ },
+ {
+  "id": 40,
+  "brandName": "MG",
+  "brandSlug": "mg",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mg.png",
+  "modelCount": 7,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/mg.json"
+ },
+ {
+  "id": 41,
+  "brandName": "Kia",
+  "brandSlug": "kia",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/kia.png",
+  "modelCount": 8,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/kia.json"
+ },
+ {
+  "id": 42,
+  "brandName": "McLaren",
+  "brandSlug": "mclaren",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/mclaren.png",
+  "modelCount": 3,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/mclaren.json"
+ },
+ {
+  "id": 43,
+  "brandName": "Citroen",
+  "brandSlug": "citroen",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/citroen.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/citroen.json"
+ },
+ {
+  "id": 44,
+  "brandName": "BYD",
+  "brandSlug": "byd",
+  "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/byd.jpg",
+  "modelCount": 5,
+  "modelsUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/brands/byd.json"
+ }
+]

@@ -1,0 +1,1263 @@
+{
+ "id": 11,
+ "brandName": "BMW",
+ "brandSlug": "bmw",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bmw.jpg",
+ "modelCount": 24,
+ "models": [
+  {
+   "id": 347,
+   "modelName": "BMW F 850 GS Adventure",
+   "modelSlug": "bmw-f-850-gs-adventure",
+   "exShowroomPrice": "15.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f-850-gs-adventure/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f-850-gs-adventure/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1144,
+     "colorName": "Blue",
+     "hex": "395995"
+    },
+    {
+     "id": 1145,
+     "colorName": "Grey",
+     "hex": "C2BDB9"
+    },
+    {
+     "id": 1146,
+     "colorName": "White",
+     "hex": "A6A6A4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 603,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "15.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/603.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 256,
+   "modelName": "BMW F750 GS",
+   "modelSlug": "bmw-f750-gs",
+   "exShowroomPrice": "11.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f750-gs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f750-gs/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 963,
+     "colorName": "Light White",
+     "hex": "F0F1F5"
+    },
+    {
+     "id": 964,
+     "colorName": "Austin Yellow Metallic",
+     "hex": "A8A149"
+    },
+    {
+     "id": 965,
+     "colorName": "Pollux Metallic Matt",
+     "hex": "98ACBF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 449,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "11.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/449.json"
+    },
+    {
+     "id": 450,
+     "variantName": "Pro Low Suspension",
+     "variantSlug": "pro-low-suspension",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "13.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/450.json"
+    },
+    {
+     "id": 451,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "13.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/451.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 261,
+   "modelName": "BMW F850 GS",
+   "modelSlug": "bmw-f850-gs",
+   "exShowroomPrice": "12.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f850-gs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f850-gs/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 976,
+     "colorName": "Racing Red",
+     "hex": "FB313C"
+    },
+    {
+     "id": 977,
+     "colorName": "Light White",
+     "hex": "F0F1F5"
+    },
+    {
+     "id": 978,
+     "colorName": "Pollux Metallic Matt",
+     "hex": "3F6265"
+    }
+   ],
+   "variants": [
+    {
+     "id": 452,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "12.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/452.json"
+    },
+    {
+     "id": 453,
+     "variantName": "Pro Low Suspension",
+     "variantSlug": "pro-low-suspension",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "14.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/453.json"
+    },
+    {
+     "id": 454,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "14.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/454.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 429,
+   "modelName": "BMW F900R",
+   "modelSlug": "bmw-f900r",
+   "exShowroomPrice": "9.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f900r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f900r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f900r/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1366,
+     "colorName": "Hockenheim Silver Metallic / Racing Red",
+     "hex": "9C9C9E/BF2D30"
+    },
+    {
+     "id": 1367,
+     "colorName": "San Marino Blue Metallic",
+     "hex": "134D96"
+    },
+    {
+     "id": 1368,
+     "colorName": "Black Storm Metallic",
+     "hex": "333333"
+    }
+   ],
+   "variants": [
+    {
+     "id": 737,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "895 cc",
+     "mileage": "",
+     "variantPrice": "9.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/737.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 430,
+   "modelName": "BMW F900XR",
+   "modelSlug": "bmw-f900xr",
+   "exShowroomPrice": "10.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f900xr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": true,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f900xr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-f900xr/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1369,
+     "colorName": "Galvanic Gold Metallic",
+     "hex": "DA9A04"
+    },
+    {
+     "id": 1370,
+     "colorName": "Light White",
+     "hex": "DFDFDF"
+    },
+    {
+     "id": 1371,
+     "colorName": "Racing Red",
+     "hex": "E5423F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 738,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "895 cc",
+     "mileage": "",
+     "variantPrice": "10.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/738.json"
+    },
+    {
+     "id": 739,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "895 cc",
+     "mileage": "",
+     "variantPrice": "11.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/739.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 252,
+   "modelName": "BMW G 310 R",
+   "modelSlug": "bmw-g-310-r",
+   "exShowroomPrice": "2.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-g-310-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-g-310-r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-g-310-r/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 950,
+     "colorName": "Cosmic Black",
+     "hex": "19191B"
+    },
+    {
+     "id": 951,
+     "colorName": "Racing Red",
+     "hex": "D30511"
+    },
+    {
+     "id": 952,
+     "colorName": "Style HP (Pearl White Metallic)",
+     "hex": "FBFBFB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 455,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "313 cc",
+     "mileage": "",
+     "variantPrice": "2.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/455.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 254,
+   "modelName": "BMW G310GS",
+   "modelSlug": "bmw-g310gs",
+   "exShowroomPrice": "3.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-g310gs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-g310gs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-g310gs/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 957,
+     "colorName": "Racing Red",
+     "hex": "A61D26/87827D"
+    },
+    {
+     "id": 958,
+     "colorName": "Cosmic Black",
+     "hex": "111213/85817A"
+    },
+    {
+     "id": 959,
+     "colorName": "Pearl White Metallic",
+     "hex": "E8E8E4/838079"
+    }
+   ],
+   "variants": [
+    {
+     "id": 456,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "313 cc",
+     "mileage": "",
+     "variantPrice": "3.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/456.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 263,
+   "modelName": "BMW K 1600 B",
+   "modelSlug": "bmw-k-1600-b",
+   "exShowroomPrice": "28.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-k-1600-b/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-k-1600-b/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-k-1600-b/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 980,
+     "colorName": "Black Storm Metallic",
+     "hex": "16171A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 457,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,649 cc",
+     "mileage": "",
+     "variantPrice": "28.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/457.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 259,
+   "modelName": "BMW K1600 GTL",
+   "modelSlug": "bmw-k1600-gtl",
+   "exShowroomPrice": "28.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-k1600-gtl/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-k1600-gtl/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-k1600-gtl/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 972,
+     "colorName": "Black Storm Metallic",
+     "hex": "222629"
+    },
+    {
+     "id": 973,
+     "colorName": "Ocean Blue Metallic",
+     "hex": "54626F"
+    },
+    {
+     "id": 974,
+     "colorName": "Matte  Glacier Silver Metallic",
+     "hex": "CCD4D7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 458,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,649 cc",
+     "mileage": "",
+     "variantPrice": "28.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/458.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 269,
+   "modelName": "BMW R 1200 RS",
+   "modelSlug": "bmw-r-1200-rs",
+   "exShowroomPrice": "15.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1200-rs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1200-rs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1200-rs/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 996,
+     "colorName": "Lupin Blue Metallic",
+     "hex": "BCBCBA/2D4E7B"
+    },
+    {
+     "id": 997,
+     "colorName": "Light Grey Metallic",
+     "hex": "A5A5A5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 459,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "15.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/459.json"
+    },
+    {
+     "id": 460,
+     "variantName": "Dynamic",
+     "variantSlug": "dynamic",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "16.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/460.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 264,
+   "modelName": "BMW R 1250 GS",
+   "modelSlug": "bmw-r-1250-gs",
+   "exShowroomPrice": "16.85L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1250-gs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1250-gs/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 981,
+     "colorName": "Black Storm Metallic",
+     "hex": "808183"
+    },
+    {
+     "id": 982,
+     "colorName": "Cosmic Blue Metallic",
+     "hex": "017AA3"
+    },
+    {
+     "id": 983,
+     "colorName": "Style HP",
+     "hex": "DDDEE2/2F639D"
+    },
+    {
+     "id": 984,
+     "colorName": "Style Exclusive",
+     "hex": "2B2B2B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 461,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,254 cc",
+     "mileage": "",
+     "variantPrice": "16.85L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/461.json"
+    },
+    {
+     "id": 462,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,254 cc",
+     "mileage": "",
+     "variantPrice": "20.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/462.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 255,
+   "modelName": "BMW R 1250 GS Adventure [2019]",
+   "modelSlug": "bmw-r-1250-gs-adventure-2019",
+   "exShowroomPrice": "18.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1250-gs-adventure-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-1250-gs-adventure-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 960,
+     "colorName": "Ice Grey",
+     "hex": "C8CBD0"
+    },
+    {
+     "id": 961,
+     "colorName": "Style HP",
+     "hex": "E1E1E1/2F639D"
+    },
+    {
+     "id": 962,
+     "colorName": "Style Exclusive",
+     "hex": "AA9A81"
+    }
+   ],
+   "variants": [
+    {
+     "id": 463,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,254 cc",
+     "mileage": "",
+     "variantPrice": "18.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/463.json"
+    },
+    {
+     "id": 464,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,254 cc",
+     "mileage": "",
+     "variantPrice": "21.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/464.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 262,
+   "modelName": "BMW R Nine T Scrambler",
+   "modelSlug": "bmw-r-nine-t-scrambler",
+   "exShowroomPrice": "15.40L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-nine-t-scrambler/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-nine-t-scrambler/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-nine-t-scrambler/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 979,
+     "colorName": "Monolith Metallic Matt",
+     "hex": "969897"
+    }
+   ],
+   "variants": [
+    {
+     "id": 465,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "15.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/465.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 260,
+   "modelName": "BMW R nineT",
+   "modelSlug": "bmw-r-ninet",
+   "exShowroomPrice": "17.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-ninet/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-ninet/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-ninet/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 975,
+     "colorName": "Blackstorm Metallic",
+     "hex": "161A1B/A8A7A5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 466,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "17.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/466.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 267,
+   "modelName": "BMW R nineT Racer",
+   "modelSlug": "bmw-r-ninet-racer",
+   "exShowroomPrice": "16.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-ninet-racer/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-ninet-racer/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r-ninet-racer/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 992,
+     "colorName": "Light White",
+     "hex": "D8E0E6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 467,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "16.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/467.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 266,
+   "modelName": "BMW R1200 GS",
+   "modelSlug": "bmw-r1200-gs",
+   "exShowroomPrice": "15.70L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-gs/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-gs/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-gs/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 988,
+     "colorName": "Racing Red",
+     "hex": "B64243"
+    },
+    {
+     "id": 989,
+     "colorName": "Frozen Dark Blue Metallic",
+     "hex": "29333F"
+    },
+    {
+     "id": 990,
+     "colorName": "Light White",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 991,
+     "colorName": "Black Storm Metallic / Black / Agate Grey",
+     "hex": "1F2324"
+    }
+   ],
+   "variants": [
+    {
+     "id": 468,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "15.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/468.json"
+    },
+    {
+     "id": 469,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "18.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/469.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 257,
+   "modelName": "BMW R1200 GS Adventure",
+   "modelSlug": "bmw-r1200-gs-adventure",
+   "exShowroomPrice": "17.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-gs-adventure/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-gs-adventure/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-gs-adventure/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 966,
+     "colorName": "Racing Red Matte",
+     "hex": "9C3738"
+    },
+    {
+     "id": 967,
+     "colorName": "Light White",
+     "hex": "C9CCCC"
+    },
+    {
+     "id": 968,
+     "colorName": "Black",
+     "hex": "2D2C32"
+    }
+   ],
+   "variants": [
+    {
+     "id": 470,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "16 kmpl",
+     "variantPrice": "17.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/470.json"
+    },
+    {
+     "id": 471,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "20.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/471.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 265,
+   "modelName": "BMW R1200 R",
+   "modelSlug": "bmw-r1200-r",
+   "exShowroomPrice": "14.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 985,
+     "colorName": "Cordoba Blue",
+     "hex": "03527D"
+    },
+    {
+     "id": 986,
+     "colorName": "Light White",
+     "hex": "E4E5E7"
+    },
+    {
+     "id": 987,
+     "colorName": "Black",
+     "hex": "161A1D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 472,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "24 kmpl",
+     "variantPrice": "14.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/472.json"
+    },
+    {
+     "id": 473,
+     "variantName": "Exclusive",
+     "variantSlug": "exclusive",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "15.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/473.json"
+    },
+    {
+     "id": 474,
+     "variantName": "Style",
+     "variantSlug": "style",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "15.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/474.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 270,
+   "modelName": "BMW R1200 RT",
+   "modelSlug": "bmw-r1200-rt",
+   "exShowroomPrice": "18.20L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-rt/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-rt/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r1200-rt/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 998,
+     "colorName": "San Marino Blue / Granite Grey Metallic Matte",
+     "hex": "0C2D63"
+    },
+    {
+     "id": 999,
+     "colorName": "Platinum Bronze Metallic",
+     "hex": "C2BBB1"
+    },
+    {
+     "id": 1000,
+     "colorName": "Black",
+     "hex": "0E0D12"
+    }
+   ],
+   "variants": [
+    {
+     "id": 475,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "18 kmpl",
+     "variantPrice": "18.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/475.json"
+    },
+    {
+     "id": 476,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,170 cc",
+     "mileage": "",
+     "variantPrice": "21.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/476.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 446,
+   "modelName": "BMW R18",
+   "modelSlug": "bmw-r18",
+   "exShowroomPrice": "18.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r18/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r18/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-r18/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1452,
+     "colorName": "First Edition",
+     "hex": "101010/FEFEFE"
+    },
+    {
+     "id": 1453,
+     "colorName": "Black Storm Metallic",
+     "hex": "0D0D0D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 763,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,802 cc",
+     "mileage": "",
+     "variantPrice": "18.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/763.json"
+    },
+    {
+     "id": 764,
+     "variantName": "First Edition",
+     "variantSlug": "first-edition",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,802 cc",
+     "mileage": "",
+     "variantPrice": "21.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/764.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 258,
+   "modelName": "BMW S 1000 R",
+   "modelSlug": "bmw-s-1000-r",
+   "exShowroomPrice": "16.30L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s-1000-r/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s-1000-r/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s-1000-r/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 969,
+     "colorName": "Red",
+     "hex": "EC1334"
+    },
+    {
+     "id": 970,
+     "colorName": "White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 971,
+     "colorName": "Black",
+     "hex": "191A1E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 477,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "16.30L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/477.json"
+    },
+    {
+     "id": 478,
+     "variantName": "Sport",
+     "variantSlug": "sport",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "17.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/478.json"
+    },
+    {
+     "id": 479,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "18.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/479.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 268,
+   "modelName": "BMW S 1000 XR",
+   "modelSlug": "bmw-s-1000-xr",
+   "exShowroomPrice": "17.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s-1000-xr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s-1000-xr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s-1000-xr/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 993,
+     "colorName": "Racing Red",
+     "hex": "B82627"
+    },
+    {
+     "id": 994,
+     "colorName": "Ocean Blue Metallic Matt",
+     "hex": "456983"
+    },
+    {
+     "id": 995,
+     "colorName": "Granite Grey Metallic",
+     "hex": "697277"
+    }
+   ],
+   "variants": [
+    {
+     "id": 480,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "17.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/480.json"
+    },
+    {
+     "id": 481,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "19.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/481.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 253,
+   "modelName": "BMW S1000 RR",
+   "modelSlug": "bmw-s1000-rr",
+   "exShowroomPrice": "17.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s1000-rr/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s1000-rr/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s1000-rr/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 953,
+     "colorName": "Light White / Lunin Blue Metallic / Racing Red",
+     "hex": "B4B5B7/012653"
+    },
+    {
+     "id": 954,
+     "colorName": "Racing Red / Light White",
+     "hex": "8B1A1E/ACAEAD"
+    },
+    {
+     "id": 955,
+     "colorName": "Black Storm Metallic",
+     "hex": "101115"
+    },
+    {
+     "id": 956,
+     "colorName": "Black Storm Metallic / Racing Red",
+     "hex": "1B1B1B/CD1C14"
+    }
+   ],
+   "variants": [
+    {
+     "id": 482,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "17.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/482.json"
+    },
+    {
+     "id": 483,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "",
+     "variantPrice": "20.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/483.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 355,
+   "modelName": "BMW S1000 RR [2019]",
+   "modelSlug": "bmw-s1000-rr-2019",
+   "exShowroomPrice": "18.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s1000-rr-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bmw/bmw-s1000-rr-2019/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1171,
+     "colorName": "Light White / Lupin Blue Metallic / Racing Red",
+     "hex": "E1DEDE/0066A4/E73224"
+    },
+    {
+     "id": 1172,
+     "colorName": "Racing Red",
+     "hex": "E5242C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 615,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "18.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/615.json"
+    },
+    {
+     "id": 616,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "20.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/616.json"
+    },
+    {
+     "id": 617,
+     "variantName": "Pro M Sport",
+     "variantSlug": "pro-m-sport",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "999 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "22.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/617.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

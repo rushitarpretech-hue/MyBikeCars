@@ -1,0 +1,267 @@
+{
+ "id": 50,
+ "brandName": "Odysse",
+ "brandSlug": "odysse",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/odysse.jpg",
+ "modelCount": 4,
+ "models": [
+  {
+   "id": 473,
+   "modelName": "Odysse E2Go",
+   "modelSlug": "odysse-e2go",
+   "exShowroomPrice": "53.72K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-e2go/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-e2go/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-e2go/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1540,
+     "colorName": "Scarlet Red",
+     "hex": "68060F"
+    },
+    {
+     "id": 1541,
+     "colorName": "Teal Green",
+     "hex": "103144"
+    },
+    {
+     "id": 1542,
+     "colorName": "Azure Blue",
+     "hex": "111F42"
+    },
+    {
+     "id": 1543,
+     "colorName": "Combat Blue",
+     "hex": "162278"
+    },
+    {
+     "id": 1544,
+     "colorName": "Matte Black",
+     "hex": "494949"
+    },
+    {
+     "id": 1545,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 795,
+     "variantName": "Lead Acid",
+     "variantSlug": "lead-acid",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "53.72K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/795.json"
+    },
+    {
+     "id": 796,
+     "variantName": "Lite - Lithium-ion",
+     "variantSlug": "lite-lithium-ion",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "64.72K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/796.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 471,
+   "modelName": "Odysse Evoqis",
+   "modelSlug": "odysse-evoqis",
+   "exShowroomPrice": "1.58L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-evoqis/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-evoqis/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-evoqis/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1530,
+     "colorName": "Cobalt Blue",
+     "hex": "0760A2"
+    },
+    {
+     "id": 1531,
+     "colorName": "Magna White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1532,
+     "colorName": "Fire Red",
+     "hex": "FE0000"
+    },
+    {
+     "id": 1533,
+     "colorName": "Lime Green",
+     "hex": "49BE31"
+    },
+    {
+     "id": 1534,
+     "colorName": "Black",
+     "hex": "000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 797,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/797.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 472,
+   "modelName": "Odysse Hawk",
+   "modelSlug": "odysse-hawk",
+   "exShowroomPrice": "90.04K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-hawk/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-hawk/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-hawk/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1535,
+     "colorName": "Charcoal Black",
+     "hex": "070A0F"
+    },
+    {
+     "id": 1536,
+     "colorName": "Gravity Grey",
+     "hex": "8C8481"
+    },
+    {
+     "id": 1537,
+     "colorName": "Intense Red",
+     "hex": "FF0000"
+    },
+    {
+     "id": 1538,
+     "colorName": "Mirage White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1539,
+     "colorName": "Blue",
+     "hex": "99B6C6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 798,
+     "variantName": "Lite",
+     "variantSlug": "lite",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "90.04K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/798.json"
+    },
+    {
+     "id": 799,
+     "variantName": "Plus",
+     "variantSlug": "plus",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/799.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 474,
+   "modelName": "Odysse Racer",
+   "modelSlug": "odysse-racer",
+   "exShowroomPrice": "64.77K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-racer/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-racer/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/odysse/odysse-racer/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1546,
+     "colorName": "Glacier White",
+     "hex": "CECECE"
+    },
+    {
+     "id": 1547,
+     "colorName": "Carbon Black",
+     "hex": "141414"
+    },
+    {
+     "id": 1548,
+     "colorName": "Coffee Brown",
+     "hex": "7B2E12"
+    },
+    {
+     "id": 1549,
+     "colorName": "Blue",
+     "hex": "252482"
+    },
+    {
+     "id": 1550,
+     "colorName": "Spartan Matte Red",
+     "hex": "E20D21"
+    }
+   ],
+   "variants": [
+    {
+     "id": 800,
+     "variantName": "Lead Acid",
+     "variantSlug": "lead-acid",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "64.77K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/800.json"
+    },
+    {
+     "id": 801,
+     "variantName": "Lite - Lithium-ion",
+     "variantSlug": "lite-lithium-ion",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "76.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/801.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

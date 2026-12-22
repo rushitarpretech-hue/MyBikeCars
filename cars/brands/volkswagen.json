@@ -1,0 +1,1095 @@
+{
+ "id": 13,
+ "brandName": "Volkswagen",
+ "brandSlug": "volkswagen",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/volkswagen.png",
+ "modelCount": 10,
+ "models": [
+  {
+   "id": 125,
+   "modelName": "Ameo",
+   "modelSlug": "ameo",
+   "exShowroomPrice": "5.87L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/ameo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/ameo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/ameo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 794,
+     "colorName": "Reflex Silver",
+     "hex": "7d888e"
+    },
+    {
+     "id": 795,
+     "colorName": "Toffee Brown",
+     "hex": "382e2c"
+    },
+    {
+     "id": 796,
+     "colorName": "Candy White",
+     "hex": "B4B0B3"
+    },
+    {
+     "id": 797,
+     "colorName": "Carbon Steel",
+     "hex": "2d3538"
+    },
+    {
+     "id": 798,
+     "colorName": "Lapiz Blue",
+     "hex": "001556"
+    }
+   ],
+   "variants": [
+    {
+     "id": 763,
+     "variantName": "Trendline 1.0L (P)",
+     "variantSlug": "trendline-10l-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.44 kmpl",
+     "variantPrice": "5.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/763.json"
+    },
+    {
+     "id": 764,
+     "variantName": "Comfortline 1.0L (P)",
+     "variantSlug": "comfortline-10l-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.44 kmpl",
+     "variantPrice": "6.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/764.json"
+    },
+    {
+     "id": 765,
+     "variantName": "Trendline 1.5L (D)",
+     "variantSlug": "trendline-15l-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.66 kmpl",
+     "variantPrice": "7.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/765.json"
+    },
+    {
+     "id": 766,
+     "variantName": "Highline1.0L (P)",
+     "variantSlug": "highline10l-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.44 kmpl",
+     "variantPrice": "7.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/766.json"
+    },
+    {
+     "id": 767,
+     "variantName": "Highline Plus 1.0L (P) Connect Edition",
+     "variantSlug": "highline-plus-10l-p-connect-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.44 kmpl",
+     "variantPrice": "7.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/767.json"
+    },
+    {
+     "id": 768,
+     "variantName": "Highline Plus 1.0L (P) 16 Alloy",
+     "variantSlug": "highline-plus-10l-p-16-alloy",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.44 kmpl",
+     "variantPrice": "7.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/768.json"
+    },
+    {
+     "id": 769,
+     "variantName": "Comfortline 1.5L (D)",
+     "variantSlug": "comfortline-15l-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.66 kmpl",
+     "variantPrice": "7.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/769.json"
+    },
+    {
+     "id": 770,
+     "variantName": "Highline Plus 1.5L (D) Connect Edition",
+     "variantSlug": "highline-plus-15l-d-connect-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.66 kmpl",
+     "variantPrice": "8.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/770.json"
+    },
+    {
+     "id": 771,
+     "variantName": "Highline Plus 1.5L (D)16 Alloy",
+     "variantSlug": "highline-plus-15l-d16-alloy",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.66 kmpl",
+     "variantPrice": "9.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/771.json"
+    },
+    {
+     "id": 772,
+     "variantName": "Highline Plus 1.5L AT (D)16 Alloy",
+     "variantSlug": "highline-plus-15l-at-d16-alloy",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.73 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/772.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 128,
+   "modelName": "GTI",
+   "modelSlug": "gti",
+   "exShowroomPrice": "20.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/gti/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/gti/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/gti/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 810,
+     "colorName": "Reflex Silver",
+     "hex": "C1C4C9"
+    },
+    {
+     "id": 811,
+     "colorName": "Pure White",
+     "hex": "F6F8F7"
+    },
+    {
+     "id": 812,
+     "colorName": "Black",
+     "hex": "1C2023"
+    },
+    {
+     "id": 813,
+     "colorName": "Flash Red",
+     "hex": "AE1319"
+    }
+   ],
+   "variants": [
+    {
+     "id": 773,
+     "variantName": "1.8 TSI",
+     "variantSlug": "18-tsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "16.34 kmpl",
+     "variantPrice": "20.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/773.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 127,
+   "modelName": "Passat",
+   "modelSlug": "passat",
+   "exShowroomPrice": "25.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/passat/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/passat/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/passat/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 804,
+     "colorName": "Oryx white",
+     "hex": "f3f3f3"
+    },
+    {
+     "id": 805,
+     "colorName": "Deep Black",
+     "hex": "040509"
+    },
+    {
+     "id": 806,
+     "colorName": "Black Oak brown",
+     "hex": "22100b"
+    },
+    {
+     "id": 807,
+     "colorName": "Atlantic Blue",
+     "hex": "123475"
+    },
+    {
+     "id": 808,
+     "colorName": "Pyrit Silver",
+     "hex": "78807D"
+    },
+    {
+     "id": 809,
+     "colorName": "Mangan Grey",
+     "hex": "3D3F3C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 774,
+     "variantName": "Comfortline Connect",
+     "variantSlug": "comfortline-connect",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.42 kmpl",
+     "variantPrice": "25.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/774.json"
+    },
+    {
+     "id": 775,
+     "variantName": "Highline Connect",
+     "variantSlug": "highline-connect",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.42 kmpl",
+     "variantPrice": "28.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/775.json"
+    },
+    {
+     "id": 776,
+     "variantName": "Comfortline",
+     "variantSlug": "comfortline",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.42 kmpl",
+     "variantPrice": "30.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/776.json"
+    },
+    {
+     "id": 777,
+     "variantName": "Highline",
+     "variantSlug": "highline",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.42 kmpl",
+     "variantPrice": "33.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/777.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 123,
+   "modelName": "Polo",
+   "modelSlug": "polo",
+   "exShowroomPrice": "5.75L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/polo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/polo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/polo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 782,
+     "colorName": "Candy White",
+     "hex": "F5F4EF"
+    },
+    {
+     "id": 783,
+     "colorName": "Flash Red",
+     "hex": "ED2B2B"
+    },
+    {
+     "id": 784,
+     "colorName": "Carbon Steel",
+     "hex": "2d2d35"
+    },
+    {
+     "id": 785,
+     "colorName": "Reflex Silver",
+     "hex": "757a80"
+    },
+    {
+     "id": 786,
+     "colorName": "Coffee Brown",
+     "hex": "31201e"
+    },
+    {
+     "id": 787,
+     "colorName": "Lapiz Blue",
+     "hex": "001556"
+    }
+   ],
+   "variants": [
+    {
+     "id": 778,
+     "variantName": "Trendline 1.0L (P)",
+     "variantSlug": "trendline-10l-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.78 kmpl",
+     "variantPrice": "5.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/778.json"
+    },
+    {
+     "id": 779,
+     "variantName": "Comfortline 1.0L (P)",
+     "variantSlug": "comfortline-10l-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.78 kmpl",
+     "variantPrice": "6.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/779.json"
+    },
+    {
+     "id": 780,
+     "variantName": "Trendline 1.5L (D)",
+     "variantSlug": "trendline-15l-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "20.14 kmpl",
+     "variantPrice": "7.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/780.json"
+    },
+    {
+     "id": 781,
+     "variantName": "Highline Plus 1.0 (P) Connect Edition",
+     "variantSlug": "highline-plus-10-p-connect-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.78 kmpl",
+     "variantPrice": "7.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/781.json"
+    },
+    {
+     "id": 782,
+     "variantName": "Highline Plus 1.0 (P) 16 Alloy",
+     "variantSlug": "highline-plus-10-p-16-alloy",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.78 kmpl",
+     "variantPrice": "7.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/782.json"
+    },
+    {
+     "id": 783,
+     "variantName": "Comfortline 1.5L (D)",
+     "variantSlug": "comfortline-15l-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "20.14 kmpl",
+     "variantPrice": "8.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/783.json"
+    },
+    {
+     "id": 784,
+     "variantName": "Highline Plus 1.5 (D) Connect Edition",
+     "variantSlug": "highline-plus-15-d-connect-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "20.14 kmpl",
+     "variantPrice": "8.96L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/784.json"
+    },
+    {
+     "id": 785,
+     "variantName": "Highline Plus 1.5 (D) 16 Alloy",
+     "variantSlug": "highline-plus-15-d-16-alloy",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "20.14 kmpl",
+     "variantPrice": "9.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/785.json"
+    },
+    {
+     "id": 786,
+     "variantName": "GT TSI Sport",
+     "variantSlug": "gt-tsi-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "17.21 kmpl",
+     "variantPrice": "9.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/786.json"
+    },
+    {
+     "id": 787,
+     "variantName": "GT TSI",
+     "variantSlug": "gt-tsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "17.21 kmpl",
+     "variantPrice": "9.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/787.json"
+    },
+    {
+     "id": 788,
+     "variantName": "GT TDI Sport",
+     "variantSlug": "gt-tdi-sport",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.49 kmpl",
+     "variantPrice": "9.65L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/788.json"
+    },
+    {
+     "id": 789,
+     "variantName": "GT TDI",
+     "variantSlug": "gt-tdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.49 kmpl",
+     "variantPrice": "9.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/789.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 263,
+   "modelName": "T-Roc",
+   "modelSlug": "t-roc",
+   "exShowroomPrice": "19.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/t-roc/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/t-roc/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/t-roc/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2085,
+     "colorName": "Kurkuma Yellow ",
+     "hex": "fdd255"
+    },
+    {
+     "id": 2086,
+     "colorName": "Energetic Orange",
+     "hex": "dc7e46"
+    },
+    {
+     "id": 2087,
+     "colorName": "Pure White",
+     "hex": "f2f6f8"
+    },
+    {
+     "id": 2088,
+     "colorName": "Ravenna Blue",
+     "hex": "196ab3"
+    },
+    {
+     "id": 2089,
+     "colorName": "Indium Grey",
+     "hex": "7e7e7e"
+    },
+    {
+     "id": 2090,
+     "colorName": "Deep Black",
+     "hex": "3f4246"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1349,
+     "variantName": "1.5 TSI",
+     "variantSlug": "15-tsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "19.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1349.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 323,
+   "modelName": "Taigun",
+   "modelSlug": "taigun",
+   "exShowroomPrice": "11.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/taigun/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/taigun/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/taigun/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2499,
+     "colorName": "Wild Cherry Red",
+     "hex": "682224"
+    },
+    {
+     "id": 2500,
+     "colorName": "Curcuma Yellow",
+     "hex": "986e36"
+    },
+    {
+     "id": 2501,
+     "colorName": "Candy White",
+     "hex": "dde0da"
+    },
+    {
+     "id": 2502,
+     "colorName": "Reflex Silver",
+     "hex": "9aa09e"
+    },
+    {
+     "id": 2503,
+     "colorName": "Carbon Steel Grey",
+     "hex": "394041"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1622,
+     "variantName": "Comfortline 1.0 TSI MT",
+     "variantSlug": "comfortline-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "11.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1622.json"
+    },
+    {
+     "id": 1623,
+     "variantName": "Highline 1.0 TSI MT",
+     "variantSlug": "highline-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "13.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1623.json"
+    },
+    {
+     "id": 1624,
+     "variantName": "Highline 1.0 TSI AT",
+     "variantSlug": "highline-10-tsi-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "16.44 kmpl",
+     "variantPrice": "14.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1624.json"
+    },
+    {
+     "id": 1625,
+     "variantName": "Topline 1.0 TSI MT",
+     "variantSlug": "topline-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "15.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1625.json"
+    },
+    {
+     "id": 1626,
+     "variantName": "GT 1.5 TSI MT",
+     "variantSlug": "gt-15-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "18.47 kmpl",
+     "variantPrice": "15.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1626.json"
+    },
+    {
+     "id": 1627,
+     "variantName": "Topline 1.0 TSI AT",
+     "variantSlug": "topline-10-tsi-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "16.44 kmpl",
+     "variantPrice": "16.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1627.json"
+    },
+    {
+     "id": 1628,
+     "variantName": "GT Plus 1.5 TSI DSG",
+     "variantSlug": "gt-plus-15-tsi-dsg",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "17.88 kmpl",
+     "variantPrice": "18.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1628.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 126,
+   "modelName": "Tiguan",
+   "modelSlug": "tiguan",
+   "exShowroomPrice": "28.05L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/tiguan/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/tiguan/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/tiguan/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 799,
+     "colorName": "Tungsten Silver",
+     "hex": "7b8086"
+    },
+    {
+     "id": 800,
+     "colorName": "Atlantic Blue",
+     "hex": "213b74"
+    },
+    {
+     "id": 801,
+     "colorName": "Deep Black",
+     "hex": "040509"
+    },
+    {
+     "id": 802,
+     "colorName": "Oryx White",
+     "hex": "f6f7f9"
+    },
+    {
+     "id": 803,
+     "colorName": "Indium Grey",
+     "hex": "414649"
+    }
+   ],
+   "variants": [
+    {
+     "id": 790,
+     "variantName": "Comfortline TDI",
+     "variantSlug": "comfortline-tdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.06 kmpl",
+     "variantPrice": "28.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/790.json"
+    },
+    {
+     "id": 791,
+     "variantName": "Highline TDI",
+     "variantSlug": "highline-tdi",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "17.06 kmpl",
+     "variantPrice": "31.44L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/791.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 262,
+   "modelName": "Tiguan AllSpace",
+   "modelSlug": "tiguan-allspace",
+   "exShowroomPrice": "33.13L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/tiguan-allspace/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/tiguan-allspace/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/tiguan-allspace/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2078,
+     "colorName": "Pyrite Silver",
+     "hex": "444749"
+    },
+    {
+     "id": 2079,
+     "colorName": "Pure White",
+     "hex": "C8CAC7"
+    },
+    {
+     "id": 2080,
+     "colorName": "Ruby Red Metallic",
+     "hex": "4C000E"
+    },
+    {
+     "id": 2081,
+     "colorName": "Deep Black Pearl",
+     "hex": "000206"
+    },
+    {
+     "id": 2082,
+     "colorName": "Petroleum Blue",
+     "hex": "2C4349"
+    },
+    {
+     "id": 2083,
+     "colorName": "Platinum Grey Metallic",
+     "hex": "555A61"
+    },
+    {
+     "id": 2084,
+     "colorName": "Habanero Orange Metallic",
+     "hex": "7E120F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1335,
+     "variantName": "2.0 TSI",
+     "variantSlug": "20-tsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "33.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1335.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 124,
+   "modelName": "Vento",
+   "modelSlug": "vento",
+   "exShowroomPrice": "8.68L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/vento/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/vento/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/vento/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 788,
+     "colorName": "Carbon Steel",
+     "hex": "2c2f34"
+    },
+    {
+     "id": 789,
+     "colorName": "Titanium Beige",
+     "hex": "d7d3c8"
+    },
+    {
+     "id": 790,
+     "colorName": "Candy White",
+     "hex": "f6f7f9"
+    },
+    {
+     "id": 791,
+     "colorName": "Toffee Brown",
+     "hex": "453329"
+    },
+    {
+     "id": 792,
+     "colorName": "Reflex Silver",
+     "hex": "7b8086"
+    },
+    {
+     "id": 793,
+     "colorName": "Lapiz Blue",
+     "hex": "001556"
+    }
+   ],
+   "variants": [
+    {
+     "id": 792,
+     "variantName": "Trendline 1.6 (P)",
+     "variantSlug": "trendline-16-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "16.09 kmpl",
+     "variantPrice": "8.68L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/792.json"
+    },
+    {
+     "id": 793,
+     "variantName": "Trendline 1.5 (D)",
+     "variantSlug": "trendline-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "22.27 kmpl",
+     "variantPrice": "9.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/793.json"
+    },
+    {
+     "id": 794,
+     "variantName": "Comfortline 1.6 (P)",
+     "variantSlug": "comfortline-16-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "16.09 kmpl",
+     "variantPrice": "9.66L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/794.json"
+    },
+    {
+     "id": 795,
+     "variantName": "Highline 1.6 (P)",
+     "variantSlug": "highline-16-p",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "16.09 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/795.json"
+    },
+    {
+     "id": 796,
+     "variantName": "Comfortline 1.5 (D)",
+     "variantSlug": "comfortline-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "22.27 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/796.json"
+    },
+    {
+     "id": 797,
+     "variantName": "Highline 1.6 (P) Connect Edition",
+     "variantSlug": "highline-16-p-connect-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "16.9 kmpl",
+     "variantPrice": "11.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/797.json"
+    },
+    {
+     "id": 798,
+     "variantName": "Highline 1.2 (P) AT",
+     "variantSlug": "highline-12-p-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.19 kmpl",
+     "variantPrice": "11.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/798.json"
+    },
+    {
+     "id": 799,
+     "variantName": "Highline 1.5 (D)",
+     "variantSlug": "highline-15-d",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "22.27 kmpl",
+     "variantPrice": "11.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/799.json"
+    },
+    {
+     "id": 800,
+     "variantName": "Highline 1.5 (D) Connect Edition",
+     "variantSlug": "highline-15-d-connect-edition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "22.27 kmpl",
+     "variantPrice": "12.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/800.json"
+    },
+    {
+     "id": 801,
+     "variantName": "Highline Plus 1.2 (P) AT 16 Alloy",
+     "variantSlug": "highline-plus-12-p-at-16-alloy",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1197 cc",
+     "mileage": "18.19 kmpl",
+     "variantPrice": "12.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/801.json"
+    },
+    {
+     "id": 802,
+     "variantName": "Highline 1.5 (D) AT",
+     "variantSlug": "highline-15-d-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "22.15 kmpl",
+     "variantPrice": "13.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/802.json"
+    },
+    {
+     "id": 803,
+     "variantName": "Highline Plus 1.5 AT (D) 16 Alloy",
+     "variantSlug": "highline-plus-15-at-d-16-alloy",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "22.15 kmpl",
+     "variantPrice": "14.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/803.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 338,
+   "modelName": "Virtus",
+   "modelSlug": "virtus",
+   "exShowroomPrice": "11.22L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/virtus/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/virtus/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volkswagen/virtus/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2597,
+     "colorName": "Wild Cherry Red",
+     "hex": "94303A"
+    },
+    {
+     "id": 2598,
+     "colorName": "Curcuma Yellow",
+     "hex": "DDA534"
+    },
+    {
+     "id": 2599,
+     "colorName": "Candy White",
+     "hex": "FBFDFD"
+    },
+    {
+     "id": 2600,
+     "colorName": "Relex Silver",
+     "hex": "CCD5D4"
+    },
+    {
+     "id": 2601,
+     "colorName": "Carbon Steel Grey",
+     "hex": "576061"
+    },
+    {
+     "id": 2602,
+     "colorName": "Rising Blue Metallic",
+     "hex": "1563B5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1702,
+     "variantName": "Comfortline 1.0 TSI MT",
+     "variantSlug": "comfortline-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "11.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1702.json"
+    },
+    {
+     "id": 1703,
+     "variantName": "Highline 1.0 TSI MT",
+     "variantSlug": "highline-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "12.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1703.json"
+    },
+    {
+     "id": 1704,
+     "variantName": "Highline 1.0 TSI AT",
+     "variantSlug": "highline-10-tsi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "14.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1704.json"
+    },
+    {
+     "id": 1705,
+     "variantName": "Topline 1.0 TSI MT",
+     "variantSlug": "topline-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "14.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1705.json"
+    },
+    {
+     "id": 1706,
+     "variantName": "Topline 1.0 TSI AT",
+     "variantSlug": "topline-10-tsi-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "15.72L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1706.json"
+    },
+    {
+     "id": 1707,
+     "variantName": "GT Plus 1.5 TSI EVO DSG",
+     "variantSlug": "gt-plus-15-tsi-evo-dsg",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "17.92L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1707.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

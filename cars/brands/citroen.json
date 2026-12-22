@@ -1,0 +1,966 @@
+{
+ "id": 43,
+ "brandName": "Citroen",
+ "brandSlug": "citroen",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/citroen.jpg",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 441,
+   "modelName": "Aircross",
+   "modelSlug": "aircross",
+   "exShowroomPrice": "8.62L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/aircross/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/aircross/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/aircross/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3385,
+     "colorName": "Polar White",
+     "hex": "EBEEF3"
+    },
+    {
+     "id": 3386,
+     "colorName": "Platinum Grey",
+     "hex": "414B5A"
+    },
+    {
+     "id": 3387,
+     "colorName": "Cosmo Blue",
+     "hex": "19254B"
+    },
+    {
+     "id": 3388,
+     "colorName": "Polar White with Platinum Grey roof",
+     "hex": "EBEEF3/414B5A"
+    },
+    {
+     "id": 3389,
+     "colorName": "Cosmo Blue With Polar White roof",
+     "hex": "19254B/EBEEF3"
+    },
+    {
+     "id": 3390,
+     "colorName": "Steel Grey",
+     "hex": "51555e"
+    },
+    {
+     "id": 3391,
+     "colorName": "Platinum Grey with Polar White roof",
+     "hex": "414B5A/EBEEF3"
+    },
+    {
+     "id": 3392,
+     "colorName": "Perla Nera Black",
+     "hex": "0A1D2B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2505,
+     "variantName": "You 1.2 5 STR",
+     "variantSlug": "you-12-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.5 kmpl",
+     "variantPrice": "8.62L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2505.json"
+    },
+    {
+     "id": 2506,
+     "variantName": "Plus 1.2 5 STR",
+     "variantSlug": "plus-12-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.5 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2506.json"
+    },
+    {
+     "id": 2507,
+     "variantName": "Plus 1.2 5 STR Xplorer Edition",
+     "variantSlug": "plus-12-5-str-xplorer-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.5 kmpl",
+     "variantPrice": "10.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2507.json"
+    },
+    {
+     "id": 2508,
+     "variantName": "Plus 1.2 Turbo 5 STR",
+     "variantSlug": "plus-12-turbo-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "12.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2508.json"
+    },
+    {
+     "id": 2509,
+     "variantName": "Plus 1.2 Turbo 7 STR",
+     "variantSlug": "plus-12-turbo-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "12.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2509.json"
+    },
+    {
+     "id": 2510,
+     "variantName": "Max 1.2 Turbo 5 STR",
+     "variantSlug": "max-12-turbo-5-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "12.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2510.json"
+    },
+    {
+     "id": 2511,
+     "variantName": "Max 1.2 Turbo 5 STR Xplorer Edition",
+     "variantSlug": "max-12-turbo-5-str-xplorer-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "12.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2511.json"
+    },
+    {
+     "id": 2512,
+     "variantName": "Max 1.2 Turbo 5 STR Dual Tone",
+     "variantSlug": "max-12-turbo-5-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "13.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2512.json"
+    },
+    {
+     "id": 2513,
+     "variantName": "Max 1.2 Turbo 5 STR Dark Edition",
+     "variantSlug": "max-12-turbo-5-str-dark-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "13.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2513.json"
+    },
+    {
+     "id": 2514,
+     "variantName": "Max 1.2 Turbo 7 STR",
+     "variantSlug": "max-12-turbo-7-str",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "13.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2514.json"
+    },
+    {
+     "id": 2515,
+     "variantName": "Plus 1.2 Turbo 5 STR AT",
+     "variantSlug": "plus-12-turbo-5-str-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.6 kmpl",
+     "variantPrice": "13.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2515.json"
+    },
+    {
+     "id": 2516,
+     "variantName": "Max 1.2 Turbo 7 STR Dual Tone",
+     "variantSlug": "max-12-turbo-7-str-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.5 kmpl",
+     "variantPrice": "13.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2516.json"
+    },
+    {
+     "id": 2517,
+     "variantName": "Max 1.2 Turbo 5 STR AT",
+     "variantSlug": "max-12-turbo-5-str-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.6 kmpl",
+     "variantPrice": "14.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2517.json"
+    },
+    {
+     "id": 2518,
+     "variantName": "Max 1.2 Turbo 5 STR AT Dual Tone",
+     "variantSlug": "max-12-turbo-5-str-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.6 kmpl",
+     "variantPrice": "14.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2518.json"
+    },
+    {
+     "id": 2519,
+     "variantName": "Max 1.2 Turbo 5 STR AT Dark Edition",
+     "variantSlug": "max-12-turbo-5-str-at-dark-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.6 kmpl",
+     "variantPrice": "14.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2519.json"
+    },
+    {
+     "id": 2520,
+     "variantName": "Max 1.2 Turbo AT 7 STR",
+     "variantSlug": "max-12-turbo-at-7-str",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.6 kmpl",
+     "variantPrice": "14.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2520.json"
+    },
+    {
+     "id": 2521,
+     "variantName": "Max 1.2 Turbo AT 7 STR Dual Tone",
+     "variantSlug": "max-12-turbo-at-7-str-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "17.6 kmpl",
+     "variantPrice": "14.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2521.json"
+    }
+   ],
+   "variantCount": 17,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 440,
+   "modelName": "Basalt",
+   "modelSlug": "basalt",
+   "exShowroomPrice": "8.32L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/basalt/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/basalt/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/basalt/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3377,
+     "colorName": "Polar White",
+     "hex": "EBEEF3"
+    },
+    {
+     "id": 3378,
+     "colorName": "Steel Grey",
+     "hex": "6A7587"
+    },
+    {
+     "id": 3379,
+     "colorName": "Platinum Grey",
+     "hex": "414B5A"
+    },
+    {
+     "id": 3380,
+     "colorName": "Cosmo Blue",
+     "hex": "506aaf"
+    },
+    {
+     "id": 3381,
+     "colorName": "Garnet Red",
+     "hex": "941B1F"
+    },
+    {
+     "id": 3382,
+     "colorName": "Polar White with Perla Nera Black roof",
+     "hex": "EBEEF3/001411"
+    },
+    {
+     "id": 3383,
+     "colorName": "Garnet Red with Perla Nera Black Roof",
+     "hex": "941B1F/001411"
+    },
+    {
+     "id": 3384,
+     "colorName": "Perla Nera Black",
+     "hex": "0A1D2B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2522,
+     "variantName": "You 1.2 Petrol MT",
+     "variantSlug": "you-12-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18 kmpl",
+     "variantPrice": "8.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2522.json"
+    },
+    {
+     "id": 2523,
+     "variantName": "Plus 1.2 Petrol MT",
+     "variantSlug": "plus-12-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2523.json"
+    },
+    {
+     "id": 2524,
+     "variantName": "Plus 1.2 Turbo Petrol MT",
+     "variantSlug": "plus-12-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "11.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2524.json"
+    },
+    {
+     "id": 2525,
+     "variantName": "Max 1.2 Turbo Petrol MT",
+     "variantSlug": "max-12-turbo-petrol-mt",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "12.57L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2525.json"
+    },
+    {
+     "id": 2526,
+     "variantName": "Max 1.2 Turbo Petrol MT Dual Tone",
+     "variantSlug": "max-12-turbo-petrol-mt-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "12.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2526.json"
+    },
+    {
+     "id": 2527,
+     "variantName": "Max 1.2 Turbo Petrol MT Dark Edition",
+     "variantSlug": "max-12-turbo-petrol-mt-dark-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "12.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2527.json"
+    },
+    {
+     "id": 2528,
+     "variantName": "Plus 1.2 Turbo Petrol AT",
+     "variantSlug": "plus-12-turbo-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.7 kmpl",
+     "variantPrice": "13.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2528.json"
+    },
+    {
+     "id": 2529,
+     "variantName": "Max 1.2 Turbo Petrol AT",
+     "variantSlug": "max-12-turbo-petrol-at",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.7 kmpl",
+     "variantPrice": "13.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2529.json"
+    },
+    {
+     "id": 2530,
+     "variantName": "Max 1.2 Turbo Petrol AT Dual Tone",
+     "variantSlug": "max-12-turbo-petrol-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.7 kmpl",
+     "variantPrice": "14.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2530.json"
+    },
+    {
+     "id": 2531,
+     "variantName": "Max 1.2 Turbo Petrol AT Dark Edition",
+     "variantSlug": "max-12-turbo-petrol-at-dark-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.7 kmpl",
+     "variantPrice": "14.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2531.json"
+    }
+   ],
+   "variantCount": 10,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 339,
+   "modelName": "C3",
+   "modelSlug": "c3",
+   "exShowroomPrice": "5.71L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/c3/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/c3/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/c3/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2603,
+     "colorName": "Polar White",
+     "hex": "EBEEF3"
+    },
+    {
+     "id": 2604,
+     "colorName": "Zesty Orange",
+     "hex": "A13F17"
+    },
+    {
+     "id": 2605,
+     "colorName": "Platinum Grey",
+     "hex": "414B5A"
+    },
+    {
+     "id": 2606,
+     "colorName": "Steel Grey",
+     "hex": "6A7587"
+    },
+    {
+     "id": 2607,
+     "colorName": "Polar White with Zesty Orange roof",
+     "hex": "EBEEF3/A13F17"
+    },
+    {
+     "id": 2608,
+     "colorName": "Platinum Grey with Zesty Orange roof",
+     "hex": "414B5A/A13F17"
+    },
+    {
+     "id": 2609,
+     "colorName": "Polar White with Platinum Grey roof",
+     "hex": "EBEEF3/414B5A"
+    },
+    {
+     "id": 2610,
+     "colorName": "Steel Grey with Zesty Orange roof",
+     "hex": "6A7587/A13F17"
+    },
+    {
+     "id": 2611,
+     "colorName": "Zesty Orange with Platinum Grey roof",
+     "hex": "A13F17/414B5A"
+    },
+    {
+     "id": 2612,
+     "colorName": "Steel Grey with Platinum Grey roof",
+     "hex": "6A7587/414B5A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1708,
+     "variantName": "Live 1.2 Petrol",
+     "variantSlug": "live-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "5.71L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1708.json"
+    },
+    {
+     "id": 1709,
+     "variantName": "Feel 1.2 Petrol",
+     "variantSlug": "feel-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "6.63L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1709.json"
+    },
+    {
+     "id": 1710,
+     "variantName": "Feel 1.2 Petrol Vibe Pack",
+     "variantSlug": "feel-12-petrol-vibe-pack",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "6.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1710.json"
+    },
+    {
+     "id": 1711,
+     "variantName": "Feel 1.2 Petrol Dual Tone",
+     "variantSlug": "feel-12-petrol-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "6.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1711.json"
+    },
+    {
+     "id": 1712,
+     "variantName": "Feel 1.2 Petrol Vibe Pack Dual Tone",
+     "variantSlug": "feel-12-petrol-vibe-pack-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.8 kmpl",
+     "variantPrice": "6.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1712.json"
+    },
+    {
+     "id": 1713,
+     "variantName": "Feel 1.2 Turbo Vibe Pack Dual Tone",
+     "variantSlug": "feel-12-turbo-vibe-pack-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "8.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1713.json"
+    },
+    {
+     "id": 2539,
+     "variantName": "Shine 1.2 Petrol",
+     "variantSlug": "shine-12-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "8.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2539.json"
+    },
+    {
+     "id": 2540,
+     "variantName": "Shine 1.2 Petrol Vibe Pack",
+     "variantSlug": "shine-12-petrol-vibe-pack",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "8.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2540.json"
+    },
+    {
+     "id": 2541,
+     "variantName": "Shine 1.2 Petrol Dual Tone",
+     "variantSlug": "shine-12-petrol-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "8.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2541.json"
+    },
+    {
+     "id": 2542,
+     "variantName": "Shine 1.2 Petrol Vibe Pack Dual Tone",
+     "variantSlug": "shine-12-petrol-vibe-pack-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "8.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2542.json"
+    },
+    {
+     "id": 2543,
+     "variantName": "Shine 1.2 Petrol Dark Edition",
+     "variantSlug": "shine-12-petrol-dark-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "8.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2543.json"
+    },
+    {
+     "id": 2544,
+     "variantName": "Shine 1.2 Turbo Dual Tone",
+     "variantSlug": "shine-12-turbo-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "9.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2544.json"
+    },
+    {
+     "id": 2545,
+     "variantName": "Shine 1.2 Turbo Vibe Pack Dual Tone",
+     "variantSlug": "shine-12-turbo-vibe-pack-dual-tone",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "9.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2545.json"
+    },
+    {
+     "id": 2546,
+     "variantName": "Shine 1.2 Turbo Dark Edition",
+     "variantSlug": "shine-12-turbo-dark-edition",
+     "transmissionType": "Manual",
+     "fuelType": "",
+     "engineDisplacement": "1198 cc",
+     "mileage": "19.3 kmpl",
+     "variantPrice": "9.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2546.json"
+    },
+    {
+     "id": 2547,
+     "variantName": "Shine 1.2 Turbo AT Petrol",
+     "variantSlug": "shine-12-turbo-at-petrol",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "10.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2547.json"
+    },
+    {
+     "id": 2548,
+     "variantName": "Shine 1.2 Turbo Petrol AT Vibe Pack",
+     "variantSlug": "shine-12-turbo-petrol-at-vibe-pack",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "10.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2548.json"
+    },
+    {
+     "id": 2549,
+     "variantName": "Shine 1.2 Turbo AT Dual Tone",
+     "variantSlug": "shine-12-turbo-at-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "10.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2549.json"
+    },
+    {
+     "id": 2550,
+     "variantName": "Shine 1.2 Turbo AT Petrol Dark Edition",
+     "variantSlug": "shine-12-turbo-at-petrol-dark-edition",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "10.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2550.json"
+    },
+    {
+     "id": 2551,
+     "variantName": "Shine 1.2 Turbo AT Vibe Pack Dual Tone",
+     "variantSlug": "shine-12-turbo-at-vibe-pack-dual-tone",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1199 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "10.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2551.json"
+    }
+   ],
+   "variantCount": 19,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 294,
+   "modelName": "C5 Aircross",
+   "modelSlug": "c5-aircross",
+   "exShowroomPrice": "32.24L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/c5-aircross/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/c5-aircross/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/c5-aircross/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2280,
+     "colorName": "Pearl White",
+     "hex": "e3ded9"
+    },
+    {
+     "id": 2281,
+     "colorName": "Cumulus Grey",
+     "hex": "7b746f"
+    },
+    {
+     "id": 2282,
+     "colorName": "Tijuca Blue",
+     "hex": "37474b"
+    },
+    {
+     "id": 2283,
+     "colorName": "Pearl Nera Black",
+     "hex": "272420"
+    },
+    {
+     "id": 2284,
+     "colorName": "Pearl White with black Roof",
+     "hex": "e3ded9/272420"
+    },
+    {
+     "id": 2285,
+     "colorName": "Cumulus Grey with Black Roof",
+     "hex": "7b746f/272420"
+    },
+    {
+     "id": 2286,
+     "colorName": "Tijuca Blue with Black Roof",
+     "hex": "37474b/272420"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1464,
+     "variantName": "Feel",
+     "variantSlug": "feel",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1997 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "32.24L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1464.json"
+    },
+    {
+     "id": 1465,
+     "variantName": "Feel Dual Tone",
+     "variantSlug": "feel-dual-tone",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1997 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "32.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1465.json"
+    },
+    {
+     "id": 1466,
+     "variantName": "Shine",
+     "variantSlug": "shine",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1997 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "33.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1466.json"
+    },
+    {
+     "id": 1467,
+     "variantName": "Shine Dual Tone",
+     "variantSlug": "shine-dual-tone",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1997 cc",
+     "mileage": "18.6 kmpl",
+     "variantPrice": "33.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1467.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 442,
+   "modelName": "eC3",
+   "modelSlug": "ec3",
+   "exShowroomPrice": "12.84L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/ec3/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/ec3/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/citroen/ec3/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3393,
+     "colorName": " Polar White",
+     "hex": "EBEEF3"
+    },
+    {
+     "id": 3394,
+     "colorName": "Zesty Orange",
+     "hex": "A13F17"
+    },
+    {
+     "id": 3395,
+     "colorName": "Platinum Grey",
+     "hex": "414B5A"
+    },
+    {
+     "id": 3396,
+     "colorName": "Steel Grey",
+     "hex": "6A7587"
+    },
+    {
+     "id": 3397,
+     "colorName": "Polar White with Zesty Orange roof",
+     "hex": "EBEEF3/A13F17"
+    },
+    {
+     "id": 3398,
+     "colorName": "Platinum Grey with Zesty Orange roof",
+     "hex": "414B5A/A13F17"
+    },
+    {
+     "id": 3399,
+     "colorName": "Steel Grey with Zesty Orange roof",
+     "hex": "6A7587/A13F17"
+    },
+    {
+     "id": 3400,
+     "colorName": "Polar White with Platinum Grey roof",
+     "hex": "EBEEF3/414B5A"
+    },
+    {
+     "id": 3401,
+     "colorName": "Zesty Orange with Platinum Grey roof",
+     "hex": "A13F17/414B5A"
+    },
+    {
+     "id": 3402,
+     "colorName": "Steel Grey with Platinum Grey roof",
+     "hex": "6A7587/414B5A"
+    },
+    {
+     "id": 3403,
+     "colorName": "Zesty Orange with Polar White roof",
+     "hex": "A13F17/EBEEF3"
+    },
+    {
+     "id": 3404,
+     "colorName": "Platinum Grey with Polar White roof",
+     "hex": "414B5A/EBEEF3"
+    },
+    {
+     "id": 3405,
+     "colorName": "Steel Grey with Polar White roof",
+     "hex": "6A7587/EBEEF3"
+    },
+    {
+     "id": 3406,
+     "colorName": "Polar White with Blue roof",
+     "hex": "EBEEF3/506aaf"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2532,
+     "variantName": "Feel",
+     "variantSlug": "feel",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "12.84L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2532.json"
+    },
+    {
+     "id": 2533,
+     "variantName": "Feel Vibe Pack",
+     "variantSlug": "feel-vibe-pack",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "12.91L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2533.json"
+    },
+    {
+     "id": 2534,
+     "variantName": "Feel Vibe Pack Dual Tone",
+     "variantSlug": "feel-vibe-pack-dual-tone",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "13.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2534.json"
+    },
+    {
+     "id": 2535,
+     "variantName": "Shine",
+     "variantSlug": "shine",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "13.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2535.json"
+    },
+    {
+     "id": 2536,
+     "variantName": "Shine Vibe Pack",
+     "variantSlug": "shine-vibe-pack",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "13.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2536.json"
+    },
+    {
+     "id": 2537,
+     "variantName": "Shine Dual Tone",
+     "variantSlug": "shine-dual-tone",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "13.41L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2537.json"
+    },
+    {
+     "id": 2538,
+     "variantName": "Shine Vibe Pack Dual Tone",
+     "variantSlug": "shine-vibe-pack-dual-tone",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "13.54L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2538.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

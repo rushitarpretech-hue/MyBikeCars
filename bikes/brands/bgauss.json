@@ -1,0 +1,137 @@
+{
+ "id": 47,
+ "brandName": "BGauss",
+ "brandSlug": "bgauss",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bgauss.jpg",
+ "modelCount": 2,
+ "models": [
+  {
+   "id": 468,
+   "modelName": "BGauss A2",
+   "modelSlug": "bgauss-a2",
+   "exShowroomPrice": "52.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bgauss/bgauss-a2/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bgauss/bgauss-a2/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bgauss/bgauss-a2/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1518,
+     "colorName": "Caspian Blue",
+     "hex": "3635A5"
+    },
+    {
+     "id": 1519,
+     "colorName": "Glacier Ice",
+     "hex": "646670"
+    },
+    {
+     "id": 1520,
+     "colorName": "Super White",
+     "hex": "FFFFFF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 788,
+     "variantName": "Lead Acid",
+     "variantSlug": "lead-acid",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "52.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/788.json"
+    },
+    {
+     "id": 789,
+     "variantName": "Lithium",
+     "variantSlug": "lithium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "68.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/789.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 469,
+   "modelName": "BGauss B8",
+   "modelSlug": "bgauss-b8",
+   "exShowroomPrice": "63.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bgauss/bgauss-b8/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bgauss/bgauss-b8/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bgauss/bgauss-b8/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1521,
+     "colorName": "Silk Red",
+     "hex": "D6383C"
+    },
+    {
+     "id": 1522,
+     "colorName": "Sparking Blue",
+     "hex": "1E2F7D"
+    },
+    {
+     "id": 1523,
+     "colorName": "Nebula Grey",
+     "hex": "646670"
+    },
+    {
+     "id": 1524,
+     "colorName": "Pearl White",
+     "hex": "EFEDEC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 790,
+     "variantName": "Lead Acid",
+     "variantSlug": "lead-acid",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "63.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/790.json"
+    },
+    {
+     "id": 791,
+     "variantName": "Lithium",
+     "variantSlug": "lithium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "83.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/791.json"
+    },
+    {
+     "id": 792,
+     "variantName": "Li Technology",
+     "variantSlug": "li-technology",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "89.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/792.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

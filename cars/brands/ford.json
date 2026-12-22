@@ -1,0 +1,791 @@
+{
+ "id": 9,
+ "brandName": "Ford",
+ "brandSlug": "ford",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/ford.png",
+ "modelCount": 6,
+ "models": [
+  {
+   "id": 80,
+   "modelName": "Aspire",
+   "modelSlug": "aspire",
+   "exShowroomPrice": "5.55L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/aspire/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/aspire/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/aspire/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 493,
+     "colorName": "White Gold",
+     "hex": "bcb8b2"
+    },
+    {
+     "id": 494,
+     "colorName": "Moondust Silver",
+     "hex": "aeb0af"
+    },
+    {
+     "id": 495,
+     "colorName": "Smoke Grey",
+     "hex": "5f616e"
+    },
+    {
+     "id": 496,
+     "colorName": "Absolute Black",
+     "hex": "202324"
+    },
+    {
+     "id": 497,
+     "colorName": "Ruby Red",
+     "hex": "832024"
+    },
+    {
+     "id": 498,
+     "colorName": "Deep Impact Blue",
+     "hex": "111A4D"
+    },
+    {
+     "id": 499,
+     "colorName": "Oxford White",
+     "hex": "cdcdcd"
+    }
+   ],
+   "variants": [
+    {
+     "id": 581,
+     "variantName": "Ambiente 1.2 Ti-VCT",
+     "variantSlug": "ambiente-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "5.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/581.json"
+    },
+    {
+     "id": 582,
+     "variantName": "Trend 1.2 Ti-VCT",
+     "variantSlug": "trend-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "6.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/582.json"
+    },
+    {
+     "id": 583,
+     "variantName": "Ambiente CNG",
+     "variantSlug": "ambiente-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1194 cc",
+     "mileage": "",
+     "variantPrice": "6.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/583.json"
+    },
+    {
+     "id": 584,
+     "variantName": "Ambiente 1.5 TDCi",
+     "variantSlug": "ambiente-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "26.1 kmpl",
+     "variantPrice": "6.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/584.json"
+    },
+    {
+     "id": 585,
+     "variantName": "Trend Plus 1.2 Ti-VCT",
+     "variantSlug": "trend-plus-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "20.4 kmpl",
+     "variantPrice": "6.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/585.json"
+    },
+    {
+     "id": 586,
+     "variantName": "Trend 1.5 TDCi",
+     "variantSlug": "trend-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "26.1 kmpl",
+     "variantPrice": "7.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/586.json"
+    },
+    {
+     "id": 587,
+     "variantName": "Titanium 1.2 Ti-VCT",
+     "variantSlug": "titanium-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "7.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/587.json"
+    },
+    {
+     "id": 588,
+     "variantName": "Trend Plus CNG",
+     "variantSlug": "trend-plus-cng",
+     "transmissionType": "Manual",
+     "fuelType": "CNG",
+     "engineDisplacement": "1194 cc",
+     "mileage": "",
+     "variantPrice": "7.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/588.json"
+    },
+    {
+     "id": 589,
+     "variantName": "Trend Plus 1.5 TDCi",
+     "variantSlug": "trend-plus-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "26.1 kmpl",
+     "variantPrice": "7.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/589.json"
+    },
+    {
+     "id": 590,
+     "variantName": "Titanium Plus 1.2 Ti-VCT",
+     "variantSlug": "titanium-plus-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "19.4 kmpl",
+     "variantPrice": "7.45L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/590.json"
+    },
+    {
+     "id": 591,
+     "variantName": "Titanium1.5 TDCi",
+     "variantSlug": "titanium15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "26.1 kmpl",
+     "variantPrice": "7.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/591.json"
+    },
+    {
+     "id": 592,
+     "variantName": "Titanium Plus 1.5 TDCi",
+     "variantSlug": "titanium-plus-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "26.1 kmpl",
+     "variantPrice": "8.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/592.json"
+    },
+    {
+     "id": 593,
+     "variantName": "Titanium 1.5 Ti-VCT AT",
+     "variantSlug": "titanium-15-ti-vct-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "16.3 kmpl",
+     "variantPrice": "8.70L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/593.json"
+    }
+   ],
+   "variantCount": 13,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 78,
+   "modelName": "EcoSport",
+   "modelSlug": "ecosport",
+   "exShowroomPrice": "7.82L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/ecosport/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/ecosport/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/ecosport/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 479,
+     "colorName": "Lightning Blue",
+     "hex": "113889"
+    },
+    {
+     "id": 480,
+     "colorName": "Canyon Ridge",
+     "hex": "953E1A"
+    },
+    {
+     "id": 481,
+     "colorName": "Diamond White",
+     "hex": "E7E7E5"
+    },
+    {
+     "id": 482,
+     "colorName": "Moondust Silver",
+     "hex": "A2A3A7"
+    },
+    {
+     "id": 483,
+     "colorName": "Race Red",
+     "hex": "AD0B0B"
+    },
+    {
+     "id": 484,
+     "colorName": "Absolute Black",
+     "hex": "202324"
+    },
+    {
+     "id": 485,
+     "colorName": "Smoke Grey",
+     "hex": "575763"
+    }
+   ],
+   "variants": [
+    {
+     "id": 594,
+     "variantName": "Ambiente 1.5L Ti-VCT",
+     "variantSlug": "ambiente-15l-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "7.82L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/594.json"
+    },
+    {
+     "id": 595,
+     "variantName": "Ambiente 1.5L TDCi",
+     "variantSlug": "ambiente-15l-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "8.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/595.json"
+    },
+    {
+     "id": 596,
+     "variantName": "Trend 1.5L Ti-VCT",
+     "variantSlug": "trend-15l-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "8.56L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/596.json"
+    },
+    {
+     "id": 597,
+     "variantName": "Trend 1.5L TDCi",
+     "variantSlug": "trend-15l-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "9.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/597.json"
+    },
+    {
+     "id": 598,
+     "variantName": "Titanium 1.5L Ti-VCT",
+     "variantSlug": "titanium-15l-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "9.55L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/598.json"
+    },
+    {
+     "id": 599,
+     "variantName": "Trend + 1.5L Ti-VCT AT",
+     "variantSlug": "trend-15l-ti-vct-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "14.8 kmpl",
+     "variantPrice": "9.76L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/599.json"
+    },
+    {
+     "id": 600,
+     "variantName": "Titanium 1.5L TDCi",
+     "variantSlug": "titanium-15l-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "10.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/600.json"
+    },
+    {
+     "id": 601,
+     "variantName": "Signature Edition Petrol",
+     "variantSlug": "signature-edition-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "17 kmpl",
+     "variantPrice": "10.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/601.json"
+    },
+    {
+     "id": 602,
+     "variantName": "Signature Edition Diesel",
+     "variantSlug": "signature-edition-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "10.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/602.json"
+    },
+    {
+     "id": 603,
+     "variantName": "Titanium + 1.5L Ti-VCT AT",
+     "variantSlug": "titanium-15l-ti-vct-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "14.8 kmpl",
+     "variantPrice": "11.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/603.json"
+    },
+    {
+     "id": 604,
+     "variantName": "S Petrol",
+     "variantSlug": "s-petrol",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.1 kmpl",
+     "variantPrice": "11.37L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/604.json"
+    },
+    {
+     "id": 605,
+     "variantName": "S Diesel",
+     "variantSlug": "s-diesel",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "23 kmpl",
+     "variantPrice": "11.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/605.json"
+    }
+   ],
+   "variantCount": 12,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 82,
+   "modelName": "Endeavour",
+   "modelSlug": "endeavour",
+   "exShowroomPrice": "28.19L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/endeavour/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/endeavour/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/endeavour/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 506,
+     "colorName": "Moondust Silver",
+     "hex": "A2A3A7"
+    },
+    {
+     "id": 507,
+     "colorName": "Diamond White",
+     "hex": "E7E7E5"
+    },
+    {
+     "id": 508,
+     "colorName": "Absolute Black",
+     "hex": "202324"
+    },
+    {
+     "id": 509,
+     "colorName": "Sunset Red",
+     "hex": "5B1316"
+    },
+    {
+     "id": 510,
+     "colorName": "Diffused Silver",
+     "hex": "574D44"
+    }
+   ],
+   "variants": [
+    {
+     "id": 606,
+     "variantName": "Titanium 2.2 4x2 MT",
+     "variantSlug": "titanium-22-4x2-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2198 cc",
+     "mileage": "14.2 kmpl",
+     "variantPrice": "28.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/606.json"
+    },
+    {
+     "id": 607,
+     "variantName": "Titanium Plus 2.2 4x2 AT",
+     "variantSlug": "titanium-plus-22-4x2-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2198 cc",
+     "mileage": "12.62 kmpl",
+     "variantPrice": "30.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/607.json"
+    },
+    {
+     "id": 608,
+     "variantName": "Titanium Plus 3.2 4x4 AT",
+     "variantSlug": "titanium-plus-32-4x4-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "3198 cc",
+     "mileage": "",
+     "variantPrice": "32.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/608.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 77,
+   "modelName": "Figo",
+   "modelSlug": "figo",
+   "exShowroomPrice": "5.15L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/figo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/figo/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/figo/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 472,
+     "colorName": "Ruby Red",
+     "hex": "aa303e"
+    },
+    {
+     "id": 473,
+     "colorName": "Oxford White",
+     "hex": "F5F5F5"
+    },
+    {
+     "id": 474,
+     "colorName": "Moondust Silver",
+     "hex": "aeb0af"
+    },
+    {
+     "id": 475,
+     "colorName": "Deep Impact Blue",
+     "hex": "465da5"
+    },
+    {
+     "id": 476,
+     "colorName": "Absolute Black",
+     "hex": "0F0F0F"
+    },
+    {
+     "id": 477,
+     "colorName": "Smoke Grey",
+     "hex": "43474f"
+    },
+    {
+     "id": 478,
+     "colorName": "White Gold",
+     "hex": "E0D3CC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 609,
+     "variantName": "Ambiente 1.2 Ti...",
+     "variantSlug": "ambiente-12-ti",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "5.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/609.json"
+    },
+    {
+     "id": 610,
+     "variantName": "Ambiente 1.5 TD...",
+     "variantSlug": "ambiente-15-td",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "25.5 kmpl",
+     "variantPrice": "5.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/610.json"
+    },
+    {
+     "id": 611,
+     "variantName": "Titanium 1.2 Ti...",
+     "variantSlug": "titanium-12-ti",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "6.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/611.json"
+    },
+    {
+     "id": 612,
+     "variantName": "Titanium Blu 1....",
+     "variantSlug": "titanium-blu-1",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "6.94L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/612.json"
+    },
+    {
+     "id": 613,
+     "variantName": "Titanium1.5 TDC...",
+     "variantSlug": "titanium15-tdc",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "25.5 kmpl",
+     "variantPrice": "7.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/613.json"
+    },
+    {
+     "id": 614,
+     "variantName": "Titanium 1.5 Ti...",
+     "variantSlug": "titanium-15-ti",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1497 cc",
+     "mileage": "16.3 kmpl",
+     "variantPrice": "8.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/614.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 79,
+   "modelName": "Freestyle",
+   "modelSlug": "freestyle",
+   "exShowroomPrice": "5.43L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/freestyle/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/freestyle/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/freestyle/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 486,
+     "colorName": "Absolute Black",
+     "hex": "1a1d1e"
+    },
+    {
+     "id": 487,
+     "colorName": "Canyon Ridge",
+     "hex": "af521e"
+    },
+    {
+     "id": 488,
+     "colorName": "Moondust Silver",
+     "hex": "b3acae"
+    },
+    {
+     "id": 489,
+     "colorName": "Oxford White",
+     "hex": "bfbbbb"
+    },
+    {
+     "id": 490,
+     "colorName": "Smoke Grey",
+     "hex": "494d56"
+    },
+    {
+     "id": 491,
+     "colorName": "White Gold",
+     "hex": "bcb8b2"
+    },
+    {
+     "id": 492,
+     "colorName": "Ruby Red",
+     "hex": "A10012"
+    }
+   ],
+   "variants": [
+    {
+     "id": 615,
+     "variantName": "Ambiente 1.2 Ti-VCT",
+     "variantSlug": "ambiente-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "5.43L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/615.json"
+    },
+    {
+     "id": 616,
+     "variantName": "Ambiente 1.5 TDCi",
+     "variantSlug": "ambiente-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "6.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/616.json"
+    },
+    {
+     "id": 617,
+     "variantName": "Trend Plus 1.2 Ti-VCT",
+     "variantSlug": "trend-plus-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "6.33L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/617.json"
+    },
+    {
+     "id": 618,
+     "variantName": "Titanium 1.2 Ti-VCT",
+     "variantSlug": "titanium-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "6.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/618.json"
+    },
+    {
+     "id": 619,
+     "variantName": "Trend Plus 1.5 TDCi",
+     "variantSlug": "trend-plus-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "7.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/619.json"
+    },
+    {
+     "id": 620,
+     "variantName": "Titanium Plus 1.2 Ti-VCT",
+     "variantSlug": "titanium-plus-12-ti-vct",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1194 cc",
+     "mileage": "19 kmpl",
+     "variantPrice": "7.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/620.json"
+    },
+    {
+     "id": 621,
+     "variantName": "Titanium 1.5 TDCi",
+     "variantSlug": "titanium-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "7.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/621.json"
+    },
+    {
+     "id": 622,
+     "variantName": "Titanium Plus 1.5 TDCi",
+     "variantSlug": "titanium-plus-15-tdci",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "24.4 kmpl",
+     "variantPrice": "8.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/622.json"
+    }
+   ],
+   "variantCount": 8,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 81,
+   "modelName": "Mustang",
+   "modelSlug": "mustang",
+   "exShowroomPrice": "74.61L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/mustang/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/mustang/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ford/mustang/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 500,
+     "colorName": "Absolute Black",
+     "hex": "191b1b"
+    },
+    {
+     "id": 501,
+     "colorName": "Ingot Silver",
+     "hex": "818182"
+    },
+    {
+     "id": 502,
+     "colorName": "Oxford White",
+     "hex": "c1c4c5"
+    },
+    {
+     "id": 503,
+     "colorName": "Race Red",
+     "hex": "c30a12"
+    },
+    {
+     "id": 504,
+     "colorName": "Triple Yellow Tri-coat",
+     "hex": "d6a000"
+    },
+    {
+     "id": 505,
+     "colorName": "Magnetic",
+     "hex": "2a2a2a"
+    }
+   ],
+   "variants": [
+    {
+     "id": 623,
+     "variantName": "GT Fastback 5.0L v8",
+     "variantSlug": "gt-fastback-50l-v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4951 cc",
+     "mileage": "",
+     "variantPrice": "74.61L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/623.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

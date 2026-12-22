@@ -1,0 +1,1084 @@
+{
+ "id": 27,
+ "brandName": "Ferrari",
+ "brandSlug": "ferrari",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/ferrari.png",
+ "modelCount": 10,
+ "models": [
+  {
+   "id": 407,
+   "modelName": "296 GTB",
+   "modelSlug": "296-gtb",
+   "exShowroomPrice": "5.40Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/296-gtb/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/296-gtb/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/296-gtb/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3104,
+     "colorName": "Giallo Modena",
+     "hex": "c0a337"
+    },
+    {
+     "id": 3105,
+     "colorName": "Rosso Scuderia",
+     "hex": "cb3f20"
+    },
+    {
+     "id": 3106,
+     "colorName": "Rosso Corsa",
+     "hex": "a91c16"
+    },
+    {
+     "id": 3107,
+     "colorName": "Rosso Mugello",
+     "hex": "560307"
+    },
+    {
+     "id": 3108,
+     "colorName": "Bianco Avus",
+     "hex": "c4bfb8"
+    },
+    {
+     "id": 3109,
+     "colorName": "Nero",
+     "hex": "0b0c0c"
+    },
+    {
+     "id": 3110,
+     "colorName": "Blu Pozzi",
+     "hex": "a19577"
+    },
+    {
+     "id": 3111,
+     "colorName": "Grigio Ingrid",
+     "hex": "9d9174"
+    },
+    {
+     "id": 3112,
+     "colorName": "Grigio Alloy",
+     "hex": "94a4a6"
+    },
+    {
+     "id": 3113,
+     "colorName": "Argento Nurburgring",
+     "hex": "959695"
+    },
+    {
+     "id": 3114,
+     "colorName": "Grigio Titanio Metallic",
+     "hex": "949494"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2133,
+     "variantName": "3.0 Petrol",
+     "variantSlug": "30-petrol",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2992 cc",
+     "mileage": "kmpl",
+     "variantPrice": "5.40Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2133.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 408,
+   "modelName": "296 GTS",
+   "modelSlug": "296-gts",
+   "exShowroomPrice": "6.24Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/296-gts/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/296-gts/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/296-gts/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3115,
+     "colorName": "Giallo Modena",
+     "hex": "c0a337"
+    },
+    {
+     "id": 3116,
+     "colorName": "Rosso Scuderia",
+     "hex": "cb3f20"
+    },
+    {
+     "id": 3117,
+     "colorName": "Rosso Corsa",
+     "hex": "a91c16"
+    },
+    {
+     "id": 3118,
+     "colorName": "Rosso Mugello",
+     "hex": "560307"
+    },
+    {
+     "id": 3119,
+     "colorName": "Bianco Avus",
+     "hex": "c4bfb8"
+    },
+    {
+     "id": 3120,
+     "colorName": "Nero",
+     "hex": "0b0c0c"
+    },
+    {
+     "id": 3121,
+     "colorName": "Blu Pozzi",
+     "hex": "a19577"
+    },
+    {
+     "id": 3122,
+     "colorName": "Grigio Alloy",
+     "hex": "94a4a6"
+    },
+    {
+     "id": 3123,
+     "colorName": "Argento Nurburgring",
+     "hex": "b8b8b8"
+    },
+    {
+     "id": 3124,
+     "colorName": "Grigio Titanio",
+     "hex": "949494"
+    },
+    {
+     "id": 3125,
+     "colorName": "Grigio Silverstone",
+     "hex": "505050"
+    },
+    {
+     "id": 3126,
+     "colorName": "Nero Daytona",
+     "hex": "0e0d0d"
+    },
+    {
+     "id": 3127,
+     "colorName": "Blu Corsa",
+     "hex": "13466d"
+    },
+    {
+     "id": 3128,
+     "colorName": "Blu Tour De France",
+     "hex": "254767"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2134,
+     "variantName": "3.0 Petrol",
+     "variantSlug": "30-petrol",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2992 cc",
+     "mileage": "kmpl",
+     "variantPrice": "6.24Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2134.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 200,
+   "modelName": "488",
+   "modelSlug": "488",
+   "exShowroomPrice": "3.68Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/488/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/488/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/488/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1426,
+     "colorName": "Blu Tour De France",
+     "hex": "052345"
+    },
+    {
+     "id": 1427,
+     "colorName": "Blu Pozi",
+     "hex": "191826"
+    },
+    {
+     "id": 1428,
+     "colorName": "Blu Scozia",
+     "hex": "1d2030"
+    },
+    {
+     "id": 1429,
+     "colorName": "Nero Daytona",
+     "hex": "3d3d3d"
+    },
+    {
+     "id": 1430,
+     "colorName": "Nero",
+     "hex": "4a4a4a"
+    },
+    {
+     "id": 1431,
+     "colorName": "Blue Abu Dhabi",
+     "hex": "52737d"
+    },
+    {
+     "id": 1432,
+     "colorName": "Grigio Alloy",
+     "hex": "576f7d"
+    },
+    {
+     "id": 1433,
+     "colorName": "Vinaccia",
+     "hex": "594d5c"
+    },
+    {
+     "id": 1434,
+     "colorName": "Rosso Mugello",
+     "hex": "662323"
+    },
+    {
+     "id": 1435,
+     "colorName": "Grigio Medio",
+     "hex": "696969"
+    },
+    {
+     "id": 1436,
+     "colorName": "Grigio Silverstone",
+     "hex": "707070"
+    },
+    {
+     "id": 1437,
+     "colorName": "Grigio Titanio",
+     "hex": "9c9c9c"
+    },
+    {
+     "id": 1438,
+     "colorName": "Blu Mirabeau",
+     "hex": "a8a1d9"
+    },
+    {
+     "id": 1439,
+     "colorName": "Azzurro",
+     "hex": "bad9db"
+    },
+    {
+     "id": 1440,
+     "colorName": "Azzurro (Metallic)",
+     "hex": "bad9db"
+    },
+    {
+     "id": 1441,
+     "colorName": "Rosso Corsa",
+     "hex": "bd0707"
+    },
+    {
+     "id": 1442,
+     "colorName": "Rosso Suderio",
+     "hex": "d11717"
+    },
+    {
+     "id": 1443,
+     "colorName": "Grigio Ingrid",
+     "hex": "d1d1a9"
+    },
+    {
+     "id": 1444,
+     "colorName": "Bianco Avus",
+     "hex": "d6d0af"
+    },
+    {
+     "id": 1445,
+     "colorName": "Giallo Modena",
+     "hex": "e8ce76"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1074,
+     "variantName": "GTB",
+     "variantSlug": "gtb",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3902 cc",
+     "mileage": "8.77 kmpl",
+     "variantPrice": "3.68Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1074.json"
+    },
+    {
+     "id": 1075,
+     "variantName": "Spider",
+     "variantSlug": "spider",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3902 cc",
+     "mileage": "8.77 kmpl",
+     "variantPrice": "3.94Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1075.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 201,
+   "modelName": "812",
+   "modelSlug": "812",
+   "exShowroomPrice": "5.20Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/812/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/812/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1446,
+     "colorName": "Giallo Modena",
+     "hex": "EBC522"
+    },
+    {
+     "id": 1447,
+     "colorName": "Rosso Dino",
+     "hex": "952E03"
+    },
+    {
+     "id": 1448,
+     "colorName": "Rosso Scuderia",
+     "hex": "A10B03"
+    },
+    {
+     "id": 1449,
+     "colorName": "Rosso Corsa",
+     "hex": "7D0404"
+    },
+    {
+     "id": 1450,
+     "colorName": "Rosso Mugello",
+     "hex": "480404"
+    },
+    {
+     "id": 1451,
+     "colorName": "Rosso Fiorano",
+     "hex": "510413"
+    },
+    {
+     "id": 1452,
+     "colorName": "Grigio Ferro",
+     "hex": "534F4B"
+    },
+    {
+     "id": 1453,
+     "colorName": "Grigio Ingrid",
+     "hex": "7F7668"
+    },
+    {
+     "id": 1454,
+     "colorName": "Avorio",
+     "hex": "D7CDB4"
+    },
+    {
+     "id": 1455,
+     "colorName": "Bianco Avus",
+     "hex": "D9D7D3"
+    },
+    {
+     "id": 1456,
+     "colorName": "Grigio Alloy",
+     "hex": "B2B7B9"
+    },
+    {
+     "id": 1457,
+     "colorName": "Nero DS 1250",
+     "hex": "030303"
+    },
+    {
+     "id": 1458,
+     "colorName": "Blu Pozzi",
+     "hex": "1F242F"
+    },
+    {
+     "id": 1459,
+     "colorName": "Argento Nurburgring",
+     "hex": "B5B4B4"
+    },
+    {
+     "id": 1460,
+     "colorName": "Grigio Titanio Metallizzato",
+     "hex": "7B7C7D"
+    },
+    {
+     "id": 1461,
+     "colorName": "Grigio Silverstone",
+     "hex": "5E5D5D"
+    },
+    {
+     "id": 1462,
+     "colorName": "Nero Daytona",
+     "hex": "3B3B3A"
+    },
+    {
+     "id": 1463,
+     "colorName": "Blu Abu Dhabi",
+     "hex": "213947"
+    },
+    {
+     "id": 1464,
+     "colorName": "Blu Mirabeau",
+     "hex": "303746"
+    },
+    {
+     "id": 1465,
+     "colorName": "Blu Tour De France",
+     "hex": "253755"
+    },
+    {
+     "id": 1466,
+     "colorName": "Canna Di Fucile",
+     "hex": "4E4E4C"
+    },
+    {
+     "id": 1467,
+     "colorName": "Grigio Scuro",
+     "hex": "383B37"
+    },
+    {
+     "id": 1468,
+     "colorName": "Verde British",
+     "hex": "1C2D19"
+    },
+    {
+     "id": 1469,
+     "colorName": "Blu Scozia",
+     "hex": "121D30"
+    },
+    {
+     "id": 1470,
+     "colorName": "Azzurro California",
+     "hex": "889CB0"
+    },
+    {
+     "id": 1471,
+     "colorName": "Blu Swaters",
+     "hex": "222F4F"
+    },
+    {
+     "id": 1472,
+     "colorName": "Giallo Triplo Strato",
+     "hex": "E9AB2F"
+    },
+    {
+     "id": 1473,
+     "colorName": "Rosso Monza",
+     "hex": "760A0A"
+    },
+    {
+     "id": 1474,
+     "colorName": "Rosso Formula",
+     "hex": "B40D0D"
+    },
+    {
+     "id": 1475,
+     "colorName": "Rosso Fuoco",
+     "hex": "B20D27"
+    },
+    {
+     "id": 1476,
+     "colorName": "Rosso Berlinetta",
+     "hex": "DC0A22"
+    },
+    {
+     "id": 1477,
+     "colorName": "Bianco Fuji",
+     "hex": "CFCECC"
+    },
+    {
+     "id": 1478,
+     "colorName": "Bianco Italia",
+     "hex": "D5D3D3"
+    },
+    {
+     "id": 1479,
+     "colorName": "Alluminio Opaco",
+     "hex": "C2C0C1"
+    },
+    {
+     "id": 1480,
+     "colorName": "Grigio Silverstone Opaco",
+     "hex": "4F4F4E"
+    },
+    {
+     "id": 1481,
+     "colorName": "Nero Opaco",
+     "hex": "2C2B2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1076,
+     "variantName": "Superfast",
+     "variantSlug": "superfast",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6496 cc",
+     "mileage": "14.9 kmpl",
+     "variantPrice": "5.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1076.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 202,
+   "modelName": "California",
+   "modelSlug": "california",
+   "exShowroomPrice": "3.13Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/california/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/california/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/california/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1482,
+     "colorName": "Nero Pastello",
+     "hex": "080607"
+    },
+    {
+     "id": 1483,
+     "colorName": "Blu Pozzi",
+     "hex": "191826"
+    },
+    {
+     "id": 1484,
+     "colorName": "Blu Tour De France",
+     "hex": "052345"
+    },
+    {
+     "id": 1485,
+     "colorName": "Rosso Mugello",
+     "hex": "662323"
+    },
+    {
+     "id": 1486,
+     "colorName": "Rosso California",
+     "hex": "871e20"
+    },
+    {
+     "id": 1487,
+     "colorName": "Grigio Ingrid",
+     "hex": "9c9081"
+    },
+    {
+     "id": 1488,
+     "colorName": "Grigio Alloy",
+     "hex": "576f7d"
+    },
+    {
+     "id": 1489,
+     "colorName": "Rosso Corsa",
+     "hex": "bd0707"
+    },
+    {
+     "id": 1490,
+     "colorName": "Rosso Scuderia",
+     "hex": "d11717"
+    },
+    {
+     "id": 1491,
+     "colorName": "Rosso Dino",
+     "hex": "c03900"
+    },
+    {
+     "id": 1492,
+     "colorName": "Bianco Avus",
+     "hex": "ede9e6"
+    },
+    {
+     "id": 1493,
+     "colorName": "Giallo Modena",
+     "hex": "ffcf3c"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1077,
+     "variantName": "T",
+     "variantSlug": "t",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3855 cc",
+     "mileage": "9.52 kmpl",
+     "variantPrice": "3.13Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1077.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 271,
+   "modelName": "F8 Tributo",
+   "modelSlug": "f8-tributo",
+   "exShowroomPrice": "4.02Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/f8-tributo/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/f8-tributo/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/f8-tributo/02.jpeg"
+   ],
+   "colors": [],
+   "variants": [
+    {
+     "id": 1361,
+     "variantName": "F8 Tributo Berlinetta",
+     "variantSlug": "f8-tributo-berlinetta",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3902 cc",
+     "mileage": "7.75 kmpl",
+     "variantPrice": "4.02Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1361.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 204,
+   "modelName": "GTC4 Lusso",
+   "modelSlug": "gtc4-lusso",
+   "exShowroomPrice": "4.20Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/gtc4-lusso/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/gtc4-lusso/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/gtc4-lusso/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1510,
+     "colorName": "Blu Tour De France",
+     "hex": "052345"
+    },
+    {
+     "id": 1511,
+     "colorName": "Blu Pozi",
+     "hex": "191826"
+    },
+    {
+     "id": 1512,
+     "colorName": "Blu Scozia",
+     "hex": "1d2030"
+    },
+    {
+     "id": 1513,
+     "colorName": "Nero Daytona",
+     "hex": "3d3d3d"
+    },
+    {
+     "id": 1514,
+     "colorName": "Nero",
+     "hex": "4a4a4a"
+    },
+    {
+     "id": 1515,
+     "colorName": "Blue Abu Dhabi",
+     "hex": "52737d"
+    },
+    {
+     "id": 1516,
+     "colorName": "Grigio Alloy",
+     "hex": "576f7d"
+    },
+    {
+     "id": 1517,
+     "colorName": "Vinaccia",
+     "hex": "594d5c"
+    },
+    {
+     "id": 1518,
+     "colorName": "Rosso Mugello",
+     "hex": "662323"
+    },
+    {
+     "id": 1519,
+     "colorName": "Grigio Medio",
+     "hex": "696969"
+    },
+    {
+     "id": 1520,
+     "colorName": "Grigio Silverstone",
+     "hex": "707070"
+    },
+    {
+     "id": 1521,
+     "colorName": "Grigio Titanio",
+     "hex": "9c9c9c"
+    },
+    {
+     "id": 1522,
+     "colorName": "Blu Mirabeau",
+     "hex": "a8a1d9"
+    },
+    {
+     "id": 1523,
+     "colorName": "Azzurro",
+     "hex": "bad9db"
+    },
+    {
+     "id": 1524,
+     "colorName": "Azzurro Metallic",
+     "hex": "bad9db"
+    },
+    {
+     "id": 1525,
+     "colorName": "Rosso Corsa",
+     "hex": "bd0707"
+    },
+    {
+     "id": 1526,
+     "colorName": "Rosso Suderio",
+     "hex": "d11717"
+    },
+    {
+     "id": 1527,
+     "colorName": "Grigio Ingrid",
+     "hex": "d1d1a9"
+    },
+    {
+     "id": 1528,
+     "colorName": "Bianco Avus",
+     "hex": "d6d0af"
+    },
+    {
+     "id": 1529,
+     "colorName": "Giallo Modena",
+     "hex": "e8ce76"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1078,
+     "variantName": "V8 T",
+     "variantSlug": "v8-t",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3900 cc",
+     "mileage": "",
+     "variantPrice": "4.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1078.json"
+    },
+    {
+     "id": 1079,
+     "variantName": "V12",
+     "variantSlug": "v12",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6262 cc",
+     "mileage": "",
+     "variantPrice": "5.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1079.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 203,
+   "modelName": "Portofino",
+   "modelSlug": "portofino",
+   "exShowroomPrice": "3.50Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/portofino/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/portofino/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/portofino/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1494,
+     "colorName": "Giallo Modena",
+     "hex": "D9AD08"
+    },
+    {
+     "id": 1495,
+     "colorName": "Rosso Scuderia",
+     "hex": "C31F0B"
+    },
+    {
+     "id": 1496,
+     "colorName": "Rosso Corsa",
+     "hex": "BC0E0D"
+    },
+    {
+     "id": 1497,
+     "colorName": "Rosso Mugello",
+     "hex": "611216"
+    },
+    {
+     "id": 1498,
+     "colorName": "Bianco Avus",
+     "hex": "E5E1DE"
+    },
+    {
+     "id": 1499,
+     "colorName": "Nero DS",
+     "hex": "0A0A0A"
+    },
+    {
+     "id": 1500,
+     "colorName": "Blu Pozzi",
+     "hex": "0C111E"
+    },
+    {
+     "id": 1501,
+     "colorName": "Grigio Ingrid",
+     "hex": "AAA292"
+    },
+    {
+     "id": 1502,
+     "colorName": "Grigio Alloy",
+     "hex": "B4BABD"
+    },
+    {
+     "id": 1503,
+     "colorName": "Argento Nurburgring",
+     "hex": "B6B5B5"
+    },
+    {
+     "id": 1504,
+     "colorName": "Grigio Titanio metallizzato",
+     "hex": "9A9B9C"
+    },
+    {
+     "id": 1505,
+     "colorName": "Grigio Silverstone",
+     "hex": "676767"
+    },
+    {
+     "id": 1506,
+     "colorName": "Nero Daytona",
+     "hex": "3D3C3D"
+    },
+    {
+     "id": 1507,
+     "colorName": "Blu Abu Dhabi",
+     "hex": "365465"
+    },
+    {
+     "id": 1508,
+     "colorName": "Blu Mirabeau",
+     "hex": "445067"
+    },
+    {
+     "id": 1509,
+     "colorName": "Blu Tour De France",
+     "hex": "2C4163"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1080,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3855 cc",
+     "mileage": "",
+     "variantPrice": "3.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1080.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 406,
+   "modelName": "Purosangue SUV",
+   "modelSlug": "purosangue-suv",
+   "exShowroomPrice": "10.50Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/purosangue-suv/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/purosangue-suv/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/purosangue-suv/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3096,
+     "colorName": "Rosso Corsa",
+     "hex": "bf0f0f"
+    },
+    {
+     "id": 3097,
+     "colorName": "Blu Pozzi",
+     "hex": "15181f"
+    },
+    {
+     "id": 3098,
+     "colorName": "Bianco Avus",
+     "hex": "e2e2e0"
+    },
+    {
+     "id": 3099,
+     "colorName": "Giallo Modena",
+     "hex": "e1cb27"
+    },
+    {
+     "id": 3100,
+     "colorName": "Nero",
+     "hex": "2f3336"
+    },
+    {
+     "id": 3101,
+     "colorName": "Rosso Scuderia",
+     "hex": "e32e1d"
+    },
+    {
+     "id": 3102,
+     "colorName": "Rosso Mugello",
+     "hex": "530003"
+    },
+    {
+     "id": 3103,
+     "colorName": "Grigio Scuro",
+     "hex": "505455"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2135,
+     "variantName": "V12",
+     "variantSlug": "v12",
+     "transmissionType": "Automatic (DCT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6496 cc",
+     "mileage": "kmpl",
+     "variantPrice": "10.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2135.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 303,
+   "modelName": "Roma",
+   "modelSlug": "roma",
+   "exShowroomPrice": "3.76Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/roma/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/roma/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/ferrari/roma/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2337,
+     "colorName": "Argento Nurburgring",
+     "hex": "ebeaea"
+    },
+    {
+     "id": 2338,
+     "colorName": "Bianco Avus",
+     "hex": "d6d5cf"
+    },
+    {
+     "id": 2339,
+     "colorName": "Grigio Ingrid",
+     "hex": "e0dac9"
+    },
+    {
+     "id": 2340,
+     "colorName": "Giallo Modena",
+     "hex": "d7bd4e"
+    },
+    {
+     "id": 2341,
+     "colorName": "Rosso Scuderia",
+     "hex": "de4125"
+    },
+    {
+     "id": 2342,
+     "colorName": "Rosso Corsa",
+     "hex": "e12c24"
+    },
+    {
+     "id": 2343,
+     "colorName": "Rosso Mugello",
+     "hex": "76050e"
+    },
+    {
+     "id": 2344,
+     "colorName": "Blu Pozzi",
+     "hex": "141b30"
+    },
+    {
+     "id": 2345,
+     "colorName": "Blu Tour De France",
+     "hex": "3f5b8f"
+    },
+    {
+     "id": 2346,
+     "colorName": "Blu Abu Dhabi",
+     "hex": "497ca4"
+    },
+    {
+     "id": 2347,
+     "colorName": "Grigio Alloy",
+     "hex": "d8e0e0"
+    },
+    {
+     "id": 2348,
+     "colorName": "Grigio Titanio Metallizato",
+     "hex": "bec4c8"
+    },
+    {
+     "id": 2349,
+     "colorName": "Grigio Silverstone",
+     "hex": "858585"
+    },
+    {
+     "id": 2350,
+     "colorName": "Nero Daytona",
+     "hex": "2f2f2f"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1525,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3855 cc",
+     "mileage": "8.93 kmpl",
+     "variantPrice": "3.76Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1525.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

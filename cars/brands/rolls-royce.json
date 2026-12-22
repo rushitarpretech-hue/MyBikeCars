@@ -1,0 +1,773 @@
+{
+ "id": 35,
+ "brandName": "Rolls Royce",
+ "brandSlug": "rolls-royce",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/rolls-royce.png",
+ "modelCount": 9,
+ "models": [
+  {
+   "id": 228,
+   "modelName": "Cullinan",
+   "modelSlug": "cullinan",
+   "exShowroomPrice": "6.95Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/cullinan/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/cullinan/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1776,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1777,
+     "colorName": "Diamond Black",
+     "hex": "000105"
+    },
+    {
+     "id": 1778,
+     "colorName": "Anthracite",
+     "hex": "43464b"
+    },
+    {
+     "id": 1779,
+     "colorName": "Jubliee Silver",
+     "hex": "919098"
+    },
+    {
+     "id": 1780,
+     "colorName": "Silver",
+     "hex": "d6d6d8"
+    },
+    {
+     "id": 1781,
+     "colorName": "Midnight Blue",
+     "hex": "000b23"
+    },
+    {
+     "id": 1782,
+     "colorName": "Darkest Tungsten",
+     "hex": "0f1f2c"
+    },
+    {
+     "id": 1783,
+     "colorName": "Blue Velvet",
+     "hex": "00052b"
+    },
+    {
+     "id": 1784,
+     "colorName": "Metropolitan Blue",
+     "hex": "11426a"
+    },
+    {
+     "id": 1785,
+     "colorName": "Woodland Green",
+     "hex": "747064"
+    },
+    {
+     "id": 1786,
+     "colorName": "New Sable",
+     "hex": "403136"
+    },
+    {
+     "id": 1787,
+     "colorName": "Madeira Red",
+     "hex": "310101"
+    },
+    {
+     "id": 1788,
+     "colorName": "Ensign Red",
+     "hex": "870c21"
+    },
+    {
+     "id": 1789,
+     "colorName": "Cornish White",
+     "hex": "e6dcc3"
+    },
+    {
+     "id": 1790,
+     "colorName": "English white",
+     "hex": "f2f4e9"
+    },
+    {
+     "id": 1791,
+     "colorName": "Arctic White",
+     "hex": "f0f1f3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1152,
+     "variantName": "SUV",
+     "variantSlug": "suv",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6749 cc",
+     "mileage": "",
+     "variantPrice": "6.95Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1152.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 230,
+   "modelName": "Dawn",
+   "modelSlug": "dawn",
+   "exShowroomPrice": "5.94Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/dawn/02.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/dawn/02.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/dawn/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1796,
+     "colorName": "Stone Grey",
+     "hex": "A9A9A9"
+    },
+    {
+     "id": 1797,
+     "colorName": "Ensine Red",
+     "hex": "7D2B2D"
+    },
+    {
+     "id": 1798,
+     "colorName": "Emerald Green",
+     "hex": "2B5843"
+    },
+    {
+     "id": 1799,
+     "colorName": "Black Kirsch",
+     "hex": "0E0E0E"
+    },
+    {
+     "id": 1800,
+     "colorName": "Jubilee Silver",
+     "hex": "6D6E72"
+    },
+    {
+     "id": 1801,
+     "colorName": "Anthracite",
+     "hex": "575757"
+    },
+    {
+     "id": 1802,
+     "colorName": "Smokey Quartz",
+     "hex": "443B3C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1153,
+     "variantName": "Convertible",
+     "variantSlug": "convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6598 cc",
+     "mileage": "",
+     "variantPrice": "5.94Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1153.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 232,
+   "modelName": "Drophead Coupe",
+   "modelSlug": "drophead-coupe",
+   "exShowroomPrice": "7.60Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/drophead-coupe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/drophead-coupe/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/drophead-coupe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1819,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1820,
+     "colorName": "Diamond Black",
+     "hex": "000105"
+    },
+    {
+     "id": 1821,
+     "colorName": "Anthracite",
+     "hex": "4a4b50"
+    },
+    {
+     "id": 1822,
+     "colorName": "Jubliee Silver",
+     "hex": "908f97"
+    },
+    {
+     "id": 1823,
+     "colorName": "Silver",
+     "hex": "dadadc"
+    },
+    {
+     "id": 1824,
+     "colorName": "Midnight Blue",
+     "hex": "000b23"
+    },
+    {
+     "id": 1825,
+     "colorName": "Darkest Tungsten",
+     "hex": "0e222d"
+    },
+    {
+     "id": 1826,
+     "colorName": "Blue Velvet",
+     "hex": "00052b"
+    },
+    {
+     "id": 1827,
+     "colorName": "Metropolitan Blue",
+     "hex": "143e66"
+    },
+    {
+     "id": 1828,
+     "colorName": "Woodland Green",
+     "hex": "7a766a"
+    },
+    {
+     "id": 1829,
+     "colorName": "New sable",
+     "hex": "45363b"
+    },
+    {
+     "id": 1830,
+     "colorName": "Madeira Red",
+     "hex": "2e0002"
+    },
+    {
+     "id": 1831,
+     "colorName": "Ensign Red",
+     "hex": "870c20"
+    },
+    {
+     "id": 1832,
+     "colorName": "Cornish White",
+     "hex": "e6dcc3"
+    },
+    {
+     "id": 1833,
+     "colorName": "English White",
+     "hex": "f2f4e7"
+    },
+    {
+     "id": 1834,
+     "colorName": "Arctic White",
+     "hex": "f0f1f3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1154,
+     "variantName": "Convertible",
+     "variantSlug": "convertible",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6749 cc",
+     "mileage": "6.75 kmpl",
+     "variantPrice": "7.60Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1154.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 227,
+   "modelName": "Ghost Series II",
+   "modelSlug": "ghost-series-ii",
+   "exShowroomPrice": "4.48Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/ghost-series-ii/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/ghost-series-ii/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/ghost-series-ii/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1762,
+     "colorName": "Salamanca Blue",
+     "hex": "000c7d"
+    },
+    {
+     "id": 1763,
+     "colorName": "Darkest Tungsten",
+     "hex": "191919"
+    },
+    {
+     "id": 1764,
+     "colorName": "Black Krisch",
+     "hex": "0f0f0f"
+    },
+    {
+     "id": 1765,
+     "colorName": "Midnight Sapphire",
+     "hex": "292929"
+    },
+    {
+     "id": 1766,
+     "colorName": "Metropolitan Blue",
+     "hex": "29426e"
+    },
+    {
+     "id": 1767,
+     "colorName": "Diamond Black",
+     "hex": "000105"
+    },
+    {
+     "id": 1768,
+     "colorName": "Madeira Red",
+     "hex": "664a54"
+    },
+    {
+     "id": 1769,
+     "colorName": "Sea Green",
+     "hex": "34453d"
+    },
+    {
+     "id": 1770,
+     "colorName": "Ensign Red",
+     "hex": "870c20"
+    },
+    {
+     "id": 1771,
+     "colorName": "Silver Sand",
+     "hex": "808080"
+    },
+    {
+     "id": 1772,
+     "colorName": "Jubilee Silver",
+     "hex": "a6a6a6"
+    },
+    {
+     "id": 1773,
+     "colorName": "Smoky Quartz",
+     "hex": "bfbfbf"
+    },
+    {
+     "id": 1774,
+     "colorName": "Silver",
+     "hex": "d4d4d4"
+    },
+    {
+     "id": 1775,
+     "colorName": "English White",
+     "hex": "f2f4e7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1155,
+     "variantName": "6.6",
+     "variantSlug": "66",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6592 cc",
+     "mileage": "9.52 kmpl",
+     "variantPrice": "4.48Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1155.json"
+    },
+    {
+     "id": 1156,
+     "variantName": "EWB",
+     "variantSlug": "ewb",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6592 cc",
+     "mileage": "7.29 kmpl",
+     "variantPrice": "5.32Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1156.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 384,
+   "modelName": "Phantom",
+   "modelSlug": "phantom",
+   "exShowroomPrice": "9.50Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2899,
+     "colorName": "Black",
+     "hex": "0F1011"
+    },
+    {
+     "id": 2900,
+     "colorName": "Darkest Tungsten",
+     "hex": "2D3138"
+    },
+    {
+     "id": 2901,
+     "colorName": " Graphite",
+     "hex": "292929"
+    },
+    {
+     "id": 2902,
+     "colorName": " Smokey Quartz",
+     "hex": "463C3A"
+    },
+    {
+     "id": 2903,
+     "colorName": "Petra Gold",
+     "hex": "674E34"
+    },
+    {
+     "id": 2904,
+     "colorName": "Dark Emerald",
+     "hex": "0D3622"
+    },
+    {
+     "id": 2905,
+     "colorName": " Belladonna Purple",
+     "hex": "473A4C"
+    },
+    {
+     "id": 2906,
+     "colorName": "Bohemian Red",
+     "hex": "503539"
+    },
+    {
+     "id": 2907,
+     "colorName": " Midnight Sapphire",
+     "hex": "12293C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2038,
+     "variantName": "Sedan",
+     "variantSlug": "sedan",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6749 cc",
+     "mileage": "7.1 kmpl",
+     "variantPrice": "9.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2038.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 231,
+   "modelName": "Phantom Coupe",
+   "modelSlug": "phantom-coupe",
+   "exShowroomPrice": "7.06Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom-coupe/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom-coupe/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom-coupe/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1803,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 1804,
+     "colorName": "Diamond Black",
+     "hex": "000105"
+    },
+    {
+     "id": 1805,
+     "colorName": "Anthracite",
+     "hex": "43464b"
+    },
+    {
+     "id": 1806,
+     "colorName": "Jubliee Silver",
+     "hex": "919098"
+    },
+    {
+     "id": 1807,
+     "colorName": "Silver",
+     "hex": "d6d6d8"
+    },
+    {
+     "id": 1808,
+     "colorName": "Midnight Blue",
+     "hex": "000b23"
+    },
+    {
+     "id": 1809,
+     "colorName": "Darkest Tungsten",
+     "hex": "0f1f2c"
+    },
+    {
+     "id": 1810,
+     "colorName": "Blue Velvet",
+     "hex": "00052b"
+    },
+    {
+     "id": 1811,
+     "colorName": "Metropolitan Blue",
+     "hex": "11426a"
+    },
+    {
+     "id": 1812,
+     "colorName": "Woodland Green",
+     "hex": "747064"
+    },
+    {
+     "id": 1813,
+     "colorName": "New Sable",
+     "hex": "403136"
+    },
+    {
+     "id": 1814,
+     "colorName": "Madeira Red",
+     "hex": "310101"
+    },
+    {
+     "id": 1815,
+     "colorName": "Ensign Red",
+     "hex": "870c21"
+    },
+    {
+     "id": 1816,
+     "colorName": "Cornish White",
+     "hex": "e6dcc3"
+    },
+    {
+     "id": 1817,
+     "colorName": "English white",
+     "hex": "f2f4e9"
+    },
+    {
+     "id": 1818,
+     "colorName": "Arctic White",
+     "hex": "f0f1f3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1157,
+     "variantName": "6.8 L",
+     "variantSlug": "68-l",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6749 cc",
+     "mileage": "6.75 kmpl",
+     "variantPrice": "7.06Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1157.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 226,
+   "modelName": "Phantom VIII",
+   "modelSlug": "phantom-viii",
+   "exShowroomPrice": "9.50Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom-viii/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom-viii/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/phantom-viii/02.jpg"
+   ],
+   "colors": [],
+   "variants": [
+    {
+     "id": 1158,
+     "variantName": "Sedan",
+     "variantSlug": "sedan",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6749 cc",
+     "mileage": "6.71 kmpl",
+     "variantPrice": "9.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1158.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 385,
+   "modelName": "Spectre",
+   "modelSlug": "spectre",
+   "exShowroomPrice": "7.50Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/spectre/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/spectre/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/spectre/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2908,
+     "colorName": "English White",
+     "hex": "e2e2e0"
+    },
+    {
+     "id": 2909,
+     "colorName": "Arctic White",
+     "hex": "e3e3e3"
+    },
+    {
+     "id": 2910,
+     "colorName": "Tempest Grey",
+     "hex": "8f8a8c"
+    },
+    {
+     "id": 2911,
+     "colorName": "Jubilee Silver",
+     "hex": "a3a7a8"
+    },
+    {
+     "id": 2912,
+     "colorName": "Anthracite",
+     "hex": "666662"
+    },
+    {
+     "id": 2913,
+     "colorName": "Contrast Tungsten",
+     "hex": "27282f"
+    },
+    {
+     "id": 2914,
+     "colorName": "Graphite",
+     "hex": "272221"
+    },
+    {
+     "id": 2915,
+     "colorName": "Iguazu Blue",
+     "hex": "676863"
+    },
+    {
+     "id": 2916,
+     "colorName": "Salamanca Blue",
+     "hex": "142686"
+    },
+    {
+     "id": 2917,
+     "colorName": "Midnight Sapphire",
+     "hex": "192238"
+    },
+    {
+     "id": 2918,
+     "colorName": "Black Diamond",
+     "hex": "1b1b1b"
+    },
+    {
+     "id": 2919,
+     "colorName": "Chartreuse",
+     "hex": "c1a650"
+    },
+    {
+     "id": 2920,
+     "colorName": "Scala Red",
+     "hex": "6f171e"
+    },
+    {
+     "id": 2921,
+     "colorName": "Bohemian Red",
+     "hex": "371d21"
+    },
+    {
+     "id": 2922,
+     "colorName": "Dark Emerald",
+     "hex": "10241d"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2039,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "7.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2039.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 229,
+   "modelName": "Wraith",
+   "modelSlug": "wraith",
+   "exShowroomPrice": "5.00Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/wraith/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/wraith/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/rolls-royce/wraith/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1792,
+     "colorName": "Black",
+     "hex": "121724"
+    },
+    {
+     "id": 1793,
+     "colorName": "Sea Green",
+     "hex": "283b2b"
+    },
+    {
+     "id": 1794,
+     "colorName": "Madeira Red",
+     "hex": "664a54"
+    },
+    {
+     "id": 1795,
+     "colorName": "Arctic White",
+     "hex": "f7f7f7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1159,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "6592 cc",
+     "mileage": "",
+     "variantPrice": "5.00Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1159.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

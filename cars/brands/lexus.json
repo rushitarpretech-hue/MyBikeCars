@@ -1,0 +1,584 @@
+{
+ "id": 25,
+ "brandName": "Lexus",
+ "brandSlug": "lexus",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/lexus.png",
+ "modelCount": 7,
+ "models": [
+  {
+   "id": 194,
+   "modelName": "ES",
+   "modelSlug": "es",
+   "exShowroomPrice": "63.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/es/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/es/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/es/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2017,
+     "colorName": "Sonic Quartz",
+     "hex": "EFEFF3"
+    },
+    {
+     "id": 2018,
+     "colorName": "Mercury Gray Mica",
+     "hex": "5C5F64"
+    },
+    {
+     "id": 2019,
+     "colorName": "Platinum Silver Metallic",
+     "hex": "A1A4AA"
+    },
+    {
+     "id": 2020,
+     "colorName": "Sonic Titanium",
+     "hex": "51504D"
+    },
+    {
+     "id": 2021,
+     "colorName": "Black",
+     "hex": "000000"
+    },
+    {
+     "id": 2022,
+     "colorName": "Graphite Black Glass Flake",
+     "hex": "2B2B2B"
+    },
+    {
+     "id": 2023,
+     "colorName": "Red Mica Crystal Shine",
+     "hex": "7B0B0B"
+    },
+    {
+     "id": 2024,
+     "colorName": "Ice Ecru Mica Metallic",
+     "hex": "D8D1C5"
+    },
+    {
+     "id": 2025,
+     "colorName": "Deep Blue Mica",
+     "hex": "5068a5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1060,
+     "variantName": "300h",
+     "variantSlug": "300h",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2487 cc",
+     "mileage": "",
+     "variantPrice": "59.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1060.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 255,
+   "modelName": "LC 500h",
+   "modelSlug": "lc-500h",
+   "exShowroomPrice": "2.39Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lc-500h/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lc-500h/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lc-500h/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2007,
+     "colorName": "Sonic Silver",
+     "hex": "71747D"
+    },
+    {
+     "id": 2008,
+     "colorName": "Amber Crystal Shine",
+     "hex": "371900"
+    },
+    {
+     "id": 2009,
+     "colorName": "Radiant Red Contrast Layering",
+     "hex": "891D1E"
+    },
+    {
+     "id": 2010,
+     "colorName": "Dark Gray Mica",
+     "hex": "272A2F"
+    },
+    {
+     "id": 2011,
+     "colorName": "Black",
+     "hex": "000A06"
+    },
+    {
+     "id": 2012,
+     "colorName": "Graphite Black Glass Flake",
+     "hex": "0A0E0D"
+    },
+    {
+     "id": 2013,
+     "colorName": "Naples Yellow Contrast Layering ",
+     "hex": "F4A012"
+    },
+    {
+     "id": 2014,
+     "colorName": "Deep Blue Mica",
+     "hex": "1A315D"
+    },
+    {
+     "id": 2015,
+     "colorName": "Sonic Titanium ",
+     "hex": "999999"
+    },
+    {
+     "id": 2016,
+     "colorName": "White Nova Glass Flake ",
+     "hex": "EEF1F6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1315,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "BS6",
+     "mileage": "Automatic",
+     "variantPrice": "1.96Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1315.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 383,
+   "modelName": "LM",
+   "modelSlug": "lm",
+   "exShowroomPrice": "2.00Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lm/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lm/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lm/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2895,
+     "colorName": "Sonic Titanium",
+     "hex": "515653"
+    },
+    {
+     "id": 2896,
+     "colorName": "Sonic Quartz",
+     "hex": "f1f1f4"
+    },
+    {
+     "id": 2897,
+     "colorName": "Graphite Black Glass Flake",
+     "hex": "0e0f0f"
+    },
+    {
+     "id": 2898,
+     "colorName": "Sonic Agate",
+     "hex": "311217"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2036,
+     "variantName": "350h 7 STR VIP",
+     "variantSlug": "350h-7-str-vip",
+     "transmissionType": "Automatic (e-CVT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "2487 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.00Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2036.json"
+    },
+    {
+     "id": 2037,
+     "variantName": "350h 4 STR Ultra Luxury",
+     "variantSlug": "350h-4-str-ultra-luxury",
+     "transmissionType": "Automatic (e-CVT)",
+     "fuelType": "Hybrid (Electric + Petrol)",
+     "engineDisplacement": "2487 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2037.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 197,
+   "modelName": "LS",
+   "modelSlug": "ls",
+   "exShowroomPrice": "1.81Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/ls/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/ls/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/ls/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1399,
+     "colorName": "Sonic Titanium",
+     "hex": "3C3C3C"
+    },
+    {
+     "id": 1400,
+     "colorName": "Manganese Luster",
+     "hex": "222222"
+    },
+    {
+     "id": 1401,
+     "colorName": "Black",
+     "hex": "0C0C0C"
+    },
+    {
+     "id": 1402,
+     "colorName": "Sonic Quartz",
+     "hex": "878590"
+    },
+    {
+     "id": 1403,
+     "colorName": "Sonic Silver",
+     "hex": "515056"
+    },
+    {
+     "id": 1404,
+     "colorName": "Graphite Black Glass Flake",
+     "hex": "1F1F21"
+    },
+    {
+     "id": 1405,
+     "colorName": "Sleek Ecru Metallic",
+     "hex": "5B5B5B"
+    },
+    {
+     "id": 1406,
+     "colorName": "Red Mica Crystal Shine",
+     "hex": "3F0107"
+    },
+    {
+     "id": 1407,
+     "colorName": "Amber Crystal Shine",
+     "hex": "281C12"
+    },
+    {
+     "id": 1408,
+     "colorName": "Sonic Agate",
+     "hex": "301519"
+    },
+    {
+     "id": 1409,
+     "colorName": "Deep Blue Mica",
+     "hex": "060B36"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1061,
+     "variantName": "Luxury",
+     "variantSlug": "luxury",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3456 cc",
+     "mileage": "",
+     "variantPrice": "1.81Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1061.json"
+    },
+    {
+     "id": 1062,
+     "variantName": "Ultra Luxury",
+     "variantSlug": "ultra-luxury",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3456 cc",
+     "mileage": "",
+     "variantPrice": "1.86Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1062.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 196,
+   "modelName": "LX",
+   "modelSlug": "lx",
+   "exShowroomPrice": "2.82Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lx/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lx/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/lx/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1392,
+     "colorName": "Mercury Gray Mica",
+     "hex": "68676E"
+    },
+    {
+     "id": 1393,
+     "colorName": "Sonic Titanium",
+     "hex": "B4B8B7"
+    },
+    {
+     "id": 1394,
+     "colorName": "Black",
+     "hex": "000100"
+    },
+    {
+     "id": 1395,
+     "colorName": "Starlight Black Glass Flake",
+     "hex": "494A4E"
+    },
+    {
+     "id": 1396,
+     "colorName": "Sleek Ecru Metallic",
+     "hex": "9B9B9B"
+    },
+    {
+     "id": 1397,
+     "colorName": "Deep Blue Mica",
+     "hex": "234A7C"
+    },
+    {
+     "id": 1398,
+     "colorName": "Sonic Quartz",
+     "hex": "EDEDDF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1063,
+     "variantName": "570",
+     "variantSlug": "570",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "5663 cc",
+     "mileage": "6.9 kmpl",
+     "variantPrice": "2.33Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1063.json"
+    },
+    {
+     "id": 1064,
+     "variantName": "450d",
+     "variantSlug": "450d",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "4461 cc",
+     "mileage": "",
+     "variantPrice": "2.33Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1064.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 195,
+   "modelName": "NX",
+   "modelSlug": "nx",
+   "exShowroomPrice": "67.35L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/nx/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/nx/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/nx/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1383,
+     "colorName": "Sonic Quartz",
+     "hex": "EFEFF3"
+    },
+    {
+     "id": 1384,
+     "colorName": "Mercury Gray Mica",
+     "hex": "5C5F64"
+    },
+    {
+     "id": 1385,
+     "colorName": "Platinum Silver Metallic",
+     "hex": "A1A4AA"
+    },
+    {
+     "id": 1386,
+     "colorName": "Sonic Titanium",
+     "hex": "51504D"
+    },
+    {
+     "id": 1387,
+     "colorName": "Black",
+     "hex": "171818"
+    },
+    {
+     "id": 1388,
+     "colorName": "Graphite Black Glass Flake",
+     "hex": "2B2B2B"
+    },
+    {
+     "id": 1389,
+     "colorName": "Red Mica Crystal Shine",
+     "hex": "7B0B0B"
+    },
+    {
+     "id": 1390,
+     "colorName": "Amber Crystal Shine",
+     "hex": "301815"
+    },
+    {
+     "id": 1391,
+     "colorName": "Sparkling Meteor Metallic",
+     "hex": "295084"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1065,
+     "variantName": "300h Luxury",
+     "variantSlug": "300h-luxury",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2494 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "54.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1065.json"
+    },
+    {
+     "id": 1066,
+     "variantName": "300h F-Sport",
+     "variantSlug": "300h-f-sport",
+     "transmissionType": "Automatic (CVT)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "2494 cc",
+     "mileage": "18.3 kmpl",
+     "variantPrice": "56.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1066.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 198,
+   "modelName": "RX",
+   "modelSlug": "rx",
+   "exShowroomPrice": "95.80L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/rx/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/rx/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/lexus/rx/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1410,
+     "colorName": "Mercury Gray Mica",
+     "hex": "68676E"
+    },
+    {
+     "id": 1411,
+     "colorName": "White Nova Glass Flake",
+     "hex": "F9FCFE"
+    },
+    {
+     "id": 1412,
+     "colorName": "Platinum Silver Metallic",
+     "hex": "7F8794"
+    },
+    {
+     "id": 1413,
+     "colorName": "Sonic Quartz",
+     "hex": "D0D9DF"
+    },
+    {
+     "id": 1414,
+     "colorName": "Sonic Titanium",
+     "hex": "74777C"
+    },
+    {
+     "id": 1415,
+     "colorName": "Black",
+     "hex": "000100"
+    },
+    {
+     "id": 1416,
+     "colorName": "Sleek Ecru Metallic",
+     "hex": "9B9B9B"
+    },
+    {
+     "id": 1417,
+     "colorName": "Graphite Black Glass Flake",
+     "hex": "48515A"
+    },
+    {
+     "id": 1418,
+     "colorName": "Amber Crystal Shine",
+     "hex": "644035"
+    },
+    {
+     "id": 1419,
+     "colorName": "Red Mica Crystal Shine",
+     "hex": "B3283C"
+    },
+    {
+     "id": 1420,
+     "colorName": "Heat Blue Contrast Layer",
+     "hex": "11478A"
+    },
+    {
+     "id": 1421,
+     "colorName": "Deep Blue Mica",
+     "hex": "234A7C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1067,
+     "variantName": "Luxury",
+     "variantSlug": "luxury",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3456 cc",
+     "mileage": "18.8 kmpl",
+     "variantPrice": "1.28Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1067.json"
+    },
+    {
+     "id": 1068,
+     "variantName": "F Sport",
+     "variantSlug": "f-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3456 cc",
+     "mileage": "18.8 kmpl",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1068.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

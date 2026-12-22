@@ -1,0 +1,1986 @@
+{
+ "id": 1,
+ "brandName": "Bajaj",
+ "brandSlug": "bajaj",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/bajaj.jpg",
+ "modelCount": 34,
+ "models": [
+  {
+   "id": 17,
+   "modelName": "Bajaj Avenger Cruise 220",
+   "modelSlug": "bajaj-avenger-cruise-220",
+   "exShowroomPrice": "95.71K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-cruise-220/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-cruise-220/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-cruise-220/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 53,
+     "colorName": "Moon White",
+     "hex": "D6E0DE"
+    },
+    {
+     "id": 54,
+     "colorName": "Auburn Black",
+     "hex": "0B0B0B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 6,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "220 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "95.71K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/6.json"
+    },
+    {
+     "id": 7,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "220 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "1.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/7.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 391,
+   "modelName": "Bajaj Avenger Street 160",
+   "modelSlug": "bajaj-avenger-street-160",
+   "exShowroomPrice": "82.04K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-160/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-160/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-160/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1265,
+     "colorName": "Black",
+     "hex": "151515"
+    },
+    {
+     "id": 1266,
+     "colorName": "Red",
+     "hex": "CE111B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 681,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160 cc",
+     "mileage": "",
+     "variantPrice": "82.04K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/681.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 13,
+   "modelName": "Bajaj Avenger Street 180",
+   "modelSlug": "bajaj-avenger-street-180",
+   "exShowroomPrice": "86.61K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-180/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-180/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-180/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 41,
+     "colorName": "Ebony Black",
+     "hex": "1C1C1E"
+    },
+    {
+     "id": 42,
+     "colorName": "Spicy Red",
+     "hex": "B72C2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 8,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "180 cc",
+     "mileage": "",
+     "variantPrice": "86.61K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/8.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 15,
+   "modelName": "Bajaj Avenger Street 220",
+   "modelSlug": "bajaj-avenger-street-220",
+   "exShowroomPrice": "95.71K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-220/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-220/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-avenger-street-220/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 47,
+     "colorName": "Matte Black",
+     "hex": "1F1718"
+    },
+    {
+     "id": 48,
+     "colorName": "Matte White",
+     "hex": "EAEDE7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 9,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "220 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "95.71K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/9.json"
+    },
+    {
+     "id": 10,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "220 cc",
+     "mileage": "40 kmpl",
+     "variantPrice": "1.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/10.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 393,
+   "modelName": "Bajaj Chetak",
+   "modelSlug": "bajaj-chetak",
+   "exShowroomPrice": "1.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-chetak/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-chetak/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-chetak/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1270,
+     "colorName": "Citrus Rush",
+     "hex": "A0BE37"
+    },
+    {
+     "id": 1271,
+     "colorName": "Cyber White",
+     "hex": "BBCACD"
+    },
+    {
+     "id": 1272,
+     "colorName": "Brooklyn Black",
+     "hex": "202020"
+    },
+    {
+     "id": 1273,
+     "colorName": "Hazelnut",
+     "hex": "A08E87"
+    },
+    {
+     "id": 1274,
+     "colorName": "Indigo Metallic",
+     "hex": "264470"
+    },
+    {
+     "id": 1275,
+     "colorName": "Velluto Russo",
+     "hex": "92182B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 679,
+     "variantName": "Urbane",
+     "variantSlug": "urbane",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/679.json"
+    },
+    {
+     "id": 680,
+     "variantName": "Premium",
+     "variantSlug": "premium",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "1.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/680.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 389,
+   "modelName": "Bajaj CT 100",
+   "modelSlug": "bajaj-ct-100",
+   "exShowroomPrice": "33.79K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-ct-100/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-ct-100/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-ct-100/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1259,
+     "colorName": "Ebony Black (Blue Decals)",
+     "hex": "131B1E/3F78DF"
+    },
+    {
+     "id": 1260,
+     "colorName": "Ebony Black (Red Decals)",
+     "hex": "1F2120/FD0304"
+    },
+    {
+     "id": 1261,
+     "colorName": "Electron Blue",
+     "hex": "2357DF/2350F1"
+    },
+    {
+     "id": 1262,
+     "colorName": "Flame Red",
+     "hex": "EB0205"
+    }
+   ],
+   "variants": [
+    {
+     "id": 685,
+     "variantName": "B - CBS",
+     "variantSlug": "b-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.27 cc",
+     "mileage": "89 kmpl",
+     "variantPrice": "33.79K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/685.json"
+    },
+    {
+     "id": 686,
+     "variantName": "KS Alloy - CBS",
+     "variantSlug": "ks-alloy-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.27 cc",
+     "mileage": "89 kmpl",
+     "variantPrice": "34.38K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/686.json"
+    },
+    {
+     "id": 687,
+     "variantName": "ES Alloy - CBS",
+     "variantSlug": "es-alloy-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99.27 cc",
+     "mileage": "89 kmpl",
+     "variantPrice": "42.22K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/687.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 357,
+   "modelName": "Bajaj CT110",
+   "modelSlug": "bajaj-ct110",
+   "exShowroomPrice": "38.29K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-ct110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-ct110/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-ct110/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1175,
+     "colorName": "Gloss Ebony Black with Blue Decals",
+     "hex": "3F404E/3E57A5"
+    },
+    {
+     "id": 1176,
+     "colorName": "Matte Olive Green with Yellow Decals",
+     "hex": "6A6F70/E3BF8C"
+    },
+    {
+     "id": 1177,
+     "colorName": "Gloss Flame Red with Bright Red Decals",
+     "hex": "D82022/903245"
+    }
+   ],
+   "variants": [
+    {
+     "id": 619,
+     "variantName": "KS Alloy",
+     "variantSlug": "ks-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115 cc",
+     "mileage": "",
+     "variantPrice": "38.29K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/619.json"
+    },
+    {
+     "id": 620,
+     "variantName": "ES Alloy",
+     "variantSlug": "es-alloy",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115 cc",
+     "mileage": "",
+     "variantPrice": "44.51K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/620.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 18,
+   "modelName": "Bajaj Discover 110",
+   "modelSlug": "bajaj-discover-110",
+   "exShowroomPrice": "52.71K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-discover-110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-discover-110/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-discover-110/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 55,
+     "colorName": "Blue",
+     "hex": "004192"
+    },
+    {
+     "id": 56,
+     "colorName": "Black with Grey Decals",
+     "hex": "252325/76706D"
+    },
+    {
+     "id": 57,
+     "colorName": "Black",
+     "hex": "2C2928"
+    },
+    {
+     "id": 58,
+     "colorName": "Red",
+     "hex": "AF1F26"
+    }
+   ],
+   "variants": [
+    {
+     "id": 17,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115.5 cc",
+     "mileage": "",
+     "variantPrice": "52.71K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/17.json"
+    },
+    {
+     "id": 18,
+     "variantName": "Drum CBS",
+     "variantSlug": "drum-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115.5 cc",
+     "mileage": "",
+     "variantPrice": "53.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/18.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 14,
+   "modelName": "Bajaj Discover 125",
+   "modelSlug": "bajaj-discover-125",
+   "exShowroomPrice": "57.55K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-discover-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-discover-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-discover-125/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 43,
+     "colorName": "Ebony Black with Deep Red Graphics",
+     "hex": "21292C/A82122"
+    },
+    {
+     "id": 44,
+     "colorName": "Ebony Black with Blue Graphics",
+     "hex": "1A1B1A/3671D4"
+    },
+    {
+     "id": 45,
+     "colorName": "Electron Blue",
+     "hex": "3B59B8"
+    },
+    {
+     "id": 46,
+     "colorName": "Flame Red",
+     "hex": "A8222B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 19,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.5 cc",
+     "mileage": "82 kmpl",
+     "variantPrice": "57.55K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/19.json"
+    },
+    {
+     "id": 20,
+     "variantName": "Drum - CBS",
+     "variantSlug": "drum-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.5 cc",
+     "mileage": "82 kmpl",
+     "variantPrice": "58.39K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/20.json"
+    },
+    {
+     "id": 21,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.5 cc",
+     "mileage": "82 kmpl",
+     "variantPrice": "59.87K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/21.json"
+    },
+    {
+     "id": 22,
+     "variantName": "Disc - CBS",
+     "variantSlug": "disc-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.5 cc",
+     "mileage": "82 kmpl",
+     "variantPrice": "61.89K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/22.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 422,
+   "modelName": "Bajaj Dominar 250",
+   "modelSlug": "bajaj-dominar-250",
+   "exShowroomPrice": "1.60L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-250/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-250/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-250/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1349,
+     "colorName": "Canyon Red",
+     "hex": "F54C59"
+    },
+    {
+     "id": 1350,
+     "colorName": "Vine Black",
+     "hex": "28272C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 730,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "248.77 cc",
+     "mileage": "",
+     "variantPrice": "1.60L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/730.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 9,
+   "modelName": "Bajaj Dominar 400",
+   "modelSlug": "bajaj-dominar-400",
+   "exShowroomPrice": "1.63L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-400/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-400/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-400/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 32,
+     "colorName": "Rock Matte Black",
+     "hex": "242424"
+    },
+    {
+     "id": 33,
+     "colorName": "Canyon Red",
+     "hex": "9C0E11"
+    },
+    {
+     "id": 34,
+     "colorName": "Glacier Blue",
+     "hex": "11457D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 23,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373.27 cc",
+     "mileage": "",
+     "variantPrice": "1.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/23.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 12,
+   "modelName": "Bajaj Dominar 400 [2019]",
+   "modelSlug": "bajaj-dominar-400-2019",
+   "exShowroomPrice": "1.74L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-400-2019/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-400-2019/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-dominar-400-2019/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 39,
+     "colorName": "Aurora Green",
+     "hex": "5C8555"
+    },
+    {
+     "id": 40,
+     "colorName": "Vine Black",
+     "hex": "2C2C2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 24,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373.27 cc",
+     "mileage": "",
+     "variantPrice": "1.74L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/24.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 3,
+   "modelName": "Bajaj Platina",
+   "modelSlug": "bajaj-platina",
+   "exShowroomPrice": "40.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 15,
+     "colorName": "Red",
+     "hex": "D71921"
+    },
+    {
+     "id": 16,
+     "colorName": "Black",
+     "hex": "231F20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 25,
+     "variantName": "Kick Start - CBS",
+     "variantSlug": "kick-start-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99 cc",
+     "mileage": "90 kmpl",
+     "variantPrice": "40.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/25.json"
+    },
+    {
+     "id": 26,
+     "variantName": "Alloy Wheel ES",
+     "variantSlug": "alloy-wheel-es",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "102 cc",
+     "mileage": "90 kmpl",
+     "variantPrice": "47.79K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/26.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 390,
+   "modelName": "Bajaj Platina 100",
+   "modelSlug": "bajaj-platina-100",
+   "exShowroomPrice": "41.28K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-100/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-100/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-100/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1263,
+     "colorName": "Red",
+     "hex": "D71921"
+    },
+    {
+     "id": 1264,
+     "colorName": "Black",
+     "hex": "231F20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 682,
+     "variantName": "KS Alloy CBS",
+     "variantSlug": "ks-alloy-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99 cc",
+     "mileage": "90 kmpl",
+     "variantPrice": "41.28K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/682.json"
+    },
+    {
+     "id": 683,
+     "variantName": "ES Alloy CBS",
+     "variantSlug": "es-alloy-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "99 cc",
+     "mileage": "90 kmpl",
+     "variantPrice": "48.81K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/683.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 11,
+   "modelName": "Bajaj Platina 110",
+   "modelSlug": "bajaj-platina-110",
+   "exShowroomPrice": "49.58K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-110/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-110/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 38,
+     "colorName": "Black",
+     "hex": "111216/063061"
+    }
+   ],
+   "variants": [
+    {
+     "id": 27,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115 cc",
+     "mileage": "",
+     "variantPrice": "49.58K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/27.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 352,
+   "modelName": "Bajaj Platina 110 H-Gear",
+   "modelSlug": "bajaj-platina-110-h-gear",
+   "exShowroomPrice": "53.38K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-110-h-gear/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-platina-110-h-gear/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1166,
+     "colorName": "Ebony Black with Blue Decals",
+     "hex": "24272C/5478C4"
+    },
+    {
+     "id": 1167,
+     "colorName": "Ebony Black with Royal Burgundy Decals",
+     "hex": "3B3A41/A05666"
+    },
+    {
+     "id": 1168,
+     "colorName": "Cocktail Wine Red",
+     "hex": "9C151C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 611,
+     "variantName": "Drum - CBS",
+     "variantSlug": "drum-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115 cc",
+     "mileage": "",
+     "variantPrice": "53.38K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/611.json"
+    },
+    {
+     "id": 612,
+     "variantName": "Disc - CBS",
+     "variantSlug": "disc-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "115 cc",
+     "mileage": "",
+     "variantPrice": "55.37K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/612.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 388,
+   "modelName": "Bajaj Pulsar 125",
+   "modelSlug": "bajaj-pulsar-125",
+   "exShowroomPrice": "66.59K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1258,
+     "colorName": "Neon Blue",
+     "hex": "6E6F74/264D8B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 684,
+     "variantName": "Disc - CBS",
+     "variantSlug": "disc-cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.4 cc",
+     "mileage": "",
+     "variantPrice": "66.59K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/684.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 1,
+   "modelName": "Bajaj Pulsar 150",
+   "modelSlug": "bajaj-pulsar-150",
+   "exShowroomPrice": "65.45K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-150/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1,
+     "colorName": "Nuclear Blue",
+     "hex": "3C4AA2"
+    },
+    {
+     "id": 2,
+     "colorName": "Laser Black",
+     "hex": "0D0D0D"
+    },
+    {
+     "id": 3,
+     "colorName": "Dyno Red",
+     "hex": "A52D36"
+    },
+    {
+     "id": 4,
+     "colorName": "Black Chrome",
+     "hex": "060608"
+    },
+    {
+     "id": 5,
+     "colorName": "Classic Black",
+     "hex": "151614"
+    },
+    {
+     "id": 6,
+     "colorName": "Black Blue",
+     "hex": "141415/3352A5"
+    },
+    {
+     "id": 7,
+     "colorName": "Black Red",
+     "hex": "161614/D2282B"
+    },
+    {
+     "id": 8,
+     "colorName": "Chrome Black",
+     "hex": "060607"
+    },
+    {
+     "id": 9,
+     "colorName": "Neon Red",
+     "hex": "1D1D1D/A51D20"
+    },
+    {
+     "id": 10,
+     "colorName": "Neon Silver",
+     "hex": "131416/B0AFB5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1,
+     "variantName": "Classic",
+     "variantSlug": "classic",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "65.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/1.json"
+    },
+    {
+     "id": 2,
+     "variantName": "Neon",
+     "variantSlug": "neon",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "65.45K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/2.json"
+    },
+    {
+     "id": 3,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149 cc",
+     "mileage": "65 kmpl",
+     "variantPrice": "77.18K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/3.json"
+    },
+    {
+     "id": 4,
+     "variantName": "Twin Disc",
+     "variantSlug": "twin-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.5 cc",
+     "mileage": "",
+     "variantPrice": "79.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/4.json"
+    },
+    {
+     "id": 5,
+     "variantName": "Twin Disc - ABS",
+     "variantSlug": "twin-disc-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.5 cc",
+     "mileage": "",
+     "variantPrice": "87.23K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/5.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 10,
+   "modelName": "Bajaj Pulsar 180",
+   "modelSlug": "bajaj-pulsar-180",
+   "exShowroomPrice": "85.01K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-180/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-180/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-180/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 35,
+     "colorName": "Nuclear Blue",
+     "hex": "333463"
+    },
+    {
+     "id": 36,
+     "colorName": "Laser Black",
+     "hex": "070505"
+    },
+    {
+     "id": 37,
+     "colorName": "Dyno Red",
+     "hex": "933738"
+    }
+   ],
+   "variants": [
+    {
+     "id": 28,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "178 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "85.01K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/28.json"
+    },
+    {
+     "id": 29,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "178 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "92.56K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/29.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 8,
+   "modelName": "Bajaj Pulsar 180F",
+   "modelSlug": "bajaj-pulsar-180f",
+   "exShowroomPrice": "86.49K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-180f/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-180f/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-180f/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 31,
+     "colorName": "Silver",
+     "hex": "A5989A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 30,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "178 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "86.49K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/30.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 6,
+   "modelName": "Bajaj Pulsar 220F",
+   "modelSlug": "bajaj-pulsar-220f",
+   "exShowroomPrice": "97.67K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-220f/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-220f/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-220f/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 24,
+     "colorName": "Laser Black",
+     "hex": "12120F"
+    },
+    {
+     "id": 25,
+     "colorName": "Dyno Red",
+     "hex": "8D0703"
+    },
+    {
+     "id": 26,
+     "colorName": "Chrome Black",
+     "hex": "181818"
+    },
+    {
+     "id": 27,
+     "colorName": "Nuclear Blue",
+     "hex": "3D4B99"
+    }
+   ],
+   "variants": [
+    {
+     "id": 31,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "220 cc",
+     "mileage": "38 kmpl",
+     "variantPrice": "97.67K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/31.json"
+    },
+    {
+     "id": 32,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "220 cc",
+     "mileage": "38 kmpl",
+     "variantPrice": "1.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/32.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 7,
+   "modelName": "Bajaj Pulsar NS160",
+   "modelSlug": "bajaj-pulsar-ns160",
+   "exShowroomPrice": "82.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-ns160/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-ns160/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-ns160/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 28,
+     "colorName": "Saffire Blue",
+     "hex": "324BAE"
+    },
+    {
+     "id": 29,
+     "colorName": "Passion Red",
+     "hex": "D8122B"
+    },
+    {
+     "id": 30,
+     "colorName": "Glossy Grey",
+     "hex": "A4A2AC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 33,
+     "variantName": "Single Disc",
+     "variantSlug": "single-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160.3 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "82.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/33.json"
+    },
+    {
+     "id": 34,
+     "variantName": "Twin Disc",
+     "variantSlug": "twin-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "160.3 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "85.60K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/34.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 2,
+   "modelName": "Bajaj Pulsar NS200",
+   "modelSlug": "bajaj-pulsar-ns200",
+   "exShowroomPrice": "99.28K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-ns200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-ns200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-ns200/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 11,
+     "colorName": "Graphite Black",
+     "hex": "121212"
+    },
+    {
+     "id": 12,
+     "colorName": "Mirage White",
+     "hex": "E7EBEC"
+    },
+    {
+     "id": 13,
+     "colorName": "Red",
+     "hex": "F90D1C"
+    },
+    {
+     "id": 14,
+     "colorName": "Yellow / Grey",
+     "hex": "EC9A33"
+    }
+   ],
+   "variants": [
+    {
+     "id": 35,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "99.28K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/35.json"
+    },
+    {
+     "id": 36,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "1.11L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/36.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 4,
+   "modelName": "Bajaj Pulsar RS 200",
+   "modelSlug": "bajaj-pulsar-rs-200",
+   "exShowroomPrice": "1.26L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-rs-200/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-rs-200/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-pulsar-rs-200/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 17,
+     "colorName": "Graphite Black",
+     "hex": "151514"
+    },
+    {
+     "id": 18,
+     "colorName": "Racing Blue",
+     "hex": "224095/D0CDC8"
+    },
+    {
+     "id": 19,
+     "colorName": "Racing Red",
+     "hex": "D83039/E5E8ED"
+    }
+   ],
+   "variants": [
+    {
+     "id": 37,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "35 kmpl",
+     "variantPrice": "1.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/37.json"
+    },
+    {
+     "id": 38,
+     "variantName": "ABS",
+     "variantSlug": "abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "35 kmpl",
+     "variantPrice": "1.38L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/38.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 16,
+   "modelName": "Bajaj V15",
+   "modelSlug": "bajaj-v15",
+   "exShowroomPrice": "65.63K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-v15/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-v15/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/bajaj-v15/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 49,
+     "colorName": "Pearl White",
+     "hex": "EBECEC"
+    },
+    {
+     "id": 50,
+     "colorName": "Ebony Black",
+     "hex": "121212"
+    },
+    {
+     "id": 51,
+     "colorName": "Heroic Red",
+     "hex": "74001C"
+    },
+    {
+     "id": 52,
+     "colorName": "Ocean Blue",
+     "hex": "25345F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 39,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.5 cc",
+     "mileage": "57 kmpl",
+     "variantPrice": "65.63K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/39.json"
+    },
+    {
+     "id": 40,
+     "variantName": "Power Up",
+     "variantSlug": "power-up",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.5 cc",
+     "mileage": "57 kmpl",
+     "variantPrice": "67.19K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/40.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 558,
+   "modelName": "CT 125X",
+   "modelSlug": "ct-125x",
+   "exShowroomPrice": "73.61K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/ct-125x/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/ct-125x/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/ct-125x/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1907,
+     "colorName": "Ebony Black with Green decals",
+     "hex": "191919/2B712F"
+    },
+    {
+     "id": 1908,
+     "colorName": "Ebony Black with Blue decals",
+     "hex": "212121/2A51A5"
+    },
+    {
+     "id": 1909,
+     "colorName": "Ebony Black with Red decals",
+     "hex": "1E1E1E/CF0B25"
+    },
+    {
+     "id": 1910,
+     "colorName": "Ebony Black with Green decals (Disc)",
+     "hex": "252525/206524"
+    },
+    {
+     "id": 1911,
+     "colorName": "Ebony Black with Blue decals (Disc)",
+     "hex": "2D2D2D/4E67AE"
+    },
+    {
+     "id": 1912,
+     "colorName": "Ebony Black with Red decals (Disc)",
+     "hex": "353535/D20F27"
+    }
+   ],
+   "variants": [
+    {
+     "id": 895,
+     "variantName": "Drum",
+     "variantSlug": "drum",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.4 cc",
+     "mileage": "",
+     "variantPrice": "73.61K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/895.json"
+    },
+    {
+     "id": 896,
+     "variantName": "Disc",
+     "variantSlug": "disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.4 cc",
+     "mileage": "",
+     "variantPrice": "76.82K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/896.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 559,
+   "modelName": "Pulsar F250",
+   "modelSlug": "pulsar-f250",
+   "exShowroomPrice": "1.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-f250/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-f250/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-f250/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1913,
+     "colorName": "Brooklyn Black",
+     "hex": "2C2C2C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 897,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/897.json"
+    },
+    {
+     "id": 898,
+     "variantName": "Dual Channel ABS [2024]",
+     "variantSlug": "dual-channel-abs-2024",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/898.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 556,
+   "modelName": "Pulsar N150",
+   "modelSlug": "pulsar-n150",
+   "exShowroomPrice": "1.18L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n150/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n150/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n150/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1902,
+     "colorName": "Ebony Black",
+     "hex": "1D1D1D"
+    },
+    {
+     "id": 1903,
+     "colorName": "Metallic Pearl White",
+     "hex": "EBECEE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 899,
+     "variantName": "Single Disc",
+     "variantSlug": "single-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.68 cc",
+     "mileage": "",
+     "variantPrice": "1.18L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/899.json"
+    },
+    {
+     "id": 900,
+     "variantName": "Twin Disc",
+     "variantSlug": "twin-disc",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.68 cc",
+     "mileage": "",
+     "variantPrice": "1.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/900.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 553,
+   "modelName": "Pulsar N160",
+   "modelSlug": "pulsar-n160",
+   "exShowroomPrice": "1.23L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n160/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n160/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n160/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1888,
+     "colorName": "Caribbean Blue",
+     "hex": "166DC0"
+    },
+    {
+     "id": 1889,
+     "colorName": "Racing Red",
+     "hex": "D84647"
+    },
+    {
+     "id": 1890,
+     "colorName": "Brooklyn Black",
+     "hex": "333333"
+    },
+    {
+     "id": 1891,
+     "colorName": "Brooklyn Black (Bluetooth)",
+     "hex": "141316"
+    },
+    {
+     "id": 1892,
+     "colorName": "Polar Sky Blue (Bluetooth)",
+     "hex": "596E79"
+    },
+    {
+     "id": 1893,
+     "colorName": "Pearl Metallic White (Bluetooth)",
+     "hex": "A2A8AB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 901,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "164.82 cc",
+     "mileage": "",
+     "variantPrice": "1.23L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/901.json"
+    },
+    {
+     "id": 902,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "164.82 cc",
+     "mileage": "",
+     "variantPrice": "1.31L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/902.json"
+    },
+    {
+     "id": 903,
+     "variantName": "Dual Channel ABS [ 2024]",
+     "variantSlug": "dual-channel-abs-2024",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "164.82 cc",
+     "mileage": "",
+     "variantPrice": "1.34L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/903.json"
+    },
+    {
+     "id": 904,
+     "variantName": "Bluetooth",
+     "variantSlug": "bluetooth",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "164.82 cc",
+     "mileage": "",
+     "variantPrice": "1.40L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/904.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 557,
+   "modelName": "Pulsar N250",
+   "modelSlug": "pulsar-n250",
+   "exShowroomPrice": "1.51L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n250/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n250/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-n250/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1904,
+     "colorName": "Glossy Racing Red",
+     "hex": "E4262B"
+    },
+    {
+     "id": 1905,
+     "colorName": "Brooklyn Black",
+     "hex": "161A1F"
+    },
+    {
+     "id": 1906,
+     "colorName": "Pearl Metallic White",
+     "hex": "EFF1F3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 905,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/905.json"
+    },
+    {
+     "id": 906,
+     "variantName": "Dual Channel ABS [2024]",
+     "variantSlug": "dual-channel-abs-2024",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "249 cc",
+     "mileage": "",
+     "variantPrice": "1.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/906.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 555,
+   "modelName": "Pulsar NS125",
+   "modelSlug": "pulsar-ns125",
+   "exShowroomPrice": "1.04L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns125/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns125/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns125/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1898,
+     "colorName": "Burnt Red",
+     "hex": "FF0000"
+    },
+    {
+     "id": 1899,
+     "colorName": "Pewter Grey",
+     "hex": "7D7C88"
+    },
+    {
+     "id": 1900,
+     "colorName": "Fiery Orange",
+     "hex": "FF3314"
+    },
+    {
+     "id": 1901,
+     "colorName": "Beach Blue",
+     "hex": "007CB5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 907,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.45 cc",
+     "mileage": "",
+     "variantPrice": "1.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/907.json"
+    },
+    {
+     "id": 908,
+     "variantName": "Bluetooth",
+     "variantSlug": "bluetooth",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "124.45 cc",
+     "mileage": "",
+     "variantPrice": "1.05L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/908.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 554,
+   "modelName": "Pulsar NS200",
+   "modelSlug": "pulsar-ns",
+   "exShowroomPrice": "1.42L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1894,
+     "colorName": "Cocktail Wine Red",
+     "hex": "8C050D"
+    },
+    {
+     "id": 1895,
+     "colorName": "Glossy Ebony Black",
+     "hex": "0E0E0F"
+    },
+    {
+     "id": 1896,
+     "colorName": "Metallic Pearl White",
+     "hex": "CCCCCE"
+    },
+    {
+     "id": 1897,
+     "colorName": "Pewter Grey",
+     "hex": "6D6D6D"
+    }
+   ],
+   "variants": [
+    {
+     "id": 909,
+     "variantName": "Single Channel ABS",
+     "variantSlug": "single-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "1.42L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/909.json"
+    },
+    {
+     "id": 910,
+     "variantName": "Dual Channel ABS",
+     "variantSlug": "dual-channel-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "1.51L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/910.json"
+    },
+    {
+     "id": 911,
+     "variantName": "Bluetooth",
+     "variantSlug": "bluetooth",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "199.5 cc",
+     "mileage": "",
+     "variantPrice": "1.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/911.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 552,
+   "modelName": "Pulsar NS400Z",
+   "modelSlug": "pulsar-ns400",
+   "exShowroomPrice": "1.81L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns400/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns400/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-ns400/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1884,
+     "colorName": "Ebony Black",
+     "hex": "111116"
+    },
+    {
+     "id": 1885,
+     "colorName": "Glossy Racing Red",
+     "hex": "ED0000"
+    },
+    {
+     "id": 1886,
+     "colorName": "Metallic Pearl White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 1887,
+     "colorName": "Pewter Grey",
+     "hex": "C0C0C0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 912,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "373 cc",
+     "mileage": "",
+     "variantPrice": "1.81L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/912.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 560,
+   "modelName": "Pulsar P150",
+   "modelSlug": "pulsar-p150",
+   "exShowroomPrice": "1.17L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-p150/01.png",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-p150/01.png",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/bajaj/pulsar-p150/02.png"
+   ],
+   "colors": [
+    {
+     "id": 1914,
+     "colorName": "Racing Red (Single Disc)",
+     "hex": "D0202E"
+    },
+    {
+     "id": 1915,
+     "colorName": "Caribbean Blue (Single Disc)",
+     "hex": "0050B7"
+    },
+    {
+     "id": 1916,
+     "colorName": "Ebony Black Red (Single Disc)",
+     "hex": "1F1F1F/A10102"
+    },
+    {
+     "id": 1917,
+     "colorName": "Ebony Black Blue (Single Disc)",
+     "hex": "202020/032C7E"
+    },
+    {
+     "id": 1918,
+     "colorName": "Ebony Black White (Single Disc)",
+     "hex": "202020/A8A8A8"
+    },
+    {
+     "id": 1919,
+     "colorName": "Racing Red (Twin Disc)",
+     "hex": "F8313B"
+    },
+    {
+     "id": 1920,
+     "colorName": "Caribbean Blue (Twin Disc)",
+     "hex": "0074DB"
+    },
+    {
+     "id": 1921,
+     "colorName": "Ebony Black Red (Twin Disc)",
+     "hex": "1E1E1E/DC0203"
+    },
+    {
+     "id": 1922,
+     "colorName": "Ebony Black Blue (Twin Disc)",
+     "hex": "1D1D1D/0045B8"
+    },
+    {
+     "id": 1923,
+     "colorName": "Ebony Black White ( Twin  seat)",
+     "hex": "1C1C1C/C8C8C8"
+    }
+   ],
+   "variants": [
+    {
+     "id": 913,
+     "variantName": "Single Disc - Single Seat",
+     "variantSlug": "single-disc-single-seat",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.68 cc",
+     "mileage": "",
+     "variantPrice": "1.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/913.json"
+    },
+    {
+     "id": 914,
+     "variantName": "Twin Disc - Split Seat",
+     "variantSlug": "twin-disc-split-seat",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "149.68 cc",
+     "mileage": "",
+     "variantPrice": "1.20L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/914.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

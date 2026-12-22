@@ -1,0 +1,1214 @@
+{
+ "id": 11,
+ "brandName": "Skoda",
+ "brandSlug": "skoda",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/skoda.png",
+ "modelCount": 10,
+ "models": [
+  {
+   "id": 100,
+   "modelName": "Kodiaq",
+   "modelSlug": "kodiaq",
+   "exShowroomPrice": "34.48L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/kodiaq/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/kodiaq/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/kodiaq/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 636,
+     "colorName": "Magic Black",
+     "hex": "000000"
+    },
+    {
+     "id": 637,
+     "colorName": "Quartz Grey",
+     "hex": "353B44"
+    },
+    {
+     "id": 638,
+     "colorName": "Lava Blue",
+     "hex": "0B4768"
+    },
+    {
+     "id": 639,
+     "colorName": "Moon White",
+     "hex": "FEFFFE"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1304,
+     "variantName": "Scout",
+     "variantSlug": "scout",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "16.25 kmpl",
+     "variantPrice": "33.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1304.json"
+    },
+    {
+     "id": 661,
+     "variantName": "Style 2.0 TDI 4x4 AT",
+     "variantSlug": "style-20-tdi-4x4-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "16.25 kmpl",
+     "variantPrice": "34.48L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/661.json"
+    },
+    {
+     "id": 662,
+     "variantName": "L&K 2.0 TDI 4x4 AT",
+     "variantSlug": "lk-20-tdi-4x4-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "16.25 kmpl",
+     "variantPrice": "35.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/662.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 302,
+   "modelName": "Kushaq",
+   "modelSlug": "kushaq",
+   "exShowroomPrice": "10.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/kushaq/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/kushaq/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/kushaq/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2332,
+     "colorName": "Torando Red ",
+     "hex": "aa131a"
+    },
+    {
+     "id": 2333,
+     "colorName": "Candy White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 2334,
+     "colorName": "Carbon Steel",
+     "hex": "5b5e63"
+    },
+    {
+     "id": 2335,
+     "colorName": "Honey Orange",
+     "hex": "d77628"
+    },
+    {
+     "id": 2336,
+     "colorName": "Brilliant Silver ",
+     "hex": "7d7f75"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1507,
+     "variantName": "Active 1.0 TSI MT",
+     "variantSlug": "active-10-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.88 kmpl",
+     "variantPrice": "10.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1507.json"
+    },
+    {
+     "id": 1508,
+     "variantName": "Ambition 1.0L TSI MT",
+     "variantSlug": "ambition-10l-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.88 kmpl",
+     "variantPrice": "12.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1508.json"
+    },
+    {
+     "id": 1509,
+     "variantName": "Ambition 1.0L TSI AT",
+     "variantSlug": "ambition-10l-tsi-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "15.78 kmpl",
+     "variantPrice": "14.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1509.json"
+    },
+    {
+     "id": 1510,
+     "variantName": "Style 1.0L TSI MT",
+     "variantSlug": "style-10l-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "17.88 kmpl",
+     "variantPrice": "14.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1510.json"
+    },
+    {
+     "id": 1511,
+     "variantName": "Style 1.0L TSI AT",
+     "variantSlug": "style-10l-tsi-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "15.78 kmpl",
+     "variantPrice": "16.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1511.json"
+    },
+    {
+     "id": 1512,
+     "variantName": "Style 1.5L TSI MT",
+     "variantSlug": "style-15l-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "16.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1512.json"
+    },
+    {
+     "id": 1513,
+     "variantName": "Style 1.0L TSI AT (6 Airbags)",
+     "variantSlug": "style-10l-tsi-at-6-airbags",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "15.78 kmpl",
+     "variantPrice": "16.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1513.json"
+    },
+    {
+     "id": 1514,
+     "variantName": "Style 1.5L TSI DSG",
+     "variantSlug": "style-15l-tsi-dsg",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "17.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1514.json"
+    },
+    {
+     "id": 1515,
+     "variantName": "Style 1.5L TSI DSG (6 Airbags)",
+     "variantSlug": "style-15l-tsi-dsg-6-airbags",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "kmpl",
+     "variantPrice": "18.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1515.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 99,
+   "modelName": "Octavia",
+   "modelSlug": "octavia",
+   "exShowroomPrice": "15.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/octavia/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/octavia/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/octavia/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 632,
+     "colorName": "Candy White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 633,
+     "colorName": "Brilliant Silver Metallic",
+     "hex": "C4C4C4"
+    },
+    {
+     "id": 634,
+     "colorName": "Magic Black Metallic",
+     "hex": "191d1e"
+    },
+    {
+     "id": 635,
+     "colorName": "Quartz Grey Metallic",
+     "hex": "34373A"
+    }
+   ],
+   "variants": [
+    {
+     "id": 663,
+     "variantName": "1.4 TSI Ambition",
+     "variantSlug": "14-tsi-ambition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "16.7 kmpl",
+     "variantPrice": "15.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/663.json"
+    },
+    {
+     "id": 664,
+     "variantName": "2.0 TDI CR Ambition",
+     "variantSlug": "20-tdi-cr-ambition",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "21 kmpl",
+     "variantPrice": "17.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/664.json"
+    },
+    {
+     "id": 665,
+     "variantName": "1.4 TSI Style",
+     "variantSlug": "14-tsi-style",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1395 cc",
+     "mileage": "16.7 kmpl",
+     "variantPrice": "18.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/665.json"
+    },
+    {
+     "id": 666,
+     "variantName": "1.8 TSI Style AT",
+     "variantSlug": "18-tsi-style-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "15.1 kmpl",
+     "variantPrice": "20.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/666.json"
+    },
+    {
+     "id": 667,
+     "variantName": "2.0 TDI CR Style",
+     "variantSlug": "20-tdi-cr-style",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "21 kmpl",
+     "variantPrice": "20.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/667.json"
+    },
+    {
+     "id": 668,
+     "variantName": "2.0 TDI CR Style AT",
+     "variantSlug": "20-tdi-cr-style-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "22.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/668.json"
+    },
+    {
+     "id": 669,
+     "variantName": "1.8 TSI L&K",
+     "variantSlug": "18-tsi-lk",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "15.1 kmpl",
+     "variantPrice": "23.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/669.json"
+    },
+    {
+     "id": 670,
+     "variantName": "2.0 TDI L&K",
+     "variantSlug": "20-tdi-lk",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "19.5 kmpl",
+     "variantPrice": "25.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/670.json"
+    },
+    {
+     "id": 671,
+     "variantName": "RS",
+     "variantSlug": "rs",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "14.5 kmpl",
+     "variantPrice": "26.80L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/671.json"
+    }
+   ],
+   "variantCount": 9,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 98,
+   "modelName": "Rapid",
+   "modelSlug": "rapid",
+   "exShowroomPrice": "8.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/rapid/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/rapid/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/rapid/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 623,
+     "colorName": "Brilliant Silver",
+     "hex": "C4C4C4"
+    },
+    {
+     "id": 624,
+     "colorName": "Candy White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 625,
+     "colorName": "Cappuccino Beige",
+     "hex": "A3A08F"
+    },
+    {
+     "id": 626,
+     "colorName": "Carbon Steel",
+     "hex": "6C6C6C"
+    },
+    {
+     "id": 627,
+     "colorName": "Silk Blue",
+     "hex": "002A49"
+    },
+    {
+     "id": 628,
+     "colorName": "Flash Red",
+     "hex": "DF1D2E"
+    },
+    {
+     "id": 629,
+     "colorName": "Lapiz Blue",
+     "hex": "1f2c8a"
+    },
+    {
+     "id": 630,
+     "colorName": "Candy White/Magic Black",
+     "hex": "FFFFFF/000000"
+    },
+    {
+     "id": 631,
+     "colorName": "Lapiz Blue/Magic Black",
+     "hex": "1f2c8a/000000"
+    }
+   ],
+   "variants": [
+    {
+     "id": 672,
+     "variantName": "Active 1.6 MPI",
+     "variantSlug": "active-16-mpi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "15.41 kmpl",
+     "variantPrice": "8.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/672.json"
+    },
+    {
+     "id": 673,
+     "variantName": "Active 1.5 TDI",
+     "variantSlug": "active-15-tdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.13 kmpl",
+     "variantPrice": "9.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/673.json"
+    },
+    {
+     "id": 674,
+     "variantName": "ONYX 1.6 MPI LE",
+     "variantSlug": "onyx-16-mpi-le",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "15.41 kmpl",
+     "variantPrice": "9.75L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/674.json"
+    },
+    {
+     "id": 675,
+     "variantName": "Ambition 1.6 MPI",
+     "variantSlug": "ambition-16-mpi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "15.41 kmpl",
+     "variantPrice": "9.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/675.json"
+    },
+    {
+     "id": 676,
+     "variantName": "Style 1.6 MPI",
+     "variantSlug": "style-16-mpi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "15.41 kmpl",
+     "variantPrice": "10.89L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/676.json"
+    },
+    {
+     "id": 677,
+     "variantName": "Ambition 1.6 MPI AT",
+     "variantSlug": "ambition-16-mpi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "14.84 kmpl",
+     "variantPrice": "10.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/677.json"
+    },
+    {
+     "id": 678,
+     "variantName": "ONYX 1.6 MPI AT LE",
+     "variantSlug": "onyx-16-mpi-at-le",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "14.84 kmpl",
+     "variantPrice": "10.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/678.json"
+    },
+    {
+     "id": 679,
+     "variantName": "Edition 1.6 MPI",
+     "variantSlug": "edition-16-mpi",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "15.41 kmpl",
+     "variantPrice": "11.15L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/679.json"
+    },
+    {
+     "id": 680,
+     "variantName": "Monte Carlo 1.6 MPI MT",
+     "variantSlug": "monte-carlo-16-mpi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "15.41 kmpl",
+     "variantPrice": "11.16L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/680.json"
+    },
+    {
+     "id": 681,
+     "variantName": "Ambition 1.5 TDI",
+     "variantSlug": "ambition-15-tdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.13 kmpl",
+     "variantPrice": "11.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/681.json"
+    },
+    {
+     "id": 682,
+     "variantName": "ONYX 1.5 TDI LE",
+     "variantSlug": "onyx-15-tdi-le",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.13 kmpl",
+     "variantPrice": "11.58L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/682.json"
+    },
+    {
+     "id": 683,
+     "variantName": "Style 1.6 MPI AT",
+     "variantSlug": "style-16-mpi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "14.84 kmpl",
+     "variantPrice": "12.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/683.json"
+    },
+    {
+     "id": 684,
+     "variantName": "Edition 1.6 MPI AT",
+     "variantSlug": "edition-16-mpi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "14.84 kmpl",
+     "variantPrice": "12.35L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/684.json"
+    },
+    {
+     "id": 685,
+     "variantName": "Monte Carlo 1.6 MPI AT",
+     "variantSlug": "monte-carlo-16-mpi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1598 cc",
+     "mileage": "14.84 kmpl",
+     "variantPrice": "12.36L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/685.json"
+    },
+    {
+     "id": 686,
+     "variantName": "Ambition 1.5 TDI AT",
+     "variantSlug": "ambition-15-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.72 kmpl",
+     "variantPrice": "12.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/686.json"
+    },
+    {
+     "id": 687,
+     "variantName": "ONYX 1.5 TDI AT LE",
+     "variantSlug": "onyx-15-tdi-at-le",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.72 kmpl",
+     "variantPrice": "12.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/687.json"
+    },
+    {
+     "id": 688,
+     "variantName": "Style 1.5 TDI",
+     "variantSlug": "style-15-tdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.13 kmpl",
+     "variantPrice": "12.73L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/688.json"
+    },
+    {
+     "id": 689,
+     "variantName": "Edition 1.5 TDI",
+     "variantSlug": "edition-15-tdi",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.13 kmpl",
+     "variantPrice": "12.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/689.json"
+    },
+    {
+     "id": 690,
+     "variantName": "Monte Carlo 1.5 TDI MT",
+     "variantSlug": "monte-carlo-15-tdi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.13 kmpl",
+     "variantPrice": "13.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/690.json"
+    },
+    {
+     "id": 691,
+     "variantName": "Style 1.5 TDI AT",
+     "variantSlug": "style-15-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.72 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/691.json"
+    },
+    {
+     "id": 692,
+     "variantName": "Edition 1.5 TDI AT",
+     "variantSlug": "edition-15-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.72 kmpl",
+     "variantPrice": "14.25L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/692.json"
+    },
+    {
+     "id": 693,
+     "variantName": "Monte Carlo 1.5 TDI AT",
+     "variantSlug": "monte-carlo-15-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1498 cc",
+     "mileage": "21.72 kmpl",
+     "variantPrice": "14.26L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/693.json"
+    }
+   ],
+   "variantCount": 22,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 265,
+   "modelName": "Skoda Karoq",
+   "modelSlug": "skoda-karoq",
+   "exShowroomPrice": "24.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-karoq/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-karoq/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-karoq/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2097,
+     "colorName": "Candy White",
+     "hex": "f2f2f2"
+    },
+    {
+     "id": 2098,
+     "colorName": "Magnetic Brown",
+     "hex": "191511"
+    },
+    {
+     "id": 2099,
+     "colorName": "Lava Blue",
+     "hex": "1f495b"
+    },
+    {
+     "id": 2100,
+     "colorName": "Quartz Grey",
+     "hex": "4a4d56"
+    },
+    {
+     "id": 2101,
+     "colorName": "Brilliant Silver",
+     "hex": "a0a3a8"
+    },
+    {
+     "id": 2102,
+     "colorName": "Magic Black",
+     "hex": "0e0e0e"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1350,
+     "variantName": "Karoq 1.5 TSI",
+     "variantSlug": "karoq-15-tsi",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1498 cc",
+     "mileage": "14.49 kmpl",
+     "variantPrice": "24.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1350.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 267,
+   "modelName": "Skoda Octavia",
+   "modelSlug": "skoda-octavia",
+   "exShowroomPrice": "35.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-octavia/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-octavia/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-octavia/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2110,
+     "colorName": "Candy White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 2111,
+     "colorName": "Magic Black",
+     "hex": "191d1e"
+    },
+    {
+     "id": 2112,
+     "colorName": "Quartz Grey",
+     "hex": "34373A"
+    },
+    {
+     "id": 2113,
+     "colorName": "Corrida Red ",
+     "hex": "aa131a"
+    },
+    {
+     "id": 2114,
+     "colorName": "Race Blue",
+     "hex": "0057a7"
+    },
+    {
+     "id": 2115,
+     "colorName": "Maple Brown",
+     "hex": "382e2d"
+    },
+    {
+     "id": 2116,
+     "colorName": "Rallye Green",
+     "hex": "2b873c"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1351,
+     "variantName": "Octavia RS 245",
+     "variantSlug": "octavia-rs-245",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "12.6 kmpl",
+     "variantPrice": "35.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1351.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 264,
+   "modelName": "Skoda Rapid TSI",
+   "modelSlug": "skoda-rapid-tsi",
+   "exShowroomPrice": "7.49L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-rapid-tsi/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-rapid-tsi/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-rapid-tsi/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2091,
+     "colorName": "Flash Red",
+     "hex": "87151c"
+    },
+    {
+     "id": 2092,
+     "colorName": "Candy White",
+     "hex": "f2f2f2"
+    },
+    {
+     "id": 2093,
+     "colorName": "Lapiz Blue",
+     "hex": "224a9c"
+    },
+    {
+     "id": 2094,
+     "colorName": "Brilliant Silver",
+     "hex": "a0a3a8"
+    },
+    {
+     "id": 2095,
+     "colorName": "Carbon Steel",
+     "hex": "5b5e63"
+    },
+    {
+     "id": 2096,
+     "colorName": "Toffee Brown",
+     "hex": "1a0d0d"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1352,
+     "variantName": "Rapid TSI Rider",
+     "variantSlug": "rapid-tsi-rider",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "7.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1352.json"
+    },
+    {
+     "id": 1353,
+     "variantName": "Rapid TSI Ambition",
+     "variantSlug": "rapid-tsi-ambition",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "9.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1353.json"
+    },
+    {
+     "id": 1354,
+     "variantName": "Rapid TSI Onyx",
+     "variantSlug": "rapid-tsi-onyx",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "10.19L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1354.json"
+    },
+    {
+     "id": 1355,
+     "variantName": "Rapid TSI Style",
+     "variantSlug": "rapid-tsi-style",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "11.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1355.json"
+    },
+    {
+     "id": 1356,
+     "variantName": "Rapid TSI Monte Carlo",
+     "variantSlug": "rapid-tsi-monte-carlo",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.97 kmpl",
+     "variantPrice": "11.79L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1356.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 266,
+   "modelName": "Skoda Superb",
+   "modelSlug": "skoda-superb",
+   "exShowroomPrice": "29.99L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-superb/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-superb/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/skoda-superb/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2103,
+     "colorName": " Business Grey",
+     "hex": "424242"
+    },
+    {
+     "id": 2104,
+     "colorName": "Moon White",
+     "hex": "f0f0f0"
+    },
+    {
+     "id": 2105,
+     "colorName": "Magnetic Brown",
+     "hex": "191511"
+    },
+    {
+     "id": 2106,
+     "colorName": "Magic Black",
+     "hex": "0e0e0e"
+    },
+    {
+     "id": 2107,
+     "colorName": "Lava Blue",
+     "hex": "1f495b"
+    },
+    {
+     "id": 2108,
+     "colorName": "Steel Grey",
+     "hex": "61625d"
+    },
+    {
+     "id": 2109,
+     "colorName": "Race Blue",
+     "hex": "295186"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1357,
+     "variantName": "Superb Sportline AT",
+     "variantSlug": "superb-sportline-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "15.1 kmpl",
+     "variantPrice": "29.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1357.json"
+    },
+    {
+     "id": 1358,
+     "variantName": "Superb L&K AT",
+     "variantSlug": "superb-lk-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1984 cc",
+     "mileage": "15.1 kmpl",
+     "variantPrice": "32.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1358.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 301,
+   "modelName": "Slavia",
+   "modelSlug": "slavia",
+   "exShowroomPrice": "10.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/slavia/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/slavia/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/slavia/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2327,
+     "colorName": "Torando Red ",
+     "hex": "aa131a"
+    },
+    {
+     "id": 2328,
+     "colorName": "Candy White",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 2329,
+     "colorName": "Brilliant Silver ",
+     "hex": "7d7f75"
+    },
+    {
+     "id": 2330,
+     "colorName": "Carbon Steel",
+     "hex": "5b5e63"
+    },
+    {
+     "id": 2331,
+     "colorName": "Crystal Blue",
+     "hex": "36709F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1501,
+     "variantName": "Active 1.0L TSI MT",
+     "variantSlug": "active-10l-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.47 kmpl",
+     "variantPrice": "10.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1501.json"
+    },
+    {
+     "id": 1502,
+     "variantName": "Ambition 1.0L TSI MT",
+     "variantSlug": "ambition-10l-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.47 kmpl",
+     "variantPrice": "12.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1502.json"
+    },
+    {
+     "id": 1503,
+     "variantName": "Ambition 1.0L TSI AT",
+     "variantSlug": "ambition-10l-tsi-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.07 kmpl",
+     "variantPrice": "13.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1503.json"
+    },
+    {
+     "id": 1504,
+     "variantName": "Style (Non-Sunroof)",
+     "variantSlug": "style-non-sunroof",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.47 kmpl",
+     "variantPrice": "13.59L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1504.json"
+    },
+    {
+     "id": 1505,
+     "variantName": "Style 1.0L TSI MT",
+     "variantSlug": "style-10l-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "19.47 kmpl",
+     "variantPrice": "13.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1505.json"
+    },
+    {
+     "id": 1506,
+     "variantName": "Style 1.0L TSI AT",
+     "variantSlug": "style-10l-tsi-at",
+     "transmissionType": "Automatic (Torque Converter)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "999 cc",
+     "mileage": "18.07 kmpl",
+     "variantPrice": "15.39L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1506.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 101,
+   "modelName": "Superb",
+   "modelSlug": "superb",
+   "exShowroomPrice": "25.98L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/superb/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/superb/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/skoda/superb/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 640,
+     "colorName": "Candy White",
+     "hex": "e6e7e8"
+    },
+    {
+     "id": 641,
+     "colorName": "Magnetic Brown Metallic",
+     "hex": "47362f"
+    },
+    {
+     "id": 642,
+     "colorName": "Business Grey Metallic",
+     "hex": "4E585A"
+    },
+    {
+     "id": 643,
+     "colorName": "Black Magic Pearl Effect",
+     "hex": "131812"
+    },
+    {
+     "id": 644,
+     "colorName": "Velvet Red Metallic",
+     "hex": "710715"
+    },
+    {
+     "id": 645,
+     "colorName": "Steel Grey",
+     "hex": "6C706F"
+    },
+    {
+     "id": 646,
+     "colorName": "Moon White Metallic",
+     "hex": "E8E7ED"
+    }
+   ],
+   "variants": [
+    {
+     "id": 694,
+     "variantName": "Style TSI MT",
+     "variantSlug": "style-tsi-mt",
+     "transmissionType": "Manual",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "14.12 kmpl",
+     "variantPrice": "25.98L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/694.json"
+    },
+    {
+     "id": 695,
+     "variantName": "Style TSI AT",
+     "variantSlug": "style-tsi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "14.67 kmpl",
+     "variantPrice": "27.78L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/695.json"
+    },
+    {
+     "id": 696,
+     "variantName": "Sportline TSI AT",
+     "variantSlug": "sportline-tsi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "14.81 kmpl",
+     "variantPrice": "28.99L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/696.json"
+    },
+    {
+     "id": 697,
+     "variantName": "Style TDI AT",
+     "variantSlug": "style-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "18.19 kmpl",
+     "variantPrice": "30.27L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/697.json"
+    },
+    {
+     "id": 698,
+     "variantName": "L&K TSI AT",
+     "variantSlug": "lk-tsi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1798 cc",
+     "mileage": "14.67 kmpl",
+     "variantPrice": "30.97L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/698.json"
+    },
+    {
+     "id": 699,
+     "variantName": "Sportline TDI AT",
+     "variantSlug": "sportline-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "18.66 kmpl",
+     "variantPrice": "31.49L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/699.json"
+    },
+    {
+     "id": 700,
+     "variantName": "L&K TDI AT",
+     "variantSlug": "lk-tdi-at",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1968 cc",
+     "mileage": "18.19 kmpl",
+     "variantPrice": "33.47L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/700.json"
+    }
+   ],
+   "variantCount": 7,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

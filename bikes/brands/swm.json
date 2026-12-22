@@ -1,0 +1,44 @@
+{
+ "id": 29,
+ "brandName": "SWM",
+ "brandSlug": "swm",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/swm.jpg",
+ "modelCount": 1,
+ "models": [
+  {
+   "id": 203,
+   "modelName": "SWM Superdual T",
+   "modelSlug": "swm-superdual-t",
+   "exShowroomPrice": "6.50L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/swm/swm-superdual-t/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/swm/swm-superdual-t/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/swm/swm-superdual-t/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 839,
+     "colorName": "Grey",
+     "hex": "D7D7D7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 266,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "600 cc",
+     "mileage": "",
+     "variantPrice": "6.50L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/266.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

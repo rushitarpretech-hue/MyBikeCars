@@ -1,0 +1,732 @@
+{
+ "id": 34,
+ "brandName": "Maserati",
+ "brandSlug": "maserati",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/maserati.png",
+ "modelCount": 7,
+ "models": [
+  {
+   "id": 224,
+   "modelName": "Ghibli",
+   "modelSlug": "ghibli",
+   "exShowroomPrice": "1.20Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/ghibli/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/ghibli/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1732,
+     "colorName": "Bianco",
+     "hex": "F7F3E1"
+    },
+    {
+     "id": 1733,
+     "colorName": "Bianco Alpi",
+     "hex": "EFE6D9"
+    },
+    {
+     "id": 1734,
+     "colorName": "Blu Emozione",
+     "hex": "253262"
+    },
+    {
+     "id": 1735,
+     "colorName": "Blu Passione",
+     "hex": "020D2E"
+    },
+    {
+     "id": 1736,
+     "colorName": "Bronzo Siena",
+     "hex": "5F5147"
+    },
+    {
+     "id": 1737,
+     "colorName": "Champagne",
+     "hex": "AD9F89"
+    },
+    {
+     "id": 1738,
+     "colorName": "Grigio Metalic",
+     "hex": "666669"
+    },
+    {
+     "id": 1739,
+     "colorName": "Grigio Maratea",
+     "hex": "28282E"
+    },
+    {
+     "id": 1740,
+     "colorName": "Grigio Metallo Metalic",
+     "hex": "8B908F"
+    },
+    {
+     "id": 1741,
+     "colorName": "Nero",
+     "hex": "000000"
+    },
+    {
+     "id": 1742,
+     "colorName": "Nero Ribelle",
+     "hex": "000008"
+    },
+    {
+     "id": 1743,
+     "colorName": "Rosso Energia",
+     "hex": "95242F"
+    },
+    {
+     "id": 1744,
+     "colorName": "Rosso Folgore",
+     "hex": "310423"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2723,
+     "variantName": "GT Hybrid",
+     "variantSlug": "gt-hybrid",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1998 cc",
+     "mileage": "11.4 kmpl",
+     "variantPrice": "1.20Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2723.json"
+    },
+    {
+     "id": 1138,
+     "variantName": "Diesel",
+     "variantSlug": "diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "16.9 kmpl",
+     "variantPrice": "1.38Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1138.json"
+    },
+    {
+     "id": 1139,
+     "variantName": "GranSport",
+     "variantSlug": "gransport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "16.9 kmpl",
+     "variantPrice": "1.43Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1139.json"
+    },
+    {
+     "id": 1140,
+     "variantName": "GranLusso",
+     "variantSlug": "granlusso",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "16.9 kmpl",
+     "variantPrice": "1.47Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1140.json"
+    },
+    {
+     "id": 2724,
+     "variantName": "Modena S",
+     "variantSlug": "modena-s",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2979 cc",
+     "mileage": "9.3 kmpl",
+     "variantPrice": "1.55Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2724.json"
+    },
+    {
+     "id": 2725,
+     "variantName": "Trofeo",
+     "variantSlug": "trofeo",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "3799 cc",
+     "mileage": "8 kmpl",
+     "variantPrice": "1.99Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2725.json"
+    }
+   ],
+   "variantCount": 6,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 225,
+   "modelName": "GranCabrio",
+   "modelSlug": "grancabrio",
+   "exShowroomPrice": "2.68Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/grancabrio/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/grancabrio/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/grancabrio/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1745,
+     "colorName": "Bianco Eldorado",
+     "hex": "B7B5AB"
+    },
+    {
+     "id": 1746,
+     "colorName": "Nero",
+     "hex": "0B0B0B"
+    },
+    {
+     "id": 1747,
+     "colorName": "Grigio Touring",
+     "hex": "8E8F93"
+    },
+    {
+     "id": 1748,
+     "colorName": "Grigio Alfieri",
+     "hex": "3F3E43"
+    },
+    {
+     "id": 1749,
+     "colorName": "Grigio Granito",
+     "hex": "1F1F1F"
+    },
+    {
+     "id": 1750,
+     "colorName": "Nero Carbonio",
+     "hex": "070707"
+    },
+    {
+     "id": 1751,
+     "colorName": "Blu Oceano",
+     "hex": "243441"
+    },
+    {
+     "id": 1752,
+     "colorName": "Blu Nettuno",
+     "hex": "04070E"
+    },
+    {
+     "id": 1753,
+     "colorName": "Blu Sofisticato",
+     "hex": "192744"
+    },
+    {
+     "id": 1754,
+     "colorName": "Rosso Trionfale",
+     "hex": "490506"
+    },
+    {
+     "id": 1755,
+     "colorName": "Bordeaux Pontevecchio",
+     "hex": "1F090B"
+    },
+    {
+     "id": 1756,
+     "colorName": "Bianco Fugi",
+     "hex": "AEAA9E"
+    },
+    {
+     "id": 1757,
+     "colorName": "Ble Mediterraneo",
+     "hex": "133169"
+    },
+    {
+     "id": 1758,
+     "colorName": "Giallo Granturismo",
+     "hex": "E8BD30"
+    },
+    {
+     "id": 1759,
+     "colorName": "Rosso Mondiale",
+     "hex": "751211"
+    },
+    {
+     "id": 1760,
+     "colorName": "Bianco Birdcage",
+     "hex": "C3C3CB"
+    },
+    {
+     "id": 1761,
+     "colorName": "Grigio Lava",
+     "hex": "818287"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1141,
+     "variantName": "4.7 V8",
+     "variantSlug": "47-v8",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4691 cc",
+     "mileage": "6.89 kmpl",
+     "variantPrice": "2.68Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1141.json"
+    },
+    {
+     "id": 2728,
+     "variantName": "4.7 V8 [2015-2020]",
+     "variantSlug": "47-v8-2015-2020",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "4691 cc",
+     "mileage": "6.89 kmpl",
+     "variantPrice": "2.68Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2728.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 223,
+   "modelName": "GranTurismo",
+   "modelSlug": "granturismo",
+   "exShowroomPrice": "2.72Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/granturismo/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/granturismo/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1725,
+     "colorName": "Bianco Eldorado",
+     "hex": "E7E0DA"
+    },
+    {
+     "id": 1726,
+     "colorName": "Nero",
+     "hex": "040406"
+    },
+    {
+     "id": 1727,
+     "colorName": "Grigio Alfieri",
+     "hex": "4F4E58"
+    },
+    {
+     "id": 1728,
+     "colorName": "Grigio Granito",
+     "hex": "3B3D43"
+    },
+    {
+     "id": 1729,
+     "colorName": "Nero Carbonio",
+     "hex": "201E22"
+    },
+    {
+     "id": 1730,
+     "colorName": "Blu Sofisticato",
+     "hex": "16346A"
+    },
+    {
+     "id": 1731,
+     "colorName": "Rosso Trionfale",
+     "hex": "83110E"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1142,
+     "variantName": "4.7 V8 MC",
+     "variantSlug": "47-v8-mc",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4691 cc",
+     "mileage": "",
+     "variantPrice": "2.25Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1142.json"
+    },
+    {
+     "id": 1143,
+     "variantName": "4.7 V8 Sport",
+     "variantSlug": "47-v8-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "4691 cc",
+     "mileage": "",
+     "variantPrice": "2.48Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1143.json"
+    },
+    {
+     "id": 2726,
+     "variantName": "Modena",
+     "variantSlug": "modena",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2992 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.72Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2726.json"
+    },
+    {
+     "id": 2727,
+     "variantName": "Trofeo",
+     "variantSlug": "trofeo",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "2992 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.90Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2727.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 445,
+   "modelName": "Grecale",
+   "modelSlug": "grecale",
+   "exShowroomPrice": "1.31Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/grecale/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/grecale/01.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3425,
+     "colorName": "Nero Tempesta",
+     "hex": "4E4E4E"
+    },
+    {
+     "id": 3426,
+     "colorName": "Bianco",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 3427,
+     "colorName": "Bianco Astro",
+     "hex": "DAD9D8"
+    },
+    {
+     "id": 3428,
+     "colorName": "Grigio Lava",
+     "hex": "8F8E8D"
+    },
+    {
+     "id": 3429,
+     "colorName": "Blu Intenso",
+     "hex": "4458A0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2720,
+     "variantName": "GT",
+     "variantSlug": "gt",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1995 cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2720.json"
+    },
+    {
+     "id": 2721,
+     "variantName": "Modena",
+     "variantSlug": "modena",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "1995 cc",
+     "mileage": "kmpl",
+     "variantPrice": "1.53Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2721.json"
+    },
+    {
+     "id": 2722,
+     "variantName": "Trofeo",
+     "variantSlug": "trofeo",
+     "transmissionType": "Automatic (TC)",
+     "fuelType": "",
+     "engineDisplacement": "3000 cc",
+     "mileage": "kmpl",
+     "variantPrice": "2.05Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2722.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 221,
+   "modelName": "Levante",
+   "modelSlug": "levante",
+   "exShowroomPrice": "1.45Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/levante/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/levante/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/levante/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1707,
+     "colorName": "Nero",
+     "hex": "0F0F0F"
+    },
+    {
+     "id": 1708,
+     "colorName": "Bianco",
+     "hex": "ECEDEF"
+    },
+    {
+     "id": 1709,
+     "colorName": "Nero Ribelle",
+     "hex": "1F1D1F"
+    },
+    {
+     "id": 1710,
+     "colorName": "Grigio Maratea",
+     "hex": "353533"
+    },
+    {
+     "id": 1711,
+     "colorName": "Grigio",
+     "hex": "6A6C6C"
+    },
+    {
+     "id": 1712,
+     "colorName": "Rame",
+     "hex": "31160B"
+    },
+    {
+     "id": 1713,
+     "colorName": "Blu Passione",
+     "hex": "0F1934"
+    },
+    {
+     "id": 1714,
+     "colorName": "Blu Emozione",
+     "hex": "111E52"
+    },
+    {
+     "id": 1715,
+     "colorName": "Bianco Alpi",
+     "hex": "F2F1EF"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1144,
+     "variantName": "Diesel",
+     "variantSlug": "diesel",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "1.50Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1144.json"
+    },
+    {
+     "id": 1145,
+     "variantName": "GranSport",
+     "variantSlug": "gransport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2979 cc",
+     "mileage": "",
+     "variantPrice": "1.53Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1145.json"
+    },
+    {
+     "id": 1146,
+     "variantName": "GranLusso",
+     "variantSlug": "granlusso",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2979 cc",
+     "mileage": "",
+     "variantPrice": "1.58Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1146.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 328,
+   "modelName": "MC20",
+   "modelSlug": "mc20",
+   "exShowroomPrice": "3.65Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/mc20/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/mc20/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 2547,
+     "colorName": "Nero Enigma",
+     "hex": "1a1a1a"
+    },
+    {
+     "id": 2548,
+     "colorName": "Rosso Vincente",
+     "hex": "f10008"
+    },
+    {
+     "id": 2549,
+     "colorName": "Grigio Mistero",
+     "hex": "bfbfbf"
+    },
+    {
+     "id": 2550,
+     "colorName": "Giallo Genio",
+     "hex": "fed63e"
+    },
+    {
+     "id": 2551,
+     "colorName": "Bianco Audace",
+     "hex": "ffffff"
+    },
+    {
+     "id": 2552,
+     "colorName": "Blu Infinito",
+     "hex": "0000f1"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1661,
+     "variantName": "Coupe",
+     "variantSlug": "coupe",
+     "transmissionType": "Automatic (Dual Clutch)",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3000 cc",
+     "mileage": "8.62 kmpl",
+     "variantPrice": "3.65Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1661.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 222,
+   "modelName": "Quattroporte",
+   "modelSlug": "quattroporte",
+   "exShowroomPrice": "1.80Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/quattroporte/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/quattroporte/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/maserati/quattroporte/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1716,
+     "colorName": "Nero",
+     "hex": "0B0B0B"
+    },
+    {
+     "id": 1717,
+     "colorName": "Bianco",
+     "hex": "E7E6E1"
+    },
+    {
+     "id": 1718,
+     "colorName": "Nero Ribelle",
+     "hex": "171915"
+    },
+    {
+     "id": 1719,
+     "colorName": "Grigio Maratea",
+     "hex": "312B2F"
+    },
+    {
+     "id": 1720,
+     "colorName": "Grigio",
+     "hex": "5A595A"
+    },
+    {
+     "id": 1721,
+     "colorName": "Blu Passione",
+     "hex": "00061F"
+    },
+    {
+     "id": 1722,
+     "colorName": "Rosso Folgore",
+     "hex": "380216"
+    },
+    {
+     "id": 1723,
+     "colorName": "Bianco Alpi",
+     "hex": "B3ADA5"
+    },
+    {
+     "id": 1724,
+     "colorName": "Blu Nobile",
+     "hex": "111828"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1147,
+     "variantName": "Base",
+     "variantSlug": "base",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "1.71Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1147.json"
+    },
+    {
+     "id": 1148,
+     "variantName": "Gran Lusso",
+     "variantSlug": "gran-lusso",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "1.78Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1148.json"
+    },
+    {
+     "id": 1149,
+     "variantName": "Gran Sport",
+     "variantSlug": "gran-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2987 cc",
+     "mileage": "",
+     "variantPrice": "1.83Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1149.json"
+    },
+    {
+     "id": 1150,
+     "variantName": "GTS Gran Sport",
+     "variantSlug": "gts-gran-sport",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3799 cc",
+     "mileage": "",
+     "variantPrice": "2.56Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1150.json"
+    },
+    {
+     "id": 1151,
+     "variantName": "GTS Gran Lusso",
+     "variantSlug": "gts-gran-lusso",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "3799 cc",
+     "mileage": "",
+     "variantPrice": "2.58Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1151.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

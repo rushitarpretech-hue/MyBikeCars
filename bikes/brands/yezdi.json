@@ -1,0 +1,268 @@
+{
+ "id": 48,
+ "brandName": "Yezdi",
+ "brandSlug": "yezdi",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/yezdi.jpg",
+ "modelCount": 3,
+ "models": [
+  {
+   "id": 479,
+   "modelName": "Yezdi Adventure",
+   "modelSlug": "yezdi-adventure",
+   "exShowroomPrice": "2.12L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-adventure/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-adventure/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-adventure/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1577,
+     "colorName": "Slick Silver",
+     "hex": "DCDCDC"
+    },
+    {
+     "id": 1578,
+     "colorName": "Mambo Black",
+     "hex": "474749"
+    },
+    {
+     "id": 1579,
+     "colorName": "Ranger Camo",
+     "hex": "DDD2A7"
+    }
+   ],
+   "variants": [
+    {
+     "id": 804,
+     "variantName": "Slick Silver",
+     "variantSlug": "slick-silver",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.12L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/804.json"
+    },
+    {
+     "id": 805,
+     "variantName": "Mambo Black",
+     "variantSlug": "mambo-black",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.14L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/805.json"
+    },
+    {
+     "id": 806,
+     "variantName": "Ranger Camo",
+     "variantSlug": "ranger-camo",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/806.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 477,
+   "modelName": "Yezdi Roadster",
+   "modelSlug": "yezdi-roadster",
+   "exShowroomPrice": "2.00L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-roadster/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-roadster/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-roadster/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1566,
+     "colorName": "Smoke Grey",
+     "hex": "656565"
+    },
+    {
+     "id": 1567,
+     "colorName": "Steel Blue",
+     "hex": "354252"
+    },
+    {
+     "id": 1568,
+     "colorName": "Hunter Green",
+     "hex": "2B3226"
+    },
+    {
+     "id": 1569,
+     "colorName": "Chrome Gallant Grey",
+     "hex": "2F2F2F"
+    },
+    {
+     "id": 1570,
+     "colorName": "Chrome Sin Silver",
+     "hex": "F5F5F5"
+    }
+   ],
+   "variants": [
+    {
+     "id": 807,
+     "variantName": "Dark Smoke Grey",
+     "variantSlug": "dark-smoke-grey",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.00L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/807.json"
+    },
+    {
+     "id": 808,
+     "variantName": "Dark Hunter Green",
+     "variantSlug": "dark-hunter-green",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/808.json"
+    },
+    {
+     "id": 809,
+     "variantName": "Dark Steel Blue",
+     "variantSlug": "dark-steel-blue",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/809.json"
+    },
+    {
+     "id": 810,
+     "variantName": "Chrome Sin Silver",
+     "variantSlug": "chrome-sin-silver",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/810.json"
+    },
+    {
+     "id": 811,
+     "variantName": "Chrome Gallant Grey",
+     "variantSlug": "chrome-gallant-grey",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/811.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 478,
+   "modelName": "Yezdi Scrambler",
+   "modelSlug": "yezdi-scrambler",
+   "exShowroomPrice": "2.07L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-scrambler/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-scrambler/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/yezdi/yezdi-scrambler/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1571,
+     "colorName": "Fire Orange",
+     "hex": "DF9E5A"
+    },
+    {
+     "id": 1572,
+     "colorName": "Yelling Yellow",
+     "hex": "FFC75E"
+    },
+    {
+     "id": 1573,
+     "colorName": "Outlaw Olive",
+     "hex": "B9AE73"
+    },
+    {
+     "id": 1574,
+     "colorName": "Rebel Red",
+     "hex": "CB5057/C6C6C6"
+    },
+    {
+     "id": 1575,
+     "colorName": "Midnight Blue",
+     "hex": "40424D/AEAEAE"
+    },
+    {
+     "id": 1576,
+     "colorName": "Mean Green",
+     "hex": "3F4C49/CBCBCB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 812,
+     "variantName": "Fire Orange",
+     "variantSlug": "fire-orange",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/812.json"
+    },
+    {
+     "id": 813,
+     "variantName": "Yelling Yellow",
+     "variantSlug": "yelling-yellow",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/813.json"
+    },
+    {
+     "id": 814,
+     "variantName": "Outlaw Olive",
+     "variantSlug": "outlaw-olive",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.09L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/814.json"
+    },
+    {
+     "id": 815,
+     "variantName": "Rebel Red - Mean Green - Midnight Blue",
+     "variantSlug": "rebel-red-mean-green-midnight-blue",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "334 cc",
+     "mileage": "",
+     "variantPrice": "2.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/815.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

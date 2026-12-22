@@ -1,0 +1,764 @@
+{
+ "id": 22,
+ "brandName": "Volvo",
+ "brandSlug": "volvo",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/logos/volvo.png",
+ "modelCount": 11,
+ "models": [
+  {
+   "id": 418,
+   "modelName": "C40 Recharge",
+   "modelSlug": "c40-recharge",
+   "exShowroomPrice": "62.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/c40-recharge/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/c40-recharge/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/c40-recharge/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3195,
+     "colorName": "Crystal White",
+     "hex": "F1F9F7"
+    },
+    {
+     "id": 3196,
+     "colorName": "Onyx Black",
+     "hex": "0D0D0C"
+    },
+    {
+     "id": 3197,
+     "colorName": "Fjord Blue",
+     "hex": "305073"
+    },
+    {
+     "id": 3198,
+     "colorName": "Sage Green",
+     "hex": "718078"
+    },
+    {
+     "id": 3199,
+     "colorName": "Fusion Red",
+     "hex": "541011"
+    },
+    {
+     "id": 3200,
+     "colorName": "Cloud Blue",
+     "hex": "9eabb6"
+    },
+    {
+     "id": 3201,
+     "colorName": "Vapour Grey",
+     "hex": "c1c2c6"
+    },
+    {
+     "id": 3202,
+     "colorName": "Silver Dawn",
+     "hex": "c4c4c4"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2250,
+     "variantName": "E80",
+     "variantSlug": "e80",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "62.95L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2250.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 439,
+   "modelName": "EX40",
+   "modelSlug": "ex40",
+   "exShowroomPrice": "56.10L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/ex40/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/ex40/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/ex40/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 3371,
+     "colorName": "Crystal White",
+     "hex": "F1F9F7"
+    },
+    {
+     "id": 3372,
+     "colorName": "Fjord Blue",
+     "hex": "305073"
+    },
+    {
+     "id": 3373,
+     "colorName": "Onyx Black",
+     "hex": "0D0D0C"
+    },
+    {
+     "id": 3374,
+     "colorName": "Sage Green",
+     "hex": "718078"
+    },
+    {
+     "id": 3375,
+     "colorName": "Cloud Blue",
+     "hex": "9eb0be"
+    },
+    {
+     "id": 3376,
+     "colorName": "Sand Dune",
+     "hex": "7C7877"
+    }
+   ],
+   "variants": [
+    {
+     "id": 2504,
+     "variantName": "Plus",
+     "variantSlug": "plus",
+     "transmissionType": "Automatic",
+     "fuelType": "",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "56.10L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/2504.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 181,
+   "modelName": "S60",
+   "modelSlug": "s60",
+   "exShowroomPrice": "38.52L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/s60/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/s60/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/s60/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1261,
+     "colorName": "Bright Silver Metallic",
+     "hex": "cbcbcb"
+    },
+    {
+     "id": 1262,
+     "colorName": "Power Blue Metallic",
+     "hex": "1f4767"
+    },
+    {
+     "id": 1263,
+     "colorName": "Passion Red Solid",
+     "hex": "dd1017"
+    },
+    {
+     "id": 1264,
+     "colorName": "Inscription Crystal White Pearl",
+     "hex": "d8d9d3"
+    },
+    {
+     "id": 1265,
+     "colorName": "Rebel Blue",
+     "hex": "025A7E"
+    },
+    {
+     "id": 1266,
+     "colorName": "Onyx Black metallic",
+     "hex": "060606"
+    },
+    {
+     "id": 1267,
+     "colorName": "Inscription Electric Silver Metallic",
+     "hex": "7E8186"
+    },
+    {
+     "id": 1268,
+     "colorName": "Osmium Grey",
+     "hex": "515459"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1022,
+     "variantName": "Momentum",
+     "variantSlug": "momentum",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "38.52L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1022.json"
+    },
+    {
+     "id": 1023,
+     "variantName": "Cross Country Inscription",
+     "variantSlug": "cross-country-inscription",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "2400 cc",
+     "mileage": "",
+     "variantPrice": "44.28L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1023.json"
+    },
+    {
+     "id": 1024,
+     "variantName": "Polestar",
+     "variantSlug": "polestar",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "56.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1024.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 180,
+   "modelName": "S90",
+   "modelSlug": "s90",
+   "exShowroomPrice": "68.25L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/s90/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/s90/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/s90/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1257,
+     "colorName": "Magic Blue Metallic",
+     "hex": "3A4058"
+    },
+    {
+     "id": 1258,
+     "colorName": "Crystal White Pearl ",
+     "hex": "F0F0F0"
+    },
+    {
+     "id": 1259,
+     "colorName": "Black Black metallic",
+     "hex": "060606"
+    },
+    {
+     "id": 1260,
+     "colorName": "Mussel Blue metallic",
+     "hex": "445969"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1025,
+     "variantName": "Momentum D4",
+     "variantSlug": "momentum-d4",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "51.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1025.json"
+    },
+    {
+     "id": 1026,
+     "variantName": "Inscription D4",
+     "variantSlug": "inscription-d4",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "58.87L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1026.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 182,
+   "modelName": "V40",
+   "modelSlug": "v40",
+   "exShowroomPrice": "31.93L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v40/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v40/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v40/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1269,
+     "colorName": "Ice White Solid",
+     "hex": "FDFDFD"
+    },
+    {
+     "id": 1270,
+     "colorName": "Bright Silver Metallic",
+     "hex": "DBDBDB"
+    },
+    {
+     "id": 1271,
+     "colorName": "Passion Red Solid",
+     "hex": "B01D23"
+    },
+    {
+     "id": 1272,
+     "colorName": "Osmium Grey Metallic",
+     "hex": "3E474E"
+    },
+    {
+     "id": 1273,
+     "colorName": "Crystal White Pearl",
+     "hex": "F8F8F8"
+    },
+    {
+     "id": 1274,
+     "colorName": "Onyx Black",
+     "hex": "050505"
+    },
+    {
+     "id": 1275,
+     "colorName": "Bursting Blue Metallic",
+     "hex": "304A65"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1027,
+     "variantName": "D3 R-Design",
+     "variantSlug": "d3-r-design",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "31.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1027.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 183,
+   "modelName": "V40 Cross Country",
+   "modelSlug": "v40-cross-country",
+   "exShowroomPrice": "32.83L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v40-cross-country/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v40-cross-country/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v40-cross-country/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1276,
+     "colorName": "Raw Copper",
+     "hex": "62402d"
+    },
+    {
+     "id": 1277,
+     "colorName": "Passion Red Solid",
+     "hex": "e21d26"
+    },
+    {
+     "id": 1278,
+     "colorName": "Crystal White Pearl",
+     "hex": "f4f8fb"
+    },
+    {
+     "id": 1279,
+     "colorName": "Osmium Grey",
+     "hex": "45545F"
+    },
+    {
+     "id": 1280,
+     "colorName": "Onyx Black",
+     "hex": "050505"
+    },
+    {
+     "id": 1281,
+     "colorName": "Denim Blue",
+     "hex": "34445D"
+    },
+    {
+     "id": 1282,
+     "colorName": "Rich Java",
+     "hex": "40271b"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1028,
+     "variantName": "D3 Inscription",
+     "variantSlug": "d3-inscription",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1984 cc",
+     "mileage": "",
+     "variantPrice": "32.83L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1028.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 184,
+   "modelName": "V90 Cross Country",
+   "modelSlug": "v90-cross-country",
+   "exShowroomPrice": "65.32L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v90-cross-country/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v90-cross-country/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/v90-cross-country/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1283,
+     "colorName": "Crystal White metallic",
+     "hex": "d6d7d1"
+    },
+    {
+     "id": 1284,
+     "colorName": "Bright Silver metallic",
+     "hex": "e5e5e5"
+    },
+    {
+     "id": 1285,
+     "colorName": "Magic Blue metallic",
+     "hex": "13152B"
+    },
+    {
+     "id": 1286,
+     "colorName": "Osmium Grey Metallic",
+     "hex": "3E474E"
+    },
+    {
+     "id": 1287,
+     "colorName": "Onyx Black metallic",
+     "hex": "060606"
+    },
+    {
+     "id": 1288,
+     "colorName": "Havana Maple Brown metallic",
+     "hex": "2E1D0E"
+    },
+    {
+     "id": 1289,
+     "colorName": "Denim Blue metallic",
+     "hex": "2B3139"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1029,
+     "variantName": "D5 Inscription",
+     "variantSlug": "d5-inscription",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "65.32L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1029.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 178,
+   "modelName": "XC40",
+   "modelSlug": "xc40",
+   "exShowroomPrice": "39.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc40/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc40/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc40/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1250,
+     "colorName": "Crystal White Pearl ",
+     "hex": "F0F0F0"
+    },
+    {
+     "id": 1251,
+     "colorName": "Bursting Blue Metallic",
+     "hex": "0C4778"
+    },
+    {
+     "id": 1252,
+     "colorName": "Fusion Red Metallic",
+     "hex": "791619"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1030,
+     "variantName": "Momentum",
+     "variantSlug": "momentum",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "39.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1030.json"
+    },
+    {
+     "id": 1031,
+     "variantName": "D4 R-Design",
+     "variantSlug": "d4-r-design",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "42.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1031.json"
+    },
+    {
+     "id": 1032,
+     "variantName": "Inscription",
+     "variantSlug": "inscription",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "43.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1032.json"
+    }
+   ],
+   "variantCount": 3,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 345,
+   "modelName": "XC40 Recharge",
+   "modelSlug": "xc40-recharge",
+   "exShowroomPrice": "54.95L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc40-recharge/01.jpeg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc40-recharge/01.jpeg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc40-recharge/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 2640,
+     "colorName": "Crystal White",
+     "hex": "F1F9F7"
+    },
+    {
+     "id": 2641,
+     "colorName": "Fjord Blue",
+     "hex": "305073"
+    },
+    {
+     "id": 2642,
+     "colorName": "Onyx Black",
+     "hex": "0D0D0C"
+    },
+    {
+     "id": 2643,
+     "colorName": "Thunder Grey",
+     "hex": "3D474D"
+    },
+    {
+     "id": 2644,
+     "colorName": "Sage Green",
+     "hex": "718078"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1732,
+     "variantName": "P8 AWD",
+     "variantSlug": "p8-awd",
+     "transmissionType": "Automatic",
+     "fuelType": "Electric",
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "55.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1732.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 179,
+   "modelName": "XC60",
+   "modelSlug": "xc60",
+   "exShowroomPrice": "68.90L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc60/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc60/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc60/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1253,
+     "colorName": "Crystal White Pearl ",
+     "hex": "F0F0F0"
+    },
+    {
+     "id": 1254,
+     "colorName": "Black Max",
+     "hex": "211c19"
+    },
+    {
+     "id": 1255,
+     "colorName": "Havana Brown",
+     "hex": "2E1D0E"
+    },
+    {
+     "id": 1256,
+     "colorName": "Pine Grey",
+     "hex": "363442"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1281,
+     "variantName": "Momentum",
+     "variantSlug": "momentum",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "52.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1281.json"
+    },
+    {
+     "id": 1033,
+     "variantName": "Inscription",
+     "variantSlug": "inscription",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "59.90L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1033.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 177,
+   "modelName": "XC90",
+   "modelSlug": "xc90",
+   "exShowroomPrice": "1.01Cr onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc90/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc90/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/cars/models/volvo/xc90/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1246,
+     "colorName": "Magic Blue",
+     "hex": "363750"
+    },
+    {
+     "id": 1247,
+     "colorName": "Luminous Sand Metallic",
+     "hex": "928c81"
+    },
+    {
+     "id": 1248,
+     "colorName": "Crystal White Pearl",
+     "hex": "ffffff"
+    },
+    {
+     "id": 1249,
+     "colorName": "Onyx Black",
+     "hex": "231f20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 1034,
+     "variantName": "Momentum Luxury",
+     "variantSlug": "momentum-luxury",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "77.46L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1034.json"
+    },
+    {
+     "id": 1035,
+     "variantName": "R Design",
+     "variantSlug": "r-design",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "84.93L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1035.json"
+    },
+    {
+     "id": 1036,
+     "variantName": "Inscription Luxury",
+     "variantSlug": "inscription-luxury",
+     "transmissionType": "Automatic",
+     "fuelType": "Diesel",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "88.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1036.json"
+    },
+    {
+     "id": 1037,
+     "variantName": "T8 Inscription",
+     "variantSlug": "t8-inscription",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "96.67L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1037.json"
+    },
+    {
+     "id": 1038,
+     "variantName": "Excellence",
+     "variantSlug": "excellence",
+     "transmissionType": "Automatic",
+     "fuelType": "Petrol",
+     "engineDisplacement": "1969 cc",
+     "mileage": "",
+     "variantPrice": "1.31Cr onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/cars/variants/1038.json"
+    }
+   ],
+   "variantCount": 5,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/car-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

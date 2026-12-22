@@ -1,0 +1,256 @@
+{
+ "id": 53,
+ "brandName": "iVOOMi",
+ "brandSlug": "ivoomi",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/ivoomi.jpg",
+ "modelCount": 5,
+ "models": [
+  {
+   "id": 494,
+   "modelName": "iVOOMi City",
+   "modelSlug": "ivoomi-city",
+   "exShowroomPrice": "81.50K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-city/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-city/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-city/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1626,
+     "colorName": "Red",
+     "hex": "AB1325"
+    },
+    {
+     "id": 1627,
+     "colorName": "White",
+     "hex": "CFCBC5"
+    },
+    {
+     "id": 1628,
+     "colorName": "Grey",
+     "hex": "797673"
+    }
+   ],
+   "variants": [
+    {
+     "id": 833,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "81.50K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/833.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 495,
+   "modelName": "iVOOMi Eco",
+   "modelSlug": "ivoomi-eco",
+   "exShowroomPrice": "72.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-eco/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-eco/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-eco/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1629,
+     "colorName": "Red",
+     "hex": "CE030A"
+    },
+    {
+     "id": 1630,
+     "colorName": "Grey",
+     "hex": "6A6C77"
+    }
+   ],
+   "variants": [
+    {
+     "id": 834,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "72.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/834.json"
+    },
+    {
+     "id": 835,
+     "variantName": "Plus",
+     "variantSlug": "plus",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "82.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/835.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 493,
+   "modelName": "iVOOMi Jeet",
+   "modelSlug": "ivoomi-jeet",
+   "exShowroomPrice": "80.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-jeet/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-jeet/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-jeet/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1623,
+     "colorName": "Red",
+     "hex": "BB0829"
+    },
+    {
+     "id": 1624,
+     "colorName": "Blue",
+     "hex": "00408D"
+    },
+    {
+     "id": 1625,
+     "colorName": "Grey",
+     "hex": "898989"
+    }
+   ],
+   "variants": [
+    {
+     "id": 836,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "80.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/836.json"
+    },
+    {
+     "id": 837,
+     "variantName": "Pro",
+     "variantSlug": "pro",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "95.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/837.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 492,
+   "modelName": "iVOOMi Jeet X",
+   "modelSlug": "ivoomi-jeet-x",
+   "exShowroomPrice": "100.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-jeet-x/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-jeet-x/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-jeet-x/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1619,
+     "colorName": "Red",
+     "hex": "CA031C"
+    },
+    {
+     "id": 1620,
+     "colorName": "Blue",
+     "hex": "1564B4"
+    },
+    {
+     "id": 1621,
+     "colorName": "Grey",
+     "hex": "BFBDBB"
+    },
+    {
+     "id": 1622,
+     "colorName": "White",
+     "hex": "C7C7CB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 838,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "100.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/838.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 491,
+   "modelName": "iVOOMi S1",
+   "modelSlug": "ivoomi-s1",
+   "exShowroomPrice": "85.00K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-s1/01.gif",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-s1/01.gif",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/ivoomi/ivoomi-s1/02.gif"
+   ],
+   "colors": [
+    {
+     "id": 1616,
+     "colorName": "Red",
+     "hex": "A9021C"
+    },
+    {
+     "id": 1617,
+     "colorName": "White",
+     "hex": "CEC9C2"
+    },
+    {
+     "id": 1618,
+     "colorName": "Grey",
+     "hex": "878482"
+    }
+   ],
+   "variants": [
+    {
+     "id": 839,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "",
+     "mileage": "",
+     "variantPrice": "85.00K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/839.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

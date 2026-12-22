@@ -1,0 +1,560 @@
+{
+ "id": 32,
+ "brandName": "Vespa",
+ "brandSlug": "vespa",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/vespa.jpg",
+ "modelCount": 10,
+ "models": [
+  {
+   "id": 194,
+   "modelName": "Vespa Elegante 150",
+   "modelSlug": "vespa-elegante-150",
+   "exShowroomPrice": "1.06L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-elegante-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-elegante-150/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 815,
+     "colorName": "Beige Unico",
+     "hex": "EBD3B3"
+    },
+    {
+     "id": 816,
+     "colorName": "Pearl White",
+     "hex": "FEFDFB"
+    }
+   ],
+   "variants": [
+    {
+     "id": 340,
+     "variantName": "Connectivity",
+     "variantSlug": "connectivity",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "1.06L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/340.json"
+    },
+    {
+     "id": 341,
+     "variantName": "Connectivity - ABS",
+     "variantSlug": "connectivity-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "1.13L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/341.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 189,
+   "modelName": "Vespa LX 125",
+   "modelSlug": "vespa-lx-125",
+   "exShowroomPrice": "77.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-lx-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-lx-125/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 792,
+     "colorName": "Monte Bianco",
+     "hex": "FFFFFF"
+    },
+    {
+     "id": 793,
+     "colorName": "Rosso Dragon",
+     "hex": "D5001F"
+    },
+    {
+     "id": 794,
+     "colorName": "Giallo Lime",
+     "hex": "FCE361"
+    },
+    {
+     "id": 795,
+     "colorName": "Nero Black Matt",
+     "hex": "000001"
+    }
+   ],
+   "variants": [
+    {
+     "id": 342,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "45 kmpl",
+     "variantPrice": "77.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/342.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 188,
+   "modelName": "Vespa Notte",
+   "modelSlug": "vespa-notte",
+   "exShowroomPrice": "73.66K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-notte/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-notte/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 791,
+     "colorName": "Matte Black",
+     "hex": "1E212F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 343,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "73.66K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/343.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 195,
+   "modelName": "Vespa RED",
+   "modelSlug": "vespa-red",
+   "exShowroomPrice": "89.52K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-red/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-red/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 817,
+     "colorName": "Glossy Red",
+     "hex": "FF0074"
+    }
+   ],
+   "variants": [
+    {
+     "id": 344,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "89.52K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/344.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 190,
+   "modelName": "Vespa SXL 125",
+   "modelSlug": "vespa-sxl-125",
+   "exShowroomPrice": "93.18K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-sxl-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-sxl-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-sxl-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 796,
+     "colorName": "Orange",
+     "hex": "EF7D00"
+    },
+    {
+     "id": 797,
+     "colorName": "Matt Black",
+     "hex": "1D1D1B"
+    },
+    {
+     "id": 798,
+     "colorName": "Azzure Blue",
+     "hex": "4E55A1"
+    },
+    {
+     "id": 799,
+     "colorName": "White",
+     "hex": "F6F6F6"
+    }
+   ],
+   "variants": [
+    {
+     "id": 345,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "55 kmpl",
+     "variantPrice": "93.18K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/345.json"
+    },
+    {
+     "id": 346,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "55 kmpl",
+     "variantPrice": "95.67K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/346.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 192,
+   "modelName": "Vespa SXL 150",
+   "modelSlug": "vespa-sxl-150",
+   "exShowroomPrice": "99.59K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-sxl-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-sxl-150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-sxl-150/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 802,
+     "colorName": "Orange",
+     "hex": "EF7D00"
+    },
+    {
+     "id": 803,
+     "colorName": "Matt Black",
+     "hex": "1D1D1B"
+    },
+    {
+     "id": 804,
+     "colorName": "Matt Red",
+     "hex": "E30613"
+    },
+    {
+     "id": 805,
+     "colorName": "White",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 806,
+     "colorName": "Matt Yellow",
+     "hex": "CF9A00"
+    },
+    {
+     "id": 807,
+     "colorName": "Blue",
+     "hex": "38AEE0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 347,
+     "variantName": "Connectivity",
+     "variantSlug": "connectivity",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "99.59K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/347.json"
+    },
+    {
+     "id": 348,
+     "variantName": "Matt Red - Connectivity",
+     "variantSlug": "matt-red-connectivity",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "1.02L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/348.json"
+    },
+    {
+     "id": 349,
+     "variantName": "Connectivity - ABS",
+     "variantSlug": "connectivity-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "1.07L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/349.json"
+    },
+    {
+     "id": 350,
+     "variantName": "Matt Red Connectivity - ABS",
+     "variantSlug": "matt-red-connectivity-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "1.08L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/350.json"
+    }
+   ],
+   "variantCount": 4,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 348,
+   "modelName": "Vespa UC 125",
+   "modelSlug": "vespa-uc-125",
+   "exShowroomPrice": "73.82K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-uc-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-uc-125/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 1147,
+     "colorName": "Azurro Provenza",
+     "hex": "89B3C8"
+    },
+    {
+     "id": 1148,
+     "colorName": "Maze Grey",
+     "hex": "B2B3B7"
+    },
+    {
+     "id": 1149,
+     "colorName": "Glossy Yellow",
+     "hex": "B2862F"
+    },
+    {
+     "id": 1150,
+     "colorName": "Glossy Red",
+     "hex": "D10A20"
+    }
+   ],
+   "variants": [
+    {
+     "id": 604,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "73.82K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/604.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 187,
+   "modelName": "Vespa VXL 125",
+   "modelSlug": "vespa-vxl-125",
+   "exShowroomPrice": "88.42K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-vxl-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-vxl-125/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-vxl-125/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 786,
+     "colorName": "Yellow",
+     "hex": "FFD100"
+    },
+    {
+     "id": 787,
+     "colorName": "Red",
+     "hex": "E30613"
+    },
+    {
+     "id": 788,
+     "colorName": "Matt Black",
+     "hex": "1D1D1B"
+    },
+    {
+     "id": 789,
+     "colorName": "Maze Grey",
+     "hex": "72787A"
+    },
+    {
+     "id": 790,
+     "colorName": "White",
+     "hex": "F3F3F3"
+    }
+   ],
+   "variants": [
+    {
+     "id": 351,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "88.42K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/351.json"
+    },
+    {
+     "id": 352,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "92.37K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/352.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 193,
+   "modelName": "Vespa VXL 150",
+   "modelSlug": "vespa-vxl-150",
+   "exShowroomPrice": "95.56K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-vxl-150/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-vxl-150/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-vxl-150/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 808,
+     "colorName": "Yellow",
+     "hex": "FFD100"
+    },
+    {
+     "id": 809,
+     "colorName": "Red",
+     "hex": "E30613"
+    },
+    {
+     "id": 810,
+     "colorName": "Matt Black",
+     "hex": "1D1D1B"
+    },
+    {
+     "id": 811,
+     "colorName": "White",
+     "hex": "F2F2F2"
+    },
+    {
+     "id": 812,
+     "colorName": "Matt Yellow",
+     "hex": "CF9A00"
+    },
+    {
+     "id": 813,
+     "colorName": "Matt Red",
+     "hex": "7D1015"
+    },
+    {
+     "id": 814,
+     "colorName": "Blue",
+     "hex": "38AEE0"
+    }
+   ],
+   "variants": [
+    {
+     "id": 353,
+     "variantName": "Connectivity",
+     "variantSlug": "connectivity",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "95.56K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/353.json"
+    },
+    {
+     "id": 354,
+     "variantName": "Connectivity - ABS",
+     "variantSlug": "connectivity-abs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "150 cc",
+     "mileage": "",
+     "variantPrice": "1.03L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/354.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 191,
+   "modelName": "Vespa ZX 125",
+   "modelSlug": "vespa-zx-125",
+   "exShowroomPrice": "77.90K onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-zx-125/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/vespa/vespa-zx-125/01.jpg"
+   ],
+   "colors": [
+    {
+     "id": 800,
+     "colorName": "Red",
+     "hex": "C31D21"
+    },
+    {
+     "id": 801,
+     "colorName": "Yellow",
+     "hex": "DEBA42"
+    }
+   ],
+   "variants": [
+    {
+     "id": 355,
+     "variantName": "CBS",
+     "variantSlug": "cbs",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "125 cc",
+     "mileage": "",
+     "variantPrice": "77.90K onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/355.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}

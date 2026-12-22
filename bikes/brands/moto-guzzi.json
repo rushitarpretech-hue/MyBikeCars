@@ -1,0 +1,330 @@
+{
+ "id": 25,
+ "brandName": "Moto Guzzi",
+ "brandSlug": "moto-guzzi",
+ "brandImage": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/logos/moto-guzzi.jpg",
+ "modelCount": 8,
+ "models": [
+  {
+   "id": 215,
+   "modelName": "Moto Guzzi Audace",
+   "modelSlug": "moto-guzzi-audace",
+   "exShowroomPrice": "20.69L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-audace/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-audace/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-audace/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 865,
+     "colorName": "Red",
+     "hex": "9D362D"
+    },
+    {
+     "id": 866,
+     "colorName": "Black",
+     "hex": "232321"
+    }
+   ],
+   "variants": [
+    {
+     "id": 324,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,380 cc",
+     "mileage": "",
+     "variantPrice": "20.69L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/324.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 216,
+   "modelName": "Moto Guzzi California 1400",
+   "modelSlug": "moto-guzzi-california-1400",
+   "exShowroomPrice": "20.21L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-california-1400/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-california-1400/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-california-1400/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 867,
+     "colorName": "Mercury Grey",
+     "hex": "8A8A8A"
+    },
+    {
+     "id": 868,
+     "colorName": "Basalt Black",
+     "hex": "121111"
+    },
+    {
+     "id": 869,
+     "colorName": "Marrone Executive",
+     "hex": "544F4B"
+    }
+   ],
+   "variants": [
+    {
+     "id": 325,
+     "variantName": "Custom",
+     "variantSlug": "custom",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,380 cc",
+     "mileage": "10 kmpl",
+     "variantPrice": "20.21L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/325.json"
+    },
+    {
+     "id": 326,
+     "variantName": "Touring",
+     "variantSlug": "touring",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,380 cc",
+     "mileage": "10 kmpl",
+     "variantPrice": "22.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/326.json"
+    }
+   ],
+   "variantCount": 2,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 220,
+   "modelName": "Moto Guzzi Eldorado",
+   "modelSlug": "moto-guzzi-eldorado",
+   "exShowroomPrice": "21.17L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-eldorado/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-eldorado/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-eldorado/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 874,
+     "colorName": "Black",
+     "hex": "030303"
+    },
+    {
+     "id": 875,
+     "colorName": "Red",
+     "hex": "950006"
+    }
+   ],
+   "variants": [
+    {
+     "id": 327,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,380 cc",
+     "mileage": "",
+     "variantPrice": "21.17L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/327.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 214,
+   "modelName": "Moto Guzzi Griso 1200 8V SE",
+   "modelSlug": "moto-guzzi-griso-1200-8v-se",
+   "exShowroomPrice": "16.04L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-griso-1200-8v-se/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-griso-1200-8v-se/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-griso-1200-8v-se/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 863,
+     "colorName": "Black",
+     "hex": "080707"
+    },
+    {
+     "id": 864,
+     "colorName": "Red",
+     "hex": "CF000C"
+    }
+   ],
+   "variants": [
+    {
+     "id": 328,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,151 cc",
+     "mileage": "16 kmpl",
+     "variantPrice": "16.04L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/328.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 219,
+   "modelName": "Moto Guzzi MGX-21",
+   "modelSlug": "moto-guzzi-mgx-21",
+   "exShowroomPrice": "27.01L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-mgx-21/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-mgx-21/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-mgx-21/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 873,
+     "colorName": "Black",
+     "hex": "282828"
+    }
+   ],
+   "variants": [
+    {
+     "id": 329,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "1,380 cc",
+     "mileage": "",
+     "variantPrice": "27.01L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/329.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 417,
+   "modelName": "Moto Guzzi V85",
+   "modelSlug": "moto-guzzi-v85",
+   "exShowroomPrice": "12.64L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v85/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v85/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v85/02.jpeg"
+   ],
+   "colors": [
+    {
+     "id": 1342,
+     "colorName": "Yellow and White",
+     "hex": "E4C352/ECECEC"
+    }
+   ],
+   "variants": [
+    {
+     "id": 718,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "12.64L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/718.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 218,
+   "modelName": "Moto Guzzi V9 Bobber",
+   "modelSlug": "moto-guzzi-v9-bobber",
+   "exShowroomPrice": "13.22L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v9-bobber/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v9-bobber/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v9-bobber/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 872,
+     "colorName": "Black",
+     "hex": "14120F"
+    }
+   ],
+   "variants": [
+    {
+     "id": 330,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "13.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/330.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  },
+  {
+   "id": 217,
+   "modelName": "Moto Guzzi V9 Roamer",
+   "modelSlug": "moto-guzzi-v9-roamer",
+   "exShowroomPrice": "13.22L onwards",
+   "imageUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v9-roamer/01.jpg",
+   "isDiscontinued": false,
+   "isBS6Compliant": false,
+   "images": [
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v9-roamer/01.jpg",
+    "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/images/bikes/models/moto-guzzi/moto-guzzi-v9-roamer/02.jpg"
+   ],
+   "colors": [
+    {
+     "id": 870,
+     "colorName": "Red",
+     "hex": "750504"
+    },
+    {
+     "id": 871,
+     "colorName": "Yellow",
+     "hex": "E89803"
+    }
+   ],
+   "variants": [
+    {
+     "id": 331,
+     "variantName": "Standard",
+     "variantSlug": "standard",
+     "transmissionType": null,
+     "fuelType": null,
+     "engineDisplacement": "853 cc",
+     "mileage": "",
+     "variantPrice": "13.22L onwards",
+     "specUrl": "https://raw.githubusercontent.com/rushitarpretech-hue/MyBikeCars/main/bikes/variants/331.json"
+    }
+   ],
+   "variantCount": 1,
+   "buyInsuranceUrl": "Buy New Insurance#https://www.godigit.com/marketing/bike-insurance-ci?utm_source=partner_affiliate&utm_medium=car&utm_campaign=dualapps&utm_term=sk_rto&utm_content="
+  }
+ ]
+}
